@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "course-spec/1.0",
+  "courseId": "course.topic-d5e87105-9876-4842-be39-a942656afb08",
+  "courseName": "欧姆定律：固定电压下电阻如何影响电流",
+  "subject": "物理学",
+  "subjectArea": "physics",
+  "educationLevel": "general",
+  "description": "第1章 主题讲解与应用",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "chapterId": "chap.course-topic-d5e87105-9876-4842-be39-a942656afb08.1",
+      "index": 1,
+      "title": "第1章 主题讲解与应用",
+      "summary": "",
+      "topics": [
+        "欧姆定律的定量关系",
+        "控制变量与固定电压条件",
+        "电阻对电流的阻碍作用"
+      ],
+      "learningObjectives": [
+        {
+          "objectiveId": "goal.course-topic-d5e87105-9876-4842-be39-a942656afb08.c1.1",
+          "statement": "能识别「欧姆定律的定量关系」、「控制变量与固定电压条件」的定义与关键特征；结合原文定位说明判定依据",
+          "cognitiveLevel": "understand",
+          "sourceReferences": [
+            {
+              "documentId": "doc.1",
+              "locator": "第1章 主题讲解与应用 / 1.1 欧姆定律的定量关系 · 第10行",
+              "quote": "欧姆定律指出，导体中的电流与两端电压成正比，与电阻成反比，即 I=U/R。在电压固定时，电阻越大电流越小，电阻越小电流越大。"
+            }
+          ]
+        },
+        {
+          "objectiveId": "goal.course-topic-d5e87105-9876-4842-be39-a942656afb08.c1.2",
+          "statement": "能识别「电阻对电流的阻碍作用」的定义与关键特征；结合原文定位说明判定依据",
+          "cognitiveLevel": "understand",
+          "sourceReferences": [
+            {
+              "documentId": "doc.1",
+              "locator": "第1章 主题讲解与应用 / 1.3 电阻对电流的阻碍作用 · 第18行",
+              "quote": "电阻是导体对电流的阻碍性质，由材料、长度、横截面积和温度决定。电压相同时，电阻越大对电荷运动的阻碍越强，单位时间内通过截面的电荷越少，电流越小。"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [],
+      "difficulty": null,
+      "assessmentRequirements": [],
+      "sourceReferences": []
+    }
+  ],
+  "topics": [
+    {
+      "knowledgePointId": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t1",
+      "title": "欧姆定律的定量关系",
+      "chapterId": "chap.course-topic-d5e87105-9876-4842-be39-a942656afb08.1",
+      "cognitiveLevel": "understand",
+      "kind": "relation",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.1 欧姆定律的定量关系 · 第10行",
+          "quote": "欧姆定律指出，导体中的电流与两端电压成正比，与电阻成反比，即 I=U/R。在电压固定时，电阻越大电流越小，电阻越小电流越大。"
+        }
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t2",
+      "title": "控制变量与固定电压条件",
+      "chapterId": "chap.course-topic-d5e87105-9876-4842-be39-a942656afb08.1",
+      "cognitiveLevel": "understand",
+      "kind": "concept",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.2 控制变量与固定电压条件 · 第14行",
+          "quote": "研究电阻对电流的影响时须保持电压不变，只改变电阻，这属于控制变量法。可用稳压电源或可调电阻分压来保证电压恒定，从而单独观察电阻变化引起的电流变化。"
+        }
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t3",
+      "title": "电阻对电流的阻碍作用",
+      "chapterId": "chap.course-topic-d5e87105-9876-4842-be39-a942656afb08.1",
+      "cognitiveLevel": "understand",
+      "kind": "relation",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.3 电阻对电流的阻碍作用 · 第18行",
+          "quote": "电阻是导体对电流的阻碍性质，由材料、长度、横截面积和温度决定。电压相同时，电阻越大对电荷运动的阻碍越强，单位时间内通过截面的电荷越少，电流越小。"
+        }
+      ]
+    }
+  ],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.course-topic-d5e87105-9876-4842-be39-a942656afb08.c1.1",
+      "statement": "能识别「欧姆定律的定量关系」、「控制变量与固定电压条件」的定义与关键特征；结合原文定位说明判定依据",
+      "cognitiveLevel": "understand",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.1 欧姆定律的定量关系 · 第10行",
+          "quote": "欧姆定律指出，导体中的电流与两端电压成正比，与电阻成反比，即 I=U/R。在电压固定时，电阻越大电流越小，电阻越小电流越大。"
+        }
+      ]
+    },
+    {
+      "objectiveId": "goal.course-topic-d5e87105-9876-4842-be39-a942656afb08.c1.2",
+      "statement": "能识别「电阻对电流的阻碍作用」的定义与关键特征；结合原文定位说明判定依据",
+      "cognitiveLevel": "understand",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.3 电阻对电流的阻碍作用 · 第18行",
+          "quote": "电阻是导体对电流的阻碍性质，由材料、长度、横截面积和温度决定。电压相同时，电阻越大对电荷运动的阻碍越强，单位时间内通过截面的电荷越少，电流越小。"
+        }
+      ]
+    }
+  ],
+  "prerequisites": [],
+  "difficulty": null,
+  "assessmentRequirements": [],
+  "sourceReferences": [],
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    },
+    {
+      "field": "assessmentRequirements",
+      "reason": "资料中未出现练习/考核/评价要求条目。"
+    }
+  ],
+  "parseMetadata": {
+    "inputMode": "file",
+    "documents": [
+      {
+        "documentId": "doc.1",
+        "path": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d5e87105-9876-4842-be39-a942656afb08\\topic-material.md",
+        "format": "md",
+        "chars": 331,
+        "extraction": "native",
+        "qualityWarning": null
+      }
+    ],
+    "deterministic": false,
+    "llmUsed": true,
+    "llmStatus": "done",
+    "warnings": [],
+    "llm": {
+      "provider": "gateway",
+      "model": "deepseek-v4.1-flash",
+      "usage": {
+        "inputTokens": 78,
+        "outputTokens": 180
+      },
+      "attempts": 1,
+      "requested": 3,
+      "received": 3
+    }
+  }
+}

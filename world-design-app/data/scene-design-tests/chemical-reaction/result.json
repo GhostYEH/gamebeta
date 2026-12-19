@@ -1,0 +1,28 @@
+{
+  "sceneDesignId": "sd-dce76dcef24a",
+  "grammar": "laboratory",
+  "biome": "industrial",
+  "focal": "apparatus",
+  "focalTitle": "活化分子与活化能测量舱",
+  "generationMode": "llm",
+  "model": "deepseek-v4.1-flash",
+  "quality": "review",
+  "validation": "review",
+  "counts": {
+    "entities": 19,
+    "interactive": 8,
+    "props": 3,
+    "ambientEntities": 1,
+    "assets": 13
+  },
+  "blockout": "allowed-after-blockout",
+  "route": [
+    "scene.obj.task-1.tool.1",
+    "scene.obj.task-1.target.2",
+    "scene.obj.task-2.target.1",
+    "scene.obj.task-2.target.2",
+    "scene.obj.task-3.target.1",
+    "scene.obj.task-3.target.2"
+  ],
+  "elapsedMs": 73139
+}

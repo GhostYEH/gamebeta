@@ -1,0 +1,46 @@
+{
+  "total": 3,
+  "bound": 3,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t1",
+      "title": "周期公式：摆长在根号内",
+      "kind": "parameter",
+      "status": "bound",
+      "slotId": "slot.lab.a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "chapterId": "chap.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.1"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t2",
+      "title": "动力学原因：回复力随摆长变化",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.lab.b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "chapterId": "chap.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.1"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t3",
+      "title": "成立条件与实验验证",
+      "kind": "procedure",
+      "status": "bound",
+      "slotId": "slot.lab.b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "chapterId": "chap.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.1"
+    }
+  ]
+}

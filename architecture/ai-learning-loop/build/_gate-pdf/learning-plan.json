@@ -1,0 +1,78 @@
+{
+  "planVersion": 2,
+  "title": "未命名课程",
+  "subject": "综合",
+  "subjectArea": "other",
+  "bigIdea": "课程内容",
+  "essentialQuestions": [
+    "「课程内容」的核心概念如何理解与应用？",
+    "「未命名课程」的知识点之间如何关联？"
+  ],
+  "primaryMethodId": "method.workshop-style",
+  "methodRationale": "以讲解与工作坊结合的方式，从原文定义出发组织概念识别与课堂练习。",
+  "difficulty": 3,
+  "learningScope": {
+    "includes": [
+      "课程内容"
+    ],
+    "excludes": []
+  },
+  "prerequisiteGaps": [],
+  "knowledgePoints": [],
+  "goals": [],
+  "lessonFlow": [
+    {
+      "id": "beat.1",
+      "phase": "launch",
+      "minutes": 12,
+      "title": "主题引入",
+      "teacherMove": "呈现课程主题与本章问题，激活已有认识。",
+      "studentMove": "阅读原文段落，写下对核心概念的初步理解。",
+      "artifact": "概念猜测卡",
+      "checkpoint": "能说出本章要解决的核心问题。",
+      "goalIds": []
+    },
+    {
+      "id": "beat.2",
+      "phase": "practice",
+      "minutes": 22,
+      "title": "概念识别与练习",
+      "teacherMove": "对照原文定义示范识别要点，组织课堂练习。",
+      "studentMove": "按定义逐项核对知识点并完成练习记录。",
+      "artifact": "课堂练习记录单",
+      "checkpoint": "知识点判定与原文依据一致。",
+      "goalIds": []
+    },
+    {
+      "id": "beat.3",
+      "phase": "feedback",
+      "minutes": 13,
+      "title": "反馈核对",
+      "teacherMove": "抽取典型作答，对照原文定义讲评。",
+      "studentMove": "根据反馈修正判断，标注遗漏的限定条件。",
+      "artifact": "订正记录",
+      "checkpoint": "误解点被识别并纠正。",
+      "goalIds": []
+    },
+    {
+      "id": "beat.4",
+      "phase": "transfer",
+      "minutes": 13,
+      "title": "迁移应用",
+      "teacherMove": "给出新的同类情境任务。",
+      "studentMove": "独立迁移知识点，说明适用条件与边界。",
+      "artifact": "迁移任务单",
+      "checkpoint": "能在新情境中正确应用知识点。",
+      "goalIds": []
+    }
+  ],
+  "timeBudget": {
+    "intro": 12,
+    "practice": 22,
+    "feedback": 13,
+    "transfer": 13
+  },
+  "warnings": [
+    "误解、世界化三件套、证据量规等脚手架字段由确定性适配层补全，需人工复核；事实性内容仅来自输入资料。"
+  ]
+}

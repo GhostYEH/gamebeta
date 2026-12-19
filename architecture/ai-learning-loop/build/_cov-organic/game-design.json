@@ -1,0 +1,1226 @@
+{
+  "gameDesignVersion": "1.0",
+  "contract": "game-design",
+  "gameDesignId": "gd-e95109654e0b",
+  "learningDesignRef": {
+    "designId": "ld-71ca88a8e83a",
+    "designVersion": "1.0",
+    "contract": "learning-design",
+    "planVersion": 2,
+    "planProvided": false
+  },
+  "basicInformation": {
+    "subject": "化学",
+    "subjectArea": "natural-science",
+    "topic": "有机化学导论",
+    "targetAudience": "终身学习者",
+    "audienceCode": "lifelong",
+    "difficulty": 3,
+    "estimatedDuration": 60,
+    "language": "zh-CN"
+  },
+  "gameSetting": {
+    "gameTitle": "有机化学导论：证据任务",
+    "narrative": "你进入一个围绕“有机化学导论”搭建的任务空间。这里不要求背下所有结论，而是要求你观察、操作并提交可核对的学习证据；每完成一个任务，场景会记录你真正做成的事情。",
+    "theme": "概念与证据",
+    "worldContext": "一座由知识点表征、证据卡和可操作对象组成的语义工作空间；场景只负责摆放对象，不替学生给出答案。"
+  },
+  "missions": [
+    {
+      "missionId": "mission.1",
+      "title": "有机化学导论：证据任务",
+      "description": "按学习目标完成一组可观察任务，并提交能支持判断的证据。",
+      "relatedObjectives": [
+        "goal.1",
+        "goal.2",
+        "goal.3"
+      ],
+      "completionCondition": "完成本任务链的全部任务并提交证据。",
+      "completionRule": {
+        "type": "all-tasks",
+        "taskIds": [
+          "task.1",
+          "task.2",
+          "task.3"
+        ],
+        "minTasks": 3
+      },
+      "levelIds": [
+        "level.1",
+        "level.2",
+        "level.3"
+      ],
+      "taskIds": [
+        "task.1",
+        "task.2",
+        "task.3"
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "levelId": "level.1",
+      "missionId": "mission.1",
+      "sequence": 1,
+      "title": "对照教材原文",
+      "relatedKnowledgePoints": [
+        "kp.course-organic-chemistry.t1",
+        "kp.course-organic-chemistry.t2",
+        "kp.course-organic-chemistry.t3"
+      ],
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "difficulty": 3,
+      "unlockCondition": "进入任务空间即可开始",
+      "unlockRule": {
+        "type": "start",
+        "refs": []
+      },
+      "taskIds": [
+        "task.1"
+      ]
+    },
+    {
+      "levelId": "level.2",
+      "missionId": "mission.1",
+      "sequence": 2,
+      "title": "对照教材原文",
+      "relatedKnowledgePoints": [
+        "kp.course-organic-chemistry.t4",
+        "kp.course-organic-chemistry.t5",
+        "kp.course-organic-chemistry.t6"
+      ],
+      "objectiveIds": [
+        "goal.2"
+      ],
+      "difficulty": 3,
+      "unlockCondition": "完成 level.1 后解锁",
+      "unlockRule": {
+        "type": "level-complete",
+        "refs": [
+          "level.1"
+        ]
+      },
+      "taskIds": [
+        "task.2"
+      ]
+    },
+    {
+      "levelId": "level.3",
+      "missionId": "mission.1",
+      "sequence": 3,
+      "title": "对照教材原文",
+      "relatedKnowledgePoints": [
+        "kp.course-organic-chemistry.t7"
+      ],
+      "objectiveIds": [
+        "goal.3"
+      ],
+      "difficulty": 3,
+      "unlockCondition": "完成 level.2 后解锁",
+      "unlockRule": {
+        "type": "level-complete",
+        "refs": [
+          "level.2"
+        ]
+      },
+      "taskIds": [
+        "task.3"
+      ]
+    }
+  ],
+  "gameTasks": [
+    {
+      "taskId": "task.1",
+      "levelId": "level.1",
+      "missionId": "mission.1",
+      "sequence": 1,
+      "taskType": "exploration",
+      "mode": "exploration",
+      "description": "围绕“对照教材原文”，先探索发现，记录你的判断依据并提交可核对证据。",
+      "relatedKnowledgePoints": [
+        "kp.course-organic-chemistry.t1",
+        "kp.course-organic-chemistry.t2",
+        "kp.course-organic-chemistry.t3"
+      ],
+      "objectiveId": "goal.1",
+      "misconceptionIds": [
+        "goal.1.m1"
+      ],
+      "assessmentId": "ab.goal.1",
+      "requiredActions": [
+        "observe",
+        "inspect",
+        "select"
+      ],
+      "expectedResult": "提交能说明「杂化轨道」的课堂答题记录。",
+      "validationRule": {
+        "validatorId": "submit.payload",
+        "rule": "visitedObjectIds 覆盖任务要求的最少对象；observation 必须引用一个可观察特征，并说明它如何支持或修正判断。",
+        "evidenceFields": [
+          "visitedObjectIds",
+          "observation"
+        ]
+      },
+      "successFeedback": "证据已记录，任务完成。",
+      "failureFeedback": "先对照关键概念，定位失败发生在哪一步，再重试。",
+      "interaction": {
+        "interactionType": "exploration",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "visitedObjectIds",
+            "observation"
+          ],
+          "properties": {
+            "visitedObjectIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "minItems": 1,
+              "maxItems": 8
+            },
+            "observation": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 500
+            }
+          }
+        },
+        "action": "observe",
+        "actions": [
+          "observe",
+          "inspect",
+          "select"
+        ],
+        "submitAction": "submit",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.1",
+        "evidenceFields": [
+          "visitedObjectIds",
+          "observation"
+        ]
+      },
+      "execution": {
+        "status": "planned",
+        "validator": {
+          "id": "submit.payload",
+          "status": "planned",
+          "owner": "集成阶段（提交校验运行时）",
+          "entry": "game-vite/src/activities/submit-validate.ts"
+        },
+        "note": "合同已定义，运行时尚无执行器；不得标记为可玩。"
+      }
+    },
+    {
+      "taskId": "task.2",
+      "levelId": "level.2",
+      "missionId": "mission.1",
+      "sequence": 2,
+      "taskType": "classification",
+      "mode": "exploration",
+      "description": "围绕“对照教材原文”，先分类辨析，记录你的判断依据并提交可核对证据。",
+      "relatedKnowledgePoints": [
+        "kp.course-organic-chemistry.t4",
+        "kp.course-organic-chemistry.t5",
+        "kp.course-organic-chemistry.t6"
+      ],
+      "objectiveId": "goal.2",
+      "misconceptionIds": [
+        "goal.2.m1"
+      ],
+      "assessmentId": "ab.goal.2",
+      "requiredActions": [
+        "classify",
+        "multi-select"
+      ],
+      "expectedResult": "提交能说明「烷烃与同分异构」的课堂答题记录。",
+      "validationRule": {
+        "validatorId": "classify.labels",
+        "rule": "每个 item 的 label 符合判定标准；reason 必须引用一个关键概念；边界样本要说明为何不按表面特征归类。",
+        "evidenceFields": [
+          "labels",
+          "summary"
+        ]
+      },
+      "successFeedback": "证据已记录，任务完成。",
+      "failureFeedback": "先对照关键概念，定位失败发生在哪一步，再重试。",
+      "interaction": {
+        "interactionType": "classification",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "labels",
+            "summary"
+          ],
+          "properties": {
+            "labels": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "itemId",
+                  "label",
+                  "reason"
+                ],
+                "properties": {
+                  "itemId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "label": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 8,
+                    "maxLength": 300
+                  }
+                }
+              }
+            },
+            "summary": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 400
+            }
+          }
+        },
+        "action": "classify",
+        "actions": [
+          "classify",
+          "multi-select"
+        ],
+        "submitAction": "submit",
+        "validationRef": "classify.labels",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.2",
+        "evidenceFields": [
+          "labels",
+          "summary"
+        ]
+      },
+      "execution": {
+        "status": "planned",
+        "validator": {
+          "id": "classify.labels",
+          "status": "planned",
+          "owner": "集成阶段（分类运行时）",
+          "entry": "game-vite/src/activities/inspect-classify.ts"
+        },
+        "note": "合同已定义，运行时尚无执行器；不得标记为可玩。"
+      }
+    },
+    {
+      "taskId": "task.3",
+      "levelId": "level.3",
+      "missionId": "mission.1",
+      "sequence": 3,
+      "taskType": "matching",
+      "mode": "exploration",
+      "description": "围绕“对照教材原文”，先配对连接，记录你的判断依据并提交可核对证据。",
+      "relatedKnowledgePoints": [
+        "kp.course-organic-chemistry.t7"
+      ],
+      "objectiveId": "goal.3",
+      "misconceptionIds": [
+        "goal.3.m1"
+      ],
+      "assessmentId": "ab.goal.3",
+      "requiredActions": [
+        "compare",
+        "select"
+      ],
+      "expectedResult": "提交能说明「官能团的识别」的课堂答题记录。",
+      "validationRule": {
+        "validatorId": "submit.payload",
+        "rule": "pairs 中每个 leftId/rightId 的对应关系成立；rationale 说明共同判定条件，不能只靠名称相似。",
+        "evidenceFields": [
+          "pairs",
+          "rationale"
+        ]
+      },
+      "successFeedback": "证据已记录，任务完成。",
+      "failureFeedback": "先对照关键概念，定位失败发生在哪一步，再重试。",
+      "interaction": {
+        "interactionType": "matching",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pairs",
+            "rationale"
+          ],
+          "properties": {
+            "pairs": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "leftId",
+                  "rightId"
+                ],
+                "properties": {
+                  "leftId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "rightId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  }
+                }
+              }
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 400
+            }
+          }
+        },
+        "action": "compare",
+        "actions": [
+          "compare",
+          "select"
+        ],
+        "submitAction": "submit",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.3",
+        "evidenceFields": [
+          "pairs",
+          "rationale"
+        ]
+      },
+      "execution": {
+        "status": "planned",
+        "validator": {
+          "id": "submit.payload",
+          "status": "planned",
+          "owner": "集成阶段（提交校验运行时）",
+          "entry": "game-vite/src/activities/submit-validate.ts"
+        },
+        "note": "合同已定义，运行时尚无执行器；不得标记为可玩。"
+      }
+    }
+  ],
+  "gameObjects": [
+    {
+      "objectId": "obj.kp.course-organic-chemistry-t1",
+      "label": "杂化轨道",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.course-organic-chemistry.t1",
+      "objectiveId": "goal.1",
+      "interactionId": "task.1",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "board",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.kp.course-organic-chemistry-t2",
+      "label": "σ 键与 π 键",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.course-organic-chemistry.t2",
+      "objectiveId": "goal.1",
+      "interactionId": "task.1",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "board",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.kp.course-organic-chemistry-t3",
+      "label": "键极性与官能团",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.course-organic-chemistry.t3",
+      "objectiveId": "goal.1",
+      "interactionId": "task.1",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "board",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.kp.course-organic-chemistry-t4",
+      "label": "烷烃与同分异构",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.course-organic-chemistry.t4",
+      "objectiveId": "goal.2",
+      "interactionId": "task.2",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "structure",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.kp.course-organic-chemistry-t5",
+      "label": "烯烃与加成反应",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.course-organic-chemistry.t5",
+      "objectiveId": "goal.2",
+      "interactionId": "task.2",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "device",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.kp.course-organic-chemistry-t6",
+      "label": "炔烃与芳香烃",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.course-organic-chemistry.t6",
+      "objectiveId": "goal.2",
+      "interactionId": "task.2",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "board",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.kp.course-organic-chemistry-t7",
+      "label": "官能团的识别",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.course-organic-chemistry.t7",
+      "objectiveId": "goal.3",
+      "interactionId": "task.3",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "structure",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.2 后解锁"
+    },
+    {
+      "objectId": "obj.task-1.target.1",
+      "label": "目标对象：杂化轨道",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.course-organic-chemistry.t1",
+      "objectiveId": "goal.1",
+      "interactionId": "task.1",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.task-1.evidence.2",
+      "label": "证据材料：σ 键与 π 键",
+      "semanticRole": "evidence",
+      "relatedConceptId": "kp.course-organic-chemistry.t2",
+      "objectiveId": "goal.1",
+      "interactionId": "task.1",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "document",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.task-2.target.1",
+      "label": "目标对象：烷烃与同分异构",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.course-organic-chemistry.t4",
+      "objectiveId": "goal.2",
+      "interactionId": "task.2",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.task-2.target.2",
+      "label": "目标对象：烯烃与加成反应",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.course-organic-chemistry.t5",
+      "objectiveId": "goal.2",
+      "interactionId": "task.2",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.task-2.evidence.3",
+      "label": "证据材料：炔烃与芳香烃",
+      "semanticRole": "evidence",
+      "relatedConceptId": "kp.course-organic-chemistry.t6",
+      "objectiveId": "goal.2",
+      "interactionId": "task.2",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "document",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.task-3.target.1",
+      "label": "目标对象：官能团的识别",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.course-organic-chemistry.t7",
+      "objectiveId": "goal.3",
+      "interactionId": "task.3",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.2 后解锁"
+    },
+    {
+      "objectId": "obj.task-3.target.2",
+      "label": "目标对象：官能团的识别",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.course-organic-chemistry.t7",
+      "objectiveId": "goal.3",
+      "interactionId": "task.3",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.2 后解锁"
+    },
+    {
+      "objectId": "obj.task-3.evidence.3",
+      "label": "证据材料：官能团的识别",
+      "semanticRole": "evidence",
+      "relatedConceptId": "kp.course-organic-chemistry.t7",
+      "objectiveId": "goal.3",
+      "interactionId": "task.3",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "document",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.2 后解锁"
+    }
+  ],
+  "rewards": [
+    {
+      "rewardId": "reward.1",
+      "rewardType": "insight",
+      "rewardCondition": {
+        "type": "misconception-repaired",
+        "taskId": "task.1",
+        "evidenceFields": [
+          "visitedObjectIds",
+          "observation"
+        ]
+      },
+      "rewardValue": "解锁提示：杂化轨道",
+      "relatedTaskId": "task.1",
+      "objectiveId": "goal.1"
+    },
+    {
+      "rewardId": "reward.2",
+      "rewardType": "evidence",
+      "rewardCondition": {
+        "type": "misconception-repaired",
+        "taskId": "task.2",
+        "evidenceFields": [
+          "labels",
+          "summary"
+        ]
+      },
+      "rewardValue": "获得评估证据：提交能说明「烷烃与同分异构」的课堂答题记录。",
+      "relatedTaskId": "task.2",
+      "objectiveId": "goal.2"
+    },
+    {
+      "rewardId": "reward.3",
+      "rewardType": "evidence",
+      "rewardCondition": {
+        "type": "misconception-repaired",
+        "taskId": "task.3",
+        "evidenceFields": [
+          "pairs",
+          "rationale"
+        ]
+      },
+      "rewardValue": "获得评估证据：提交能说明「官能团的识别」的课堂答题记录。",
+      "relatedTaskId": "task.3",
+      "objectiveId": "goal.3"
+    }
+  ],
+  "mechanicPlan": [
+    {
+      "objectiveId": "goal.1",
+      "modes": [
+        "exploration"
+      ],
+      "mechanicIds": [
+        "exploration"
+      ],
+      "rationale": "依据目标“对照教材原文”的认知层级和可提交证据，选择exploration任务。"
+    },
+    {
+      "objectiveId": "goal.2",
+      "modes": [
+        "exploration"
+      ],
+      "mechanicIds": [
+        "classification"
+      ],
+      "rationale": "依据目标“对照教材原文”的认知层级和可提交证据，选择classification任务。"
+    },
+    {
+      "objectiveId": "goal.3",
+      "modes": [
+        "exploration"
+      ],
+      "mechanicIds": [
+        "matching"
+      ],
+      "rationale": "依据目标“对照教材原文”的认知层级和可提交证据，选择matching任务。"
+    }
+  ],
+  "sceneInterface": {
+    "objects": [
+      {
+        "objectId": "obj.kp.course-organic-chemistry-t1",
+        "conceptId": "kp.course-organic-chemistry.t1",
+        "objectiveId": "goal.1",
+        "interactionId": "task.1",
+        "semanticRole": "representation",
+        "assetCategory": "board",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.kp.course-organic-chemistry-t2",
+        "conceptId": "kp.course-organic-chemistry.t2",
+        "objectiveId": "goal.1",
+        "interactionId": "task.1",
+        "semanticRole": "representation",
+        "assetCategory": "board",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.kp.course-organic-chemistry-t3",
+        "conceptId": "kp.course-organic-chemistry.t3",
+        "objectiveId": "goal.1",
+        "interactionId": "task.1",
+        "semanticRole": "representation",
+        "assetCategory": "board",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.kp.course-organic-chemistry-t4",
+        "conceptId": "kp.course-organic-chemistry.t4",
+        "objectiveId": "goal.2",
+        "interactionId": "task.2",
+        "semanticRole": "representation",
+        "assetCategory": "structure",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.kp.course-organic-chemistry-t5",
+        "conceptId": "kp.course-organic-chemistry.t5",
+        "objectiveId": "goal.2",
+        "interactionId": "task.2",
+        "semanticRole": "representation",
+        "assetCategory": "device",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.kp.course-organic-chemistry-t6",
+        "conceptId": "kp.course-organic-chemistry.t6",
+        "objectiveId": "goal.2",
+        "interactionId": "task.2",
+        "semanticRole": "representation",
+        "assetCategory": "board",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.kp.course-organic-chemistry-t7",
+        "conceptId": "kp.course-organic-chemistry.t7",
+        "objectiveId": "goal.3",
+        "interactionId": "task.3",
+        "semanticRole": "representation",
+        "assetCategory": "structure",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.2 后解锁"
+      },
+      {
+        "objectId": "obj.task-1.target.1",
+        "conceptId": "kp.course-organic-chemistry.t1",
+        "objectiveId": "goal.1",
+        "interactionId": "task.1",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.task-1.evidence.2",
+        "conceptId": "kp.course-organic-chemistry.t2",
+        "objectiveId": "goal.1",
+        "interactionId": "task.1",
+        "semanticRole": "evidence",
+        "assetCategory": "document",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.task-2.target.1",
+        "conceptId": "kp.course-organic-chemistry.t4",
+        "objectiveId": "goal.2",
+        "interactionId": "task.2",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.task-2.target.2",
+        "conceptId": "kp.course-organic-chemistry.t5",
+        "objectiveId": "goal.2",
+        "interactionId": "task.2",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.task-2.evidence.3",
+        "conceptId": "kp.course-organic-chemistry.t6",
+        "objectiveId": "goal.2",
+        "interactionId": "task.2",
+        "semanticRole": "evidence",
+        "assetCategory": "document",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.task-3.target.1",
+        "conceptId": "kp.course-organic-chemistry.t7",
+        "objectiveId": "goal.3",
+        "interactionId": "task.3",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.2 后解锁"
+      },
+      {
+        "objectId": "obj.task-3.target.2",
+        "conceptId": "kp.course-organic-chemistry.t7",
+        "objectiveId": "goal.3",
+        "interactionId": "task.3",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.2 后解锁"
+      },
+      {
+        "objectId": "obj.task-3.evidence.3",
+        "conceptId": "kp.course-organic-chemistry.t7",
+        "objectiveId": "goal.3",
+        "interactionId": "task.3",
+        "semanticRole": "evidence",
+        "assetCategory": "document",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.2 后解锁"
+      }
+    ]
+  },
+  "interactionInterface": {
+    "tasks": [
+      {
+        "taskId": "task.1",
+        "interactionType": "exploration",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "visitedObjectIds",
+            "observation"
+          ],
+          "properties": {
+            "visitedObjectIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "minItems": 1,
+              "maxItems": 8
+            },
+            "observation": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 500
+            }
+          }
+        },
+        "action": "observe",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.1"
+      },
+      {
+        "taskId": "task.2",
+        "interactionType": "classification",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "labels",
+            "summary"
+          ],
+          "properties": {
+            "labels": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "itemId",
+                  "label",
+                  "reason"
+                ],
+                "properties": {
+                  "itemId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "label": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 8,
+                    "maxLength": 300
+                  }
+                }
+              }
+            },
+            "summary": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 400
+            }
+          }
+        },
+        "action": "classify",
+        "validationRef": "classify.labels",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.2"
+      },
+      {
+        "taskId": "task.3",
+        "interactionType": "matching",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pairs",
+            "rationale"
+          ],
+          "properties": {
+            "pairs": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "leftId",
+                  "rightId"
+                ],
+                "properties": {
+                  "leftId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "rightId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  }
+                }
+              }
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 400
+            }
+          }
+        },
+        "action": "compare",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.3"
+      }
+    ]
+  },
+  "quality": {
+    "ok": true,
+    "status": "review",
+    "errors": [],
+    "warnings": [
+      {
+        "code": "misconceptions-unused",
+        "message": "6 条误解中只有 3 条进入任务",
+        "ref": ""
+      },
+      {
+        "code": "all-planned",
+        "message": "当前所有任务都没有可用执行器，全部标记为 planned/unsupported",
+        "ref": ""
+      }
+    ],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "gd-e95109654e0b"
+      },
+      {
+        "id": "learningDesign.ref",
+        "status": "pass",
+        "detail": "引用了 ld-71ca88a8e83a"
+      },
+      {
+        "id": "objectives.coverage",
+        "status": "pass",
+        "detail": "3 个目标均被覆盖"
+      },
+      {
+        "id": "knowledge.coverage",
+        "status": "pass",
+        "detail": "7/7 个知识点进入游戏层"
+      },
+      {
+        "id": "missions.integrity",
+        "status": "pass",
+        "detail": "1 条任务链引用完整"
+      },
+      {
+        "id": "levels.integrity",
+        "status": "pass",
+        "detail": "3 个关卡顺序与解锁链完整"
+      },
+      {
+        "id": "tasks.refs",
+        "status": "pass",
+        "detail": "3 个任务引用完整"
+      },
+      {
+        "id": "tasks.execution",
+        "status": "pass",
+        "detail": "3 个任务有机器可读 interaction"
+      },
+      {
+        "id": "mechanics.fit",
+        "status": "pass",
+        "detail": "3 个任务的机制、模式、动作匹配"
+      },
+      {
+        "id": "mechanics.cognitive-fit",
+        "status": "pass",
+        "detail": "任务机制与目标认知层级匹配"
+      },
+      {
+        "id": "mechanics.procedural-fit",
+        "status": "pass",
+        "detail": "程序性/过程性目标包含真实操作任务"
+      },
+      {
+        "id": "mechanics.diversity",
+        "status": "pass",
+        "detail": "机制：exploration、classification、matching"
+      },
+      {
+        "id": "objects.scene",
+        "status": "pass",
+        "detail": "15 个语义对象引用完整"
+      },
+      {
+        "id": "rewards.tied",
+        "status": "pass",
+        "detail": "3 个奖励均绑定学习行为"
+      },
+      {
+        "id": "feedback.refs",
+        "status": "pass",
+        "detail": "反馈引用完整"
+      },
+      {
+        "id": "interaction.schema",
+        "status": "pass",
+        "detail": "交互合同字段齐全"
+      },
+      {
+        "id": "scene.interface",
+        "status": "pass",
+        "detail": "15 个场景语义引用一致"
+      },
+      {
+        "id": "interaction.interface",
+        "status": "pass",
+        "detail": "3 个交互任务投影一致"
+      },
+      {
+        "id": "tasks.nontrivial",
+        "status": "pass",
+        "detail": "任务描述、结果和反馈均非空"
+      },
+      {
+        "id": "modes.valid",
+        "status": "pass",
+        "detail": "模式：exploration"
+      },
+      {
+        "id": "misconceptions.coverage",
+        "status": "warn",
+        "detail": "3/6 条误解被任务使用"
+      },
+      {
+        "id": "execution.honesty",
+        "status": "warn",
+        "detail": "可玩 0 个，合同态 3 个"
+      }
+    ],
+    "stats": {
+      "objectives": 3,
+      "levels": 3,
+      "tasks": 3,
+      "objects": 15,
+      "rewards": 3,
+      "modes": [
+        "exploration"
+      ],
+      "taskTypes": [
+        "exploration",
+        "classification",
+        "matching"
+      ],
+      "playableTasks": 0,
+      "plannedTasks": 3,
+      "unsupportedTasks": 0,
+      "misconceptionCoverage": 0.5
+    }
+  },
+  "provenance": {
+    "generatedAt": "2026-12-06T06:25:18.570Z",
+    "model": "unknown",
+    "sourceDesignId": "ld-71ca88a8e83a",
+    "planVersion": 2,
+    "generationMode": "deterministic",
+    "attempts": 1,
+    "usage": {}
+  },
+  "compatibility": {
+    "learningDesignVersion": "1.0",
+    "learningDesignContract": "learning-design",
+    "planVersion": 2,
+    "idSchemes": {
+      "mission": "mission.N",
+      "level": "level.N",
+      "task": "task.N",
+      "object": "obj.*",
+      "reward": "reward.N"
+    }
+  }
+}

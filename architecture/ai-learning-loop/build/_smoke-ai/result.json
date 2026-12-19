@@ -1,0 +1,43 @@
+{
+  "ok": false,
+  "runId": "d7c7d756-2f5f-46d8-b3f8-453c10f260d4",
+  "pipelineVersion": "ai-learning-loop/1.1.0",
+  "generatedAt": "2026-12-06T06:14:44.358Z",
+  "startedAt": "2026-12-06T06:14:44.143Z",
+  "elapsedMs": 177,
+  "cached": false,
+  "cacheKey": "81a6c5149f5720886e0d43ce5c4ae7119ce0aed13a118d53a7c47bbed3000d5a",
+  "generationMode": "ai",
+  "aiUsed": false,
+  "llm": {
+    "status": "blocked",
+    "used": false,
+    "model": null,
+    "provider": null,
+    "latencyMs": null,
+    "httpStatus": null,
+    "usage": null,
+    "errorCode": null
+  },
+  "failedStage": "course-parse",
+  "error": {
+    "code": "llm_blocked",
+    "message": "AI 模式要求真实模型调用，但网关拒绝了凭据（401/invalid_api_key）；不降级为确定性冒充 AI",
+    "reasons": [
+      "llmStatus=blocked",
+      "可改用 hybrid（自动回退确定性）或 deterministic 模式"
+    ],
+    "hint": "修复 3010 网关凭据后重试 ai 模式；或选择 hybrid 模式以获得带降级说明的确定性结果。"
+  },
+  "outDir": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-ai",
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 177,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\architecture\\ai-learning-loop\\course\\fixtures\\linear-algebra.md --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-ai --json --use-llm",
+      "cached": false
+    }
+  ]
+}

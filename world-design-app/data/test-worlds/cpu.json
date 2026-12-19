@@ -1,0 +1,181 @@
+{
+  "islandId": "island.control",
+  "title": "控制剧场",
+  "grammar": "studio",
+  "oneLine": "调度硬布线与微程序控制，让每个节拍只打开正确的通路。",
+  "entryState": "玩家以剧场调度员身份入岛，已认识运算器能做算术、逻辑和地址处理，也知道指令会先被译码；随身带着一张未标注的时序谱和四扇门的钥匙。",
+  "exitState": "玩家离岛时必须能为给定指令和节拍选择控制信号，跟踪数据从取指到写回的完整闭环，并带着控制器与运算器协作图离开；剧场恢复演出，同一条通路可以承载不同指令。",
+  "story": {
+    "premise": "控制剧场的通路门在彩排前夜忽然错亮，演员走错台，整场演出被卡在一束迟到的灯光里。",
+    "beat": "玩家接过一张时序谱，在两张控制台之间试演，逐拍把错亮的门领回自己的位置。",
+    "obstacle": "每扇门都说自己该开，错误的节奏却会把掌声变成静止的定格。",
+    "reveal": "离岛时，玩家发现真正的导演不是最亮的门，而是藏在灯光切换间隙里的那张总谱。"
+  },
+  "art": {
+    "mood": "紫黑色的抽象剧场里，电青轨道与品红警报交错，像一场正在校准的机械芭蕾。",
+    "palette": [
+      "#0b0618",
+      "#6d28d9",
+      "#00e5ff",
+      "#ff2fb3",
+      "#f5d0ff"
+    ],
+    "materials": [
+      "主结构：紫黑半透明多面体框架，以 #6d28d9 发光边线搭出控制台、时序谱台和四座通路门。",
+      "强调：#00e5ff 电青发光导轨与细线脉冲，标示当前被选中的通路、节拍刻度和可写回节点。",
+      "危险/边界：#ff2fb3 品红闪烁薄片和边界环，标出错误开门、越界写回和不可通过的时刻。"
+    ]
+  },
+  "entities": [
+    {
+      "id": "ent.control.console",
+      "label": "双模控制台",
+      "role": "landmark",
+      "description": "半环形紫黑控制台，左侧是硬布线刻线，右侧是微程序卷轴；它承载知识点“控制器：硬布线与微程序”，表现控制器如何把当前指令、节拍和状态标志映射为控制信号。",
+      "interactionPrimitive": "compare"
+    },
+    {
+      "id": "ent.mode.switch",
+      "label": "模式旋钮",
+      "role": "interactable",
+      "description": "嵌在控制台中央的双态旋钮，用来在硬布线表现与微程序表现之间切换；切换后可观察同一任务在两种控制方式下的变化。",
+      "interactionPrimitive": "set-parameter"
+    },
+    {
+      "id": "ent.timing.score",
+      "label": "时序谱台",
+      "role": "signage",
+      "description": "悬浮时序谱，以发光刻度标出取指、译码、执行、访存、写回的节拍位置，提示学习者何时该关注哪一段通路。",
+      "interactionPrimitive": "observe"
+    },
+    {
+      "id": "ent.signal.rail",
+      "label": "控制信号灯带",
+      "role": "light",
+      "description": "从控制台延伸到四座门的电青细线，用亮灭表示控制信号是否发出，错误时会转成品红闪烁。",
+      "interactionPrimitive": "highlight"
+    },
+    {
+      "id": "ent.flag.monitor",
+      "label": "状态标志屏",
+      "role": "ui-anchor",
+      "description": "小型状态屏，显示零标志、进位标志等反馈；这些状态会在条件转移等场景中参与后续控制选择。",
+      "interactionPrimitive": "inspect"
+    },
+    {
+      "id": "ent.datapath.stage",
+      "label": "环形数据舞台",
+      "role": "hero",
+      "description": "承载知识点“数据通路与控制通路的闭环”的环形轨道，以程序化路径连接取指门、运算器、访存门和写回门。",
+      "interactionPrimitive": "trace"
+    },
+    {
+      "id": "ent.gate.fetch",
+      "label": "取指门",
+      "role": "gate",
+      "description": "连接程序计数器与指令存储的通路门；打开时让地址流向存储，并让指令轮廓回到时序谱台。",
+      "interactionPrimitive": "route"
+    },
+    {
+      "id": "ent.gate.alu",
+      "label": "运算通路门",
+      "role": "gate",
+      "description": "连接源操作数与运算器的通路门；打开时数据进入算术逻辑单元，准备完成计算或地址处理。",
+      "interactionPrimitive": "connect"
+    },
+    {
+      "id": "ent.gate.mem",
+      "label": "访存门",
+      "role": "gate",
+      "description": "连接地址计算结果与存储的通路门；用于需要读取或写入数据的阶段，错误开启时会触发边界警报。",
+      "interactionPrimitive": "annotate"
+    },
+    {
+      "id": "ent.gate.writeback",
+      "label": "写回门",
+      "role": "gate",
+      "description": "连接运算或访存结果与寄存器堆的终点门；只有允许写回的节拍才能亮起。",
+      "interactionPrimitive": "connect"
+    },
+    {
+      "id": "ent.alu.core",
+      "label": "运算器棱镜",
+      "role": "interactable",
+      "description": "位于舞台中心的多面体棱镜，用发光折射表示算术、逻辑和地址计算，并把结果状态送到标志屏。",
+      "interactionPrimitive": "run"
+    }
+  ],
+  "interactions": [
+    {
+      "id": "int.compare.control",
+      "primitive": "compare",
+      "target": "ent.control.console",
+      "learnerAction": "切换观察控制台两侧的表达，比较硬布线与微程序在“由电路直接产生”与“按微指令序列产生”控制信号上的差别。",
+      "feedback": "两侧信号带同步给同一组控制线时，正确比较会显示两枚同形节拍章；混淆时品红雾会把“直接”和“逐条”标签交换并要求重看。"
+    },
+    {
+      "id": "int.set.mode",
+      "primitive": "set-parameter",
+      "target": "ent.mode.switch",
+      "learnerAction": "把模式旋钮设为硬布线或微程序，再选择一条给定指令，让剧场用该模式准备下一拍。",
+      "feedback": "旋钮落位后控制台只显示该模式可用的控制表；若模式与任务要求不符，门灯不会开启，屏上提示“先确认本轮要比较哪种控制方式”。"
+    },
+    {
+      "id": "int.route.fetch",
+      "primitive": "route",
+      "target": "ent.gate.fetch",
+      "learnerAction": "在取指节拍把程序计数器地址路由到指令存储，并按时序谱点亮取指门。",
+      "feedback": "若取指门在正确节拍打开，电青路径从计数器流向存储并带回指令轮廓；提前或错门时路径断裂，门框品红闪烁。"
+    },
+    {
+      "id": "int.trace.loop",
+      "primitive": "trace",
+      "target": "ent.datapath.stage",
+      "learnerAction": "选择一条简单指令，沿环形舞台从取指追到写回，逐阶段说出谁被控制、数据流向哪里、状态反馈到哪里。",
+      "feedback": "轨迹正确时每个阶段留下青色脚印并闭环回到起点；漏掉写回或状态反馈时，轨迹在缺口处变暗并弹出待补阶段。"
+    },
+    {
+      "id": "int.run.flags",
+      "primitive": "run",
+      "target": "ent.alu.core",
+      "learnerAction": "让运算器执行一道会产生零标志或进位标志的运算，再观察状态屏如何改变下一拍门灯。",
+      "feedback": "运算结果正确时运算器折射出结果光束，状态屏更新对应标志；若忽略状态，下一拍门灯会在条件判断处品红报警并停在判断前。"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "as.control.form",
+      "type": "formative-inline",
+      "prompt": "给一条给定指令和当前节拍，选择一组合理控制信号，并说明硬布线与微程序两种实现方式各自的依据。",
+      "successCriteria": [
+        "能把当前指令、节拍、状态标志与控制信号对应起来。",
+        "能说出硬布线偏直接译码、微程序偏按微指令序列展开。",
+        "选择不会打开无关通路。"
+      ],
+      "gate": false
+    },
+    {
+      "id": "as.datapath.gate",
+      "type": "gate-check",
+      "prompt": "在同一条数据通路上跟踪一条指令从取指到写回，标出每个阶段打开哪扇门、数据去向哪里、状态反馈给谁。",
+      "successCriteria": [
+        "完整覆盖本指令在取指、译码、执行、访存、写回中需要的阶段。",
+        "能说明运算器与寄存器、存储之间的数据方向。",
+        "能指出状态反馈会影响后续控制选择。"
+      ],
+      "gate": true
+    },
+    {
+      "id": "as.transfer.performance",
+      "type": "performance-task",
+      "prompt": "换一条会改变标志位的指令，在不更换数据通路结构的前提下重新排灯，说明控制器如何让同一通路完成不同任务。",
+      "successCriteria": [
+        "能只改控制信号和时序选择，不把通路结构画成新硬件。",
+        "能根据标志位决定是否走条件路径。",
+        "最终写回结果与指令语义一致。"
+      ],
+      "gate": false
+    }
+  ],
+  "qaRisks": []
+}

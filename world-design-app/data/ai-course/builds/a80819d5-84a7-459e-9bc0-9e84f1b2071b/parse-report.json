@@ -1,0 +1,201 @@
+{
+  "courseId": "course.topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b",
+  "courseName": "初中物理：欧姆定律，电阻变大时电流为什么变小？",
+  "chapters": 1,
+  "topics": 3,
+  "objectives": 2,
+  "structureReady": true,
+  "usableForWorldGeneration": true,
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    },
+    {
+      "field": "assessmentRequirements",
+      "reason": "资料中未出现练习/考核/评价要求条目。"
+    }
+  ],
+  "warnings": [],
+  "deterministic": false,
+  "llmUsed": true,
+  "llmStatus": "done",
+  "llm": {
+    "provider": "gateway",
+    "model": "deepseek-v4.1-flash",
+    "usage": {
+      "inputTokens": 80,
+      "outputTokens": 178
+    },
+    "attempts": 1,
+    "requested": 3,
+    "received": 3
+  },
+  "teaching": {
+    "source": "model",
+    "usage": {
+      "inputTokens": 4665,
+      "outputTokens": 1413
+    },
+    "agents": [
+      {
+        "id": "director",
+        "label": "课程导演",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2596
+      },
+      {
+        "id": "visual",
+        "label": "演示与实验计算",
+        "status": "computed",
+        "attempts": 0
+      },
+      {
+        "id": "teacher",
+        "label": "主讲教师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2645
+      },
+      {
+        "id": "check",
+        "label": "随堂测验员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2285
+      },
+      {
+        "id": "game",
+        "label": "游戏设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2380
+      },
+      {
+        "id": "stations",
+        "label": "地图任务设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2766
+      },
+      {
+        "id": "narrator",
+        "label": "课堂讲解员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2516
+      },
+      {
+        "id": "coach",
+        "label": "迁移教练",
+        "status": "done",
+        "attempts": 1,
+        "ms": 5508
+      },
+      {
+        "id": "review",
+        "label": "课堂审校员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2267
+      }
+    ],
+    "calls": [
+      {
+        "generationStage": "teaching-director",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 378,
+        "outputTokens": 87,
+        "latencyMs": 2597
+      },
+      {
+        "generationStage": "teaching-teacher",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 423,
+        "outputTokens": 259,
+        "latencyMs": 2644
+      },
+      {
+        "generationStage": "teaching-check",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 467,
+        "outputTokens": 145,
+        "latencyMs": 2287
+      },
+      {
+        "generationStage": "teaching-game",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 493,
+        "outputTokens": 232,
+        "latencyMs": 2383
+      },
+      {
+        "generationStage": "teaching-stations",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 463,
+        "outputTokens": 295,
+        "latencyMs": 2764
+      },
+      {
+        "generationStage": "teaching-narrator",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 515,
+        "outputTokens": 187,
+        "latencyMs": 2518
+      },
+      {
+        "generationStage": "teaching-coach",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 637,
+        "outputTokens": 202,
+        "latencyMs": 5509
+      },
+      {
+        "generationStage": "teaching-review",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 1289,
+        "outputTokens": 6,
+        "latencyMs": 2267
+      }
+    ]
+  },
+  "validation": {
+    "courseSpecOk": false,
+    "courseSpecErrors": [
+      "$.parseMetadata.llm 包含未知字段 attempts",
+      "$.parseMetadata.llm 包含未知字段 requested",
+      "$.parseMetadata.llm 包含未知字段 received"
+    ],
+    "planSchemaOk": true,
+    "planSchemaErrors": [],
+    "designPlanOk": true,
+    "designPlanErrors": []
+  },
+  "audit": {
+    "status": "review",
+    "errors": 0,
+    "warnings": 1,
+    "checks": 21
+  }
+}

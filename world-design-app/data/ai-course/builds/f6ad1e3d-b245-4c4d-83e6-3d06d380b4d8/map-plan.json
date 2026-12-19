@@ -1,0 +1,52 @@
+{
+  "source": "map-agent",
+  "version": "course-map/1.0",
+  "roadKit": "campus",
+  "rationale": "采用由北向南的单向递进动线：报到亭入口朝南，正对分类馆北入口；分类馆完成私人日记与官方档案",
+  "fallbackReason": null,
+  "sites": [
+    {
+      "role": "entry",
+      "kit": "pavilion",
+      "entrance": "south",
+      "grid": [
+        0,
+        -1
+      ],
+      "name": "互证任务报到亭"
+    },
+    {
+      "role": "practice",
+      "kit": "archive",
+      "entrance": "north",
+      "grid": [
+        0,
+        0
+      ],
+      "name": "日记与档案分类馆"
+    },
+    {
+      "role": "review",
+      "kit": "studio",
+      "entrance": "north",
+      "grid": [
+        0,
+        2
+      ],
+      "name": "证据可信度研判室"
+    }
+  ],
+  "links": [
+    [
+      "entry",
+      "practice"
+    ],
+    [
+      "practice",
+      "review"
+    ]
+  ],
+  "buildings": 3,
+  "paths": 2,
+  "roadTiles": 20
+}

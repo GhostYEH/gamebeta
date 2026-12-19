@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "course-spec/1.0",
+  "courseId": "course.organic-chemistry",
+  "courseName": "有机化学导论",
+  "subject": "化学",
+  "subjectArea": "chemistry",
+  "educationLevel": "general",
+  "description": "第四章 卤代烃与亲核取代进阶",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "chapterId": "chap.organic.ch4",
+      "index": 4,
+      "title": "第四章 卤代烃与亲核取代进阶",
+      "summary": "",
+      "topics": [
+        "卤代烃命名与亲核取代"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t11",
+      "title": "卤代烃命名与亲核取代",
+      "chapterId": "chap.organic.ch4",
+      "cognitiveLevel": "analyze",
+      "kind": "procedure",
+      "sourceReferences": []
+    }
+  ]
+}

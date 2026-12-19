@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "worldId": "world.template.workshop",
+  "courseId": "course.workshop",
+  "chapterId": "chap.workshop.base",
+  "revision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "mode": "generic",
+  "specHash": "133ba37bd80f1c3b87885a28971144c53522a97300845a9d5dd84824a3d82aa9",
+  "addedFields": [
+    "chapters",
+    "expansion",
+    "compatibility",
+    "dialogues"
+  ],
+  "counts": {
+    "regions": 7,
+    "buildings": 4,
+    "interiors": 2,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "interactables": 7,
+    "portals": 4,
+    "assetReferences": 35,
+    "manifestAssets": 35
+  },
+  "unreferencedAssets": 0,
+  "warnings": [],
+  "errors": []
+}

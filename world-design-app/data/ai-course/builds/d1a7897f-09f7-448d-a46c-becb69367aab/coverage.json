@@ -1,0 +1,46 @@
+{
+  "total": 3,
+  "bound": 3,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t1",
+      "title": "分数单位不同，不能直接合并",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nature.a",
+      "activityId": "act.nature.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "chapterId": "chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t2",
+      "title": "通分是统一计数单位",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nature.a",
+      "activityId": "act.nature.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "chapterId": "chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t3",
+      "title": "通分只改形式不改大小",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nature.b",
+      "activityId": "act.nature.slot-b",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "chapterId": "chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "id": "director",
+    "label": "课程导演",
+    "status": "done",
+    "attempts": 1,
+    "ms": 2037
+  },
+  {
+    "id": "teacher",
+    "label": "主讲教师",
+    "status": "done",
+    "attempts": 2,
+    "ms": 8904
+  },
+  {
+    "id": "visual",
+    "label": "演示设计师",
+    "status": "fallback",
+    "attempts": 2,
+    "reason": "invalid_fields",
+    "ms": 6041
+  },
+  {
+    "id": "check",
+    "label": "随堂测验员",
+    "status": "done",
+    "attempts": 1,
+    "ms": 2607
+  },
+  {
+    "id": "game",
+    "label": "游戏设计师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 2816
+  },
+  {
+    "id": "coach",
+    "label": "迁移教练",
+    "status": "done",
+    "attempts": 1,
+    "ms": 3931
+  }
+]

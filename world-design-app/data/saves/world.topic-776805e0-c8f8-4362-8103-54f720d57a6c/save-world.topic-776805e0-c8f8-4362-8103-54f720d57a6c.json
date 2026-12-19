@@ -1,0 +1,379 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+    "worldId": "world.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+    "createdAt": "2026-12-06T16:58:37+08:00",
+    "updatedAt": "2026-12-06T08:58:37.243Z",
+    "runtime": "node/v24.21.0",
+    "storeVersion": "1.0",
+    "checksum": "sha256:a5b0bd80d36acfb2a1a2d3f311f63825299dd498566b85d3a8b0fef8927e5cbd"
+  },
+  "state": {
+    "activities": {
+      "act.lab.slot-a": {
+        "attempts": 2,
+        "evidenceIds": [
+          "ev.pendulum.runs"
+        ],
+        "status": "completed"
+      },
+      "act.pendulum.prediction": {
+        "attempts": 1,
+        "evidenceIds": [
+          "ev.act.pendulum.prediction"
+        ],
+        "status": "completed"
+      }
+    },
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-06T16:58:37+08:00",
+    "evidence": {
+      "ev.act.pendulum.prediction": {
+        "collected": true,
+        "payload": {
+          "activityId": "act.pendulum.prediction",
+          "attempts": 1,
+          "code": "correct",
+          "detail": {
+            "attempts": 1,
+            "choiceId": "one-variable",
+            "correctId": "one-variable",
+            "firstTry": true,
+            "repeated": false
+          },
+          "durationSec": 0,
+          "evidenceId": "ev.act.pendulum.prediction",
+          "hintsUsed": 0,
+          "kind": "activity.evidence",
+          "knowledgePointId": "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t2",
+          "lessonId": "lesson.pendulum",
+          "level": "exceeds",
+          "ok": true,
+          "provider": "",
+          "rubric": {
+            "criteria": [
+              {
+                "id": "accuracy",
+                "label": "结果正确",
+                "max": 50,
+                "met": true,
+                "score": 50,
+                "weight": 50
+              },
+              {
+                "id": "independence",
+                "label": "独立完成",
+                "max": 30,
+                "met": true,
+                "score": 30,
+                "weight": 30
+              },
+              {
+                "id": "hintEconomy",
+                "label": "提示经济",
+                "max": 20,
+                "met": true,
+                "score": 20,
+                "weight": 20
+              }
+            ],
+            "level": "exceeds",
+            "max": 100,
+            "ratio": 1,
+            "score": 100
+          },
+          "timestamp": "2026-12-06T16:53:44+08:00",
+          "validator": "choice"
+        }
+      },
+      "ev.lesson.lesson.pendulum": {
+        "collected": true,
+        "payload": {
+          "applicationDone": true,
+          "checkAttempts": 1,
+          "checkPassed": true,
+          "completed": true,
+          "durationSec": 373,
+          "hintsUsed": 0,
+          "kind": "lesson.summary",
+          "knowledgePointId": "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t2",
+          "lessonId": "lesson.pendulum",
+          "timestamp": "2026-12-06T16:58:37+08:00"
+        }
+      },
+      "ev.pendulum.runs": {
+        "collected": true,
+        "payload": {
+          "activityId": "act.lab.slot-a",
+          "attempts": 2,
+          "code": "ok",
+          "detail": {
+            "conclusion": "longer",
+            "controls": {
+              "angleDegrees": 8,
+              "gravity": 9.81,
+              "massGrams": 100
+            },
+            "measuredRatio": 2.00009970089731,
+            "observations": [
+              {
+                "lengthCm": 25,
+                "oscillations": 10,
+                "periodSeconds": 1.003,
+                "totalSeconds": 10.03
+              },
+              {
+                "lengthCm": 50,
+                "oscillations": 10,
+                "periodSeconds": 1.4185,
+                "totalSeconds": 14.185
+              },
+              {
+                "lengthCm": 100,
+                "oscillations": 10,
+                "periodSeconds": 2.0061,
+                "totalSeconds": 20.061
+              }
+            ],
+            "prediction": "shorter",
+            "studentRatio": 2
+          },
+          "durationSec": 278,
+          "evidenceId": "ev.pendulum.runs",
+          "hintsUsed": 0,
+          "kind": "activity.evidence",
+          "knowledgePointId": "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t2",
+          "lessonId": "lesson.pendulum",
+          "level": "exceeds",
+          "ok": true,
+          "provider": "确定性测试数据（非 LLM 生成）",
+          "rubric": {
+            "criteria": [
+              {
+                "id": "accuracy",
+                "label": "结果正确",
+                "max": 50,
+                "met": true,
+                "score": 50,
+                "weight": 50
+              },
+              {
+                "id": "independence",
+                "label": "独立完成",
+                "max": 30,
+                "met": false,
+                "score": 15,
+                "weight": 30
+              },
+              {
+                "id": "hintEconomy",
+                "label": "提示经济",
+                "max": 20,
+                "met": true,
+                "score": 20,
+                "weight": 20
+              }
+            ],
+            "level": "exceeds",
+            "max": 100,
+            "ratio": 0.85,
+            "score": 85
+          },
+          "timestamp": "2026-12-06T16:58:29+08:00",
+          "validator": "experiment.pendulum"
+        }
+      }
+    },
+    "flags": {
+      "flag.talked": true,
+      "teach.active": "lesson.pendulum"
+    },
+    "learning": {
+      "knowledgePoints": {
+        "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t2": {
+          "id": "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t2",
+          "lastEvidenceId": "ev.pendulum.runs",
+          "lessons": [
+            "lesson.pendulum"
+          ],
+          "level": "exceeds",
+          "mastery": 0.85,
+          "status": "mastered",
+          "title": "摆长与周期",
+          "updatedAt": "2026-12-06T16:58:29+08:00"
+        }
+      },
+      "objectives": [],
+      "summary": {
+        "lessons": {
+          "lesson.pendulum": {
+            "applicationDone": true,
+            "checkAttempts": 1,
+            "checkPassed": true,
+            "completed": true,
+            "evidenceIds": [
+              "ev.act.pendulum.prediction",
+              "ev.pendulum.runs",
+              "ev.lesson.lesson.pendulum"
+            ],
+            "hintLevel": 0,
+            "hintsUsed": 0,
+            "lessonId": "lesson.pendulum",
+            "pageIndex": 0,
+            "stage": "summary",
+            "stepIndex": 4,
+            "updatedAt": 1796547517
+          }
+        }
+      }
+    },
+    "player": {
+      "facing": [],
+      "inventory": [
+        "item.template-badge"
+      ],
+      "position": [
+        1.32639276981354,
+        -0.0791599974036217,
+        46.893196105957
+      ],
+      "scene": "region.lab.meter-gate"
+    },
+    "quests": {
+      "quest.lab.arrival": {
+        "objectiveStates": {
+          "activity:act.lab.slot-a": {
+            "status": "completed"
+          }
+        },
+        "status": "completed"
+      },
+      "quest.lab.calibration": {
+        "objectiveStates": {},
+        "status": "available"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-06T08:58:37.243Z",
+    "worldId": "world.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+    "worldRevision": 0,
+    "worldVersion": "1.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+      "saveId": "save-world.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+      "worldVersion": "1.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-06T16:58:37+08:00",
+    "updatedAt": "2026-12-06T08:58:37.243Z",
+    "player": {
+      "sceneId": "region.lab.meter-gate",
+      "spawnPointId": null,
+      "position": [
+        1.32639276981354,
+        -0.0791599974036217,
+        46.893196105957
+      ],
+      "facing": [],
+      "inventory": [
+        "item.template-badge"
+      ],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.lab.arrival",
+        "status": "completed",
+        "objectives": {
+          "activity:act.lab.slot-a": true
+        },
+        "progress": 1,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.lab.calibration",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {
+      "act.lab.slot-a": {
+        "attempts": 2,
+        "evidenceIds": [
+          "ev.pendulum.runs"
+        ],
+        "status": "completed"
+      },
+      "act.pendulum.prediction": {
+        "attempts": 1,
+        "evidenceIds": [
+          "ev.act.pendulum.prediction"
+        ],
+        "status": "completed"
+      }
+    },
+    "assessments": {},
+    "evidenceRefs": [
+      {
+        "evidenceId": "ev.act.pendulum.prediction",
+        "collectedAt": null,
+        "valid": null
+      },
+      {
+        "evidenceId": "ev.lesson.lesson.pendulum",
+        "collectedAt": null,
+        "valid": null
+      },
+      {
+        "evidenceId": "ev.pendulum.runs",
+        "collectedAt": null,
+        "valid": null
+      }
+    ],
+    "flags": {
+      "flag.talked": true,
+      "teach.active": "lesson.pendulum"
+    },
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [
+        "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t2"
+      ],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-06T08:58:37.243Z"
+    }
+  }
+}

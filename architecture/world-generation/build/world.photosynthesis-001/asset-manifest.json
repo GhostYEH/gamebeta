@@ -1,0 +1,611 @@
+{
+  "manifestVersion": "runtime-asset-manifest/1.0",
+  "generatedAt": "2026-12-06T02:46:18.989Z",
+  "sourceIndex": "godot-client/data/asset-manifest.json",
+  "styleProfile": "manifest/style-profile.json",
+  "counts": {
+    "assets": 5,
+    "referenced": 5,
+    "unreferencedInSource": 49
+  },
+  "assets": [
+    {
+      "id": "env.floor-tile-01",
+      "slug": "env-floor-tile-01",
+      "name": "标准地砖 2×2 m",
+      "category": "environment",
+      "group": "A",
+      "slot": "Floor Tiles",
+      "purpose": "2×2 米模块化地砖，作为室内地面基础网格。",
+      "tags": [
+        "modular",
+        "floor",
+        "2m"
+      ],
+      "source": {
+        "site": "Kenney",
+        "pack": "Building Kit",
+        "author": "Kenney",
+        "url": "https://kenney.nl/assets/building-kit",
+        "originalFile": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/floor.glb",
+        "originalFormat": "GLB"
+      },
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "file": "licenses/kenney/building-kit-LICENSE.txt",
+        "attributionRequired": false
+      },
+      "files": {
+        "glb": "approved/environment/env-floor-tile-01.glb",
+        "preview": "previews/env-floor-tile-01.png",
+        "thumbnail": "thumbnails/env-floor-tile-01.jpg",
+        "metadata": "approved/environment/env-floor-tile-01.json"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          2,
+          0.1,
+          2
+        ],
+        "bounds": [
+          [
+            -1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0.1,
+            1
+          ]
+        ],
+        "minY": 0,
+        "centerXZ": [
+          0,
+          0
+        ]
+      },
+      "geometry": {
+        "triangles": 12,
+        "vertices": 24,
+        "meshes": 1,
+        "primitives": 1,
+        "nodes": 1
+      },
+      "materials": [
+        {
+          "name": "colormap",
+          "metallic": 0,
+          "roughness": 0.78,
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "baseColorTexture": true
+        }
+      ],
+      "textures": [
+        {
+          "mimeType": "image/png",
+          "size": [
+            512,
+            512
+          ],
+          "bytes": 4012,
+          "embedded": true,
+          "name": null
+        }
+      ],
+      "integrity": {
+        "bytes": 6308,
+        "sha256": "1e1dfd2a63c93a533f73bd0a4ec917dfc22f527e93b824c842b23b886e8be53e",
+        "glbVersion": 2
+      },
+      "runtime": {
+        "scale": 1,
+        "yawDeg": 0,
+        "doubleSided": true,
+        "upAxis": "Y",
+        "forwardAxis": "+Z",
+        "origin": "center-bottom"
+      },
+      "lod": {
+        "generated": [
+          {
+            "level": 0,
+            "file": "approved/environment/env-floor-tile-01.glb",
+            "ratio": 1
+          }
+        ],
+        "planned": [
+          "LOD1 50% triangles",
+          "LOD2 25% triangles"
+        ],
+        "note": "All assets are under 1.3k triangles; LOD0 is already lightweight. Naming/extension point reserved."
+      }
+    },
+    {
+      "id": "env.wall-01",
+      "slug": "env-wall-01",
+      "name": "标准墙体 2×2.4 m",
+      "category": "environment",
+      "group": "A",
+      "slot": "Walls",
+      "purpose": "2 米宽、2.4 米高的模块化墙体，室内隔断基础件。",
+      "tags": [
+        "modular",
+        "wall",
+        "2m"
+      ],
+      "source": {
+        "site": "Kenney",
+        "pack": "Building Kit",
+        "author": "Kenney",
+        "url": "https://kenney.nl/assets/building-kit",
+        "originalFile": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/wall.glb",
+        "originalFormat": "GLB"
+      },
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "file": "licenses/kenney/building-kit-LICENSE.txt",
+        "attributionRequired": false
+      },
+      "files": {
+        "glb": "approved/environment/env-wall-01.glb",
+        "preview": "previews/env-wall-01.png",
+        "thumbnail": "thumbnails/env-wall-01.jpg",
+        "metadata": "approved/environment/env-wall-01.json"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          2,
+          2.4,
+          0.1
+        ],
+        "bounds": [
+          [
+            -1,
+            0,
+            -0.05
+          ],
+          [
+            1,
+            2.4,
+            0.05
+          ]
+        ],
+        "minY": 0,
+        "centerXZ": [
+          0,
+          0
+        ]
+      },
+      "geometry": {
+        "triangles": 10,
+        "vertices": 20,
+        "meshes": 1,
+        "primitives": 1,
+        "nodes": 1
+      },
+      "materials": [
+        {
+          "name": "colormap",
+          "metallic": 0,
+          "roughness": 0.78,
+          "alphaMode": "OPAQUE",
+          "doubleSided": false,
+          "baseColorTexture": true
+        }
+      ],
+      "textures": [
+        {
+          "mimeType": "image/png",
+          "size": [
+            512,
+            512
+          ],
+          "bytes": 4012,
+          "embedded": true,
+          "name": null
+        }
+      ],
+      "integrity": {
+        "bytes": 6296,
+        "sha256": "76fd2aed189088ef9b38c8ec6e98a6eca534a33a8c6bc2f7fe0034c7080188be",
+        "glbVersion": 2
+      },
+      "runtime": {
+        "scale": 1,
+        "yawDeg": -90,
+        "doubleSided": false,
+        "upAxis": "Y",
+        "forwardAxis": "+Z",
+        "origin": "center-bottom"
+      },
+      "lod": {
+        "generated": [
+          {
+            "level": 0,
+            "file": "approved/environment/env-wall-01.glb",
+            "ratio": 1
+          }
+        ],
+        "planned": [
+          "LOD1 50% triangles",
+          "LOD2 25% triangles"
+        ],
+        "note": "All assets are under 1.3k triangles; LOD0 is already lightweight. Naming/extension point reserved."
+      }
+    },
+    {
+      "id": "furn.workbench-01",
+      "slug": "furn-workbench-01",
+      "name": "工坊工作台",
+      "category": "furniture",
+      "group": "B",
+      "slot": "Workbench",
+      "purpose": "带背板和工具细节的木质工作台，工坊核心操作位。",
+      "tags": [
+        "workbench",
+        "wood",
+        "craft"
+      ],
+      "source": {
+        "site": "Poly Pizza",
+        "pack": "Kenney Low Poly Furniture & Decor",
+        "author": "Kenney",
+        "url": "https://poly.pizza/m/pX3YnfKa6Q",
+        "originalFile": "assets/incoming/polypizza/workbench-kenney/model.glb",
+        "originalFormat": "GLB"
+      },
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "file": "licenses/polypizza/workbench-kenney/LICENSE.txt",
+        "attributionRequired": false
+      },
+      "files": {
+        "glb": "approved/furniture/furn-workbench-01.glb",
+        "preview": "previews/furn-workbench-01.png",
+        "thumbnail": "thumbnails/furn-workbench-01.jpg",
+        "metadata": "approved/furniture/furn-workbench-01.json"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          1.213,
+          1.072,
+          1.129
+        ],
+        "bounds": [
+          [
+            -0.606,
+            0,
+            -0.564
+          ],
+          [
+            0.606,
+            1.072,
+            0.564
+          ]
+        ],
+        "minY": 0,
+        "centerXZ": [
+          0,
+          0
+        ]
+      },
+      "geometry": {
+        "triangles": 226,
+        "vertices": 376,
+        "meshes": 5,
+        "primitives": 5,
+        "nodes": 7
+      },
+      "materials": [
+        {
+          "name": "woodDark",
+          "metallic": 0,
+          "roughness": 0.72,
+          "alphaMode": "OPAQUE",
+          "doubleSided": false,
+          "baseColorTexture": false
+        },
+        {
+          "name": "wood",
+          "metallic": 0,
+          "roughness": 0.72,
+          "alphaMode": "OPAQUE",
+          "doubleSided": false,
+          "baseColorTexture": false
+        },
+        {
+          "name": "metal",
+          "metallic": 0.35,
+          "roughness": 0.48,
+          "alphaMode": "OPAQUE",
+          "doubleSided": false,
+          "baseColorTexture": false
+        },
+        {
+          "name": "rock",
+          "metallic": 0,
+          "roughness": 0.78,
+          "alphaMode": "OPAQUE",
+          "doubleSided": false,
+          "baseColorTexture": false
+        }
+      ],
+      "textures": [],
+      "integrity": {
+        "bytes": 21508,
+        "sha256": "e18b847781c0c894c1e5a9cb5c67aa42110d4e68f6395493b6990441b3d3be51",
+        "glbVersion": 2
+      },
+      "runtime": {
+        "scale": 4.2,
+        "yawDeg": 0,
+        "doubleSided": false,
+        "upAxis": "Y",
+        "forwardAxis": "+Z",
+        "origin": "center-bottom"
+      },
+      "lod": {
+        "generated": [
+          {
+            "level": 0,
+            "file": "approved/furniture/furn-workbench-01.glb",
+            "ratio": 1
+          }
+        ],
+        "planned": [
+          "LOD1 50% triangles",
+          "LOD2 25% triangles"
+        ],
+        "note": "All assets are under 1.3k triangles; LOD0 is already lightweight. Naming/extension point reserved."
+      }
+    },
+    {
+      "id": "deco.plant-01",
+      "slug": "deco-plant-01",
+      "name": "盆栽",
+      "category": "decoration",
+      "group": "D",
+      "slot": "Plants",
+      "purpose": "直立式盆栽，为室内增加绿意与尺度参照。",
+      "tags": [
+        "plant",
+        "green",
+        "indoor"
+      ],
+      "source": {
+        "site": "Kenney",
+        "pack": "Furniture Kit",
+        "author": "Kenney",
+        "url": "https://kenney.nl/assets/furniture-kit",
+        "originalFile": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/pottedPlant.glb",
+        "originalFormat": "GLB"
+      },
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "file": "licenses/kenney/furniture-kit-LICENSE.txt",
+        "attributionRequired": false
+      },
+      "files": {
+        "glb": "approved/decoration/deco-plant-01.glb",
+        "preview": "previews/deco-plant-01.png",
+        "thumbnail": "thumbnails/deco-plant-01.jpg",
+        "metadata": "approved/decoration/deco-plant-01.json"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.382,
+          1.177,
+          0.435
+        ],
+        "bounds": [
+          [
+            -0.191,
+            0,
+            -0.217
+          ],
+          [
+            0.191,
+            1.177,
+            0.217
+          ]
+        ],
+        "minY": 0,
+        "centerXZ": [
+          0,
+          0
+        ]
+      },
+      "geometry": {
+        "triangles": 60,
+        "vertices": 192,
+        "meshes": 3,
+        "primitives": 3,
+        "nodes": 4
+      },
+      "materials": [
+        {
+          "name": "wood",
+          "metallic": 0,
+          "roughness": 0.72,
+          "alphaMode": "OPAQUE",
+          "doubleSided": false,
+          "baseColorTexture": false
+        },
+        {
+          "name": "woodDark",
+          "metallic": 0,
+          "roughness": 0.72,
+          "alphaMode": "OPAQUE",
+          "doubleSided": false,
+          "baseColorTexture": false
+        },
+        {
+          "name": "plant",
+          "metallic": 0,
+          "roughness": 0.78,
+          "alphaMode": "OPAQUE",
+          "doubleSided": false,
+          "baseColorTexture": false
+        }
+      ],
+      "textures": [],
+      "integrity": {
+        "bytes": 8172,
+        "sha256": "e4bff78687d5057904e8df786cfb5fa23749af2c569db3506c864be5620c5a61",
+        "glbVersion": 2
+      },
+      "runtime": {
+        "scale": 1.8,
+        "yawDeg": 0,
+        "doubleSided": false,
+        "upAxis": "Y",
+        "forwardAxis": "+Z",
+        "origin": "center-bottom"
+      },
+      "lod": {
+        "generated": [
+          {
+            "level": 0,
+            "file": "approved/decoration/deco-plant-01.glb",
+            "ratio": 1
+          }
+        ],
+        "planned": [
+          "LOD1 50% triangles",
+          "LOD2 25% triangles"
+        ],
+        "note": "All assets are under 1.3k triangles; LOD0 is already lightweight. Naming/extension point reserved."
+      }
+    },
+    {
+      "id": "int.holographic-projector-01",
+      "slug": "int-holographic-projector-01",
+      "name": "全息投影台",
+      "category": "interactive",
+      "group": "E",
+      "slot": "Holographic Projector",
+      "purpose": "投射行星全息影像的投影台，用于讲解与提示。",
+      "tags": [
+        "hologram",
+        "projector",
+        "display"
+      ],
+      "source": {
+        "site": "Kenney",
+        "pack": "Space Station Kit",
+        "author": "Kenney",
+        "url": "https://kenney.nl/assets/space-station-kit",
+        "originalFile": "assets/incoming/kenney/kenney_space-station-kit/Models/GLB format/table-display-planet.glb",
+        "originalFormat": "GLB"
+      },
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "file": "licenses/kenney/space-station-kit-LICENSE.txt",
+        "attributionRequired": false
+      },
+      "files": {
+        "glb": "approved/interactive/int-holographic-projector-01.glb",
+        "preview": "previews/int-holographic-projector-01.png",
+        "thumbnail": "thumbnails/int-holographic-projector-01.jpg",
+        "metadata": "approved/interactive/int-holographic-projector-01.json"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.8,
+          0.64,
+          0.8
+        ],
+        "bounds": [
+          [
+            -0.4,
+            0,
+            -0.4
+          ],
+          [
+            0.4,
+            0.64,
+            0.4
+          ]
+        ],
+        "minY": 0,
+        "centerXZ": [
+          0,
+          0
+        ]
+      },
+      "geometry": {
+        "triangles": 140,
+        "vertices": 248,
+        "meshes": 3,
+        "primitives": 3,
+        "nodes": 3
+      },
+      "materials": [
+        {
+          "name": "colormap",
+          "metallic": 0,
+          "roughness": 0.78,
+          "alphaMode": "OPAQUE",
+          "doubleSided": false,
+          "baseColorTexture": true
+        }
+      ],
+      "textures": [
+        {
+          "mimeType": "image/png",
+          "size": [
+            512,
+            512
+          ],
+          "bytes": 3444,
+          "embedded": true,
+          "name": null
+        }
+      ],
+      "integrity": {
+        "bytes": 16848,
+        "sha256": "7e81790af9f18ab982274fb9d492d7c6321d17ed142f7b8ad6d978ec0a637ea1",
+        "glbVersion": 2
+      },
+      "runtime": {
+        "scale": 1.6,
+        "yawDeg": 0,
+        "doubleSided": false,
+        "upAxis": "Y",
+        "forwardAxis": "+Z",
+        "origin": "center-bottom"
+      },
+      "lod": {
+        "generated": [
+          {
+            "level": 0,
+            "file": "approved/interactive/int-holographic-projector-01.glb",
+            "ratio": 1
+          }
+        ],
+        "planned": [
+          "LOD1 50% triangles",
+          "LOD2 25% triangles"
+        ],
+        "note": "All assets are under 1.3k triangles; LOD0 is already lightweight. Naming/extension point reserved."
+      }
+    }
+  ]
+}

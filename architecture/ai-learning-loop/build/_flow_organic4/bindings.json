@@ -1,0 +1,354 @@
+{
+  "templateId": "tpl.laboratory",
+  "worldId": "world.organic-chemistry",
+  "chapterId": "chap.course-organic-chemistry.1",
+  "courseId": "course.organic-chemistry",
+  "capacity": {
+    "knowledgeSlots": 7,
+    "slotCapacity": 2,
+    "totalCapacity": 13,
+    "requiredSlots": 5,
+    "requiredPoints": 10,
+    "boundPoints": 10,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [
+      "slot.lab.exp-5",
+      "slot.lab.exp-6",
+      "slot.lab.exp-7"
+    ],
+    "addedActivities": [
+      "act.lab.exp-5",
+      "act.lab.exp-6",
+      "act.lab.exp-7"
+    ],
+    "addedInteractables": [
+      "int.lab.slot.exp-5",
+      "int.lab.slot.exp-6",
+      "int.lab.slot.exp-7"
+    ],
+    "addedRegion": false,
+    "regionId": "region.lab.spare-pad",
+    "placed": 3
+  },
+  "coverage": {
+    "total": 10,
+    "bound": 10,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t1",
+        "title": "杂化轨道",
+        "kind": "relation",
+        "status": "bound",
+        "slotId": "slot.lab.a",
+        "activityId": "act.lab.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-organic-chemistry.1"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t2",
+        "title": "σ 键与 π 键",
+        "kind": "relation",
+        "status": "bound",
+        "slotId": "slot.lab.a",
+        "activityId": "act.lab.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-organic-chemistry.1"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t3",
+        "title": "键极性与官能团",
+        "kind": "relation",
+        "status": "bound",
+        "slotId": "slot.lab.climax",
+        "activityId": "act.lab.slot-climax",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-climax",
+        "evidenceId": "ev.goal-1.slot-climax",
+        "chapterId": "chap.course-organic-chemistry.1"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t4",
+        "title": "烷烃与同分异构",
+        "kind": "structure",
+        "status": "bound",
+        "slotId": "slot.lab.b",
+        "activityId": "act.lab.slot-b",
+        "objectiveId": "goal.2",
+        "assessmentId": "assess.goal-2.slot-b",
+        "evidenceId": "ev.goal-2.slot-b",
+        "chapterId": "chap.course-organic-chemistry.2"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t5",
+        "title": "烯烃与加成反应",
+        "kind": "process",
+        "status": "bound",
+        "slotId": "slot.lab.c",
+        "activityId": "act.lab.slot-c",
+        "objectiveId": "goal.2",
+        "assessmentId": "assess.goal-2.slot-c",
+        "evidenceId": "ev.goal-2.slot-c",
+        "chapterId": "chap.course-organic-chemistry.2"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t6",
+        "title": "炔烃与芳香烃",
+        "kind": "relation",
+        "status": "bound",
+        "slotId": "slot.lab.exp-5",
+        "activityId": "act.lab.exp-5",
+        "objectiveId": "goal.2",
+        "assessmentId": "assess.goal-2.exp-5",
+        "evidenceId": "ev.goal-2.exp-5",
+        "chapterId": "chap.course-organic-chemistry.2"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t7",
+        "title": "官能团的识别",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.lab.b",
+        "activityId": "act.lab.slot-b",
+        "objectiveId": "goal.2",
+        "assessmentId": "assess.goal-2.slot-b",
+        "evidenceId": "ev.goal-2.slot-b",
+        "chapterId": "chap.course-organic-chemistry.2"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t8",
+        "title": "手性与对映异构",
+        "kind": "structure",
+        "status": "bound",
+        "slotId": "slot.lab.exp-6",
+        "activityId": "act.lab.exp-6",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.exp-6",
+        "evidenceId": "ev.goal-1.exp-6",
+        "chapterId": "chap.course-organic-chemistry.3"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t9",
+        "title": "亲电加成机理",
+        "kind": "process",
+        "status": "bound",
+        "slotId": "slot.lab.c",
+        "activityId": "act.lab.slot-c",
+        "objectiveId": "goal.2",
+        "assessmentId": "assess.goal-2.slot-c",
+        "evidenceId": "ev.goal-2.slot-c",
+        "chapterId": "chap.course-organic-chemistry.3"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t10",
+        "title": "取代反应",
+        "kind": "process",
+        "status": "bound",
+        "slotId": "slot.lab.exp-7",
+        "activityId": "act.lab.exp-7",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.exp-7",
+        "evidenceId": "ev.goal-1.exp-7",
+        "chapterId": "chap.course-organic-chemistry.3"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.lab.a",
+      "regionId": "region.lab.mechanics-yard",
+      "interactableId": "int.lab.slot.slot-a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t1",
+        "kp.course-organic-chemistry.t2"
+      ],
+      "sourceKpIds": [
+        "kp.course-organic-chemistry.t1",
+        "kp.course-organic-chemistry.t2"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "parameter",
+        "relation",
+        "process"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.lab.b",
+      "regionId": "region.lab.analysis-yard",
+      "interactableId": "int.lab.slot.slot-b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "goal.2",
+      "objectiveIds": [
+        "goal.2",
+        "goal.3"
+      ],
+      "assessmentId": "assess.goal-2.slot-b",
+      "evidenceId": "ev.goal-2.slot-b",
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t4",
+        "kp.course-organic-chemistry.t7"
+      ],
+      "sourceKpIds": [
+        "kp.course-organic-chemistry.t4",
+        "kp.course-organic-chemistry.t7"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "procedure",
+        "parameter",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.lab.c",
+      "regionId": "region.lab.test-track",
+      "interactableId": "int.lab.slot.slot-c",
+      "activityId": "act.lab.slot-c",
+      "objectiveId": "goal.2",
+      "objectiveIds": [
+        "goal.2"
+      ],
+      "assessmentId": "assess.goal-2.slot-c",
+      "evidenceId": "ev.goal-2.slot-c",
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t5",
+        "kp.course-organic-chemistry.t9"
+      ],
+      "sourceKpIds": [
+        "kp.course-organic-chemistry.t5",
+        "kp.course-organic-chemistry.t9"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "procedure",
+        "process",
+        "metacognition"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.lab.climax",
+      "regionId": "region.lab.force-core",
+      "interactableId": "int.lab.slot.slot-climax",
+      "activityId": "act.lab.slot-climax",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.goal-1.slot-climax",
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t3"
+      ],
+      "sourceKpIds": [
+        "kp.course-organic-chemistry.t3"
+      ],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    },
+    {
+      "slotKey": "exp-5",
+      "slotId": "slot.lab.exp-5",
+      "regionId": "region.lab.spare-pad",
+      "interactableId": "int.lab.slot.exp-5",
+      "activityId": "act.lab.exp-5",
+      "objectiveId": "goal.2",
+      "objectiveIds": [
+        "goal.2"
+      ],
+      "assessmentId": "assess.goal-2.exp-5",
+      "evidenceId": "ev.goal-2.exp-5",
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t6"
+      ],
+      "sourceKpIds": [
+        "kp.course-organic-chemistry.t6"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "relation",
+        "concept"
+      ]
+    },
+    {
+      "slotKey": "exp-6",
+      "slotId": "slot.lab.exp-6",
+      "regionId": "region.lab.spare-pad",
+      "interactableId": "int.lab.slot.exp-6",
+      "activityId": "act.lab.exp-6",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.exp-6",
+      "evidenceId": "ev.goal-1.exp-6",
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t8"
+      ],
+      "sourceKpIds": [
+        "kp.course-organic-chemistry.t8"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "structure",
+        "concept"
+      ]
+    },
+    {
+      "slotKey": "exp-7",
+      "slotId": "slot.lab.exp-7",
+      "regionId": "region.lab.spare-pad",
+      "interactableId": "int.lab.slot.exp-7",
+      "activityId": "act.lab.exp-7",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.exp-7",
+      "evidenceId": "ev.goal-1.exp-7",
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t10"
+      ],
+      "sourceKpIds": [
+        "kp.course-organic-chemistry.t10"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "process",
+        "concept"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 7,
+    "mappings": 8,
+    "assessments": 8,
+    "coverage": 10
+  }
+}

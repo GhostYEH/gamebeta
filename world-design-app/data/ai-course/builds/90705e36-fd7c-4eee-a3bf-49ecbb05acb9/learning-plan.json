@@ -1,0 +1,395 @@
+{
+  "planVersion": 2,
+  "title": "历史课如何用不同史料交叉验证一件事",
+  "subject": "历史",
+  "subjectArea": "humanities-history",
+  "bigIdea": "第1章 主题讲解与应用",
+  "essentialQuestions": [
+    "能识别「史料分类与证据意识」、「一手史料与二手史料的区分」的定义与关键特征；结合原文定位说明判定依据",
+    "能识别「史料互证法」、「史料批判与辨伪」的定义与关键特征；结合原文定位说明判定依据",
+    "能识别「孤证不立与合理推论」的定义与关键特征；结合原文定位说明判定依据",
+    "「第1章 主题讲解与应用」的核心概念如何理解与应用？"
+  ],
+  "primaryMethodId": "method.workshop-style",
+  "methodRationale": "以讲解与工作坊结合的方式，从原文定义出发组织概念识别与课堂练习。",
+  "difficulty": 3,
+  "learningScope": {
+    "includes": [
+      "第1章 主题讲解与应用",
+      "史料分类与证据意识",
+      "一手史料与二手史料的区分",
+      "史料互证法",
+      "史料批判与辨伪",
+      "孤证不立与合理推论"
+    ],
+    "excludes": []
+  },
+  "prerequisiteGaps": [],
+  "knowledgePoints": [
+    {
+      "id": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t1",
+      "title": "史料分类与证据意识",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "史料分为文献、实物、口述、图像等类型，每类各有局限。交叉验证的前提是识别史料性质与来源，判断其作为证据的可靠程度。",
+      "prerequisites": [],
+      "evidence": "学生能在课堂任务中复述「史料分类与证据意识」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "史料分类与证据意识",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t2",
+          "type": "part-of",
+          "description": "一手史料与二手史料的区分 与 史料分类与证据意识 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "史料分为文献、实物、口述、图像等类型，每类各有局限。交叉验证的前提是识别史料性质与来源，判断其作为证据的可靠程度。"
+      ],
+      "content": {
+        "coreClaim": "史料分为文献、实物、口述、图像等类型，每类各有局限。交叉验证的前提是识别史料性质与来源，判断其作为证据的可靠程度。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "史料分为文献、实物、口述、图像等类型，每类各有局限。交叉验证的前提是识别史料性质与来源，判断其作为证据的可靠程度。"
+      }
+    },
+    {
+      "id": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t2",
+      "title": "一手史料与二手史料的区分",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "一手史料产生于事件当时或亲历者之手，二手史料是后人转述研究。验证时需辨明层级，避免把后人概括当作原始证据直接采信。",
+      "prerequisites": [
+        "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t1"
+      ],
+      "evidence": "学生能在课堂任务中复述「一手史料与二手史料的区分」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "一手史料与二手史料的区分",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t3",
+          "type": "part-of",
+          "description": "史料互证法 与 一手史料与二手史料的区分 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "一手史料产生于事件当时或亲历者之手，二手史料是后人转述研究。验证时需辨明层级，避免把后人概括当作原始证据直接采信。"
+      ],
+      "content": {
+        "coreClaim": "一手史料产生于事件当时或亲历者之手，二手史料是后人转述研究。验证时需辨明层级，避免把后人概括当作原始证据直接采信。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "一手史料产生于事件当时或亲历者之手，二手史料是后人转述研究。验证时需辨明层级，避免把后人概括当作原始证据直接采信。"
+      }
+    },
+    {
+      "id": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t3",
+      "title": "史料互证法",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "对同一事件，取不同来源、不同立场的史料比对，寻找共同点与矛盾处。共同点提高可信度，矛盾处则提示需进一步查证或解释成因。",
+      "prerequisites": [
+        "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t2"
+      ],
+      "evidence": "学生能在课堂任务中复述「史料互证法」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "史料互证法",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t4",
+          "type": "part-of",
+          "description": "史料批判与辨伪 与 史料互证法 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "对同一事件，取不同来源、不同立场的史料比对，寻找共同点与矛盾处。共同点提高可信度，矛盾处则提示需进一步查证或解释成因。"
+      ],
+      "content": {
+        "coreClaim": "对同一事件，取不同来源、不同立场的史料比对，寻找共同点与矛盾处。共同点提高可信度，矛盾处则提示需进一步查证或解释成因。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "对同一事件，取不同来源、不同立场的史料比对，寻找共同点与矛盾处。共同点提高可信度，矛盾处则提示需进一步查证或解释成因。"
+      }
+    },
+    {
+      "id": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t4",
+      "title": "史料批判与辨伪",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "考察史料的作者、时间、动机、流传过程，识别夸大、隐讳或伪造。交叉验证不仅比对内容，还要评估每份史料本身的生成情境。",
+      "prerequisites": [
+        "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t3"
+      ],
+      "evidence": "学生能在课堂任务中复述「史料批判与辨伪」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "史料批判与辨伪",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t5",
+          "type": "part-of",
+          "description": "孤证不立与合理推论 与 史料批判与辨伪 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "考察史料的作者、时间、动机、流传过程，识别夸大、隐讳或伪造。交叉验证不仅比对内容，还要评估每份史料本身的生成情境。"
+      ],
+      "content": {
+        "coreClaim": "考察史料的作者、时间、动机、流传过程，识别夸大、隐讳或伪造。交叉验证不仅比对内容，还要评估每份史料本身的生成情境。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "考察史料的作者、时间、动机、流传过程，识别夸大、隐讳或伪造。交叉验证不仅比对内容，还要评估每份史料本身的生成情境。"
+      }
+    },
+    {
+      "id": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t5",
+      "title": "孤证不立与合理推论",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "单一史料难以定论，需多源支撑；史料不足时应说明推断限度。教学中训练学生区分史实、推断与假设，形成审慎的历史解释。",
+      "prerequisites": [
+        "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t4"
+      ],
+      "evidence": "学生能在课堂任务中复述「孤证不立与合理推论」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "孤证不立与合理推论",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [],
+      "sourceRefs": [
+        "单一史料难以定论，需多源支撑；史料不足时应说明推断限度。教学中训练学生区分史实、推断与假设，形成审慎的历史解释。"
+      ],
+      "content": {
+        "coreClaim": "单一史料难以定论，需多源支撑；史料不足时应说明推断限度。教学中训练学生区分史实、推断与假设，形成审慎的历史解释。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "单一史料难以定论，需多源支撑；史料不足时应说明推断限度。教学中训练学生区分史实、推断与假设，形成审慎的历史解释。"
+      }
+    }
+  ],
+  "goals": [
+    {
+      "id": "goal.1",
+      "objective": "对照教材原文，识别「史料分类与证据意识」、「一手史料与二手史料的区分」、「史料互证法」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t1",
+        "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t2",
+        "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t3"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「史料分类与证据意识」、「一手史料与二手史料的区分」、「史料互证法」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「史料分类与证据意识」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.1.m1",
+          "statement": "把「史料分类与证据意识」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「史料分类与证据意识」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t1"
+        },
+        {
+          "id": "goal.1.m2",
+          "statement": "混淆「史料分类与证据意识」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「史料分类与证据意识」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t1"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 史料分类与证据意识 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 史料分类与证据意识 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.1.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    },
+    {
+      "id": "goal.2",
+      "objective": "对照教材原文，识别「史料批判与辨伪」、「孤证不立与合理推论」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t4",
+        "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t5"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「史料批判与辨伪」、「孤证不立与合理推论」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「史料批判与辨伪」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.1"
+      ],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.2.m1",
+          "statement": "把「史料批判与辨伪」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「史料批判与辨伪」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t4"
+        },
+        {
+          "id": "goal.2.m2",
+          "statement": "混淆「史料批判与辨伪」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「史料批判与辨伪」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t4"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 史料批判与辨伪 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 史料批判与辨伪 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.2.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    }
+  ],
+  "lessonFlow": [
+    {
+      "id": "beat.1",
+      "phase": "launch",
+      "minutes": 9,
+      "title": "主题引入",
+      "teacherMove": "呈现课程主题与本章问题，激活已有认识。",
+      "studentMove": "阅读原文段落，写下对核心概念的初步理解。",
+      "artifact": "概念猜测卡",
+      "checkpoint": "能说出本章要解决的核心问题。",
+      "goalIds": [
+        "goal.1"
+      ]
+    },
+    {
+      "id": "beat.2",
+      "phase": "practice",
+      "minutes": 17,
+      "title": "概念识别与练习",
+      "teacherMove": "对照原文定义示范识别要点，组织课堂练习。",
+      "studentMove": "按定义逐项核对知识点并完成练习记录。",
+      "artifact": "课堂练习记录单",
+      "checkpoint": "知识点判定与原文依据一致。",
+      "goalIds": [
+        "goal.1",
+        "goal.2"
+      ]
+    },
+    {
+      "id": "beat.3",
+      "phase": "feedback",
+      "minutes": 10,
+      "title": "反馈核对",
+      "teacherMove": "抽取典型作答，对照原文定义讲评。",
+      "studentMove": "根据反馈修正判断，标注遗漏的限定条件。",
+      "artifact": "订正记录",
+      "checkpoint": "误解点被识别并纠正。",
+      "goalIds": [
+        "goal.1",
+        "goal.2"
+      ]
+    },
+    {
+      "id": "beat.4",
+      "phase": "transfer",
+      "minutes": 9,
+      "title": "迁移应用",
+      "teacherMove": "给出新的同类情境任务。",
+      "studentMove": "独立迁移知识点，说明适用条件与边界。",
+      "artifact": "迁移任务单",
+      "checkpoint": "能在新情境中正确应用知识点。",
+      "goalIds": [
+        "goal.2"
+      ]
+    }
+  ],
+  "timeBudget": {
+    "intro": 9,
+    "practice": 17,
+    "feedback": 10,
+    "transfer": 9
+  },
+  "warnings": [
+    "误解、世界化三件套、证据量规等脚手架字段由确定性适配层补全，需人工复核；事实性内容仅来自输入资料。"
+  ]
+}

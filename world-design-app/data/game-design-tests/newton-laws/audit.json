@@ -1,0 +1,149 @@
+{
+  "ok": true,
+  "status": "review",
+  "errors": [],
+  "warnings": [
+    {
+      "code": "misconceptions-unused",
+      "message": "4 条误解中只有 3 条进入任务",
+      "ref": ""
+    },
+    {
+      "code": "all-planned",
+      "message": "当前所有任务都没有可用执行器，全部标记为 planned/unsupported",
+      "ref": ""
+    }
+  ],
+  "checks": [
+    {
+      "id": "identity",
+      "status": "pass",
+      "detail": "gd-399ad189ba0f"
+    },
+    {
+      "id": "learningDesign.ref",
+      "status": "pass",
+      "detail": "引用了 ld-a559f468c950"
+    },
+    {
+      "id": "objectives.coverage",
+      "status": "pass",
+      "detail": "2 个目标均被覆盖"
+    },
+    {
+      "id": "knowledge.coverage",
+      "status": "pass",
+      "detail": "6/6 个知识点进入游戏层"
+    },
+    {
+      "id": "missions.integrity",
+      "status": "pass",
+      "detail": "2 条任务链引用完整"
+    },
+    {
+      "id": "levels.integrity",
+      "status": "pass",
+      "detail": "2 个关卡顺序与解锁链完整"
+    },
+    {
+      "id": "tasks.refs",
+      "status": "pass",
+      "detail": "3 个任务引用完整"
+    },
+    {
+      "id": "tasks.execution",
+      "status": "pass",
+      "detail": "3 个任务有机器可读 interaction"
+    },
+    {
+      "id": "mechanics.fit",
+      "status": "pass",
+      "detail": "3 个任务的机制、模式、动作匹配"
+    },
+    {
+      "id": "mechanics.cognitive-fit",
+      "status": "pass",
+      "detail": "任务机制与目标认知层级匹配"
+    },
+    {
+      "id": "mechanics.procedural-fit",
+      "status": "pass",
+      "detail": "程序性/过程性目标包含真实操作任务"
+    },
+    {
+      "id": "mechanics.diversity",
+      "status": "pass",
+      "detail": "机制：construction、classification、matching"
+    },
+    {
+      "id": "objects.scene",
+      "status": "pass",
+      "detail": "16 个语义对象引用完整"
+    },
+    {
+      "id": "rewards.tied",
+      "status": "pass",
+      "detail": "3 个奖励均绑定学习行为"
+    },
+    {
+      "id": "feedback.refs",
+      "status": "pass",
+      "detail": "反馈引用完整"
+    },
+    {
+      "id": "interaction.schema",
+      "status": "pass",
+      "detail": "交互合同字段齐全"
+    },
+    {
+      "id": "scene.interface",
+      "status": "pass",
+      "detail": "16 个场景语义引用一致"
+    },
+    {
+      "id": "interaction.interface",
+      "status": "pass",
+      "detail": "3 个交互任务投影一致"
+    },
+    {
+      "id": "tasks.nontrivial",
+      "status": "pass",
+      "detail": "任务描述、结果和反馈均非空"
+    },
+    {
+      "id": "modes.valid",
+      "status": "pass",
+      "detail": "模式：simulation、exploration"
+    },
+    {
+      "id": "misconceptions.coverage",
+      "status": "warn",
+      "detail": "3/4 条误解被任务使用"
+    },
+    {
+      "id": "execution.honesty",
+      "status": "warn",
+      "detail": "可玩 0 个，合同态 3 个"
+    }
+  ],
+  "stats": {
+    "objectives": 2,
+    "levels": 2,
+    "tasks": 3,
+    "objects": 16,
+    "rewards": 3,
+    "modes": [
+      "simulation",
+      "exploration"
+    ],
+    "taskTypes": [
+      "construction",
+      "classification",
+      "matching"
+    ],
+    "playableTasks": 0,
+    "plannedTasks": 3,
+    "unsupportedTasks": 0,
+    "misconceptionCoverage": 0.8
+  }
+}

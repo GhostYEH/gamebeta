@@ -1,0 +1,174 @@
+{
+  "templateId": "tpl.historic",
+  "worldId": "world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+  "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+  "courseId": "course.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 3,
+    "boundPoints": 3,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.historic.outer-quarter",
+    "placed": 0
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t1",
+        "title": "先辨来源生成机制",
+        "kind": "process",
+        "status": "bound",
+        "slotId": "slot.historic.c",
+        "activityId": "act.historic.slot-c",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-c",
+        "evidenceId": "ev.goal-1.slot-c",
+        "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t2",
+        "title": "拆分要素做交叉互证",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t3",
+        "title": "评估证据并谨慎表述",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.historic.a",
+      "regionId": "region.historic.archive-quarter",
+      "interactableId": "int.historic.slot.slot-a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "knowledgePointIds": [
+        "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t2",
+        "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t3"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t2",
+        "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t3"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "argument",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.historic.b",
+      "regionId": "region.historic.council-quarter",
+      "interactableId": "int.historic.slot.slot-b",
+      "activityId": "act.historic.slot-b",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 2,
+      "accepts": [
+        "argument",
+        "affect",
+        "metacognition"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.historic.c",
+      "regionId": "region.historic.market-lane",
+      "interactableId": "int.historic.slot.slot-c",
+      "activityId": "act.historic.slot-c",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-c",
+      "evidenceId": "ev.goal-1.slot-c",
+      "knowledgePointIds": [
+        "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t1"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t1"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "argument",
+        "affect",
+        "process"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.historic.climax",
+      "regionId": "region.historic.old-tower",
+      "interactableId": "int.historic.slot.slot-climax",
+      "activityId": "act.historic.slot-climax",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.goal-1.slot-climax",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 4,
+    "assessments": 4,
+    "coverage": 3
+  }
+}

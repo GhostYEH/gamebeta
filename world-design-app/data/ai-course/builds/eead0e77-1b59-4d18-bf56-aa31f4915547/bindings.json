@@ -1,0 +1,196 @@
+{
+  "templateId": "tpl.nexus",
+  "worldId": "world.topic-eead0e77-1b59-4d18-bf56-aa31f4915547",
+  "chapterId": "chap.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.1",
+  "courseId": "course.topic-eead0e77-1b59-4d18-bf56-aa31f4915547",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 3,
+    "requiredPoints": 5,
+    "boundPoints": 5,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.nexus.extension-node",
+    "placed": 0
+  },
+  "coverage": {
+    "total": 5,
+    "bound": 5,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t1",
+        "title": "二分查找的有序性前提",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nexus.a",
+        "activityId": "act.nexus.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.1",
+        "regionId": "island.workshop",
+        "interactableId": "int.facility.13.engineering-workbench"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t2",
+        "title": "单调判定函数的适用条件",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nexus.a",
+        "activityId": "act.nexus.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.1",
+        "regionId": "island.workshop",
+        "interactableId": "int.facility.13.engineering-workbench"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t3",
+        "title": "左闭右闭区间的更新规则",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nexus.c",
+        "activityId": "act.discovery.2",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-c",
+        "evidenceId": "ev.discovery.2",
+        "chapterId": "chap.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.1",
+        "regionId": "island.workshop",
+        "interactableId": "int.facility.30.interactive-workshop"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t4",
+        "title": "左闭右开区间的更新规则",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nexus.c",
+        "activityId": "act.discovery.2",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-c",
+        "evidenceId": "ev.discovery.2",
+        "chapterId": "chap.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.1",
+        "regionId": "island.workshop",
+        "interactableId": "int.facility.30.interactive-workshop"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t5",
+        "title": "循环不变量与边界收缩正确性",
+        "kind": "process",
+        "status": "bound",
+        "slotId": "slot.nexus.b",
+        "activityId": "act.discovery.1",
+        "objectiveId": "goal.2",
+        "assessmentId": "assess.goal-2.slot-b",
+        "evidenceId": "ev.discovery.1",
+        "chapterId": "chap.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.1",
+        "regionId": "island.knowledge",
+        "interactableId": "int.facility.35.knowledge-tree"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.nexus.a",
+      "regionId": "island.workshop",
+      "interactableId": "int.facility.13.engineering-workbench",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "knowledgePointIds": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t1",
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t2"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t1",
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t2"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "structure",
+        "relation",
+        "argument"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.nexus.b",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.2",
+      "objectiveIds": [
+        "goal.2"
+      ],
+      "assessmentId": "assess.goal-2.slot-b",
+      "evidenceId": "ev.discovery.1",
+      "knowledgePointIds": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t5"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t5"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "process",
+        "procedure",
+        "parameter"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.nexus.c",
+      "regionId": "island.workshop",
+      "interactableId": "int.facility.30.interactive-workshop",
+      "activityId": "act.discovery.2",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1",
+        "goal.2"
+      ],
+      "assessmentId": "assess.goal-1.slot-c",
+      "evidenceId": "ev.discovery.2",
+      "knowledgePointIds": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t3",
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t4"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t3",
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t4"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "relation",
+        "structure",
+        "process",
+        "argument"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 3,
+    "mappings": 4,
+    "assessments": 4,
+    "coverage": 5
+  }
+}

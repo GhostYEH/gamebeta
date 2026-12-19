@@ -1,0 +1,29 @@
+{
+  "sceneDesignId": "sd-dce76dcef24a",
+  "grammar": "laboratory",
+  "biome": "industrial",
+  "focal": {
+    "focalId": "focal.1",
+    "kind": "apparatus",
+    "title": "活化分子与活化能测量舱",
+    "gameObjectId": "obj.kp.equilibrium-constant",
+    "renderer": "procedural-apparatus"
+  },
+  "counts": {
+    "entities": 19,
+    "interactive": 8,
+    "props": 3,
+    "ambientEntities": 1,
+    "assets": 13
+  },
+  "route": [
+    "scene.obj.task-1.tool.1",
+    "scene.obj.task-1.target.2",
+    "scene.obj.task-2.target.1",
+    "scene.obj.task-2.target.2",
+    "scene.obj.task-3.target.1",
+    "scene.obj.task-3.target.2"
+  ],
+  "blockout": "allowed-after-blockout",
+  "status": "review"
+}

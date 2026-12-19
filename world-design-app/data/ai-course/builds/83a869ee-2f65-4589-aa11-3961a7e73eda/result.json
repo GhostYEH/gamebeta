@@ -1,0 +1,411 @@
+{
+  "ok": true,
+  "runId": "750d9c80-25cc-4f8e-898a-bc09ac06da58",
+  "pipelineVersion": "ai-learning-loop/1.3.0",
+  "generatedAt": "2026-12-06T09:19:44.559Z",
+  "startedAt": "2026-12-06T09:19:18.694Z",
+  "elapsedMs": 25810,
+  "cached": false,
+  "cacheKey": "336955da2860f6cba50476b6a0610dab5f96f8b16fe0226d0343baad3e0ce15f",
+  "courseId": "course.topic-83a869ee-2f65-4589-aa11-3961a7e73eda",
+  "courseName": "为什么粗糙表面会让小车滑得更短？滑动摩擦对照实验",
+  "subject": "物理学",
+  "subjectArea": "physics",
+  "educationLevel": "general",
+  "worldId": "world.topic-83a869ee-2f65-4589-aa11-3961a7e73eda",
+  "chapterId": "chap.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.1",
+  "worldRevision": 0,
+  "generationMode": "ai",
+  "aiUsed": true,
+  "llm": {
+    "status": "done",
+    "used": true,
+    "model": "deepseek-v4.1-flash",
+    "provider": "gateway",
+    "latencyMs": null,
+    "httpStatus": null,
+    "usage": {
+      "inputTokens": 74,
+      "outputTokens": 576
+    },
+    "errorCode": null
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true
+  },
+  "teaching": {
+    "lessonCount": 5,
+    "source": "model",
+    "mainLesson": {
+      "title": "粗糙表面与滑行距离",
+      "practice": "comparison",
+      "model": "sliding-friction"
+    },
+    "experiments": [
+      "滑行距离对照台"
+    ]
+  },
+  "template": "tpl.laboratory",
+  "templateConfidence": 0.9902,
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 3,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "expansionSuggestions": [],
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda",
+  "bundlePath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\bundle.json",
+  "artifactPaths": {
+    "courseSpec": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\course-spec.json",
+    "learningDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\learning-design.json",
+    "templateSelection": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\template-selection.json",
+    "gameDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\game-design.json",
+    "bindings": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\bindings.json",
+    "bundle": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\bundle.json",
+    "assetReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\asset-report.json",
+    "qualityReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\quality-report.json",
+    "gateReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\gate-report.json",
+    "coverage": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\coverage.json",
+    "tokenReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\token-report.json",
+    "tokenLedger": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\token-ledger.jsonl"
+  },
+  "counts": {
+    "chapters": 1,
+    "knowledgePoints": 3,
+    "learningObjectives": 2,
+    "regions": 7,
+    "npcs": 5,
+    "quests": 1,
+    "activities": 11,
+    "assets": 31
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "errorsList": []
+  },
+  "assets": {
+    "ok": true,
+    "resolvedRate": 1,
+    "missing": 0,
+    "totalRefs": 112
+  },
+  "quality": {
+    "ok": true,
+    "gateFail": 0,
+    "advisoryFail": 0,
+    "pass": 10,
+    "warn": 3,
+    "fail": 0,
+    "unavailable": null,
+    "score": 0.8846,
+    "visualAuditRequired": true,
+    "programmaticOnly": true,
+    "coverage": {
+      "total": 3,
+      "bound": 3,
+      "pendingExpansion": 0,
+      "optionalSkipped": 0,
+      "excluded": 0,
+      "complete": true
+    },
+    "dualGate": {
+      "programmatic": {
+        "ok": true,
+        "gateFail": 0,
+        "advisoryFail": 0,
+        "pass": 10,
+        "warn": 3,
+        "fail": 0
+      },
+      "visual": {
+        "ok": null,
+        "status": "available",
+        "level": null,
+        "source": {
+          "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+          "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+          "bytes": 50311,
+          "mtime": "2026-12-06T05:09:48.000Z",
+          "machineReadableLevel": false
+        },
+        "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+      },
+      "overall": "programmatic-pass/visual-pending",
+      "statement": "程序化检查与视觉审查是两道独立门禁；programmatic 通过不等于美术通过"
+    },
+    "programmatic": {
+      "ok": true,
+      "gateFail": 0,
+      "advisoryFail": 0,
+      "pass": 10,
+      "warn": 3,
+      "fail": 0
+    },
+    "visualAudit": {
+      "ok": null,
+      "status": "available",
+      "level": null,
+      "source": {
+        "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+        "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+        "bytes": 50311,
+        "mtime": "2026-12-06T05:09:48.000Z",
+        "machineReadableLevel": false
+      },
+      "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+    }
+  },
+  "tokenSummary": {
+    "calls": 8,
+    "inputTokens": 554,
+    "outputTokens": 2591,
+    "cachedTokens": 0,
+    "retryTokens": 0,
+    "estimatedCost": null,
+    "totalLatencyMs": null,
+    "status": "ok",
+    "currency": "CNY",
+    "pricing": "unavailable",
+    "stages": 7,
+    "byStage": {
+      "first-world-generation": {
+        "calls": 8,
+        "inputTokens": 554,
+        "outputTokens": 2591,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-chapter": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-region": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "existing-region-edit": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "re-entry": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "course-switch": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "unmapped": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      }
+    },
+    "byCategory": {
+      "first-world-generation": {
+        "calls": 8,
+        "inputTokens": 554,
+        "outputTokens": 2591,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-chapter": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-region": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "existing-region-edit": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "re-entry": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "course-switch": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "unmapped": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      }
+    },
+    "byStatus": {
+      "ok": 2,
+      "blocked": 0,
+      "unavailable": 0,
+      "deterministic": 6
+    },
+    "byMode": {
+      "deterministic": 0,
+      "ai": 8,
+      "hybrid": 0
+    },
+    "costEstimate": {
+      "available": false,
+      "currency": "CNY",
+      "amount": null,
+      "reason": "no-pricing-table"
+    },
+    "blockedCount": 0,
+    "unavailableCount": 0,
+    "deterministicCount": 6
+  },
+  "progressPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\progress.json",
+  "published": true,
+  "publishRecord": {
+    "worldId": "world.topic-83a869ee-2f65-4589-aa11-3961a7e73eda",
+    "title": "为什么粗糙表面会让小车滑得更短？滑动摩擦对照实验·力场实验场",
+    "courseId": "course.topic-83a869ee-2f65-4589-aa11-3961a7e73eda",
+    "chapterId": "chap.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.1",
+    "worldRevision": 0,
+    "mode": "generic",
+    "entryScene": {
+      "sceneKey": "region.lab.meter-gate",
+      "spawnId": "spawn.player.start",
+      "position": [
+        0,
+        0,
+        46
+      ],
+      "facing": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "manifestCount": 31,
+    "bundlePath": "data/bundle.world.topic-83a869ee-2f65-4589-aa11-3961a7e73eda.json",
+    "publishedAt": "2026-12-06T09:19:44.449Z"
+  },
+  "warnings": [
+    "CourseSpec 标记缺失信息 3 条（未编造补齐）"
+  ],
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 24743,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\83a869ee-2f65-4589-aa11-3961a7e73eda\\topic.txt --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda --json --use-llm --course-name 为什么粗糙表面会让小车滑得更短？滑动摩擦对照实验 --course-id course.topic-83a869ee-2f65-4589-aa11-3961a7e73eda --topic-only --make-playable",
+      "cached": false
+    },
+    {
+      "name": "world-compose",
+      "status": "done",
+      "ms": 534,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\course-spec.json --learning-design G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\learning-design.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda --json --world-id world.topic-83a869ee-2f65-4589-aa11-3961a7e73eda --playable-lesson G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\playable-lesson.json --chapter-id chap.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.1",
+      "cached": false
+    },
+    {
+      "name": "schema-validation",
+      "status": "done",
+      "ms": 81,
+      "exitCode": 0,
+      "command": "node architecture/schema/validate-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\bundle.json --json",
+      "cached": false,
+      "detail": {
+        "ok": true,
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "done",
+      "ms": 81,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/asset/asset-retriever.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\asset-report.json --json",
+      "cached": false
+    },
+    {
+      "name": "quality-control",
+      "status": "done",
+      "ms": 193,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/quality/quality-control.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\quality-report.json --json",
+      "cached": false
+    },
+    {
+      "name": "publish",
+      "status": "done",
+      "ms": 102,
+      "exitCode": 0,
+      "command": "node godot-client/tools/publish-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\bundle.json",
+      "cached": false
+    },
+    {
+      "name": "token-summary",
+      "status": "done",
+      "ms": 76,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/token/token-cost.mjs --ledger G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\token-ledger.jsonl --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\83a869ee-2f65-4589-aa11-3961a7e73eda\\token-report.json --json",
+      "cached": false
+    }
+  ]
+}

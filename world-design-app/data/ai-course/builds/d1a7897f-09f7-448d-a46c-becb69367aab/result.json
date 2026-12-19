@@ -1,0 +1,403 @@
+{
+  "ok": true,
+  "runId": "5f06a80d-3a7a-4c39-9ea9-9da26b336d28",
+  "pipelineVersion": "ai-learning-loop/1.2.0",
+  "generatedAt": "2026-12-06T09:05:24.087Z",
+  "startedAt": "2026-12-06T09:05:16.701Z",
+  "elapsedMs": 7339,
+  "cached": false,
+  "cacheKey": "936ca7a723cefa8841cf775a1e41f072f2da48c51cf2156a00dea57508731759",
+  "courseId": "course.topic-d1a7897f-09f7-448d-a46c-becb69367aab",
+  "courseName": "分数加法为什么要先通分",
+  "subject": "化学",
+  "subjectArea": "chemistry",
+  "educationLevel": "general",
+  "worldId": "world.topic-d1a7897f-09f7-448d-a46c-becb69367aab",
+  "chapterId": "chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1",
+  "worldRevision": 0,
+  "generationMode": "ai",
+  "aiUsed": true,
+  "llm": {
+    "status": "done",
+    "used": true,
+    "model": "deepseek-v4.1-flash",
+    "provider": "gateway",
+    "latencyMs": null,
+    "httpStatus": null,
+    "usage": {
+      "inputTokens": 67,
+      "outputTokens": 703
+    },
+    "errorCode": null
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true
+  },
+  "teaching": {
+    "lessonCount": 5,
+    "experiments": []
+  },
+  "template": "tpl.nature",
+  "templateConfidence": 0.5122,
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 3,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "expansionSuggestions": [],
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab",
+  "bundlePath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\bundle.json",
+  "artifactPaths": {
+    "courseSpec": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\course-spec.json",
+    "learningDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\learning-design.json",
+    "templateSelection": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\template-selection.json",
+    "gameDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\game-design.json",
+    "bindings": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\bindings.json",
+    "bundle": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\bundle.json",
+    "assetReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\asset-report.json",
+    "qualityReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\quality-report.json",
+    "gateReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\gate-report.json",
+    "coverage": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\coverage.json",
+    "tokenReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\token-report.json",
+    "tokenLedger": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\token-ledger.jsonl"
+  },
+  "counts": {
+    "chapters": 1,
+    "knowledgePoints": 3,
+    "learningObjectives": 2,
+    "regions": 7,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "assets": 43
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "errorsList": []
+  },
+  "assets": {
+    "ok": true,
+    "resolvedRate": 1,
+    "missing": 0,
+    "totalRefs": 126
+  },
+  "quality": {
+    "ok": true,
+    "gateFail": 0,
+    "advisoryFail": 0,
+    "pass": 10,
+    "warn": 3,
+    "fail": 0,
+    "unavailable": null,
+    "score": 0.8846,
+    "visualAuditRequired": true,
+    "programmaticOnly": true,
+    "coverage": {
+      "total": 3,
+      "bound": 3,
+      "pendingExpansion": 0,
+      "optionalSkipped": 0,
+      "excluded": 0,
+      "complete": true
+    },
+    "dualGate": {
+      "programmatic": {
+        "ok": true,
+        "gateFail": 0,
+        "advisoryFail": 0,
+        "pass": 10,
+        "warn": 3,
+        "fail": 0
+      },
+      "visual": {
+        "ok": null,
+        "status": "available",
+        "level": null,
+        "source": {
+          "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+          "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+          "bytes": 50311,
+          "mtime": "2026-12-06T05:09:48.000Z",
+          "machineReadableLevel": false
+        },
+        "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+      },
+      "overall": "programmatic-pass/visual-pending",
+      "statement": "程序化检查与视觉审查是两道独立门禁；programmatic 通过不等于美术通过"
+    },
+    "programmatic": {
+      "ok": true,
+      "gateFail": 0,
+      "advisoryFail": 0,
+      "pass": 10,
+      "warn": 3,
+      "fail": 0
+    },
+    "visualAudit": {
+      "ok": null,
+      "status": "available",
+      "level": null,
+      "source": {
+        "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+        "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+        "bytes": 50311,
+        "mtime": "2026-12-06T05:09:48.000Z",
+        "machineReadableLevel": false
+      },
+      "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+    }
+  },
+  "tokenSummary": {
+    "calls": 7,
+    "inputTokens": 67,
+    "outputTokens": 703,
+    "cachedTokens": 0,
+    "retryTokens": 0,
+    "estimatedCost": null,
+    "totalLatencyMs": null,
+    "status": "ok",
+    "currency": "CNY",
+    "pricing": "unavailable",
+    "stages": 7,
+    "byStage": {
+      "first-world-generation": {
+        "calls": 7,
+        "inputTokens": 67,
+        "outputTokens": 703,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-chapter": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-region": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "existing-region-edit": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "re-entry": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "course-switch": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "unmapped": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      }
+    },
+    "byCategory": {
+      "first-world-generation": {
+        "calls": 7,
+        "inputTokens": 67,
+        "outputTokens": 703,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-chapter": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-region": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "existing-region-edit": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "re-entry": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "course-switch": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "unmapped": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      }
+    },
+    "byStatus": {
+      "ok": 1,
+      "blocked": 0,
+      "unavailable": 0,
+      "deterministic": 6
+    },
+    "byMode": {
+      "deterministic": 0,
+      "ai": 7,
+      "hybrid": 0
+    },
+    "costEstimate": {
+      "available": false,
+      "currency": "CNY",
+      "amount": null,
+      "reason": "no-pricing-table"
+    },
+    "blockedCount": 0,
+    "unavailableCount": 0,
+    "deterministicCount": 6
+  },
+  "progressPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\progress.json",
+  "published": true,
+  "publishRecord": {
+    "worldId": "world.topic-d1a7897f-09f7-448d-a46c-becb69367aab",
+    "title": "分数加法为什么要先通分·河谷观测站",
+    "courseId": "course.topic-d1a7897f-09f7-448d-a46c-becb69367aab",
+    "chapterId": "chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1",
+    "worldRevision": 0,
+    "mode": "generic",
+    "entryScene": {
+      "sceneKey": "region.nature.river-camp",
+      "spawnId": "spawn.player.start",
+      "position": [
+        0,
+        0,
+        46
+      ],
+      "facing": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "manifestCount": 43,
+    "bundlePath": "data/bundle.world.topic-d1a7897f-09f7-448d-a46c-becb69367aab.json",
+    "publishedAt": "2026-12-06T09:05:23.985Z"
+  },
+  "warnings": [
+    "CourseSpec 标记缺失信息 3 条（未编造补齐）"
+  ],
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 6251,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\d1a7897f-09f7-448d-a46c-becb69367aab\\topic.txt --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab --json --use-llm --course-name 分数加法为什么要先通分 --course-id course.topic-d1a7897f-09f7-448d-a46c-becb69367aab --topic-only",
+      "cached": false
+    },
+    {
+      "name": "world-compose",
+      "status": "done",
+      "ms": 535,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\course-spec.json --learning-design G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\learning-design.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab --json --world-id world.topic-d1a7897f-09f7-448d-a46c-becb69367aab --chapter-id chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1",
+      "cached": false
+    },
+    {
+      "name": "schema-validation",
+      "status": "done",
+      "ms": 89,
+      "exitCode": 0,
+      "command": "node architecture/schema/validate-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\bundle.json --json",
+      "cached": false,
+      "detail": {
+        "ok": true,
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "done",
+      "ms": 98,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/asset/asset-retriever.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\asset-report.json --json",
+      "cached": false
+    },
+    {
+      "name": "quality-control",
+      "status": "done",
+      "ms": 195,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/quality/quality-control.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\quality-report.json --json",
+      "cached": false
+    },
+    {
+      "name": "publish",
+      "status": "done",
+      "ms": 100,
+      "exitCode": 0,
+      "command": "node godot-client/tools/publish-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\bundle.json",
+      "cached": false
+    },
+    {
+      "name": "token-summary",
+      "status": "done",
+      "ms": 71,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/token/token-cost.mjs --ledger G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\token-ledger.jsonl --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d1a7897f-09f7-448d-a46c-becb69367aab\\token-report.json --json",
+      "cached": false
+    }
+  ]
+}

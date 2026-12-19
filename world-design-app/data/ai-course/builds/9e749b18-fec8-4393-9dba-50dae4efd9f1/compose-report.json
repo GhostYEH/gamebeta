@@ -1,0 +1,205 @@
+{
+  "ok": true,
+  "worldId": "world.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+  "courseId": "course.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+  "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+  "templateId": "tpl.historic",
+  "mode": "new",
+  "geometry": {
+    "geometryInvariant": true,
+    "comparedFieldCount": 3054,
+    "differences": []
+  },
+  "teaching": {
+    "lessonCount": 5,
+    "source": "model",
+    "mainLesson": {
+      "title": "日记、回忆录与档案互证",
+      "practice": "classification",
+      "model": null
+    },
+    "experiments": []
+  },
+  "mapDesign": {
+    "source": "layout-rules",
+    "version": "course-map/1.0",
+    "roadKit": "garden",
+    "rationale": "从教学导入沿步道进入案例场所，再到另一端集中对照材料。",
+    "fallbackReason": "模型服务响应超时",
+    "sites": [
+      {
+        "role": "entry",
+        "kit": "pavilion",
+        "entrance": "east",
+        "grid": [
+          -1,
+          0
+        ],
+        "name": "课程导览亭"
+      },
+      {
+        "role": "practice",
+        "kit": "archive",
+        "entrance": "south",
+        "grid": [
+          0,
+          0
+        ],
+        "name": "历史档案馆"
+      },
+      {
+        "role": "review",
+        "kit": "studio",
+        "entrance": "west",
+        "grid": [
+          1,
+          0
+        ],
+        "name": "结论讨论区"
+      }
+    ],
+    "links": [
+      [
+        "entry",
+        "practice"
+      ],
+      [
+        "practice",
+        "review"
+      ]
+    ],
+    "buildings": 3,
+    "paths": 2,
+    "roadTiles": 13
+  },
+  "templateSourceSha256": {
+    "before": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "after": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "unchanged": true
+  },
+  "manifestStep": "exporter",
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t1",
+        "title": "来源分级与外部考订",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t2",
+        "title": "内容互证与反证",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t3",
+        "title": "处理主观性与记忆偏差",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.climax",
+        "activityId": "act.historic.slot-climax",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-climax",
+        "evidenceId": "ev.goal-1.slot-climax",
+        "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1"
+      }
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0
+  },
+  "stages": [
+    {
+      "name": "template-select",
+      "status": "done",
+      "ms": 5,
+      "cached": false
+    },
+    {
+      "name": "game-design",
+      "status": "done",
+      "ms": 4,
+      "cached": false
+    },
+    {
+      "name": "specialize",
+      "status": "done",
+      "ms": 3,
+      "cached": false
+    },
+    {
+      "name": "bind-knowledge",
+      "status": "done",
+      "ms": 1,
+      "cached": false
+    },
+    {
+      "name": "map-design",
+      "status": "done",
+      "ms": 40330,
+      "cached": false
+    },
+    {
+      "name": "asset-manifest",
+      "status": "done",
+      "ms": 232,
+      "cached": false
+    },
+    {
+      "name": "compile-bundle",
+      "status": "done",
+      "ms": 91,
+      "cached": false
+    },
+    {
+      "name": "validate",
+      "status": "done",
+      "ms": 93,
+      "cached": false
+    }
+  ],
+  "llmUsed": false,
+  "tokenEntries": [
+    {
+      "generationStage": "map-design",
+      "status": "deterministic",
+      "inputTokens": "unavailable",
+      "outputTokens": "unavailable"
+    }
+  ]
+}

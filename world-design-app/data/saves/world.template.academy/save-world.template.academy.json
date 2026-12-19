@@ -1,0 +1,129 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.template.academy",
+    "worldId": "world.template.academy",
+    "createdAt": "2026-12-06T12:46:18+08:00",
+    "updatedAt": "2026-12-06T04:46:18.224Z",
+    "runtime": "node/v22.23.2",
+    "storeVersion": "1.0",
+    "checksum": "sha256:d9e4f2400e0450d9db7d67cecbcb9e2abfc9bd704198a9947ae272464abedf2a"
+  },
+  "state": {
+    "activities": {},
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-06T12:46:18+08:00",
+    "evidence": {},
+    "flags": {
+      "flag.talked": true
+    },
+    "learning": {
+      "knowledgePoints": {},
+      "objectives": [],
+      "summary": {}
+    },
+    "player": {
+      "facing": [],
+      "inventory": [],
+      "position": [
+        -15.1547451019287,
+        -0.0791601687669754,
+        28.7325992584229
+      ],
+      "scene": "region.academy.south-gate"
+    },
+    "quests": {
+      "quest.academy.arrival": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.academy.calibration": {
+        "objectiveStates": {},
+        "status": "available"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.template.academy",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-06T04:46:18.224Z",
+    "worldId": "world.template.academy",
+    "worldRevision": 0,
+    "worldVersion": "1.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.template.academy",
+      "saveId": "save-world.template.academy",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.template.academy",
+      "worldVersion": "1.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-06T12:46:18+08:00",
+    "updatedAt": "2026-12-06T04:46:18.224Z",
+    "player": {
+      "sceneId": "region.academy.south-gate",
+      "spawnPointId": null,
+      "position": [
+        -15.1547451019287,
+        -0.0791601687669754,
+        28.7325992584229
+      ],
+      "facing": [],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.academy.arrival",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.academy.calibration",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {},
+    "assessments": {},
+    "evidenceRefs": [],
+    "flags": {
+      "flag.talked": true
+    },
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-06T04:46:18.224Z"
+    }
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "designVersion": "1.0",
+  "contract": "learning-design",
+  "designId": "ld-a6b9e9f8fa30",
+  "basicInformation": {
+    "subject": "历史",
+    "subjectArea": "humanities-history",
+    "topic": "怎样判断两份史料能不能互相证明？",
+    "targetAudience": "终身学习者",
+    "audienceCode": "lifelong",
+    "difficulty": 3,
+    "estimatedDuration": 20,
+    "learningScope": {
+      "includes": [
+        "史料的独立性：两份材料是否互相证明的前提",
+        "相关性：两份史料是否指向同一事件或同一事实要素",
+        "独立印证不等于定论：一致之外还要排除共同错误"
+      ],
+      "excludes": []
+    },
+    "language": "zh-CN"
+  },
+  "prerequisiteGaps": [],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.1",
+      "description": "结合「史料的独立性：两份材料是否互相证明的前提」、「相关性：两份史料是否指向同一事件或同一事实要素」、「独立印证不等于定论：一致之外还要排除共同错误」，说明判断依据。学生能写出判断两份史料能否互相证明的推理过程：先明确已知条件与目标，逐步推出结论并写出每一步依据，再用删去一个条件的方法或举反例验算。",
+      "cognitiveLevel": "apply",
+      "expectedEvidence": "提交推理过程，写出与「独立印证不等于定论：一致之外还要排除共同错误」有关的依据。明确写出已知条件和要判断的目标。、每一步推理后都写出所依据的条件或理由。、能用箭头、算式或删条件后的反例进行验算。",
+      "difficulty": 3,
+      "prerequisites": [],
+      "knowledgePointIds": [
+        "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+        "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+        "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+      ],
+      "transfer": "馆长请你在档案馆判断两则材料能否互相证明。材料甲：某年某河堤决口淹村。材料乙：同年同河堤决口淹村，乙注明“转抄甲”。请写推理过程，用箭头或算式表示关系，每步写理由，换一种方式验算；3分钟内用短句完成。",
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ]
+    }
+  ],
+  "knowledgeStructure": [
+    {
+      "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+      "title": "史料的独立性：两份材料是否互相证明的前提",
+      "explanation": "两份史料能互相证明，前提是它们的来源和形成过程相互独立，一方的叙述没有混入另一方。若第二份其实抄录、转述或沿用第一份，则只是证据的重复，不构成印证，需追查成文时间、作者、渠道与传抄关系。",
+      "keyConcepts": [
+        "史料的独立性：两份材料是否互相证明的前提",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+          "type": "part-of",
+          "description": "相关性：两份史料是否指向同一事件或同一事实要素 与 史料的独立性：两份材料是否互相证明的前提 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "你瞧，甲说某年某城失火，乙说法也一样，可若乙其实是抄了甲、转述了甲，那就只是重复一条证据。所以要追查成文时间和传抄关系，两边的来源和形成过程相互独立，才谈得上互证。你觉得该从哪里入手查？"
+        },
+        {
+          "kind": "boundary",
+          "text": "只记住操作步骤，没有检查单位和成立条件。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "在推理过程中说明「史料的独立性：两份材料是否互相证明的前提」与结论的关系。用图示或算式表示关系，写出每一步的理由，并换一种方式验算。",
+      "sourceRefs": [
+        "两份史料能互相证明，前提是它们的来源和形成过程相互独立，一方的叙述没有混入另一方。若第二份其实抄录、转述或沿用第一份，则只是证据的重复，不构成印证，需追查成文时间、作者、渠道与传抄关系。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+      "title": "相关性：两份史料是否指向同一事件或同一事实要素",
+      "explanation": "要看两份史料谈论的是同一时间、同一地点、同一主体的同一件事，且所主张的具体内容可以逐项对照。事涉对象不同、时地错开或只谈相邻话题，就只能互相补充或对照，不能互相证明，需先把各自的同一性条件写清楚。",
+      "keyConcepts": [
+        "相关性：两份史料是否指向同一事件或同一事实要素",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3",
+          "type": "part-of",
+          "description": "独立印证不等于定论：一致之外还要排除共同错误 与 相关性：两份史料是否指向同一事件或同一事实要素 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "两份材料说的得是同一时间、同一地点、同一主体的同一件事，主张还能逐项对照。假如甲讲某城失火，乙只提邻城同年失收，那只能补充或对照，证明不了。你觉得它们的同一性条件该怎么写清楚？"
+        },
+        {
+          "kind": "boundary",
+          "text": "只记住操作步骤，没有检查单位和成立条件。"
+        }
+      ],
+      "type": "relation",
+      "difficulty": 3,
+      "masteryEvidence": "在推理过程中说明「相关性：两份史料是否指向同一事件或同一事实要素」与结论的关系。用图示或算式表示关系，写出每一步的理由，并换一种方式验算。",
+      "sourceRefs": [
+        "要看两份史料谈论的是同一时间、同一地点、同一主体的同一件事，且所主张的具体内容可以逐项对照。事涉对象不同、时地错开或只谈相邻话题，就只能互相补充或对照，不能互相证明，需先把各自的同一性条件写清楚。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3",
+      "title": "独立印证不等于定论：一致之外还要排除共同错误",
+      "explanation": "来源独立且内容一致，只能提高可信度，不能直接判定为真。二者可能共享同一源头、同一类集体记忆或同一套假设。检验时可将其中一条条件拿掉或换用他类史料验算，并说明一致只是必要条件而非充分条件。",
+      "keyConcepts": [
+        "独立印证不等于定论：一致之外还要排除共同错误",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "就算两份来源独立、内容又一致，也只能提高可信度，不能直接判定为真，因为可能共享同一源头或同一套集体记忆。假设把其中一条条件拿掉再推一遍，结论会怎样变？你会怎么验算？"
+        },
+        {
+          "kind": "boundary",
+          "text": "学生认为两份材料来源独立且内容一致，就能直接判定事情为真。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "在推理过程中说明「独立印证不等于定论：一致之外还要排除共同错误」与结论的关系。用图示或算式表示关系，写出每一步的理由，并换一种方式验算。",
+      "sourceRefs": [
+        "来源独立且内容一致，只能提高可信度，不能直接判定为真。二者可能共享同一源头、同一类集体记忆或同一套假设。检验时可将其中一条条件拿掉或换用他类史料验算，并说明一致只是必要条件而非充分条件。"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconceptionId": "goal.1.m1",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3",
+      "description": "在判断「独立印证不等于定论：一致之外还要排除共同错误」时，学生认为两份材料来源独立且内容一致，就能直接判定事情为真。",
+      "cause": "处理「独立印证不等于定论：一致之外还要排除共同错误」时没有核对关键条件与例子间的关系。",
+      "correction": "回看「独立印证不等于定论：一致之外还要排除共同错误」。不发答案，让学生删去“来源独立”或“内容一致”中的一个条件，换成反例材料复推结论，再比较结论是否仍成立。",
+      "symptom": "学生认为两份材料来源独立且内容一致，就能直接判定事情为真。",
+      "probe": "假设材料甲、乙都记“某年某城粮仓失火”，经查二者来源相互独立，内容也一致。据此是否可判定粮仓确曾失火？"
+    },
+    {
+      "misconceptionId": "goal.1.m2",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3",
+      "description": "遇到新情境直接照搬「独立印证不等于定论：一致之外还要排除共同错误」的示例，遗漏推理过程中的依据。",
+      "cause": "记住了「独立印证不等于定论：一致之外还要排除共同错误」的示例结论，未能分辨结论依赖的条件。",
+      "correction": "重新比较题目与示例。先把两则材料的关系画出来，再逐步推出结论。",
+      "symptom": "只能复述「独立印证不等于定论：一致之外还要排除共同错误」的示例，无法独立说明理由。",
+      "probe": "新情境与「独立印证不等于定论：一致之外还要排除共同错误」的例子有什么差别？"
+    }
+  ],
+  "teachingContent": {
+    "conceptExplanations": [
+      {
+        "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+        "text": "两份史料能互相证明，前提是它们的来源和形成过程相互独立，一方的叙述没有混入另一方。若第二份其实抄录、转述或沿用第一份，则只是证据的重复，不构成印证，需追查成文时间、作者、渠道与传抄关系。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+        "text": "要看两份史料谈论的是同一时间、同一地点、同一主体的同一件事，且所主张的具体内容可以逐项对照。事涉对象不同、时地错开或只谈相邻话题，就只能互相补充或对照，不能互相证明，需先把各自的同一性条件写清楚。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3",
+        "text": "来源独立且内容一致，只能提高可信度，不能直接判定为真。二者可能共享同一源头、同一类集体记忆或同一套假设。检验时可将其中一条条件拿掉或换用他类史料验算，并说明一致只是必要条件而非充分条件。"
+      }
+    ],
+    "formulasAndRules": [],
+    "workedExamples": [
+      {
+        "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+        "example": "你瞧，甲说某年某城失火，乙说法也一样，可若乙其实是抄了甲、转述了甲，那就只是重复一条证据。所以要追查成文时间和传抄关系，两边的来源和形成过程相互独立，才谈得上互证。你觉得该从哪里入手查？",
+        "boundaryCase": "只记住操作步骤，没有检查单位和成立条件。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+        "example": "两份材料说的得是同一时间、同一地点、同一主体的同一件事，主张还能逐项对照。假如甲讲某城失火，乙只提邻城同年失收，那只能补充或对照，证明不了。你觉得它们的同一性条件该怎么写清楚？",
+        "boundaryCase": "只记住操作步骤，没有检查单位和成立条件。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3",
+        "example": "就算两份来源独立、内容又一致，也只能提高可信度，不能直接判定为真，因为可能共享同一源头或同一套集体记忆。假设把其中一条条件拿掉再推一遍，结论会怎样变？你会怎么验算？",
+        "boundaryCase": "学生认为两份材料来源独立且内容一致，就能直接判定事情为真。"
+      }
+    ],
+    "connections": [
+      {
+        "fromKnowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+        "toKnowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+        "type": "part-of",
+        "description": "相关性：两份史料是否指向同一事件或同一事实要素 与 史料的独立性：两份材料是否互相证明的前提 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+        "toKnowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3",
+        "type": "part-of",
+        "description": "独立印证不等于定论：一致之外还要排除共同错误 与 相关性：两份史料是否指向同一事件或同一事实要素 同属本课程学习链"
+      }
+    ],
+    "keyTips": [
+      {
+        "objectiveId": "goal.1",
+        "text": "先把两则材料的关系画出来，再逐步推出结论。"
+      },
+      {
+        "objectiveId": "goal.1",
+        "text": "不发答案，让学生删去“来源独立”或“内容一致”中的一个条件，换成反例材料复推结论，再比较结论是否仍成立。"
+      }
+    ]
+  },
+  "assessmentDesign": [
+    {
+      "assessmentId": "ab.goal.1",
+      "objectiveId": "goal.1",
+      "assessmentType": "performance-task",
+      "expectedResult": "提交推理过程，写出与「独立印证不等于定论：一致之外还要排除共同错误」有关的依据。明确写出已知条件和要判断的目标。、每一步推理后都写出所依据的条件或理由。、能用箭头、算式或删条件后的反例进行验算。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "能够独立提交推理过程，并做到明确写出已知条件和要判断的目标。、每一步推理后都写出所依据的条件或理由。、能用箭头、算式或删条件后的反例进行验算。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "已完成初稿，仍需核对以下要求：能用箭头、算式或删条件后的反例进行验算。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "尚未说明「独立印证不等于定论：一致之外还要排除共同错误」的依据，需要借助例题再尝试。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+        "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+        "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+      ],
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ],
+      "transfer": "馆长请你在档案馆判断两则材料能否互相证明。材料甲：某年某河堤决口淹村。材料乙：同年同河堤决口淹村，乙注明“转抄甲”。请写推理过程，用箭头或算式表示关系，每步写理由，换一种方式验算；3分钟内用短句完成。"
+    }
+  ],
+  "quality": {
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "designId=ld-a6b9e9f8fa30"
+      },
+      {
+        "id": "ids.unique",
+        "status": "pass",
+        "detail": "3 个知识点、1 个目标"
+      },
+      {
+        "id": "refs.integrity",
+        "status": "pass",
+        "detail": "引用完整"
+      },
+      {
+        "id": "prerequisites.dag",
+        "status": "pass",
+        "detail": "先修关系无环且顺序合理"
+      },
+      {
+        "id": "objectives.prerequisites",
+        "status": "pass",
+        "detail": "目标先修顺序合理"
+      },
+      {
+        "id": "objectives.verifiable",
+        "status": "pass",
+        "detail": "1 个目标均含可观察动作与证据要求"
+      },
+      {
+        "id": "knowledge.fields",
+        "status": "pass",
+        "detail": "关键概念与掌握证据已检查"
+      },
+      {
+        "id": "knowledge.connected",
+        "status": "pass",
+        "detail": "3 个节点、2 条边、1 个连通分量"
+      },
+      {
+        "id": "knowledge.duplicates",
+        "status": "pass",
+        "detail": "重复对：0"
+      },
+      {
+        "id": "knowledge.count",
+        "status": "pass",
+        "detail": "3 个知识点，平均 6.7 分钟/个"
+      },
+      {
+        "id": "knowledge.depth-fit",
+        "status": "pass",
+        "detail": "平均 3 / 最高 3，上限 5"
+      },
+      {
+        "id": "misconceptions.quality",
+        "status": "pass",
+        "detail": "2 条误解"
+      },
+      {
+        "id": "assessment.aligned",
+        "status": "pass",
+        "detail": "1 个考核与 1 个目标一一对应"
+      },
+      {
+        "id": "teaching.complete",
+        "status": "pass",
+        "detail": "3 条概念解释、3 组示例、2 条联系"
+      },
+      {
+        "id": "subject.consistency",
+        "status": "pass",
+        "detail": "本学科方法命中 3 个知识点；最强外部学科 mathematics 主题词命中 2 个"
+      },
+      {
+        "id": "formulas.fit",
+        "status": "pass",
+        "detail": "0 条公式通过结构检查"
+      },
+      {
+        "id": "source.grounding",
+        "status": "pass",
+        "detail": "3/3 个知识点可追溯到原文"
+      },
+      {
+        "id": "scope.present",
+        "status": "pass",
+        "detail": "包含 3 项，排除 0 项"
+      },
+      {
+        "id": "prerequisite.gaps",
+        "status": "pass",
+        "detail": "未发现外部先修缺口"
+      },
+      {
+        "id": "audience.fit",
+        "status": "pass",
+        "detail": "终身学习者 / 20 分钟"
+      },
+      {
+        "id": "compatibility.plan-v2",
+        "status": "pass",
+        "detail": "3 个知识点、1 个目标与 V2 完全一致"
+      }
+    ],
+    "stats": {
+      "subjectFamily": "history",
+      "knowledgePoints": 3,
+      "objectives": 1,
+      "misconceptions": 2,
+      "assessments": 1,
+      "formulas": 0,
+      "rules": 0,
+      "relationships": 2,
+      "prerequisiteEdges": 0,
+      "connections": 2,
+      "sourceRefs": 3,
+      "sourceCoverage": 1,
+      "graphComponents": 1,
+      "duplicatePairs": 0,
+      "difficultyMean": 3,
+      "difficultyMax": 3
+    }
+  },
+  "provenance": {
+    "sourceMode": "material",
+    "sourceChars": 453,
+    "generatedAt": "2026-12-17T06:01:08.942Z",
+    "model": "plan-projection",
+    "planVersion": 2,
+    "projection": "native",
+    "derivedFields": []
+  },
+  "compatibility": {
+    "planVersion": 2,
+    "planSchema": "learning-plan-v2",
+    "idSchemes": {
+      "knowledgePoint": "kp.*",
+      "objective": "goal.N",
+      "assessment": "ab.goal.N",
+      "misconception": "goal.N.mK"
+    }
+  }
+}

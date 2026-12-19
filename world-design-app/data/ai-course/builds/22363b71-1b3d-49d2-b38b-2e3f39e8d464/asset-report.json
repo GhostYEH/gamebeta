@@ -1,0 +1,637 @@
+{
+  "ok": true,
+  "bundleId": "world.topic-22363b71-1b3d-49d2-b38b-2e3f39e8d464",
+  "totalRefs": 112,
+  "uniqueAssetIds": 31,
+  "resolved": 112,
+  "missing": [],
+  "requested": [],
+  "checks": [
+    {
+      "assetId": "arch.laboratory-01",
+      "fileExists": true,
+      "glbBytes": 359348,
+      "category": "building",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          10.1,
+          6.06,
+          10.523
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "arch.research-center-01",
+      "fileExists": true,
+      "glbBytes": 298820,
+      "category": "building",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          14.1,
+          8.4,
+          10.523
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "arch.tower-01",
+      "fileExists": true,
+      "glbBytes": 298708,
+      "category": "building",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          6.1,
+          8.46,
+          6.522
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "env.door-02",
+      "fileExists": true,
+      "glbBytes": 19232,
+      "category": "structure",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          0.925,
+          2.1,
+          0.25
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "furn.workbench-01",
+      "fileExists": true,
+      "glbBytes": 21508,
+      "category": "furniture",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          1.213,
+          1.072,
+          1.129
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "eq.lab-equipment-02",
+      "fileExists": true,
+      "glbBytes": 13204,
+      "category": "equipment",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          1.366,
+          0.44,
+          0.816
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "eq.lab-equipment-01",
+      "fileExists": true,
+      "glbBytes": 19624,
+      "category": "equipment",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          1.774,
+          1.27,
+          0.484
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "eq.computer-terminal-01",
+      "fileExists": true,
+      "glbBytes": 14508,
+      "category": "equipment",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          0.571,
+          0.661,
+          0.554
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "eq.display-screen-01",
+      "fileExists": true,
+      "glbBytes": 15204,
+      "category": "equipment",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          1.2,
+          0.991,
+          0.657
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "eq.storage-equipment-02",
+      "fileExists": true,
+      "glbBytes": 8888,
+      "category": "equipment",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          0.595,
+          0.55,
+          1
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "eq.storage-equipment-01",
+      "fileExists": true,
+      "glbBytes": 13840,
+      "category": "equipment",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          0.6,
+          0.9,
+          0.6
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "deco.plant-01",
+      "fileExists": true,
+      "glbBytes": 8172,
+      "category": "decoration",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          0.382,
+          1.177,
+          0.435
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "int.interactive-pedestal-01",
+      "fileExists": true,
+      "glbBytes": 65292,
+      "category": "interactive",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          0.697,
+          0.926,
+          0.697
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "env.pillar-01",
+      "fileExists": true,
+      "glbBytes": 7524,
+      "category": "structure",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          0.5,
+          2.4,
+          0.5
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "deco.prop-01",
+      "fileExists": true,
+      "glbBytes": 4700,
+      "category": "decoration",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          0.368,
+          1.05,
+          0.368
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "char.scientist-01",
+      "fileExists": true,
+      "glbBytes": 582956,
+      "category": "character",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          1.634,
+          1.7,
+          0.473
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "char.researcher-01",
+      "fileExists": true,
+      "glbBytes": 569468,
+      "category": "character",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          1.618,
+          1.68,
+          0.295
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "char.npc-01",
+      "fileExists": true,
+      "glbBytes": 569708,
+      "category": "character",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          1.752,
+          1.76,
+          0.322
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "int.holographic-projector-01",
+      "fileExists": true,
+      "glbBytes": 16848,
+      "category": "interactive",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          0.8,
+          0.64,
+          0.8
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "env.door-01",
+      "fileExists": true,
+      "glbBytes": 17828,
+      "category": "structure",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          0.925,
+          2.1,
+          0.25
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "env.wall-01",
+      "fileExists": true,
+      "glbBytes": 6296,
+      "category": "structure",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          2,
+          2.4,
+          0.1
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "env.wall-low-01",
+      "fileExists": true,
+      "glbBytes": 6304,
+      "category": "structure",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          2,
+          1.2,
+          0.1
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "nat-bush",
+      "fileExists": true,
+      "glbBytes": 10336,
+      "category": "nature",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          1.199,
+          0.717,
+          1.199
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "nat-fence",
+      "fileExists": true,
+      "glbBytes": 5928,
+      "category": "nature",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          2,
+          0.69,
+          0.14
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "nat-grass-tuft",
+      "fileExists": true,
+      "glbBytes": 18704,
+      "category": "nature",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          0.9,
+          0.559,
+          0.898
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "not-required",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "nat-log",
+      "fileExists": true,
+      "glbBytes": 14616,
+      "category": "nature",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          2.2,
+          1.628,
+          6.675
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "nat-rock-a",
+      "fileExists": true,
+      "glbBytes": 7888,
+      "category": "nature",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          1.392,
+          0.461,
+          1.801
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "nat-rock-b",
+      "fileExists": true,
+      "glbBytes": 7360,
+      "category": "nature",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          1.601,
+          0.483,
+          1.527
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "nat-rock-small",
+      "fileExists": true,
+      "glbBytes": 3408,
+      "category": "nature",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          0.35,
+          0.185,
+          0.35
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "not-required",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "nat-stone-tall",
+      "fileExists": true,
+      "glbBytes": 6812,
+      "category": "nature",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          6.753,
+          1.802,
+          5.67
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "nat-tree-small",
+      "fileExists": true,
+      "glbBytes": 6800,
+      "category": "nature",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          0.703,
+          2.2,
+          0.812
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    }
+  ],
+  "summary": {
+    "resolvedRate": 1,
+    "missingCount": 0,
+    "categoryCount": 8,
+    "duplicateRefs": 81
+  }
+}

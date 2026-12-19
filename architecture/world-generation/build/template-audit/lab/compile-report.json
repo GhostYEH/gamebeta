@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "worldId": "world.template.laboratory",
+  "courseId": "course.lab",
+  "chapterId": "chap.lab.base",
+  "revision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "mode": "generic",
+  "specHash": "9e438eeccea6b1ec2653106834dcacef71e2b87d3d10371d35ba9910524c43f6",
+  "addedFields": [
+    "revision",
+    "courseId",
+    "chapterId",
+    "chapters",
+    "expansion",
+    "compatibility",
+    "dialogues"
+  ],
+  "counts": {
+    "regions": 7,
+    "buildings": 4,
+    "interiors": 2,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "interactables": 7,
+    "portals": 4,
+    "assetReferences": 31,
+    "manifestAssets": 31
+  },
+  "unreferencedAssets": 107,
+  "warnings": [],
+  "errors": []
+}

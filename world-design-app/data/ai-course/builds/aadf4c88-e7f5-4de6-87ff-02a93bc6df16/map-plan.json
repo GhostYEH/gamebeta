@@ -1,0 +1,24 @@
+{
+  "source": "world-shell",
+  "fixed": true,
+  "shellId": "shell.hewang",
+  "shellHash": "cf0f8ac494122a6280ae48743a622db4a93bb712fdeb3b98a9c81169fa0d607b",
+  "roadKit": "islands",
+  "paths": 37,
+  "roadTiles": 0,
+  "route": "先在世界之门旁与「引导员·阿禾」按 E 对话。通过检查后，按 M 查找「工坊制造岛 · 工程工作台」，到设施前按 E 实践，再回到引导员处总结。",
+  "sites": [
+    {
+      "role": "entry",
+      "name": "引导员·阿禾"
+    },
+    {
+      "role": "practice",
+      "name": "工坊制造岛 · 工程工作台"
+    },
+    {
+      "role": "review",
+      "name": "工程导师·械"
+    }
+  ]
+}

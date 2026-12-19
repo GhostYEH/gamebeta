@@ -1,0 +1,198 @@
+{
+  "islandId": "island.mansion",
+  "title": "贾府礼制空间街区",
+  "grammar": "district",
+  "oneLine": "踩下府门与内院的路线踏板，把黛玉的行走变成一张礼制地图。",
+  "entryState": "玩家已知石头记事与前几回人物陆续登场，带着六亲网络线索，以初入贾府的访客观察员身份进入街区。",
+  "exitState": "玩家离岛时必须拿到一张可复述的礼制地图，能画出宁荣二府与荣国府内外院局部格局，按黛玉入府顺序说明关键站点，并用门阈或座次证据解释身份与亲疏。",
+  "story": {
+    "premise": "黛玉初入贾府，眼前不是一个院子而是一套看不见的规矩；若只把府第当背景，就会错过人物关系与权力秩序。",
+    "beat": "玩家随黛玉的访客身份穿过层层门院，从陌生与谨慎走向看懂府第秩序的清明。",
+    "obstacle": "府第外观相似，门、屏、炕和座次都在无声表明亲疏尊卑；学习者容易被建筑名词和华丽陈设带散。",
+    "reveal": "贾府空间不是人物活动的布景，而是前五回提前写出的关系图和权力边界。"
+  },
+  "art": {
+    "mood": "石青砖影与朱红门扇在暖金灯下层层收束，让一条访客路线显得庄重而压迫。",
+    "palette": [
+      "#2f4f5b",
+      "#a8322d",
+      "#d7a44b",
+      "#e6d8b8",
+      "#3b2b2b"
+    ],
+    "materials": [
+      "主结构材质：石青灰砖与深木梁架的程序化块面，形成沉稳的府第骨架",
+      "强调材质：朱红门扇与暖金包边的发光描线，标示正门、座次与关键路径",
+      "危险/边界材质：半透明宣纸屏与冷灰门槛线，提示内外、尊卑和不可越界处"
+    ]
+  },
+  "entities": [
+    {
+      "id": "ent.ningguo.front",
+      "label": "宁国府临街牌楼",
+      "role": "landmark",
+      "description": "宁国府临街牌楼与石狮轮廓，是宁荣二府并列的空间参照；它先出现在黛玉眼中，帮助玩家不把所有贾府门第混成一处。",
+      "interactionPrimitive": "highlight"
+    },
+    {
+      "id": "ent.rongguo.gates",
+      "label": "荣国府正门与西角门",
+      "role": "gate",
+      "description": "荣国府正门与西边角门的双入口。黛玉入府不走正门而进西边角门，门的选择本身给出访客身份和礼制边界。",
+      "interactionPrimitive": "compare"
+    },
+    {
+      "id": "ent.daiyu.routecard",
+      "label": "黛玉访客路线卡",
+      "role": "ui-anchor",
+      "description": "挂在街区边缘的访客路线卡，记录黛玉入门、拜见和回见的站点，供玩家整理路线与证据。",
+      "interactionPrimitive": "annotate"
+    },
+    {
+      "id": "ent.litter.transfer",
+      "label": "角门内换乘处",
+      "role": "boundary",
+      "description": "角门内的轿夫换乘与婆子围随处。人物在这里由街面进入府内，身份从外来客变成被引导、被照应的客人。",
+      "interactionPrimitive": "inspect"
+    },
+    {
+      "id": "ent.chuantang.aisle",
+      "label": "穿堂与甬路",
+      "role": "terrain",
+      "description": "穿堂与甬路组成的转折空间。它把外院的开放行进转为内院方向的层层深入，是判断荣国府内外院的关键地形。",
+      "interactionPrimitive": "route"
+    },
+    {
+      "id": "ent.chuihua.gate",
+      "label": "垂花门",
+      "role": "gate",
+      "description": "垂花门。它标记荣国府内院入口，门槛、屏风和引导者让“能走到哪里”成为礼制问题。",
+      "interactionPrimitive": "measure"
+    },
+    {
+      "id": "ent.jiamu.court",
+      "label": "贾母院正厅",
+      "role": "landmark",
+      "description": "贾母院正厅。黛玉入府后拜见的核心站点，尊长居中、众人围绕，使家族秩序以空间形式显现。",
+      "interactionPrimitive": "observe"
+    },
+    {
+      "id": "ent.seating.lamps",
+      "label": "座次灯阵",
+      "role": "light",
+      "description": "贾母院中的座次灯阵，用榻位、椅位与炕位抽象表现尊卑与亲疏；错误排序会要求回到文本证据。",
+      "interactionPrimitive": "order"
+    },
+    {
+      "id": "ent.jiazheng.court",
+      "label": "贾政院落与荣禧堂",
+      "role": "landmark",
+      "description": "贾政院落与荣禧堂一带。它承载父系家长权威和正式会见的礼法气氛，也提醒玩家此处不是大观园。",
+      "interactionPrimitive": "inspect"
+    },
+    {
+      "id": "ent.jiashe.court",
+      "label": "贾赦院落",
+      "role": "landmark",
+      "description": "贾赦院落。黛玉作为来访晚辈到长房分支行礼，与贾母院、贾政院落共同构成拜访顺序。",
+      "interactionPrimitive": "observe"
+    },
+    {
+      "id": "ent.screen.notice",
+      "label": "屏风与通报牌",
+      "role": "prop",
+      "description": "屏风与通报牌。它们把人物能否被看见、能否被直接引入写成可见边界，也用于检验过度推断。",
+      "interactionPrimitive": "classify"
+    },
+    {
+      "id": "ent.daiyu.visitor",
+      "label": "黛玉访客影",
+      "role": "npc",
+      "description": "黛玉访客影。她以谨慎观察者的姿态站在路线起点，推动玩家从陌生府第中读出规矩。",
+      "interactionPrimitive": "dialogue-choice"
+    }
+  ],
+  "interactions": [
+    {
+      "id": "int.layout.compare",
+      "primitive": "compare",
+      "target": "ent.rongguo.gates",
+      "learnerAction": "比较宁国府临街牌楼与荣国府正门、西边角门，在路线卡上把宁国府、荣国府和荣国府内院区域分开。",
+      "feedback": "正确区分时两组门第分别亮起石青与朱红轮廓；把宁荣混为一处或把大观园搬入此时府第时，地图退回并提示核对文本。"
+    },
+    {
+      "id": "int.route.trace",
+      "primitive": "trace",
+      "target": "ent.chuantang.aisle",
+      "learnerAction": "沿黛玉访客影给出的顺序，从西边角门、轿夫换乘处、垂花门追到穿堂和贾母院，并在外院与内院之间放置边界标记。",
+      "feedback": "路线按正确次序发光，错站或被跳过的门槛会变暗，世界不让捷径通过。"
+    },
+    {
+      "id": "int.threshold.measure",
+      "primitive": "measure",
+      "target": "ent.chuihua.gate",
+      "learnerAction": "测量垂花门前停轿点、门槛高度计和通报距离，判断哪些空间须由人引导进入。",
+      "feedback": "量尺显示为礼仪边界而非普通障碍；若只按物理宽窄判断，屏上浮现“缺少身份与通报证据”。"
+    },
+    {
+      "id": "int.seating.order",
+      "primitive": "order",
+      "target": "ent.seating.lamps",
+      "learnerAction": "依据文本中可见的尊卑亲疏，为贾母院内的榻位与椅位排序，并给无法确定的位置加保留标记。",
+      "feedback": "排序合理时席位由中心向外暖金点亮；若把晚辈放在尊长之上，灯阵列出相关文本线索要求修正。"
+    },
+    {
+      "id": "int.court.inspect",
+      "primitive": "inspect",
+      "target": "ent.jiamu.court",
+      "learnerAction": "查看贾母院、贾赦院落与贾政院落的拜访先后，说明为什么黛玉先见贾母再去分房长辈院落。",
+      "feedback": "三处院落按拜访顺序浮出连线；若只按方位排序，连线错乱并提示“先尊长、再分房长辈”的礼制线索。"
+    },
+    {
+      "id": "int.map.annotate",
+      "primitive": "annotate",
+      "target": "ent.ningguo.front",
+      "learnerAction": "把“宁荣并列”“荣国府内外院”“大观园尚未成为主体”三类标签贴到简化地图对应位置。",
+      "feedback": "标签归位时地图变成一张稳定的礼制路径图；错贴时相关地标闪烁，要求用一处空间细节作证。"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "as.layout.map",
+      "type": "formative-inline",
+      "prompt": "在简化平面图上标出宁国府、荣国府、荣国府外院与内院、贾母院、贾政院落，并说明为什么此时不应把大观园画成主体。",
+      "successCriteria": [
+        "宁国府与荣国府并列关系正确",
+        "荣国府外院、内院与主要居所分区清楚",
+        "能说明前五回中府第格局只呈现局部，大观园尚未成为此处空间主体"
+      ],
+      "gate": false
+    },
+    {
+      "id": "as.route.retell",
+      "type": "performance-task",
+      "prompt": "按黛玉入府顺序复述西边角门、轿夫换乘处、垂花门、穿堂、贾母院与长辈院落等关键站点，并选一处空间细节解释礼法规矩或人物地位。",
+      "successCriteria": [
+        "关键站点顺序与文本相符",
+        "能说明一处空间细节如何表现尊卑、亲疏或内外",
+        "不把路线说成单纯参观路线"
+      ],
+      "gate": false
+    },
+    {
+      "id": "as.threshold.transfer",
+      "type": "transfer-task",
+      "prompt": "给出一个新的门阈或座次情境，判断人物能走到哪里、可能先见谁，并用文本证据支持推断，同时指出不能过度推断之处。",
+      "successCriteria": [
+        "能从门阈、屏风、炕位或座次提取有效证据",
+        "推断与人物身份和亲疏关系一致",
+        "明确区分文本可证与猜测"
+      ],
+      "gate": true
+    }
+  ],
+  "qaRisks": [
+    "本岛采用教学简化平面图，路线节点与座次灯阵不是建筑测绘图或真实陈设复原。",
+    "若课堂使用节选本，具体空间词句可能删略；评估时应回到所用版本原文核对。"
+  ]
+}

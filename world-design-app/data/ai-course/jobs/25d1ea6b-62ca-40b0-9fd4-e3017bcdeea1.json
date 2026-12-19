@@ -1,0 +1,104 @@
+{
+  "id": "25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1",
+  "status": "failed",
+  "stage": null,
+  "progress": {
+    "done": 1,
+    "total": 7
+  },
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 5522
+    },
+    {
+      "name": "world-compose",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "schema-validation",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "quality-control",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "publish",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "token-summary",
+      "status": "pending",
+      "ms": 0
+    }
+  ],
+  "result": {
+    "ok": false,
+    "runId": "d7d5fc2c-7dab-44be-8101-c9de1acacc08",
+    "pipelineVersion": "ai-learning-loop/1.4.0",
+    "generatedAt": "2026-12-06T09:49:02.453Z",
+    "startedAt": "2026-12-06T09:48:56.920Z",
+    "elapsedMs": 5522,
+    "cached": false,
+    "cacheKey": "cd463c115fc6a2ef9b88791e4f0627c7987c6675c6db919661bf0812860f66e7",
+    "generationMode": "ai",
+    "aiUsed": false,
+    "llm": {
+      "status": "unavailable",
+      "used": false,
+      "model": null,
+      "provider": "gateway",
+      "latencyMs": null,
+      "httpStatus": null,
+      "usage": null,
+      "errorCode": "invalid_topic_content"
+    },
+    "failedStage": "course-parse",
+    "error": {
+      "code": "llm_unavailable",
+      "message": "AI 模式要求真实模型调用，但网关不可用（unavailable）；不降级为确定性冒充 AI",
+      "reasons": [
+        "llmStatus=unavailable",
+        "errorCode=invalid_topic_content",
+        "可改用 hybrid（自动回退确定性）或 deterministic 模式"
+      ],
+      "hint": "修复 3010 网关凭据后重试 ai 模式；或选择 hybrid 模式以获得带降级说明的确定性结果。"
+    },
+    "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1",
+    "stages": [
+      {
+        "name": "course-parse",
+        "status": "done",
+        "ms": 5522,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1\\topic.txt --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1 --json --use-llm --course-name 单摆周期实验：如何改变摆长并控制其他变量？ --course-id course.topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1 --duration 20 --topic-only --make-playable",
+        "cached": false
+      }
+    ]
+  },
+  "error": {
+    "code": "llm_unavailable",
+    "message": "AI 模式要求真实模型调用，但网关不可用（unavailable）；不降级为确定性冒充 AI"
+  },
+  "failedStage": "course-parse",
+  "createdAt": "2026-12-06T09:48:56.677Z",
+  "updatedAt": "2026-12-06T09:49:02.465Z",
+  "mode": "ai",
+  "kind": "generate",
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1",
+  "uploadPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1\\topic.txt",
+  "worldId": null,
+  "courseName": "单摆周期实验：如何改变摆长并控制其他变量？",
+  "godotUrl": null
+}

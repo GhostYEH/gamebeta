@@ -1,0 +1,132 @@
+{
+  "templateId": "tpl.academy",
+  "worldId": "world.literature.modern-chinese",
+  "chapterId": "chap.lit.reading.rhetoric",
+  "courseId": "course.literature.modern-chinese",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 4,
+    "boundPoints": 4,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.academy.east-extension",
+    "placed": 0
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.academy.a",
+      "regionId": "region.academy.library-court",
+      "interactableId": "int.academy.slot.slot-a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.lit.2",
+      "objectiveIds": [
+        "goal.lit.2",
+        "goal.lit.1"
+      ],
+      "assessmentId": "assess.goal-lit-2.slot-a",
+      "evidenceId": "ev.goal-lit-2.slot-a",
+      "knowledgePointIds": [
+        "kp.lit.narrative",
+        "kp.lit.rhetoric"
+      ],
+      "sourceKpIds": [
+        "kp.lit.narrative",
+        "kp.lit.rhetoric"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "argument",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.academy.b",
+      "regionId": "region.academy.research-court",
+      "interactableId": "int.academy.slot.slot-b",
+      "activityId": "act.academy.slot-b",
+      "objectiveId": "goal.lit.2",
+      "objectiveIds": [
+        "goal.lit.2",
+        "goal.lit.3"
+      ],
+      "assessmentId": "assess.goal-lit-2.slot-b",
+      "evidenceId": "ev.goal-lit-2.slot-b",
+      "knowledgePointIds": [
+        "kp.lit.school",
+        "kp.lit.argument"
+      ],
+      "sourceKpIds": [
+        "kp.lit.school",
+        "kp.lit.argument"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "relation",
+        "parameter",
+        "process",
+        "procedure"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.academy.c",
+      "regionId": "region.academy.open-lecture",
+      "interactableId": "int.academy.slot.slot-c",
+      "activityId": "act.academy.slot-c",
+      "objectiveId": "goal.lit.1",
+      "objectiveIds": [
+        "goal.lit.1"
+      ],
+      "assessmentId": "assess.goal-lit-1.slot-c",
+      "evidenceId": "ev.goal-lit-1.slot-c",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 2,
+      "accepts": [
+        "argument",
+        "affect",
+        "metacognition"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.academy.climax",
+      "regionId": "region.academy.bachelor-tower",
+      "interactableId": "int.academy.slot.slot-climax",
+      "activityId": "act.academy.slot-climax",
+      "objectiveId": "goal.lit.1",
+      "objectiveIds": [
+        "goal.lit.1"
+      ],
+      "assessmentId": "assess.goal-lit-1.slot-climax",
+      "evidenceId": "ev.goal-lit-1.slot-climax",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 6,
+    "assessments": 6,
+    "coverage": 4
+  }
+}

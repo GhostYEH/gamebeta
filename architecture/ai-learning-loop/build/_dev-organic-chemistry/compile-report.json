@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "worldId": "world.organic-chemistry",
+  "courseId": "course.organic-chemistry",
+  "chapterId": "chap.organic.bonding",
+  "revision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "mode": "generic",
+  "specHash": "11a75810f3beae09ce9e217efc24ee76875ae3d37d0103e1a437abc074f75f54",
+  "addedFields": [
+    "revision",
+    "chapters",
+    "expansion",
+    "compatibility",
+    "dialogues"
+  ],
+  "counts": {
+    "regions": 7,
+    "buildings": 4,
+    "interiors": 2,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "interactables": 7,
+    "portals": 4,
+    "assetReferences": 31,
+    "manifestAssets": 31
+  },
+  "unreferencedAssets": 0,
+  "warnings": [],
+  "errors": []
+}

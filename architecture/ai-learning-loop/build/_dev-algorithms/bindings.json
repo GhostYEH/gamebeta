@@ -1,0 +1,132 @@
+{
+  "templateId": "tpl.nexus",
+  "worldId": "world.cs.algorithms",
+  "chapterId": "chap.cs.algo.core",
+  "courseId": "course.cs.algorithms",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 4,
+    "boundPoints": 4,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.nexus.extension-node",
+    "placed": 0
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.nexus.a",
+      "regionId": "region.nexus.terminal-hall",
+      "interactableId": "int.nexus.slot.slot-a",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "goal.cs.2",
+      "objectiveIds": [
+        "goal.cs.2",
+        "goal.cs.3"
+      ],
+      "assessmentId": "assess.goal-cs-2.slot-a",
+      "evidenceId": "ev.goal-cs-2.slot-a",
+      "knowledgePointIds": [
+        "kp.cs.graph",
+        "kp.cs.hash"
+      ],
+      "sourceKpIds": [
+        "kp.cs.graph",
+        "kp.cs.hash"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "structure",
+        "relation",
+        "argument"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.nexus.b",
+      "regionId": "region.nexus.server-bay",
+      "interactableId": "int.nexus.slot.slot-b",
+      "activityId": "act.nexus.slot-b",
+      "objectiveId": "goal.cs.1",
+      "objectiveIds": [
+        "goal.cs.1",
+        "goal.cs.3"
+      ],
+      "assessmentId": "assess.goal-cs-1.slot-b",
+      "evidenceId": "ev.goal-cs-1.slot-b",
+      "knowledgePointIds": [
+        "kp.cs.sort",
+        "kp.cs.divide"
+      ],
+      "sourceKpIds": [
+        "kp.cs.sort",
+        "kp.cs.divide"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "process",
+        "procedure",
+        "parameter"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.nexus.c",
+      "regionId": "region.nexus.data-fall",
+      "interactableId": "int.nexus.slot.slot-c",
+      "activityId": "act.nexus.slot-c",
+      "objectiveId": "goal.cs.1",
+      "objectiveIds": [
+        "goal.cs.1"
+      ],
+      "assessmentId": "assess.goal-cs-1.slot-c",
+      "evidenceId": "ev.goal-cs-1.slot-c",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 2,
+      "accepts": [
+        "relation",
+        "structure",
+        "process",
+        "argument"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.nexus.climax",
+      "regionId": "region.nexus.root-core",
+      "interactableId": "int.nexus.slot.slot-climax",
+      "activityId": "act.nexus.slot-climax",
+      "objectiveId": "goal.cs.1",
+      "objectiveIds": [
+        "goal.cs.1"
+      ],
+      "assessmentId": "assess.goal-cs-1.slot-climax",
+      "evidenceId": "ev.goal-cs-1.slot-climax",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 6,
+    "assessments": 6,
+    "coverage": 4
+  }
+}

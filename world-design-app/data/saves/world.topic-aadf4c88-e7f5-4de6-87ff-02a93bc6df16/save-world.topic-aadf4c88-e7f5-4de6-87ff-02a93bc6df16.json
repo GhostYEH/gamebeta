@@ -1,0 +1,127 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+    "worldId": "world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+    "createdAt": "2026-12-13T11:01:05+08:00",
+    "updatedAt": "2026-12-13T03:01:05.801Z",
+    "runtime": "node/v24.21.0",
+    "storeVersion": "1.0",
+    "checksum": "sha256:8e330306925b52a3601395a5d61b8d99c915a9e603d9eeffe6a87fcda411bada"
+  },
+  "state": {
+    "activities": {},
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-13T11:01:05+08:00",
+    "evidence": {},
+    "flags": {},
+    "learning": {
+      "knowledgePoints": {},
+      "objectives": [],
+      "summary": {
+        "lessons": {}
+      }
+    },
+    "player": {
+      "facing": [],
+      "inventory": [],
+      "position": [
+        246.089996337891,
+        7.08011054992676,
+        -20.7600002288818
+      ],
+      "scene": "island.central"
+    },
+    "quests": {
+      "quest.nexus.arrival": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.shell.orientation": {
+        "objectiveStates": {},
+        "status": "active"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-13T03:01:05.801Z",
+    "worldId": "world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+    "worldRevision": 0,
+    "worldVersion": "2.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+      "saveId": "save-world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+      "worldVersion": "2.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-13T11:01:05+08:00",
+    "updatedAt": "2026-12-13T03:01:05.801Z",
+    "player": {
+      "sceneId": "island.central",
+      "spawnPointId": null,
+      "position": [
+        246.089996337891,
+        7.08011054992676,
+        -20.7600002288818
+      ],
+      "facing": [],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.nexus.arrival",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.shell.orientation",
+        "status": "active",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {},
+    "assessments": {},
+    "evidenceRefs": [],
+    "flags": {},
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-13T03:01:05.801Z"
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "course-spec/1.0",
+  "courseId": "course.topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b",
+  "courseName": "初中物理：欧姆定律，电阻变大时电流为什么变小？",
+  "subject": "物理学",
+  "subjectArea": "physics",
+  "educationLevel": "junior",
+  "description": "第1章 主题讲解与应用",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "chapterId": "chap.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.1",
+      "index": 1,
+      "title": "第1章 主题讲解与应用",
+      "summary": "",
+      "topics": [
+        "欧姆定律的内容与公式",
+        "电压不变时电流与电阻成反比",
+        "电阻是导体本身的性质"
+      ],
+      "learningObjectives": [
+        {
+          "objectiveId": "goal.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.c1.1",
+          "statement": "能识别「欧姆定律的内容与公式」、「电压不变时电流与电阻成反比」的定义与关键特征；结合原文定位说明判定依据",
+          "cognitiveLevel": "understand",
+          "sourceReferences": [
+            {
+              "documentId": "doc.1",
+              "locator": "第1章 主题讲解与应用 / 1.1 欧姆定律的内容与公式 · 第10行",
+              "quote": "导体中的电流跟导体两端的电压成正比，跟导体的电阻成反比，公式为I=U/R。它揭示了电流、电压、电阻三者的定量关系，是分析电阻变化影响电流的基础。"
+            }
+          ]
+        },
+        {
+          "objectiveId": "goal.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.c1.2",
+          "statement": "能识别「电阻是导体本身的性质」的定义与关键特征；结合原文定位说明判定依据",
+          "cognitiveLevel": "understand",
+          "sourceReferences": [
+            {
+              "documentId": "doc.1",
+              "locator": "第1章 主题讲解与应用 / 1.3 电阻是导体本身的性质 · 第18行",
+              "quote": "电阻由导体的材料、长度、横截面积和温度决定，与电流、电压无关。电阻变大意味着导体对电荷定向移动的阻碍增强，因此在相同电压下电流自然减小。"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [],
+      "difficulty": null,
+      "assessmentRequirements": [],
+      "sourceReferences": []
+    }
+  ],
+  "topics": [
+    {
+      "knowledgePointId": "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t1",
+      "title": "欧姆定律的内容与公式",
+      "chapterId": "chap.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.1",
+      "cognitiveLevel": "understand",
+      "kind": "parameter",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.1 欧姆定律的内容与公式 · 第10行",
+          "quote": "导体中的电流跟导体两端的电压成正比，跟导体的电阻成反比，公式为I=U/R。它揭示了电流、电压、电阻三者的定量关系，是分析电阻变化影响电流的基础。"
+        }
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t2",
+      "title": "电压不变时电流与电阻成反比",
+      "chapterId": "chap.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.1",
+      "cognitiveLevel": "understand",
+      "kind": "concept",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.2 电压不变时电流与电阻成反比 · 第14行",
+          "quote": "在电源电压保持不变的电路中，电阻R增大时，由I=U/R可知电流I变小。电阻对电流有阻碍作用，电阻越大阻碍越强，通过的电流就越小。"
+        }
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t3",
+      "title": "电阻是导体本身的性质",
+      "chapterId": "chap.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.1",
+      "cognitiveLevel": "understand",
+      "kind": "concept",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.3 电阻是导体本身的性质 · 第18行",
+          "quote": "电阻由导体的材料、长度、横截面积和温度决定，与电流、电压无关。电阻变大意味着导体对电荷定向移动的阻碍增强，因此在相同电压下电流自然减小。"
+        }
+      ]
+    }
+  ],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.c1.1",
+      "statement": "能识别「欧姆定律的内容与公式」、「电压不变时电流与电阻成反比」的定义与关键特征；结合原文定位说明判定依据",
+      "cognitiveLevel": "understand",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.1 欧姆定律的内容与公式 · 第10行",
+          "quote": "导体中的电流跟导体两端的电压成正比，跟导体的电阻成反比，公式为I=U/R。它揭示了电流、电压、电阻三者的定量关系，是分析电阻变化影响电流的基础。"
+        }
+      ]
+    },
+    {
+      "objectiveId": "goal.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.c1.2",
+      "statement": "能识别「电阻是导体本身的性质」的定义与关键特征；结合原文定位说明判定依据",
+      "cognitiveLevel": "understand",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.3 电阻是导体本身的性质 · 第18行",
+          "quote": "电阻由导体的材料、长度、横截面积和温度决定，与电流、电压无关。电阻变大意味着导体对电荷定向移动的阻碍增强，因此在相同电压下电流自然减小。"
+        }
+      ]
+    }
+  ],
+  "prerequisites": [],
+  "difficulty": null,
+  "assessmentRequirements": [],
+  "sourceReferences": [],
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    },
+    {
+      "field": "assessmentRequirements",
+      "reason": "资料中未出现练习/考核/评价要求条目。"
+    }
+  ],
+  "parseMetadata": {
+    "inputMode": "file",
+    "documents": [
+      {
+        "documentId": "doc.1",
+        "path": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\a80819d5-84a7-459e-9bc0-9e84f1b2071b\\topic-material.md",
+        "format": "md",
+        "chars": 338,
+        "extraction": "native",
+        "qualityWarning": null
+      }
+    ],
+    "deterministic": false,
+    "llmUsed": true,
+    "llmStatus": "done",
+    "warnings": [],
+    "llm": {
+      "provider": "gateway",
+      "model": "deepseek-v4.1-flash",
+      "usage": {
+        "inputTokens": 80,
+        "outputTokens": 178
+      },
+      "attempts": 1,
+      "requested": 3,
+      "received": 3
+    }
+  }
+}

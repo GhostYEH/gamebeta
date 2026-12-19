@@ -1,0 +1,166 @@
+{
+  "ok": true,
+  "runId": "e4b1431e-c93d-4f17-bccb-936e6fa0f4e7",
+  "pipelineVersion": "ai-learning-loop/1.1.0",
+  "generatedAt": "2026-12-06T06:00:08.161Z",
+  "startedAt": "2026-12-06T06:00:06.771Z",
+  "elapsedMs": 0,
+  "cached": true,
+  "cacheKey": "d0d1f81417dcf7238adadbe19dd78d96d453c69e9ffbe16b4465800c2a33ecfd",
+  "courseId": "course.organic-chemistry",
+  "courseName": "有机化学导论",
+  "subject": "化学",
+  "subjectArea": "chemistry",
+  "educationLevel": "undergraduate",
+  "worldId": "world.organic-chemistry",
+  "chapterId": "chap.course-organic-chemistry.1",
+  "worldRevision": 0,
+  "template": "tpl.laboratory",
+  "templateConfidence": 0.7404,
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 5,
+    "requiredPoints": 10,
+    "overflowPoints": 3
+  },
+  "overflow": true,
+  "expansionSuggestions": [
+    {
+      "kind": "add-region",
+      "targetRegionId": "region.lab.spare-pad",
+      "reason": "有 3 个知识点无法纳入既有知识槽；建议在扩建区新增承载区域，不改动现有区域几何。"
+    },
+    {
+      "kind": "add-knowledge-slot",
+      "suggestedKind": "relation",
+      "accepts": [
+        "relation"
+      ],
+      "capacity": 2,
+      "regionId": "region.lab.spare-pad",
+      "reason": "类型「relation」的 1 个知识点（炔烃与芳香烃）无兼容空槽；建议在扩建区新增同类型知识槽，每槽容量 2。"
+    },
+    {
+      "kind": "add-knowledge-slot",
+      "suggestedKind": "structure",
+      "accepts": [
+        "structure"
+      ],
+      "capacity": 2,
+      "regionId": "region.lab.spare-pad",
+      "reason": "类型「structure」的 1 个知识点（手性与对映异构）无兼容空槽；建议在扩建区新增同类型知识槽，每槽容量 2。"
+    },
+    {
+      "kind": "add-knowledge-slot",
+      "suggestedKind": "process",
+      "accepts": [
+        "process"
+      ],
+      "capacity": 2,
+      "regionId": "region.lab.spare-pad",
+      "reason": "类型「process」的 1 个知识点（取代反应）无兼容空槽；建议在扩建区新增同类型知识槽，每槽容量 2。"
+    }
+  ],
+  "outDir": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry",
+  "bundlePath": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry\\bundle.json",
+  "artifactPaths": {
+    "courseSpec": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry\\course-spec.json",
+    "learningDesign": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry\\learning-design.json",
+    "templateSelection": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry\\template-selection.json",
+    "gameDesign": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry\\game-design.json",
+    "bindings": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry\\bindings.json",
+    "bundle": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry\\bundle.json",
+    "assetReport": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry\\asset-report.json",
+    "qualityReport": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry\\quality-report.json",
+    "tokenReport": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry\\token-report.json",
+    "tokenLedger": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry\\token-ledger.jsonl"
+  },
+  "counts": {
+    "chapters": 3,
+    "knowledgePoints": 10,
+    "learningObjectives": 6,
+    "regions": 7,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "assets": 31
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "errorsList": []
+  },
+  "assets": {
+    "ok": true,
+    "resolvedRate": 1,
+    "missing": 0,
+    "totalRefs": 113
+  },
+  "quality": {
+    "ok": true,
+    "gateFail": 0,
+    "advisoryFail": 0,
+    "pass": 9,
+    "warn": 3,
+    "fail": 0,
+    "unavailable": null,
+    "score": 0.875,
+    "visualAuditRequired": true,
+    "programmaticOnly": true
+  },
+  "tokenSummary": {
+    "totalInput": 0,
+    "totalOutput": 0,
+    "cachedTokens": 0,
+    "retryTokens": 0,
+    "estimatedCost": null,
+    "currency": "CNY",
+    "status": "deterministic",
+    "stages": 24
+  },
+  "published": true,
+  "publishRecord": {
+    "worldId": "world.organic-chemistry",
+    "title": "有机化学导论·力场实验场",
+    "courseId": "course.organic-chemistry",
+    "chapterId": "chap.course-organic-chemistry.1",
+    "worldRevision": 0,
+    "mode": "generic",
+    "entryScene": {
+      "sceneKey": "region.lab.meter-gate",
+      "spawnId": "spawn.player.start",
+      "position": [
+        0,
+        0,
+        46
+      ],
+      "facing": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "manifestCount": 31,
+    "bundlePath": "data/bundle.world.organic-chemistry.json",
+    "publishedAt": "2026-12-06T06:00:08.028Z"
+  },
+  "warnings": [
+    "CourseSpec 标记缺失信息 1 条（未编造补齐）"
+  ],
+  "stages": [
+    {
+      "name": "cache",
+      "status": "cached",
+      "ms": 0,
+      "cached": true
+    }
+  ],
+  "cacheHit": {
+    "at": "2026-12-06T06:00:25.476Z",
+    "runId": "8001e882-0920-4353-ae7c-0d5512c2f08b",
+    "reason": "相同输入指纹 + 相同模板，直接读取缓存 bundle"
+  }
+}

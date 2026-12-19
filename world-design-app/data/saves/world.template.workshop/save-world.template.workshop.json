@@ -1,0 +1,129 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.template.workshop",
+    "worldId": "world.template.workshop",
+    "createdAt": "2026-12-06T12:47:28+08:00",
+    "updatedAt": "2026-12-06T04:47:28.854Z",
+    "runtime": "node/v22.23.2",
+    "storeVersion": "1.0",
+    "checksum": "sha256:a25a2ae59eff4ab75f9a6cddae4f1b26f28a6d99a409253fa3fb759fba4b2980"
+  },
+  "state": {
+    "activities": {},
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-06T12:47:28+08:00",
+    "evidence": {},
+    "flags": {
+      "flag.talked": true
+    },
+    "learning": {
+      "knowledgePoints": {},
+      "objectives": [],
+      "summary": {}
+    },
+    "player": {
+      "facing": [],
+      "inventory": [],
+      "position": [
+        -14.7305707931519,
+        -0.0791607871651649,
+        31.1568050384521
+      ],
+      "scene": "region.workshop.clock-gate"
+    },
+    "quests": {
+      "quest.workshop.arrival": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.workshop.calibration": {
+        "objectiveStates": {},
+        "status": "available"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.template.workshop",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-06T04:47:28.854Z",
+    "worldId": "world.template.workshop",
+    "worldRevision": 0,
+    "worldVersion": "1.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.template.workshop",
+      "saveId": "save-world.template.workshop",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.template.workshop",
+      "worldVersion": "1.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-06T12:47:28+08:00",
+    "updatedAt": "2026-12-06T04:47:28.854Z",
+    "player": {
+      "sceneId": "region.workshop.clock-gate",
+      "spawnPointId": null,
+      "position": [
+        -14.7305707931519,
+        -0.0791607871651649,
+        31.1568050384521
+      ],
+      "facing": [],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.workshop.arrival",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.workshop.calibration",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {},
+    "assessments": {},
+    "evidenceRefs": [],
+    "flags": {
+      "flag.talked": true
+    },
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-06T04:47:28.854Z"
+    }
+  }
+}

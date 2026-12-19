@@ -1,0 +1,140 @@
+{
+  "templateId": "tpl.academy",
+  "worldId": "world.topic-38dcef8f-b586-4982-87d1-7190de3d3b15",
+  "chapterId": "chap.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.1",
+  "courseId": "course.topic-38dcef8f-b586-4982-87d1-7190de3d3b15",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 3,
+    "boundPoints": 3,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.academy.east-extension",
+    "placed": 0
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.t1",
+        "title": "动作细节与心情的对应",
+        "kind": "relation",
+        "status": "bound",
+        "slotId": "slot.academy.b",
+        "activityId": "act.discovery.1",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-b",
+        "evidenceId": "ev.discovery.1",
+        "chapterId": "chap.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.1",
+        "regionId": "island.knowledge",
+        "interactableId": "int.facility.35.knowledge-tree"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.t2",
+        "title": "语言内容与语气推断心情",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.academy.a",
+        "activityId": "act.academy.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.1",
+        "regionId": "island.history",
+        "interactableId": "int.facility.24.museum"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.t3",
+        "title": "动作与语言结合综合分析",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.academy.a",
+        "activityId": "act.academy.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.1",
+        "regionId": "island.history",
+        "interactableId": "int.facility.24.museum"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.academy.a",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "knowledgePointIds": [
+        "kp.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.t2",
+        "kp.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.t3"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.t2",
+        "kp.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.t3"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "argument",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.academy.b",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.discovery.1",
+      "knowledgePointIds": [
+        "kp.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.t1"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.t1"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "relation",
+        "parameter",
+        "process",
+        "procedure"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 2,
+    "mappings": 2,
+    "assessments": 2,
+    "coverage": 3
+  }
+}

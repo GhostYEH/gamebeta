@@ -1,0 +1,140 @@
+{
+  "templateId": "tpl.nature",
+  "worldId": "world.topic-d5e87105-9876-4842-be39-a942656afb08",
+  "chapterId": "chap.course-topic-d5e87105-9876-4842-be39-a942656afb08.1",
+  "courseId": "course.topic-d5e87105-9876-4842-be39-a942656afb08",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 3,
+    "boundPoints": 3,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.nature.upper-sample",
+    "placed": 0
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t1",
+        "title": "欧姆定律的定量关系",
+        "kind": "relation",
+        "status": "bound",
+        "slotId": "slot.nature.b",
+        "activityId": "act.discovery.1",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-b",
+        "evidenceId": "ev.discovery.1",
+        "chapterId": "chap.course-topic-d5e87105-9876-4842-be39-a942656afb08.1",
+        "regionId": "island.knowledge",
+        "interactableId": "int.facility.35.knowledge-tree"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t2",
+        "title": "控制变量与固定电压条件",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nature.a",
+        "activityId": "act.nature.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-d5e87105-9876-4842-be39-a942656afb08.1",
+        "regionId": "island.science",
+        "interactableId": "int.facility.10.physics-bench"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t3",
+        "title": "电阻对电流的阻碍作用",
+        "kind": "relation",
+        "status": "bound",
+        "slotId": "slot.nature.b",
+        "activityId": "act.discovery.1",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-b",
+        "evidenceId": "ev.discovery.1",
+        "chapterId": "chap.course-topic-d5e87105-9876-4842-be39-a942656afb08.1",
+        "regionId": "island.knowledge",
+        "interactableId": "int.facility.35.knowledge-tree"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.nature.a",
+      "regionId": "island.science",
+      "interactableId": "int.facility.10.physics-bench",
+      "activityId": "act.nature.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "knowledgePointIds": [
+        "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t2"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t2"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "structure",
+        "process"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.nature.b",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.discovery.1",
+      "knowledgePointIds": [
+        "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t1",
+        "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t3"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t1",
+        "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t3"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "relation",
+        "parameter",
+        "process",
+        "structure"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 2,
+    "mappings": 2,
+    "assessments": 2,
+    "coverage": 3
+  }
+}

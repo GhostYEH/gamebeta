@@ -1,0 +1,1601 @@
+{
+  "$schema": "https://world-contract.local/schema/world-spec-schema.json",
+  "schemaVersion": "world-spec/2.0",
+  "worldId": "world.physics.mechanics",
+  "courseId": "course.university-physics",
+  "chapterId": "chap.newton-laws",
+  "worldVersion": "1.0.0",
+  "revision": 0,
+  "updatedAt": "1970-01-01T00:00:00.000Z",
+  "title": "物理学 · 牛顿运动定律",
+  "englishTitle": "University Physics · Newton Laws",
+  "language": "zh-CN",
+  "worldTheme": "牛顿运动定律·校准站",
+  "worldPremise": "你是“牛顿力学校准站”的见习诊断员。站内的小车、电梯和体重秤因受力记录错乱而给出错误运动预测；你需先用证据判断运动状态是否改变，再装配受力图求合外力，随后划分系统边界、核对相互作用力对。每次修复都要提交可检验的图表、方程或预测，让站点恢复对牛顿三定律的可靠解释。",
+  "worldIdentity": "物理学·牛顿运动定律",
+  "mainStory": "合外力与加速度校准；电梯与连接体系统诊断",
+  "playerRole": "见习诊断员",
+  "mainConflict": "情境中的受力记录与运动预测存在矛盾，需要用证据与定律完成校准。",
+  "learningMotivation": "通过受力图和合外力判断力与运动状态变化的关系",
+  "tone": "guided-diagnostic",
+  "targetAudience": "高中学习者",
+  "coordinateSystem": {
+    "units": "meter",
+    "upAxis": "Y",
+    "forwardAxis": "+Z",
+    "handedness": "right-handed",
+    "origin": "力学广场中心地面，Y=0",
+    "axes": {
+      "x": "+X 东，-X 西",
+      "y": "+Y 上",
+      "z": "+Z 南，-Z 北"
+    },
+    "assetConvention": "asset forward +Z, origin center-bottom, minY=0, scale 1 unit = 1 meter",
+    "rotationUnit": "degree",
+    "yawPositive": "counter-clockwise-top-view"
+  },
+  "worldScale": {
+    "bounds": {
+      "x": [
+        -30,
+        30
+      ],
+      "y": [
+        0,
+        10
+      ],
+      "z": [
+        -34,
+        38
+      ]
+    },
+    "size": [
+      60,
+      10,
+      72
+    ],
+    "playableAreaSqM": 4320,
+    "outdoorRegionCount": 2,
+    "interiorCount": 1,
+    "buildingCount": 1,
+    "targetPlaytimeMinutes": 60,
+    "walkSpeed": 4,
+    "runSpeed": 7,
+    "fastTravel": false,
+    "rationale": "单章承载一个目标与两到三个活动；地图再大只会增加空跑。"
+  },
+  "mapTopology": {
+    "type": "hub-and-spoke",
+    "description": "力学广场为出生与对话枢纽；主路向北通往受力实验站；实验站室内为独立场景。",
+    "mainAxis": "力学广场 → 主路 → 受力实验站 → 室内装配台",
+    "branches": [
+      "力学广场 → 力学拱门"
+    ],
+    "loops": [],
+    "gates": [
+      "quest.q1.force-motion → 实验站室内"
+    ],
+    "whyNotBigger": "单章只承载一个目标与一组证据；保持路线紧凑。"
+  },
+  "chapters": [
+    {
+      "chapterId": "chap.newton-laws",
+      "title": "牛顿运动定律：受力图与第二定律",
+      "status": "released",
+      "isBase": true,
+      "order": 0,
+      "addedInRevision": 0,
+      "summary": "给定一个含水平面或斜向拉力的简单运动情境，学生能画出研究对象受力图、求出合外力并应用F_net=ma预测加速度大小和方向，达到受力对象不混、方向与单位正确、预测与计算一致的标准。",
+      "learningDesignRef": "ld-a559f468c950",
+      "gameDesignRef": "gd-399ad189ba0f",
+      "unlocks": [
+        "region.force-lab",
+        "quest.q1.force-motion"
+      ]
+    }
+  ],
+  "expansion": {
+    "mode": "base-plus-patches",
+    "baseRevision": 0,
+    "patchIds": [],
+    "policy": "append-only",
+    "notes": "后续章节只追加区域、任务与活动；不重生成力学广场与实验站。"
+  },
+  "compatibility": {
+    "minRuntimeSchema": "world-spec/2.0",
+    "backwardCompatibleTo": "1.0.0",
+    "migrationNotes": "v1 的 scenePath / dialogueTree 仍可读；新内容改用 sceneKey / dialogueId。"
+  },
+  "regions": [
+    {
+      "regionId": "region.mechanics-plaza",
+      "name": "力学广场",
+      "englishName": "Mechanics Plaza",
+      "type": "hub",
+      "chapterId": "chap.newton-laws",
+      "mapColor": "#DDE6C9",
+      "mapLabel": [
+        0,
+        24
+      ],
+      "theme": "开阔的校准站入口广场，导师在此发布任务；拱门作为方向地标。",
+      "teachingPurpose": "不承载新知识；完成接取任务、阅读目标与首次对话。",
+      "gamePurpose": "出生点、导师站位、任务接取与前往实验站的主路起点。",
+      "bounds": {
+        "x": [
+          -26,
+          26
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "z": [
+          12,
+          36
+        ]
+      },
+      "polygon": [
+        [
+          -26,
+          12
+        ],
+        [
+          26,
+          12
+        ],
+        [
+          26,
+          36
+        ],
+        [
+          -26,
+          36
+        ]
+      ],
+      "buildings": [],
+      "npcs": [
+        "npc.professor.guide"
+      ],
+      "interactables": [],
+      "quests": [
+        "quest.q1.force-motion"
+      ],
+      "entryCondition": "新游戏开始。",
+      "exitCondition": "与导师完成对话并接取校准任务。",
+      "unlockCondition": {
+        "type": "always"
+      },
+      "connections": [
+        {
+          "to": "region.force-lab",
+          "via": "path.main",
+          "type": "walk",
+          "direction": "bidirectional",
+          "lengthMeters": 2
+        }
+      ],
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "regionId": "region.force-lab",
+      "name": "受力实验站",
+      "englishName": "Force Lab",
+      "type": "laboratory",
+      "chapterId": "chap.newton-laws",
+      "mapColor": "#E6EFEA",
+      "mapLabel": [
+        0,
+        -2
+      ],
+      "theme": "力学情境室外站台；分类分拣台与实验站入口相邻。",
+      "teachingPurpose": "判断运动状态是否改变，并为室内受力图装配任务做准备。",
+      "gamePurpose": "承载运动状态分类活动，连通主路与实验站室内。",
+      "bounds": {
+        "x": [
+          -18,
+          18
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "z": [
+          -14,
+          10
+        ]
+      },
+      "polygon": [
+        [
+          -18,
+          -14
+        ],
+        [
+          18,
+          -14
+        ],
+        [
+          18,
+          10
+        ],
+        [
+          -18,
+          10
+        ]
+      ],
+      "buildings": [
+        "building.force-station"
+      ],
+      "npcs": [],
+      "interactables": [
+        "int.sort-board"
+      ],
+      "quests": [
+        "quest.q1.force-motion"
+      ],
+      "entryCondition": "沿主路从力学广场到达。",
+      "exitCondition": "完成分类分拣或进入实验站室内。",
+      "unlockCondition": {
+        "type": "always"
+      },
+      "connections": [
+        {
+          "to": "region.mechanics-plaza",
+          "via": "path.main",
+          "type": "walk",
+          "direction": "bidirectional",
+          "lengthMeters": 2
+        }
+      ],
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "terrain": {
+    "base": {
+      "id": "terrain.base",
+      "name": "校准站地面",
+      "y": 0,
+      "material": "concrete-lab",
+      "color": "#E6EFEA"
+    },
+    "layers": [
+      {
+        "id": "terrain.plaza",
+        "name": "广场层",
+        "y": 0,
+        "bounds": {
+          "x": [
+            -26,
+            26
+          ],
+          "y": [
+            0,
+            0
+          ],
+          "z": [
+            12,
+            36
+          ]
+        },
+        "surface": "stone-tile",
+        "color": "#DDE6C9"
+      },
+      {
+        "id": "terrain.lab-terrace",
+        "name": "实验站台地",
+        "y": 0.3,
+        "bounds": {
+          "x": [
+            -18,
+            18
+          ],
+          "y": [
+            0.3,
+            0.3
+          ],
+          "z": [
+            -14,
+            10
+          ]
+        },
+        "surface": "stone-tile",
+        "color": "#E6EFEA"
+      }
+    ],
+    "ramps": [],
+    "cliffs": [],
+    "revision": {
+      "introducedIn": 0,
+      "stability": "stable"
+    }
+  },
+  "paths": [
+    {
+      "pathId": "path.main",
+      "name": "主路",
+      "kind": "main",
+      "width": 6,
+      "surface": "stone",
+      "points": [
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "from": "region.mechanics-plaza",
+      "to": "region.force-lab",
+      "bidirectional": true,
+      "traversal": "walk",
+      "maxSlopeDeg": 8,
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "buildings": [
+    {
+      "buildingId": "building.force-station",
+      "name": "受力实验站 · 主体",
+      "theme": "模块化实验壳体；南门朝向广场主路。",
+      "footprint": {
+        "x": [
+          -9,
+          9
+        ],
+        "y": [
+          0.3,
+          6.3
+        ],
+        "z": [
+          -11,
+          9
+        ]
+      },
+      "height": 6.3,
+      "entrance": {
+        "position": [
+          0,
+          0.3,
+          9
+        ],
+        "facing": "south",
+        "width": 2.4
+      },
+      "interiorId": "interior.force-lab",
+      "mapColor": "#E6EFEA",
+      "assetRefs": [
+        "env.wall-01",
+        "env.floor-tile-01"
+      ],
+      "floors": 1,
+      "collision": "shell",
+      "chapterId": "chap.newton-laws",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "interiors": [
+    {
+      "interiorId": "interior.force-lab",
+      "name": "受力实验站 · 室内",
+      "parentBuilding": "building.force-station",
+      "sceneKey": "interior.force-lab",
+      "bounds": {
+        "x": [
+          -10,
+          10
+        ],
+        "y": [
+          0,
+          4.5
+        ],
+        "z": [
+          -8,
+          8
+        ]
+      },
+      "spawn": [
+        8,
+        0,
+        0
+      ],
+      "exitPortal": "portal.interior.force-lab.exit",
+      "zones": [
+        {
+          "zoneId": "zone.lab-entry",
+          "name": "入口区",
+          "type": "entry",
+          "bounds": {
+            "x": [
+              6,
+              10
+            ],
+            "y": [
+              0,
+              0
+            ],
+            "z": [
+              -4,
+              4
+            ]
+          }
+        },
+        {
+          "zoneId": "zone.force-bench",
+          "name": "受力装配区",
+          "type": "experiment",
+          "bounds": {
+            "x": [
+              -4,
+              4
+            ],
+            "y": [
+              0,
+              0
+            ],
+            "z": [
+              -6,
+              -2
+            ]
+          }
+        }
+      ],
+      "layoutObjects": [
+        {
+          "id": "obj.interior.force.lab.door",
+          "label": "入口门",
+          "kind": "door",
+          "rect": [
+            8,
+            10,
+            -1,
+            1
+          ],
+          "position": [
+            9,
+            0
+          ],
+          "assetId": "env.arch-01"
+        },
+        {
+          "id": "obj.interior.force.lab.console",
+          "label": "实验控制台",
+          "kind": "console",
+          "rect": [
+            -3,
+            3,
+            -6,
+            -2
+          ],
+          "position": [
+            0,
+            -4
+          ],
+          "assetId": "int.holographic-projector-01"
+        },
+        {
+          "id": "obj.interior.force.lab.bench",
+          "label": "工作台",
+          "kind": "table",
+          "rect": [
+            -7,
+            -1,
+            -5,
+            -2
+          ],
+          "position": [
+            -4,
+            -3.5
+          ],
+          "assetId": "furn.workbench-01"
+        }
+      ],
+      "npcs": [],
+      "interactables": [
+        "int.force-console"
+      ],
+      "quests": [
+        "quest.q1.force-motion"
+      ],
+      "assetRefs": [
+        "env.floor-tile-01",
+        "env.wall-01",
+        "furn.workbench-01",
+        "int.holographic-projector-01",
+        "env.window-01",
+        "furn.cabinet-01",
+        "deco.books-01",
+        "deco.desk-lamp-01",
+        "furn.chair-01"
+      ],
+      "chapterId": "chap.newton-laws",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "landmarkId": "landmark.mech-arch",
+      "name": "力学拱门",
+      "kind": "arch",
+      "position": [
+        0,
+        0,
+        21.6
+      ],
+      "footprint": {
+        "x": [
+          -2,
+          2
+        ],
+        "y": [
+          0,
+          5
+        ],
+        "z": [
+          16,
+          20
+        ]
+      },
+      "mapIcon": "arch",
+      "assetRefs": [
+        "env.arch-01"
+      ],
+      "chapterId": "chap.newton-laws",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "npcs": [
+    {
+      "npcId": "npc.professor.guide",
+      "name": "校准站导师",
+      "englishName": "Guide Professor",
+      "role": "teacher",
+      "title": "物理指导",
+      "chapterId": "chap.newton-laws",
+      "location": {
+        "scene": "region.mechanics-plaza",
+        "position": [
+          -2.5,
+          0,
+          22.1
+        ],
+        "facing": "north"
+      },
+      "relatedObjectives": [
+        "goal.1"
+      ],
+      "dialogueTopics": [
+        "力与运动状态变化的关系",
+        "受力图与合外力的求法",
+        "牛顿第二定律：合外力与加速度"
+      ],
+      "questIds": [
+        "quest.q1.force-motion"
+      ],
+      "interactionRules": {
+        "interact": "talk",
+        "range": 2.5,
+        "repeatable": true,
+        "firstTalkAuto": true,
+        "dialogueId": "dialogue.guide-intro",
+        "hintLevels": 3,
+        "socratic": true,
+        "errorDiagnosis": true
+      },
+      "characterAssetId": "char.teacher-01",
+      "barks": [
+        "先圈出“谁”是研究对象，再问每个力是谁施加给它的。",
+        "把力分解到运动方向和垂直方向，分别求代数和；合外力方向决定加速度方向。"
+      ],
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "dialogueId": "dialogue.guide-intro",
+      "npcId": "npc.professor.guide",
+      "title": "导师开场引导",
+      "startNodeId": "node.intro",
+      "nodes": [
+        {
+          "nodeId": "node.intro",
+          "speaker": "校准站导师",
+          "text": "见习诊断员，这里是牛顿运动定律·校准站。给定一个含水平面或斜向拉力的简单运动情境，学生能画出研究对象受力图、求出合外力并应用F_net=ma预测加速度大小和方向，达到受力对象不混、方向与单位正确、预…",
+          "choices": [
+            {
+              "choiceId": "choice.accept",
+              "text": "接受校准任务",
+              "next": "node.accept",
+              "effects": [
+                {
+                  "type": "start-quest",
+                  "target": "quest.q1.force-motion"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nodeId": "node.accept",
+          "speaker": "校准站导师",
+          "text": "先圈定研究对象，再逐力核对；完成后把证据提交到装配台与分拣台。",
+          "choices": []
+        }
+      ],
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "quests": [
+    {
+      "questId": "quest.q1.force-motion",
+      "title": "合外力与加速度校准",
+      "type": "main",
+      "chapterId": "chap.newton-laws",
+      "giver": "npc.professor.guide",
+      "regionId": "region.mechanics-plaza",
+      "prerequisites": [],
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "objectives": [
+        {
+          "objectiveId": "goal.1",
+          "title": "力与运动状态变化的关系、受力图与合外力的求法、牛顿第二定律：合外力与加速度",
+          "description": "给定一个含水平面或斜向拉力的简单运动情境，学生能画出研究对象受力图、求出合外力并应用F_net=ma预测加速度大小和方向，达到受力对象不混、方向与单位正确、预测与计算一致的标准。",
+          "type": "apply",
+          "knowledgePointIds": [
+            "kp.force-motion-relation",
+            "kp.net-force-fbd",
+            "kp.newton-second-law"
+          ],
+          "activityIds": [
+            "act.01.force-assembly",
+            "act.02.motion-sort"
+          ],
+          "assessmentId": "assess.goal-1",
+          "required": true,
+          "order": 0
+        }
+      ],
+      "activityIds": [
+        "act.01.force-assembly",
+        "act.02.motion-sort"
+      ],
+      "evidenceIds": [
+        "ev.goal-1"
+      ],
+      "evidence": [
+        {
+          "evidenceId": "ev.goal-1",
+          "title": "力与运动状态变化的关系 记录",
+          "type": "record",
+          "producedByActivityId": "act.01.force-assembly",
+          "assessmentId": "assess.goal-1",
+          "required": true,
+          "artifactSchema": "goal.1-record/1.0",
+          "description": "提交一张受力图、合外力计算式、加速度计算式及一句速度变化预测；判定依据是受力图无“施于他物”的力、合外力方向正确、a=F_net/m数值和单位正确、预测方向与加速度一致。"
+        }
+      ],
+      "completion": "完成运动状态分类任务，并提交与运行反馈一致的受力图、合外力式、加速度值和速度变化预测。",
+      "rewards": {
+        "unlockRegions": [
+          "region.force-lab"
+        ],
+        "unlockQuests": [],
+        "items": [
+          "item.force-badge"
+        ],
+        "completeWorld": false
+      },
+      "mapBadge": [
+        0,
+        30
+      ],
+      "unlockCondition": {
+        "type": "always"
+      },
+      "repeatable": false,
+      "order": 0,
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "activityId": "act.01.force-assembly",
+      "title": "受力图装配与加速度预测",
+      "type": "construction",
+      "mode": "simulation",
+      "chapterId": "chap.newton-laws",
+      "regionId": "interior.force-lab",
+      "interactableId": "int.force-console",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [
+        "kp.force-motion-relation",
+        "kp.net-force-fbd",
+        "kp.newton-second-law"
+      ],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": true,
+      "interaction": {
+        "type": "construction",
+        "actions": [
+          "construct",
+          "submit"
+        ],
+        "validator": "submit.payload",
+        "inputSchema": "task.1-input/1.0",
+        "params": {},
+        "maxAttempts": 3,
+        "timeLimitSeconds": 600,
+        "hintLadder": [
+          "先圈出“谁”是研究对象，再问每个力是谁施加给它的。",
+          "把力分解到运动方向和垂直方向，分别求代数和；合外力方向决定加速度方向。"
+        ],
+        "successFeedback": "装配有效：受力对象清楚，合外力和加速度方向一致，单位正确，预测能解释速度变化。",
+        "failureFeedback": "检查是否多画了小车施加的力、正方向是否统一、质量是否换算为kg；若预测与运行不符，先回到受力图逐力核对。"
+      },
+      "assessmentId": "assess.goal-1",
+      "execution": {
+        "status": "planned",
+        "validatorId": "submit.payload",
+        "runtime": "godot.physics-console",
+        "notes": "校验器注册表接入前为 planned；不使用 LLM 临场判分。"
+      },
+      "note": "task.1 对应上游 GD 任务；证据写入 ev.goal-1。",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "activityId": "act.02.motion-sort",
+      "title": "运动状态分类分拣",
+      "type": "classification",
+      "mode": "exploration",
+      "chapterId": "chap.newton-laws",
+      "regionId": "region.force-lab",
+      "interactableId": "int.sort-board",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [
+        "kp.force-motion-relation",
+        "kp.net-force-fbd",
+        "kp.newton-second-law"
+      ],
+      "gameDesignTaskIds": [
+        "task.2"
+      ],
+      "required": true,
+      "interaction": {
+        "type": "classification",
+        "actions": [
+          "classify",
+          "multi-select"
+        ],
+        "validator": "classify.labels",
+        "inputSchema": "task.2-input/1.0",
+        "params": {},
+        "maxAttempts": 3,
+        "timeLimitSeconds": 600,
+        "hintLadder": [
+          "先圈出“谁”是研究对象，再问每个力是谁施加给它的。",
+          "把力分解到运动方向和垂直方向，分别求代数和；合外力方向决定加速度方向。"
+        ],
+        "successFeedback": "分类正确：你把“是否运动”与“速度是否改变”分开，并用合外力为零解释匀速或静止。",
+        "failureFeedback": "再看速度箭头是否改变；有摩擦时把阻力纳入受力，不能把“最终停下”直接归因于没有推力。"
+      },
+      "assessmentId": "assess.goal-1",
+      "execution": {
+        "status": "planned",
+        "validatorId": "classify.labels",
+        "runtime": "godot.physics-console",
+        "notes": "校验器注册表接入前为 planned；不使用 LLM 临场判分。"
+      },
+      "note": "task.2 对应上游 GD 任务；证据写入 ev.goal-1。",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "interactables": [
+    {
+      "interactableId": "int.force-console",
+      "name": "受力装配台",
+      "kind": "console",
+      "location": {
+        "scene": "interior.force-lab",
+        "position": [
+          0,
+          0,
+          -4
+        ],
+        "facing": "south"
+      },
+      "assetRefs": [
+        "int.holographic-projector-01"
+      ],
+      "interaction": "use-console",
+      "activityId": "act.01.force-assembly",
+      "state": "available",
+      "prompt": "开始受力图装配",
+      "highlight": true,
+      "chapterId": "chap.newton-laws",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "interactableId": "int.sort-board",
+      "name": "运动状态分拣台",
+      "kind": "sort-board",
+      "location": {
+        "scene": "region.force-lab",
+        "position": [
+          0,
+          0,
+          -11
+        ],
+        "facing": "north"
+      },
+      "assetRefs": [
+        "eq.control-console-01"
+      ],
+      "interaction": "use-console",
+      "activityId": "act.02.motion-sort",
+      "state": "available",
+      "prompt": "开始运动状态分拣",
+      "highlight": true,
+      "chapterId": "chap.newton-laws",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "spawnPoints": {
+    "spawn.player.start": {
+      "scene": "region.mechanics-plaza",
+      "position": [
+        0,
+        0,
+        34
+      ],
+      "facing": [
+        0,
+        0,
+        -1
+      ],
+      "spawnType": "player-start",
+      "description": "世界南侧入口出生点。"
+    },
+    "spawn.interior.force-lab.interior": {
+      "scene": "interior.force-lab",
+      "position": [
+        8,
+        0,
+        0
+      ],
+      "facing": [
+        -1,
+        0,
+        0
+      ],
+      "spawnType": "portal-target"
+    },
+    "spawn.building.force-station.exit": {
+      "scene": "region.force-lab",
+      "position": [
+        0,
+        0.3,
+        9
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "spawnType": "portal-target"
+    }
+  },
+  "portals": [
+    {
+      "portalId": "portal.building.force-station.entry",
+      "name": "building.force-station 入口",
+      "from": {
+        "scene": "region.force-lab",
+        "position": [
+          0,
+          0.3,
+          9
+        ],
+        "facing": "south"
+      },
+      "to": {
+        "scene": "interior.force-lab",
+        "spawn": "spawn.interior.force-lab.interior",
+        "position": [
+          8,
+          0,
+          0
+        ]
+      },
+      "trigger": "interact",
+      "interactionText": "进入建筑",
+      "fadeSeconds": 0.3,
+      "exitPortalId": "portal.interior.force-lab.exit"
+    },
+    {
+      "portalId": "portal.interior.force-lab.exit",
+      "name": "interior.force-lab 出口",
+      "from": {
+        "scene": "interior.force-lab",
+        "position": [
+          9,
+          0,
+          0
+        ],
+        "facing": "east"
+      },
+      "to": {
+        "scene": "region.force-lab",
+        "spawn": "spawn.building.force-station.exit",
+        "position": [
+          0,
+          0.3,
+          9
+        ]
+      },
+      "trigger": "interact",
+      "interactionText": "离开建筑",
+      "fadeSeconds": 0.3,
+      "exitPortalId": "portal.building.force-station.entry"
+    }
+  ],
+  "navigation": {
+    "outdoor": {
+      "navId": "nav.outdoor",
+      "sceneKey": "world.outdoor",
+      "bounds": {
+        "x": [
+          -30,
+          30
+        ],
+        "y": [
+          0,
+          10
+        ],
+        "z": [
+          -34,
+          38
+        ]
+      },
+      "cellSize": 0.25,
+      "cellHeight": 0.2,
+      "agentRadius": 0.45,
+      "agentHeight": 1.8,
+      "stepHeight": 0.35,
+      "maxSlopeDeg": 30,
+      "walkable": [
+        "terrain.base",
+        "path.main",
+        "path.branch-1"
+      ],
+      "blocked": [
+        "building.force-station"
+      ],
+      "bridges": [],
+      "bakeMode": "editor-offline"
+    },
+    "interiors": [
+      {
+        "navId": "nav.interior.force-lab",
+        "sceneKey": "interior.force-lab",
+        "bounds": {
+          "x": [
+            -10,
+            10
+          ],
+          "y": [
+            0,
+            4.5
+          ],
+          "z": [
+            -8,
+            8
+          ]
+        },
+        "agentRadius": 0.4,
+        "stepHeight": 0.3,
+        "maxSlopeDeg": 30
+      }
+    ],
+    "pathfinding": {
+      "npcStatic": true,
+      "companionAgent": "NavigationAgent3D",
+      "player": "CharacterBody3D.move_and_slide",
+      "avoidDynamic": false
+    }
+  },
+  "assetReferences": [
+    {
+      "assetId": "env.wall-01",
+      "name": "标准墙体 2×2.4 m",
+      "category": "environment",
+      "usedIn": [
+        "building.force-station"
+      ],
+      "role": "实验站壳体与隔墙",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "env.floor-tile-01",
+      "name": "标准地砖 2×2 m",
+      "category": "environment",
+      "usedIn": [
+        "building.force-station"
+      ],
+      "role": "室内与门厅地面",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "furn.workbench-01",
+      "name": "工坊工作台",
+      "category": "furniture",
+      "usedIn": [
+        "interior.force-lab"
+      ],
+      "role": "室内布局",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "int.holographic-projector-01",
+      "name": "全息投影台",
+      "category": "interactive",
+      "usedIn": [
+        "interior.force-lab"
+      ],
+      "role": "室内布局",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "env.window-01",
+      "name": "宽窗墙 4 m",
+      "category": "environment",
+      "usedIn": [
+        "interior.force-lab"
+      ],
+      "role": "室内布局",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "furn.cabinet-01",
+      "name": "低柜",
+      "category": "furniture",
+      "usedIn": [
+        "interior.force-lab"
+      ],
+      "role": "室内布局",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "deco.books-01",
+      "name": "书堆",
+      "category": "decoration",
+      "usedIn": [
+        "interior.force-lab"
+      ],
+      "role": "室内布局",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "deco.desk-lamp-01",
+      "name": "圆罩台灯",
+      "category": "decoration",
+      "usedIn": [
+        "interior.force-lab"
+      ],
+      "role": "室内布局",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "furn.chair-01",
+      "name": "办公椅",
+      "category": "furniture",
+      "usedIn": [
+        "interior.force-lab"
+      ],
+      "role": "室内布局",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "char.teacher-01",
+      "name": "教师 Teacher",
+      "category": "character",
+      "usedIn": [
+        "region.mechanics-plaza"
+      ],
+      "role": "导师角色模型",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "eq.control-console-01",
+      "name": "控制台",
+      "category": "equipment",
+      "usedIn": [
+        "region.force-lab"
+      ],
+      "role": "分拣台控制台",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "env.arch-01",
+      "name": "圆拱门洞",
+      "category": "environment",
+      "usedIn": [
+        "landmark.mech-arch"
+      ],
+      "role": "入口拱门",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "deco.plant-01",
+      "name": "盆栽",
+      "category": "decoration",
+      "usedIn": [
+        "region.force-lab"
+      ],
+      "role": "站台布置",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "env.pillar-01",
+      "name": "标准方柱",
+      "category": "environment",
+      "usedIn": [
+        "region.force-lab"
+      ],
+      "role": "站台布置",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "env.railing-01",
+      "name": "平台护栏",
+      "category": "environment",
+      "usedIn": [
+        "region.force-lab"
+      ],
+      "role": "站台布置",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "int.task-marker-01",
+      "name": "任务标记箭头",
+      "category": "interactive",
+      "usedIn": [
+        "region.force-lab"
+      ],
+      "role": "站台布置",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "eq.lab-equipment-01",
+      "name": "实验扫描门",
+      "category": "equipment",
+      "usedIn": [
+        "region.force-lab"
+      ],
+      "role": "站台布置",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "eq.display-screen-01",
+      "name": "壁挂显示屏",
+      "category": "equipment",
+      "usedIn": [
+        "region.force-lab"
+      ],
+      "role": "站台布置",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "eq.industrial-machine-01",
+      "name": "观察窗工业机",
+      "category": "equipment",
+      "usedIn": [
+        "region.force-lab"
+      ],
+      "role": "站台布置",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "assetId": "furn.stool-01",
+      "name": "高脚凳",
+      "category": "furniture",
+      "usedIn": [
+        "region.force-lab"
+      ],
+      "role": "站台布置",
+      "estimatedCount": 1,
+      "placementRule": "确定性布局对齐网格，贴地摆放",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "missingAssets": [],
+  "learningMappings": [
+    {
+      "objectiveId": "goal.1",
+      "objectiveSummary": "给定一个含水平面或斜向拉力的简单运动情境，学生能画出研究对象受力图、求出合外力并应用F_net=ma预测加速度大小和方向，达到受力对象不混、方向与单位正确、预测与计算一致的标准。",
+      "knowledgePointIds": [
+        "kp.force-motion-relation",
+        "kp.net-force-fbd",
+        "kp.newton-second-law"
+      ],
+      "questIds": [
+        "quest.q1.force-motion"
+      ],
+      "activityIds": [
+        "act.01.force-assembly",
+        "act.02.motion-sort"
+      ],
+      "regionIds": [
+        "region.force-lab",
+        "interior.force-lab"
+      ],
+      "npcIds": [
+        "npc.professor.guide"
+      ],
+      "interactableIds": [
+        "int.force-console",
+        "int.sort-board"
+      ],
+      "assessmentId": "assess.goal-1",
+      "evidenceId": "ev.goal-1",
+      "gameDesignTaskIds": [
+        "task.1",
+        "task.2"
+      ],
+      "evidenceDescription": "提交一张受力图、合外力计算式、加速度计算式及一句速度变化预测；判定依据是受力图无“施于他物”的力、合外力方向正确、a=F_net/m数值和单位正确、预测方向与加速度一致。",
+      "chapterId": "chap.newton-laws",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "knowledgePointCoverage": [
+    {
+      "knowledgePointId": "kp.force-motion-relation",
+      "activityIds": [
+        "act.01.force-assembly",
+        "act.02.motion-sort"
+      ],
+      "regionIds": [
+        "region.force-lab",
+        "interior.force-lab"
+      ],
+      "assessmentId": "assess.goal-1",
+      "chapterId": "chap.newton-laws",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "knowledgePointId": "kp.net-force-fbd",
+      "activityIds": [
+        "act.01.force-assembly",
+        "act.02.motion-sort"
+      ],
+      "regionIds": [
+        "region.force-lab",
+        "interior.force-lab"
+      ],
+      "assessmentId": "assess.goal-1",
+      "chapterId": "chap.newton-laws",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "knowledgePointId": "kp.newton-second-law",
+      "activityIds": [
+        "act.01.force-assembly",
+        "act.02.motion-sort"
+      ],
+      "regionIds": [
+        "region.force-lab",
+        "interior.force-lab"
+      ],
+      "assessmentId": "assess.goal-1",
+      "chapterId": "chap.newton-laws",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "assessmentPlan": [
+    {
+      "assessmentId": "assess.goal-1",
+      "objectiveId": "goal.1",
+      "evidenceId": "ev.goal-1",
+      "validator": "submit.payload",
+      "required": true,
+      "passCriteria": [
+        "独立圈定研究对象，受力图只画外界对它的力；合外力和加速度方向正确，数值与单位正确，并能用加速度方向解释速度增减。"
+      ],
+      "feedback": {
+        "success": "装配有效：受力对象清楚，合外力和加速度方向一致，单位正确，预测能解释速度变化。",
+        "failure": "检查是否多画了小车施加的力、正方向是否统一、质量是否换算为kg；若预测与运行不符，先回到受力图逐力核对。",
+        "partial": "部分正确；先修正标注不清的力或作用对象。"
+      },
+      "weight": 50,
+      "scoring": {
+        "maxScore": 100,
+        "passingScore": 60,
+        "attempts": 3
+      },
+      "chapterId": "chap.newton-laws",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "telemetry": [
+    {
+      "event": "world.enter",
+      "payload": [
+        "worldId",
+        "sessionId",
+        "timestamp",
+        "revision"
+      ]
+    },
+    {
+      "event": "activity.submit",
+      "payload": [
+        "worldId",
+        "activityId",
+        "assessmentId",
+        "attempt",
+        "score"
+      ]
+    }
+  ],
+  "performanceBudget": {
+    "renderer": "gl_compatibility",
+    "platform": "web",
+    "targetFps": 60,
+    "minFps": 30,
+    "resolution": {
+      "design": "1280×720",
+      "max": "1920×1080"
+    },
+    "drawCalls": {
+      "outdoorMax": 120,
+      "interiorMax": 80,
+      "visibleMax": 160
+    },
+    "triangles": {
+      "visibleMax": 80000
+    },
+    "textures": {
+      "maxSize": 1024,
+      "memoryMB": 24
+    },
+    "memory": {
+      "totalMB": 160
+    },
+    "shadows": {
+      "enabled": true,
+      "mapSize": 1024
+    },
+    "postProcessing": {
+      "ssao": false,
+      "ssr": false,
+      "volumetricFog": false
+    },
+    "loading": {
+      "threaded": [
+        "interior.force-lab"
+      ],
+      "unloadOnExit": true
+    }
+  },
+  "artDirection": {
+    "styleName": "Polished Stylized Isometric 2.5D",
+    "qualityTier": "Balanced Quality",
+    "camera": {
+      "projection": "orthogonal",
+      "azimuthDeg": 45,
+      "elevationDeg": 35.264,
+      "orthoSize": 20,
+      "followPlayer": true,
+      "rotate": false
+    },
+    "palette": {
+      "ivory": "#EADCC4",
+      "teal": "#288278",
+      "gold": "#C67F2D",
+      "grass": "#DDE6C9"
+    },
+    "lighting": {
+      "key": "warm 0xFFF0D6",
+      "fill": "cool teal 0xBFE4DD",
+      "shadows": "PCFSoft"
+    },
+    "materials": {
+      "defaultRoughness": 0.78,
+      "textureMaxSize": 1024
+    },
+    "iconography": {
+      "light": "力矢量箭头 + 研究对象轮廓",
+      "evidence": "盖章的记录卡"
+    }
+  },
+  "provenance": {
+    "generatedBy": "agent.world-generator",
+    "generatorVersion": "world-generator/0.1.0",
+    "generatedAt": "1970-01-01T00:00:00.000Z",
+    "sourceInputs": [
+      "ld-a559f468c950",
+      "gd-399ad189ba0f"
+    ],
+    "model": "deterministic",
+    "confidence": 0.9,
+    "notes": "世界由 generate-world.mjs 从 LD/GD 产物程序化生成；坐标来自确定性 layout solver。"
+  },
+  "quality": {
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checkedAt": "1970-01-01T00:00:00.000Z",
+    "rulesVersion": "1.0.0"
+  },
+  "extensions": {
+    "generator": {
+      "name": "world-generator/0.1.0",
+      "seed": 1337,
+      "semanticSource": "ld-design.json"
+    }
+  }
+}

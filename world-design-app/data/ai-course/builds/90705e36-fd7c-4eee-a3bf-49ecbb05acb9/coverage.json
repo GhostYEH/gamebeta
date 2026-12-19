@@ -1,0 +1,80 @@
+{
+  "total": 5,
+  "bound": 5,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t1",
+      "title": "史料分类与证据意识",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t2",
+      "title": "一手史料与二手史料的区分",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t3",
+      "title": "史料互证法",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.climax",
+      "activityId": "act.discovery.2",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.discovery.2",
+      "chapterId": "chap.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.1",
+      "regionId": "island.workshop",
+      "interactableId": "int.facility.30.interactive-workshop"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t4",
+      "title": "史料批判与辨伪",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.b",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.2",
+      "assessmentId": "assess.goal-2.slot-b",
+      "evidenceId": "ev.discovery.1",
+      "chapterId": "chap.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.1",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.t5",
+      "title": "孤证不立与合理推论",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.b",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.2",
+      "assessmentId": "assess.goal-2.slot-b",
+      "evidenceId": "ev.discovery.1",
+      "chapterId": "chap.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.1",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree"
+    }
+  ]
+}

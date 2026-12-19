@@ -1,0 +1,71 @@
+{
+  "source": "world-shell",
+  "fixed": true,
+  "shellId": "shell.hewang",
+  "shellHash": "189e10739726649c36f1e1ed169be805ef8715a407de74c16d6ca2b0c48f4dd7",
+  "roadKit": "islands",
+  "paths": 37,
+  "roadTiles": 0,
+  "route": "先在世界之门旁与「引导员·阿禾」按 E 对话。按 M 查找「历史人文岛 · 文化展馆」，到设施前按 E 操作。完成后回到引导员·阿禾处总结。",
+  "sites": [
+    {
+      "role": "entry",
+      "name": "引导员·阿禾"
+    },
+    {
+      "role": "practice",
+      "name": "历史人文岛 · 文化展馆"
+    },
+    {
+      "role": "review",
+      "name": "知识之树岛 · 知识之树"
+    },
+    {
+      "role": "review",
+      "name": "工坊制造岛 · 交互工坊"
+    }
+  ],
+  "itinerary": [
+    {
+      "lessonId": "lesson.generated",
+      "questId": "quest.academy.arrival",
+      "title": "主课 · 比喻与拟人辨析",
+      "teacher": "引导员·阿禾",
+      "start": "世界之门旁",
+      "location": "历史人文岛 · 文化展馆",
+      "activityId": "act.academy.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "knowledgePointIds": [
+        "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t1",
+        "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t2"
+      ]
+    },
+    {
+      "lessonId": "lesson.study.001",
+      "questId": "quest.discovery.1",
+      "title": "研习任务 · 含“像”字未必是比喻",
+      "teacher": "守树人·卷",
+      "start": "知识之树岛 · 知识之树",
+      "location": "知识之树岛 · 知识之树",
+      "activityId": "act.discovery.1",
+      "evidenceId": "ev.discovery.1",
+      "knowledgePointIds": [
+        "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t4",
+        "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t5"
+      ]
+    },
+    {
+      "lessonId": "lesson.study.002",
+      "questId": "quest.discovery.2",
+      "title": "研习任务 · 比喻与拟人的核心区别",
+      "teacher": "创客·巧",
+      "start": "工坊制造岛 · 交互工坊",
+      "location": "工坊制造岛 · 交互工坊",
+      "activityId": "act.discovery.2",
+      "evidenceId": "ev.discovery.2",
+      "knowledgePointIds": [
+        "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t3"
+      ]
+    }
+  ]
+}

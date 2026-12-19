@@ -1,0 +1,137 @@
+{
+  "templateId": "tpl.academy",
+  "worldId": "world.topic-2b24c332-1309-4f89-bacb-9a83671ea10a",
+  "chapterId": "chap.course-topic-2b24c332-1309-4f89-bacb-9a83671ea10a.1",
+  "courseId": "course.topic-2b24c332-1309-4f89-bacb-9a83671ea10a",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 3,
+    "boundPoints": 3,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.academy.east-extension",
+    "placed": 0
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-2b24c332-1309-4f89-bacb-9a83671ea10a.t1",
+        "title": "比喻的构成与判定",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.academy.a",
+        "activityId": "act.academy.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-2b24c332-1309-4f89-bacb-9a83671ea10a.1",
+        "regionId": "island.history",
+        "interactableId": "int.facility.24.museum"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-2b24c332-1309-4f89-bacb-9a83671ea10a.t2",
+        "title": "拟人的构成与判定",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.academy.a",
+        "activityId": "act.academy.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-2b24c332-1309-4f89-bacb-9a83671ea10a.1",
+        "regionId": "island.history",
+        "interactableId": "int.facility.24.museum"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-2b24c332-1309-4f89-bacb-9a83671ea10a.t3",
+        "title": "比喻与拟人的核心区别",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.academy.climax",
+        "activityId": "act.discovery.1",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-climax",
+        "evidenceId": "ev.discovery.1",
+        "chapterId": "chap.course-topic-2b24c332-1309-4f89-bacb-9a83671ea10a.1",
+        "regionId": "island.knowledge",
+        "interactableId": "int.facility.35.knowledge-tree"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.academy.a",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "knowledgePointIds": [
+        "kp.course-topic-2b24c332-1309-4f89-bacb-9a83671ea10a.t1",
+        "kp.course-topic-2b24c332-1309-4f89-bacb-9a83671ea10a.t2"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-2b24c332-1309-4f89-bacb-9a83671ea10a.t1",
+        "kp.course-topic-2b24c332-1309-4f89-bacb-9a83671ea10a.t2"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "argument",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.academy.climax",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.discovery.1",
+      "knowledgePointIds": [
+        "kp.course-topic-2b24c332-1309-4f89-bacb-9a83671ea10a.t3"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-2b24c332-1309-4f89-bacb-9a83671ea10a.t3"
+      ],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 2,
+    "mappings": 2,
+    "assessments": 2,
+    "coverage": 3
+  }
+}

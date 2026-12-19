@@ -1,0 +1,58 @@
+{
+  "total": 4,
+  "bound": 4,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.lit.rhetoric",
+      "title": "词义辨析与修辞手法",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.lit.2",
+      "assessmentId": "assess.goal-lit-2.slot-a",
+      "evidenceId": "ev.goal-lit-2.slot-a",
+      "chapterId": "chap.lit.reading.rhetoric"
+    },
+    {
+      "knowledgePointId": "kp.lit.narrative",
+      "title": "散文叙事结构",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.lit.2",
+      "assessmentId": "assess.goal-lit-2.slot-a",
+      "evidenceId": "ev.goal-lit-2.slot-a",
+      "chapterId": "chap.lit.reading.rhetoric"
+    },
+    {
+      "knowledgePointId": "kp.lit.school",
+      "title": "主要文学流派",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.b",
+      "activityId": "act.academy.slot-b",
+      "objectiveId": "goal.lit.2",
+      "assessmentId": "assess.goal-lit-2.slot-b",
+      "evidenceId": "ev.goal-lit-2.slot-b",
+      "chapterId": "chap.lit.reading.rhetoric"
+    },
+    {
+      "knowledgePointId": "kp.lit.argument",
+      "title": "议论文论证方法",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.b",
+      "activityId": "act.academy.slot-b",
+      "objectiveId": "goal.lit.2",
+      "assessmentId": "assess.goal-lit-2.slot-b",
+      "evidenceId": "ev.goal-lit-2.slot-b",
+      "chapterId": "chap.lit.reading.rhetoric"
+    }
+  ]
+}

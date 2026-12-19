@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "ten-step-acceptance/1.0",
+  "generatedAt": "2026-12-08T10:20:39.739Z",
+  "worldMode": "shell",
+  "courseId": "course.world-modern-history",
+  "lessonId": "lesson.shell.world-modern-history",
+  "bundle": "G:\\组件测试\\godot-client\\data\\bundle.world.shell.hewang.json",
+  "shellId": "shell.hewang.archipelago",
+  "binding": {
+    "anchorId": "npc.anchor.history.curator",
+    "facilityId": "facility.24.museum",
+    "interactableId": "int.facility.24.museum"
+  },
+  "stages": [
+    {
+      "id": "01-course-parse",
+      "name": "课程输入与解析",
+      "status": "pass",
+      "ms": 8,
+      "evidence": {
+        "courseId": "course.world-modern-history",
+        "courseName": "世界近代史：从大航海到工业革命",
+        "subjectArea": "history",
+        "chapters": 3,
+        "topics": 7,
+        "missingInformation": 3
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "02-learning-design",
+      "name": "学习设计",
+      "status": "pass",
+      "ms": 15,
+      "evidence": {
+        "objectives": 3,
+        "knowledgePoints": 7,
+        "misconceptions": 6,
+        "assessments": 3
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "03-game-design",
+      "name": "游戏设计",
+      "status": "warn",
+      "ms": 6,
+      "evidence": {
+        "levels": 3,
+        "tasks": 3,
+        "activities": 0,
+        "validation": false
+      },
+      "error": null,
+      "warnings": [
+        {
+          "code": "task-type-monotony",
+          "message": "整份设计至少需要两种不同机制",
+          "ref": ""
+        }
+      ]
+    },
+    {
+      "id": "04-world-scene",
+      "name": "世界与场景",
+      "status": "pass",
+      "ms": 5,
+      "evidence": {
+        "mode": "shell",
+        "shellId": "shell.hewang.archipelago",
+        "worldId": "world.shell.hewang",
+        "islands": 12,
+        "facilities": 36,
+        "anchors": 22,
+        "selectedAnchor": "npc.anchor.history.curator",
+        "selectedFacility": "facility.24.museum"
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "05-asset-match",
+      "name": "资产匹配",
+      "status": "pass",
+      "ms": 19,
+      "evidence": {
+        "totalRefs": 108,
+        "uniqueAssetIds": 24,
+        "resolvedRate": 1,
+        "missing": 0,
+        "categories": 4
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "06-compile-validate",
+      "name": "编译与校验",
+      "status": "fail",
+      "ms": 83,
+      "evidence": {
+        "mode": "shell",
+        "bundle": "G:\\组件测试\\godot-client\\data\\bundle.world.shell.hewang.json",
+        "schemaOk": false,
+        "errors": 18,
+        "warnings": 54,
+        "quality": null
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "07-course-package",
+      "name": "课包编排",
+      "status": "pass",
+      "ms": 11,
+      "evidence": {
+        "lessonId": "lesson.shell.world-modern-history",
+        "worldId": "world.shell.hewang",
+        "steps": 7,
+        "activities": 2,
+        "objectives": 4,
+        "formulas": 0,
+        "publish": "not-published"
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "08-runtime-check",
+      "name": "运行时检查",
+      "status": "pass",
+      "ms": 1,
+      "evidence": {
+        "steps": 7,
+        "activities": 2,
+        "npcId": "npc.anchor.history.curator",
+        "station": "文化展馆（历史事件展示）",
+        "validators": [
+          "choice",
+          "sort"
+        ]
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "09-evaluation-save",
+      "name": "评价与存档",
+      "status": "pass",
+      "ms": 2,
+      "evidence": {
+        "rubricDims": [
+          3,
+          3
+        ],
+        "questObjectives": 4,
+        "persistence": {
+          "schemaExists": true,
+          "saveClientExists": true
+        }
+      },
+      "error": null,
+      "warnings": null
+    }
+  ],
+  "checks": {
+    "schema": "fail",
+    "coursePackage": "pass",
+    "runtimeContract": "pass",
+    "evaluation": "pass",
+    "browserE2E": "not-run",
+    "tokenLedger": "deterministic-no-llm"
+  },
+  "browser": {
+    "status": "not-run",
+    "note": "本次未启动真实浏览器；不伪造键鼠 E2E 结果"
+  },
+  "token": {
+    "mode": "deterministic",
+    "llmUsed": false,
+    "note": "本流程不调用模型；token 记 deterministic，不记 0，也不伪造账本。"
+  },
+  "verdict": "fail"
+}

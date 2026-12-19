@@ -1,0 +1,41 @@
+{
+  "courseId": "course.world-modern-history",
+  "courseName": "世界近代史：从大航海到工业革命",
+  "chapters": 3,
+  "topics": 7,
+  "objectives": 4,
+  "structureReady": true,
+  "usableForWorldGeneration": true,
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    },
+    {
+      "field": "assessmentRequirements",
+      "reason": "资料中未出现练习/考核/评价要求条目。"
+    }
+  ],
+  "warnings": [],
+  "deterministic": true,
+  "llmUsed": false,
+  "llmStatus": "deterministic",
+  "validation": {
+    "courseSpecOk": true,
+    "courseSpecErrors": [],
+    "planSchemaOk": true,
+    "planSchemaErrors": [],
+    "designPlanOk": true,
+    "designPlanErrors": []
+  },
+  "audit": {
+    "status": "pass",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 21
+  }
+}

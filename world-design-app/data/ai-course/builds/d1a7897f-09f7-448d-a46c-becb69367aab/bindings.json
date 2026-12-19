@@ -1,0 +1,175 @@
+{
+  "templateId": "tpl.nature",
+  "worldId": "world.topic-d1a7897f-09f7-448d-a46c-becb69367aab",
+  "chapterId": "chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1",
+  "courseId": "course.topic-d1a7897f-09f7-448d-a46c-becb69367aab",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 3,
+    "boundPoints": 3,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.nature.upper-sample",
+    "placed": 0
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t1",
+        "title": "分数单位不同，不能直接合并",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nature.a",
+        "activityId": "act.nature.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t2",
+        "title": "通分是统一计数单位",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nature.a",
+        "activityId": "act.nature.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t3",
+        "title": "通分只改形式不改大小",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nature.b",
+        "activityId": "act.nature.slot-b",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-b",
+        "evidenceId": "ev.goal-1.slot-b",
+        "chapterId": "chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.nature.a",
+      "regionId": "region.nature.field-station",
+      "interactableId": "int.nature.slot.slot-a",
+      "activityId": "act.nature.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "knowledgePointIds": [
+        "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t1",
+        "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t2"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t1",
+        "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t2"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "structure",
+        "process"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.nature.b",
+      "regionId": "region.nature.eco-lab",
+      "interactableId": "int.nature.slot.slot-b",
+      "activityId": "act.nature.slot-b",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "knowledgePointIds": [
+        "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t3"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t3"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "relation",
+        "parameter",
+        "process",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.nature.c",
+      "regionId": "region.nature.wetland",
+      "interactableId": "int.nature.slot.slot-c",
+      "activityId": "act.nature.slot-c",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-c",
+      "evidenceId": "ev.goal-1.slot-c",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 2,
+      "accepts": [
+        "process",
+        "relation",
+        "affect",
+        "argument"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.nature.climax",
+      "regionId": "region.nature.ridge-tower",
+      "interactableId": "int.nature.slot.slot-climax",
+      "activityId": "act.nature.slot-climax",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.goal-1.slot-climax",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 4,
+    "assessments": 4,
+    "coverage": 3
+  }
+}

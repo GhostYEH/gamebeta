@@ -1,0 +1,163 @@
+{
+  "quality": {
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "designId=ld-078c0a170959"
+      },
+      {
+        "id": "ids.unique",
+        "status": "pass",
+        "detail": "6 个知识点、2 个目标"
+      },
+      {
+        "id": "refs.integrity",
+        "status": "pass",
+        "detail": "引用完整"
+      },
+      {
+        "id": "prerequisites.dag",
+        "status": "pass",
+        "detail": "先修关系无环且顺序合理"
+      },
+      {
+        "id": "objectives.prerequisites",
+        "status": "pass",
+        "detail": "目标先修顺序合理"
+      },
+      {
+        "id": "objectives.verifiable",
+        "status": "pass",
+        "detail": "2 个目标均含可观察动作与证据要求"
+      },
+      {
+        "id": "knowledge.fields",
+        "status": "pass",
+        "detail": "关键概念与掌握证据已检查"
+      },
+      {
+        "id": "knowledge.connected",
+        "status": "pass",
+        "detail": "6 个节点、30 条边、1 个连通分量"
+      },
+      {
+        "id": "knowledge.duplicates",
+        "status": "pass",
+        "detail": "重复对：0"
+      },
+      {
+        "id": "knowledge.count",
+        "status": "pass",
+        "detail": "6 个知识点，平均 10 分钟/个"
+      },
+      {
+        "id": "knowledge.depth-fit",
+        "status": "pass",
+        "detail": "平均 3.2 / 最高 4，上限 5"
+      },
+      {
+        "id": "misconceptions.quality",
+        "status": "pass",
+        "detail": "4 条误解"
+      },
+      {
+        "id": "assessment.aligned",
+        "status": "pass",
+        "detail": "2 个考核与 2 个目标一一对应"
+      },
+      {
+        "id": "teaching.complete",
+        "status": "pass",
+        "detail": "6 条概念解释、6 组示例、21 条联系"
+      },
+      {
+        "id": "subject.consistency",
+        "status": "pass",
+        "detail": "本学科方法命中 6 个知识点；最强外部学科 null 主题词命中 0 个"
+      },
+      {
+        "id": "formulas.fit",
+        "status": "pass",
+        "detail": "3 条公式通过结构检查"
+      },
+      {
+        "id": "source.grounding",
+        "status": "pass",
+        "detail": "6/6 个知识点可追溯到原文"
+      },
+      {
+        "id": "scope.present",
+        "status": "pass",
+        "detail": "包含 6 项，排除 3 项"
+      },
+      {
+        "id": "prerequisite.gaps",
+        "status": "pass",
+        "detail": "2 项先修缺口"
+      },
+      {
+        "id": "audience.fit",
+        "status": "pass",
+        "detail": "本科学习者 / 60 分钟"
+      },
+      {
+        "id": "compatibility.plan-v2",
+        "status": "pass",
+        "detail": "6 个知识点、2 个目标与 V2 完全一致"
+      }
+    ],
+    "stats": {
+      "subjectFamily": "computer-science",
+      "knowledgePoints": 6,
+      "objectives": 2,
+      "misconceptions": 4,
+      "assessments": 2,
+      "formulas": 3,
+      "rules": 12,
+      "relationships": 16,
+      "prerequisiteEdges": 9,
+      "connections": 21,
+      "sourceRefs": 7,
+      "sourceCoverage": 1,
+      "graphComponents": 1,
+      "duplicatePairs": 0,
+      "difficultyMean": 3.2,
+      "difficultyMax": 4
+    }
+  },
+  "meta": {
+    "model": "deepseek-v4.1-flash",
+    "usage": {
+      "cache_read_tokens": 0,
+      "completion_tokens": 21806,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_tokens": 6441,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "source": "upstream",
+      "total_tokens": 28247
+    },
+    "attempts": 1,
+    "normalizedFields": [],
+    "input": {
+      "course": "B+ 树的索引结构与查找",
+      "topic": "B+ 树的索引结构与查找",
+      "sourceText": "B+ 树是一种平衡查找树。内部节点只保存索引键，叶节点保存记录指针并用链表连接。查找从根开始，按键区间选择分支，最终到达叶节点；范围查询可沿叶链表继续。",
+      "background": "",
+      "learningGoals": [
+        "解释 B+ 树的阶、内部节点索引与叶节点链表之间的关系",
+        "模拟一次 B+ 树查找，说明每个分支选择的依据"
+      ],
+      "audience": "undergraduate",
+      "duration": 60,
+      "language": "zh-CN",
+      "subjectHint": "计算机科学",
+      "difficultyTarget": 3
+    }
+  }
+}

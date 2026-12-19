@@ -1,0 +1,173 @@
+{
+  "templateId": "tpl.laboratory",
+  "worldId": "world.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+  "chapterId": "chap.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.1",
+  "courseId": "course.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 3,
+    "boundPoints": 3,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.lab.spare-pad",
+    "placed": 0
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t1",
+        "title": "周期与测量",
+        "kind": "procedure",
+        "status": "bound",
+        "slotId": "slot.lab.b",
+        "activityId": "act.lab.slot-b",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-b",
+        "evidenceId": "ev.goal-1.slot-b",
+        "chapterId": "chap.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t2",
+        "title": "摆长与周期",
+        "kind": "procedure",
+        "status": "bound",
+        "slotId": "slot.lab.b",
+        "activityId": "act.lab.slot-b",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-b",
+        "evidenceId": "ev.goal-1.slot-b",
+        "chapterId": "chap.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t3",
+        "title": "控制变量",
+        "kind": "procedure",
+        "status": "bound",
+        "slotId": "slot.lab.c",
+        "activityId": "act.lab.slot-c",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-c",
+        "evidenceId": "ev.goal-1.slot-c",
+        "chapterId": "chap.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.1"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.lab.a",
+      "regionId": "region.lab.mechanics-yard",
+      "interactableId": "int.lab.slot.slot-a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 2,
+      "accepts": [
+        "parameter",
+        "relation",
+        "process"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.lab.b",
+      "regionId": "region.lab.analysis-yard",
+      "interactableId": "int.lab.slot.slot-b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "knowledgePointIds": [
+        "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t1",
+        "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t2"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t1",
+        "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t2"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "procedure",
+        "parameter",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.lab.c",
+      "regionId": "region.lab.test-track",
+      "interactableId": "int.lab.slot.slot-c",
+      "activityId": "act.lab.slot-c",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-c",
+      "evidenceId": "ev.goal-1.slot-c",
+      "knowledgePointIds": [
+        "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t3"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.t3"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "procedure",
+        "process",
+        "metacognition"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.lab.climax",
+      "regionId": "region.lab.force-core",
+      "interactableId": "int.lab.slot.slot-climax",
+      "activityId": "act.lab.slot-climax",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.goal-1.slot-climax",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 4,
+    "assessments": 4,
+    "coverage": 3
+  }
+}

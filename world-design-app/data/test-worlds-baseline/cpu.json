@@ -1,0 +1,193 @@
+{
+  "islandId": "island.control",
+  "title": "控制剧场",
+  "grammar": "studio",
+  "oneLine": "调度控制器与数据通路的灯光，让每个节拍只打开正确的通路。",
+  "entryState": "玩家作为刚入团的控制学徒，已认识指令、译码和 ALU 的名称，带着一张空白时序谱进入剧场。",
+  "exitState": "玩家离岛时必须能独立跑通一条简化指令闭环、比较硬布线与微程序控制，拿到“闭环徽记”，并让剧场首演落幕、控制器与运算器的协作闭环在眼前合拢。",
+  "story": {
+    "premise": "控制剧场的灯序突然失准，四座通路门像各自排练一样亮起，演出无法开场。",
+    "beat": "玩家接下临时指挥任务，在混乱的谱面中找回节奏，让一条演出路线完整走完。",
+    "obstacle": "阻挡玩家的不是机关本身，而是每拍看似都能亮的门，以及没人说明哪一条反馈会改变下一步。",
+    "reveal": "离岛时玩家发现，真正让剧场像一台机器一样运转的，不是哪盏灯最亮，而是灯与路径在同一拍里互相配合。"
+  },
+  "art": {
+    "mood": "一座深色抽象剧场，冷青轨道与橙色警示灯在黑暗中按拍呼吸。",
+    "palette": [
+      "#0a0a1a",
+      "#18e0ff",
+      "#ffb020"
+    ],
+    "materials": [
+      "磨砂黑玻璃舞台",
+      "青色自发光导轨",
+      "橙色半透明警示层"
+    ]
+  },
+  "entities": [
+    {
+      "id": "ent.control-desk",
+      "label": "控制总台",
+      "role": "interactable",
+      "description": "剧场左侧的双面指挥台，一面呈现硬布线控制，另一面呈现微程序控制，用来比较同一指令如何得到不同形式的指挥。",
+      "interactionPrimitive": "compare"
+    },
+    {
+      "id": "ent.timing-score",
+      "label": "时序谱",
+      "role": "signage",
+      "description": "悬浮在舞台上方的四拍谱面，记录每拍应亮的门与应完成的动作，是玩家修复灯序的线索。",
+      "interactionPrimitive": "observe"
+    },
+    {
+      "id": "ent.gate-fetch",
+      "label": "取指门",
+      "role": "gate",
+      "description": "舞台第一座通路门，连接指令来源与当前指令寄存位，决定一条指令是否能进入本轮演出。",
+      "interactionPrimitive": "route"
+    },
+    {
+      "id": "ent.gate-decode",
+      "label": "译码门",
+      "role": "gate",
+      "description": "舞台第二座通路门，把当前指令的操作意图交给控制一侧判读，是后续开灯顺序的依据。",
+      "interactionPrimitive": "inspect"
+    },
+    {
+      "id": "ent.gate-alu",
+      "label": "运算门",
+      "role": "gate",
+      "description": "舞台第三座通路门，通向运算核心，只有被选中的输入路径与结果去向能在这一拍贯通。",
+      "interactionPrimitive": "set-parameter"
+    },
+    {
+      "id": "ent.gate-writeback",
+      "label": "写回门",
+      "role": "gate",
+      "description": "舞台最后一座通路门，把运算结果送回目标位置，是否开启取决于当前拍的控制安排。",
+      "interactionPrimitive": "connect"
+    },
+    {
+      "id": "ent.alu-core",
+      "label": "运算核心",
+      "role": "landmark",
+      "description": "剧场中央的几何核心，在数据通路打开时完成算术与地址处理，是玩家观察协作闭环的焦点。",
+      "interactionPrimitive": "zoom"
+    },
+    {
+      "id": "ent.flag-lanterns",
+      "label": "状态旗灯",
+      "role": "light",
+      "description": "悬在运算核心上方的灯组，记录运算后的状态变化，并把反馈送回控制一侧。",
+      "interactionPrimitive": "observe"
+    },
+    {
+      "id": "ent.reg-bank",
+      "label": "寄存器席",
+      "role": "prop",
+      "description": "一排短暂存舱，既有等待被读出的数据，也有等待被写入的位置，是通路开合效果的见证者。",
+      "interactionPrimitive": "inspect"
+    },
+    {
+      "id": "ent.microcode-scroll",
+      "label": "微程序卷轴",
+      "role": "interactable",
+      "description": "可以逐行编排的微操作卷轴，与硬布线控制总台形成对照，帮助玩家理解可编排的控制方式。",
+      "interactionPrimitive": "code-edit-run"
+    },
+    {
+      "id": "ent.bus-spines",
+      "label": "总线脊梁",
+      "role": "terrain",
+      "description": "贯穿舞台的发光轨道，承载数据通路与控制通路的闭环，让每次开灯都能看到数据去向。",
+      "interactionPrimitive": "trace"
+    },
+    {
+      "id": "ent.rehearsal-badge",
+      "label": "闭环徽记",
+      "role": "reward",
+      "description": "演出成功后浮现的几何徽记，只在一条指令完整走通时亮起。",
+      "interactionPrimitive": "collect"
+    }
+  ],
+  "interactions": [
+    {
+      "id": "int.compare-controls",
+      "primitive": "compare",
+      "target": "ent.control-desk",
+      "learnerAction": "切换硬布线与微程序模式，逐项对照同一指令在四拍中的指挥方式与修改难度。",
+      "feedback": "模式板一侧亮起固定电路纹，一侧展开微指令格；对照正确时控制总台稳定发青光，混淆时出现错拍闪烁。"
+    },
+    {
+      "id": "int.trace-one-instruction",
+      "primitive": "trace",
+      "target": "ent.bus-spines",
+      "learnerAction": "沿发光轨道追踪一条指令从取指、译码、运算到写回的路线，并标出每拍数据停靠点。",
+      "feedback": "正确路径按顺序亮起并连成闭环；路径错误时当前门闭合，橙色警示把玩家带回上一拍。"
+    },
+    {
+      "id": "int.route-gates",
+      "primitive": "route",
+      "target": "ent.gate-alu",
+      "learnerAction": "根据当前拍和指令意图，只打开需要的通路门，并说明未打开的门为何保持熄灭。",
+      "feedback": "正确开合让数据穿过运算门并抵达下一站；错误组合触发警示层，运算结果不会写回。"
+    },
+    {
+      "id": "int.edit-microcode",
+      "primitive": "code-edit-run",
+      "target": "ent.microcode-scroll",
+      "learnerAction": "为一条简化指令排列微操作顺序并运行一次，检查它能否在四拍内完成同一条数据通路。",
+      "feedback": "运行成功时卷轴逐行打勾并播放一次完整灯序；遗漏写回或重复开关时停在出错拍，要求重排。"
+    },
+    {
+      "id": "int.observe-flags",
+      "primitive": "observe",
+      "target": "ent.flag-lanterns",
+      "learnerAction": "在运算结束后读取状态旗灯，预测下一拍是否应改变控制选择。",
+      "feedback": "预测与旗灯反馈一致时灯组同步为青色；不一致时灯组红橙抖动，并提示复查当前结果。"
+    },
+    {
+      "id": "int.step-through-loop",
+      "primitive": "step-through",
+      "target": "ent.alu-core",
+      "learnerAction": "按节拍单步执行，逐拍说明控制器打开什么、数据流向哪里、状态反馈交给谁。",
+      "feedback": "四拍闭环连成发光圆环；遗漏任一环节时圆环断开，闭环徽记暂不出现。"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "as.control-choice",
+      "type": "formative-inline",
+      "prompt": "给定一条简化指令和当前节拍，在控制总台上选择合适的控制方式与控制信号，并说明选择依据。",
+      "successCriteria": [
+        "能说出硬布线偏固定逻辑、微程序偏可编排微指令的基本差异",
+        "能根据当前指令与节拍选择一组合理的控制信号",
+        "能说明同一数据通路为什么能执行不同指令"
+      ],
+      "gate": false
+    },
+    {
+      "id": "as.path-loop",
+      "type": "performance-task",
+      "prompt": "单步完成一条指令的完整闭环，逐拍记录被打开的通路门、数据去向和状态反馈。",
+      "successCriteria": [
+        "能从取指到写回完整走通一条路径",
+        "每拍控制信号与通路门开合状态一致",
+        "能指出状态反馈如何影响后续控制选择"
+      ],
+      "gate": true
+    },
+    {
+      "id": "as.transfer-debug",
+      "type": "transfer-task",
+      "prompt": "剧场故意留下一处错误通路，请先诊断问题来自控制信号还是数据路径，再修复并复演一次。",
+      "successCriteria": [
+        "能定位发生错误的节拍",
+        "能区分控制信号错误与数据路径错误",
+        "修复后能让指令闭环重新点亮"
+      ],
+      "gate": false
+    }
+  ],
+  "qaRisks": []
+}

@@ -1,0 +1,220 @@
+{
+  "courseId": "course.topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2",
+  "courseName": "初中语文：用具体例句区分比喻和拟人",
+  "chapters": 1,
+  "topics": 5,
+  "objectives": 3,
+  "structureReady": true,
+  "usableForWorldGeneration": true,
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    },
+    {
+      "field": "assessmentRequirements",
+      "reason": "资料中未出现练习/考核/评价要求条目。"
+    }
+  ],
+  "warnings": [],
+  "deterministic": false,
+  "llmUsed": true,
+  "llmStatus": "done",
+  "llm": {
+    "provider": "gateway",
+    "model": "deepseek-v4.1-flash",
+    "usage": {
+      "inputTokens": 78,
+      "outputTokens": 311
+    },
+    "attempts": 1,
+    "requested": 5,
+    "received": 5
+  },
+  "teaching": {
+    "source": "model",
+    "usage": {
+      "inputTokens": 6486,
+      "outputTokens": 2014
+    },
+    "agents": [
+      {
+        "id": "director",
+        "label": "课程导演",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1582
+      },
+      {
+        "id": "teacher",
+        "label": "主讲教师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 7370
+      },
+      {
+        "id": "visual",
+        "label": "演示设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3083
+      },
+      {
+        "id": "check",
+        "label": "随堂测验员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1687
+      },
+      {
+        "id": "game",
+        "label": "游戏设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 5715
+      },
+      {
+        "id": "stations",
+        "label": "地图任务设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3704
+      },
+      {
+        "id": "lab",
+        "label": "探究设计师",
+        "status": "done",
+        "attempts": 2,
+        "ms": 3892
+      },
+      {
+        "id": "coach",
+        "label": "迁移教练",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3202
+      },
+      {
+        "id": "review",
+        "label": "课堂审校员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1780
+      }
+    ],
+    "calls": [
+      {
+        "generationStage": "teaching-director",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 408,
+        "outputTokens": 83,
+        "latencyMs": 1588
+      },
+      {
+        "generationStage": "teaching-teacher",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 454,
+        "outputTokens": 220,
+        "latencyMs": 7371
+      },
+      {
+        "generationStage": "teaching-visual",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 496,
+        "outputTokens": 322,
+        "latencyMs": 3082
+      },
+      {
+        "generationStage": "teaching-check",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 498,
+        "outputTokens": 124,
+        "latencyMs": 1687
+      },
+      {
+        "generationStage": "teaching-game",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 524,
+        "outputTokens": 195,
+        "latencyMs": 5716
+      },
+      {
+        "generationStage": "teaching-stations",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 494,
+        "outputTokens": 539,
+        "latencyMs": 3705
+      },
+      {
+        "generationStage": "teaching-lab",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 568,
+        "outputTokens": 159,
+        "latencyMs": 1915
+      },
+      {
+        "generationStage": "teaching-lab",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 593,
+        "outputTokens": 146,
+        "latencyMs": 1969
+      },
+      {
+        "generationStage": "teaching-coach",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 621,
+        "outputTokens": 220,
+        "latencyMs": 3201
+      },
+      {
+        "generationStage": "teaching-review",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 1830,
+        "outputTokens": 6,
+        "latencyMs": 1780
+      }
+    ]
+  },
+  "validation": {
+    "courseSpecOk": false,
+    "courseSpecErrors": [
+      "$.parseMetadata.llm 包含未知字段 attempts",
+      "$.parseMetadata.llm 包含未知字段 requested",
+      "$.parseMetadata.llm 包含未知字段 received"
+    ],
+    "planSchemaOk": true,
+    "planSchemaErrors": [],
+    "designPlanOk": true,
+    "designPlanErrors": []
+  },
+  "audit": {
+    "status": "pass",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 21
+  }
+}

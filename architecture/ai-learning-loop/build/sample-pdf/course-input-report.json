@@ -1,0 +1,16 @@
+{
+  "inputMode": "file",
+  "documents": [
+    {
+      "documentId": "doc.1",
+      "path": "G:\\组件测试\\architecture\\ai-learning-loop\\course\\fixtures\\sample.pdf",
+      "format": "pdf",
+      "text": "Sample Course: Basic Mechanics\r\nChapter 1: Motion and Velocity\r\nVelocity is the rate of change of position with respect to time.\r\nAcceleration is the rate of change of velocity with respect to time.\r\nExercise: compute the final velocity from the initial velocity and acceleration.\r\n\r\n\f",
+      "chars": 285,
+      "extraction": "pdftotext",
+      "qualityWarning": null
+    }
+  ],
+  "warnings": [],
+  "totalChars": 285
+}

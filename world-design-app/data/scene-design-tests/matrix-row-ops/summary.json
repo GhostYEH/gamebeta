@@ -1,0 +1,29 @@
+{
+  "sceneDesignId": "sd-e7ad21518205",
+  "grammar": "workshop",
+  "biome": "industrial",
+  "focal": {
+    "focalId": "focal.1",
+    "kind": "matrix-board",
+    "title": "主矩阵 A 与目标行操作",
+    "gameObjectId": "obj.kp.elementary-matrices",
+    "renderer": "canvas-board"
+  },
+  "counts": {
+    "entities": 26,
+    "interactive": 11,
+    "props": 3,
+    "ambientEntities": 0,
+    "assets": 14
+  },
+  "route": [
+    "scene.obj.task-1.target.1",
+    "scene.obj.task-2.tool.1",
+    "scene.obj.task-2.target.2",
+    "scene.obj.task-3.target.1",
+    "scene.obj.task-3.target.2",
+    "scene.obj.task-3.target.3"
+  ],
+  "blockout": "allowed-after-blockout",
+  "status": "pass"
+}

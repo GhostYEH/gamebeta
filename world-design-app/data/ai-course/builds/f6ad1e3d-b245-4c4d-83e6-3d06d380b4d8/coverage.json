@@ -1,0 +1,46 @@
+{
+  "total": 3,
+  "bound": 3,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t1",
+      "title": "先辨来源生成机制",
+      "kind": "process",
+      "status": "bound",
+      "slotId": "slot.historic.c",
+      "activityId": "act.historic.slot-c",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-c",
+      "evidenceId": "ev.goal-1.slot-c",
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t2",
+      "title": "拆分要素做交叉互证",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t3",
+      "title": "评估证据并谨慎表述",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1"
+    }
+  ]
+}

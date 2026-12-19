@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "ten-step-flow/1.0",
+  "generatedAt": "2026-12-08T10:20:29.386Z",
+  "worldMode": "template",
+  "outDir": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2",
+  "course": {
+    "courseId": "course.organic-chemistry",
+    "courseName": "有机化学导论",
+    "subjectArea": "chemistry"
+  },
+  "stages": [
+    {
+      "id": "01-course-parse",
+      "name": "课程输入与解析",
+      "status": "pass",
+      "ms": 10,
+      "evidence": {
+        "courseId": "course.organic-chemistry",
+        "courseName": "有机化学导论",
+        "subjectArea": "chemistry",
+        "chapters": 3,
+        "topics": 10,
+        "missingInformation": 1
+      },
+      "details": {
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\course-spec.json"
+      }
+    },
+    {
+      "id": "02-learning-design",
+      "name": "学习设计",
+      "status": "pass",
+      "ms": 15,
+      "evidence": {
+        "objectives": 3,
+        "knowledgePoints": 7,
+        "misconceptions": 6,
+        "assessments": 3
+      },
+      "details": {
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\learning-design.json"
+      }
+    },
+    {
+      "id": "03-game-design",
+      "name": "游戏设计",
+      "status": "pass",
+      "ms": 7,
+      "evidence": {
+        "levels": 3,
+        "tasks": 3,
+        "activities": 0,
+        "validation": true
+      },
+      "details": {
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\game-design.json"
+      }
+    },
+    {
+      "id": "04-world-scene",
+      "name": "世界与场景",
+      "status": "pass",
+      "ms": 296,
+      "evidence": {
+        "mode": "template",
+        "templateId": "tpl.laboratory",
+        "worldId": "world.organic-chemistry",
+        "regions": 7,
+        "buildings": 4,
+        "npcs": 5,
+        "geometryInvariant": true
+      },
+      "details": {
+        "templateSelection": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\template-selection.json",
+        "worldSpec": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\world-spec.json",
+        "bundle": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\bundle.json"
+      }
+    },
+    {
+      "id": "05-asset-match",
+      "name": "资产匹配",
+      "status": "pass",
+      "ms": 15,
+      "evidence": {
+        "totalRefs": 119,
+        "uniqueAssetIds": 31,
+        "resolvedRate": 1,
+        "missing": 0,
+        "categories": 8
+      },
+      "details": {
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\asset-audit.json"
+      }
+    },
+    {
+      "id": "06-compile-validate",
+      "name": "编译与校验",
+      "status": "pass",
+      "ms": 85,
+      "evidence": {
+        "mode": "template",
+        "schemaOk": true,
+        "errors": 0,
+        "warnings": 0,
+        "quality": "programmatic-ok"
+      },
+      "details": {
+        "sample": [],
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\schema-report.json"
+      }
+    },
+    {
+      "id": "07-course-package",
+      "name": "课包编排",
+      "status": "pass",
+      "ms": 5,
+      "evidence": {
+        "lessonId": "lesson.template.organic-chemistry",
+        "worldId": "world.organic-chemistry",
+        "steps": 7,
+        "activities": 2,
+        "objectives": 4,
+        "formulas": 0,
+        "publish": "not-published"
+      },
+      "details": {
+        "issues": [],
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\lesson.json"
+      }
+    },
+    {
+      "id": "08-runtime-check",
+      "name": "运行时检查",
+      "status": "pass",
+      "ms": 2,
+      "evidence": {
+        "steps": 7,
+        "activities": 2,
+        "npcId": "npc.gatekeeper",
+        "station": "杂化轨道·学习活动",
+        "validators": [
+          "choice",
+          "sort"
+        ]
+      },
+      "details": {
+        "issues": [],
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\runtime-check.json"
+      }
+    },
+    {
+      "id": "09-evaluation-save",
+      "name": "评价与存档",
+      "status": "pass",
+      "ms": 1,
+      "evidence": {
+        "rubricDims": [
+          3,
+          3
+        ],
+        "questObjectives": 4,
+        "persistence": {
+          "schemaExists": true,
+          "saveClientExists": false
+        }
+      },
+      "details": {
+        "issues": [],
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\evaluation-check.json"
+      }
+    }
+  ],
+  "artifactPaths": {
+    "courseSpec": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\course-spec.json",
+    "learningDesign": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\learning-design.json",
+    "gameDesign": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\game-design.json",
+    "worldSpec": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\world-spec.json",
+    "bundle": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\bundle.json",
+    "lesson": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\lesson.json",
+    "acceptance": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic2\\acceptance-report.json"
+  },
+  "acceptanceVerdict": "pass"
+}

@@ -1,0 +1,33 @@
+{
+  "courseId": "course.organic-chemistry",
+  "courseName": "有机化学导论",
+  "chapters": 3,
+  "topics": 10,
+  "objectives": 6,
+  "structureReady": true,
+  "usableForWorldGeneration": true,
+  "missingInformation": [
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    }
+  ],
+  "warnings": [],
+  "deterministic": true,
+  "llmUsed": false,
+  "llmStatus": "deterministic",
+  "validation": {
+    "courseSpecOk": true,
+    "courseSpecErrors": [],
+    "planSchemaOk": true,
+    "planSchemaErrors": [],
+    "designPlanOk": true,
+    "designPlanErrors": []
+  },
+  "audit": {
+    "status": "pass",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 21
+  }
+}

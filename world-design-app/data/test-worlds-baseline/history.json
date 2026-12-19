@@ -1,0 +1,193 @@
+{
+  "islandId": "island.factory",
+  "title": "纺织工厂岛",
+  "grammar": "workshop",
+  "oneLine": "上手操作机器与节拍钟，观察生产流程怎样改写劳动。",
+  "entryState": "玩家作为刚进厂的学习工人，已知英国纺织业需要从原料走到布匹，带着观察记录板和工序卡。",
+  "exitState": "玩家能独立演示纺织工序链，解释机器节奏如何催生分工与劳动纪律，并带着一份可交给下一座岛的“车间运行记录”。",
+  "story": {
+    "premise": "车间里的布匹时快时慢，工人和机器彼此等待，像有一套看不见的规则失灵了。",
+    "beat": "玩家从家庭纺织角落走到轰鸣车间，试排工序、调钟声和厂规，让车间恢复可控的节奏。",
+    "obstacle": "嘈杂、气味和层层规章让学习者难以判断该先改机器、流程还是人。",
+    "reveal": "离岛时，玩家发现钟声和厂规并不是墙上的装饰，而是每个工人每天都要面对的无形手。"
+  },
+  "art": {
+    "mood": "蒸汽、飞絮和钟声压成一座明亮却紧绷的机器迷宫。",
+    "palette": [
+      "#0a0a1a",
+      "#18e0ff",
+      "#ffb020"
+    ],
+    "materials": [
+      "暗色铸铁与铆钉骨架",
+      "青蓝发光传动带与玻璃面板",
+      "橙金色警示灯与热蒸汽边缘"
+    ]
+  },
+  "entities": [
+    {
+      "id": "ent.cottage.wheel",
+      "label": "家庭纺车角落",
+      "role": "interactable",
+      "description": "一间被隔开的木屋角落，保留家庭纺织的手工节奏；玩家可把这里作为对照，理解机器生产出现前产量和节奏怎样受人手限制。",
+      "interactionPrimitive": "inspect"
+    },
+    {
+      "id": "ent.process.board",
+      "label": "工序挂图",
+      "role": "signage",
+      "description": "承载纺织机械化与工厂生产流程线索的挂图，排列着从清花、梳棉、并条、粗纱、细纱到织造、验布的卡片。",
+      "interactionPrimitive": "order"
+    },
+    {
+      "id": "ent.hydro.frame",
+      "label": "水力纺纱机",
+      "role": "hero",
+      "description": "车间中央的主机器，把水流力量转成连续纺纱动作，让玩家的对照观察有了明确的工厂尺度。",
+      "interactionPrimitive": "orbit"
+    },
+    {
+      "id": "ent.mule.carriage",
+      "label": "走锭精纺机小车",
+      "role": "interactable",
+      "description": "往返滑动的精纺小车，依次完成牵伸、加捻和卷绕；停顿过早会让纱线断裂。",
+      "interactionPrimitive": "step-through"
+    },
+    {
+      "id": "ent.drive.shaft",
+      "label": "传动轴与皮带",
+      "role": "prop",
+      "description": "把动力分配到多台机器的青色传动网络，任何一处断开都会让下游工序停下。",
+      "interactionPrimitive": "route"
+    },
+    {
+      "id": "ent.beat.clock",
+      "label": "节拍钟",
+      "role": "landmark",
+      "description": "承载劳动纪律、分工与时间观念线索的高塔钟，指针同时牵动机器快慢、班次轮值和工人脚步。",
+      "interactionPrimitive": "set-parameter"
+    },
+    {
+      "id": "ent.rule.board",
+      "label": "厂规告示板",
+      "role": "signage",
+      "description": "钉满条款的告示板，写着迟到、换班、罚则、岗位责任和质量检查，是工厂秩序的可见一面。",
+      "interactionPrimitive": "annotate"
+    },
+    {
+      "id": "ent.foreman.desk",
+      "label": "监工台",
+      "role": "npc",
+      "description": "监工坐着记录产量和分配岗位的位置；玩家的疑问会以新工人的身份在这里得到回应。",
+      "interactionPrimitive": "dialogue-choice"
+    },
+    {
+      "id": "ent.time.card",
+      "label": "工时牌",
+      "role": "interactable",
+      "description": "由班次木牌和工时牌组成，把上工、换班与产量写在同一块板上，让一天被切成可比较的段落。",
+      "interactionPrimitive": "measure"
+    },
+    {
+      "id": "ent.cloth.output",
+      "label": "布匹出口",
+      "role": "reward",
+      "description": "工序链末端的布堆，整齐程度会随前面每一步操作而改变，是玩家能否完成演示的直观结果。",
+      "interactionPrimitive": "collect"
+    },
+    {
+      "id": "ent.noise.haze",
+      "label": "噪声与飞絮",
+      "role": "hazard",
+      "description": "悬在机器之间的灰色飞絮和刺耳噪声，让车间变得难以辨认，也提醒玩家这不是安静的作坊。",
+      "interactionPrimitive": "observe"
+    },
+    {
+      "id": "ent.export.gate",
+      "label": "成品仓门",
+      "role": "gate",
+      "description": "车间尽头的橙金色仓门，只有完成流程与规章演示后才会打开。",
+      "interactionPrimitive": "quiz-gate"
+    }
+  ],
+  "interactions": [
+    {
+      "id": "int.compare.home.factory",
+      "primitive": "compare",
+      "target": "ent.cottage.wheel",
+      "learnerAction": "把家庭纺车角落的光影拖向水力纺纱机，比较一次的人手动作、产出节奏和工序交接。",
+      "feedback": "若指出家庭纺织多由人手控制节奏、工厂机器让工序连续衔接，两根纺锤会亮起并带出一条发光工序线；若只说机器更大，纺锤停转并弹出“再看一次动作节奏”的提示。"
+    },
+    {
+      "id": "int.order.process",
+      "primitive": "order",
+      "target": "ent.process.board",
+      "learnerAction": "把散落的工序卡从原料处理排到验布入库，并观察卡片之间是否出现断口。",
+      "feedback": "顺序正确时卡片依次亮起，布匹影子从挂图一端滑向另一端；顺序错误时断口处冒出红光，相关机器短暂卡住。"
+    },
+    {
+      "id": "int.step.mule",
+      "primitive": "step-through",
+      "target": "ent.mule.carriage",
+      "learnerAction": "按牵伸、加捻、卷绕、落纱逐步操作走锭精纺机小车，找出不能跳过的步骤。",
+      "feedback": "逐步正确时纱线变成连续青色光线并卷上筒管；提前落纱或跳过加捻时纱线断裂，地面出现断纱标记。"
+    },
+    {
+      "id": "int.set.clock",
+      "primitive": "set-parameter",
+      "target": "ent.beat.clock",
+      "learnerAction": "调节节拍钟快慢、班次间隔与岗位卡，让机器速度、上工间隔和交接班相互匹配。",
+      "feedback": "三者匹配时针塔转为稳定蓝光，工人影子按顺序进入岗位；若节拍过快或班次重叠，工序入口堆积布匹影子并响起尖锐钟声。"
+    },
+    {
+      "id": "int.annotate.rules",
+      "primitive": "annotate",
+      "target": "ent.rule.board",
+      "learnerAction": "在厂规告示板上标出哪些条款对应工序依赖、机器节奏和质量检查。",
+      "feedback": "标注正确时条款之间连成三条橙色线，告示板投下清晰劳动路径；标注错误时线条缠成乱结，监工台闪出“条款和工序没有对上”的提示。"
+    },
+    {
+      "id": "int.dialogue.foreman",
+      "primitive": "dialogue-choice",
+      "target": "ent.foreman.desk",
+      "learnerAction": "以新工人身份询问迟到、停机、换班该怎样处理，并选择接受一项岗位分工。",
+      "feedback": "若选择配合班次和岗位责任，监工盖章并开放成品仓门前的演练提示；若选择各自按自己的节奏工作，记录板出现混乱红叉，机器节奏短暂失稳。"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "as.textile.process",
+      "type": "performance-task",
+      "prompt": "在车间沙盘上重排纺织流程，再用一句话说明家庭纺织与工厂机器生产在节奏和分工上的差别。",
+      "successCriteria": [
+        "流程卡从原料处理、纺纱、织造到验布顺序正确",
+        "至少指出一项机器如何改变连续生产或分工",
+        "不把早期纺织厂误说成现代意义上的流水线"
+      ],
+      "gate": false
+    },
+    {
+      "id": "as.labor.discipline",
+      "type": "formative-inline",
+      "prompt": "调整节拍钟、班次和岗位卡后，回答：工厂为什么会形成准点、分工和规章？",
+      "successCriteria": [
+        "能从机器节奏或工序依赖中给出至少两条原因",
+        "能说出工人可能获得稳定收入或技能分工，也可能失去自主节奏或承受规章压力",
+        "调整后的班次没有让某个工序持续堆积"
+      ],
+      "gate": false
+    },
+    {
+      "id": "as.factory.exit",
+      "type": "gate-check",
+      "prompt": "离岛前完成一次“开机—交接—验收”演示：让布匹按流程产出，并解释你需要遵守的两条劳动纪律。",
+      "successCriteria": [
+        "按正确顺序启动动力、纺纱、织造和验布",
+        "使用节拍钟或厂规解释至少两条纪律",
+        "演示中布匹成功进入成品仓"
+      ],
+      "gate": true
+    }
+  ],
+  "qaRisks": []
+}

@@ -1,0 +1,236 @@
+{
+  "templateId": "tpl.historic",
+  "worldId": "world.world-modern-history",
+  "chapterId": "chap.course-world-modern-history.1",
+  "courseId": "course.world-modern-history",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 4,
+    "requiredPoints": 7,
+    "boundPoints": 7,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.historic.outer-quarter",
+    "placed": 0
+  },
+  "coverage": {
+    "total": 7,
+    "bound": 7,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-world-modern-history.t1",
+        "title": "地理大发现",
+        "kind": "process",
+        "status": "bound",
+        "slotId": "slot.historic.c",
+        "activityId": "act.historic.slot-c",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-c",
+        "evidenceId": "ev.goal-1.slot-c",
+        "chapterId": "chap.course-world-modern-history.1"
+      },
+      {
+        "knowledgePointId": "kp.course-world-modern-history.t2",
+        "title": "商业革命与价格革命",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-world-modern-history.1"
+      },
+      {
+        "knowledgePointId": "kp.course-world-modern-history.t3",
+        "title": "英国资产阶级革命",
+        "kind": "process",
+        "status": "bound",
+        "slotId": "slot.historic.c",
+        "activityId": "act.historic.slot-c",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-c",
+        "evidenceId": "ev.goal-1.slot-c",
+        "chapterId": "chap.course-world-modern-history.2"
+      },
+      {
+        "knowledgePointId": "kp.course-world-modern-history.t4",
+        "title": "美国独立战争",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-world-modern-history.2"
+      },
+      {
+        "knowledgePointId": "kp.course-world-modern-history.t5",
+        "title": "法国大革命与《人权宣言》",
+        "kind": "process",
+        "status": "bound",
+        "slotId": "slot.historic.climax",
+        "activityId": "act.historic.slot-climax",
+        "objectiveId": "goal.2",
+        "assessmentId": "assess.goal-2.slot-climax",
+        "evidenceId": "ev.goal-2.slot-climax",
+        "chapterId": "chap.course-world-modern-history.2"
+      },
+      {
+        "knowledgePointId": "kp.course-world-modern-history.t6",
+        "title": "蒸汽机与工厂制度",
+        "kind": "process",
+        "status": "bound",
+        "slotId": "slot.historic.b",
+        "activityId": "act.historic.slot-b",
+        "objectiveId": "goal.3",
+        "assessmentId": "assess.goal-3.slot-b",
+        "evidenceId": "ev.goal-3.slot-b",
+        "chapterId": "chap.course-world-modern-history.3"
+      },
+      {
+        "knowledgePointId": "kp.course-world-modern-history.t7",
+        "title": "工业资本主义与社会结构",
+        "kind": "structure",
+        "status": "bound",
+        "slotId": "slot.historic.b",
+        "activityId": "act.historic.slot-b",
+        "objectiveId": "goal.3",
+        "assessmentId": "assess.goal-3.slot-b",
+        "evidenceId": "ev.goal-3.slot-b",
+        "chapterId": "chap.course-world-modern-history.3"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.historic.a",
+      "regionId": "region.historic.archive-quarter",
+      "interactableId": "int.historic.slot.slot-a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1",
+        "goal.2"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "knowledgePointIds": [
+        "kp.course-world-modern-history.t2",
+        "kp.course-world-modern-history.t4"
+      ],
+      "sourceKpIds": [
+        "kp.course-world-modern-history.t2",
+        "kp.course-world-modern-history.t4"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "argument",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.historic.b",
+      "regionId": "region.historic.council-quarter",
+      "interactableId": "int.historic.slot.slot-b",
+      "activityId": "act.historic.slot-b",
+      "objectiveId": "goal.3",
+      "objectiveIds": [
+        "goal.3"
+      ],
+      "assessmentId": "assess.goal-3.slot-b",
+      "evidenceId": "ev.goal-3.slot-b",
+      "knowledgePointIds": [
+        "kp.course-world-modern-history.t6",
+        "kp.course-world-modern-history.t7"
+      ],
+      "sourceKpIds": [
+        "kp.course-world-modern-history.t6",
+        "kp.course-world-modern-history.t7"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "argument",
+        "affect",
+        "metacognition"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.historic.c",
+      "regionId": "region.historic.market-lane",
+      "interactableId": "int.historic.slot.slot-c",
+      "activityId": "act.historic.slot-c",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1",
+        "goal.2"
+      ],
+      "assessmentId": "assess.goal-1.slot-c",
+      "evidenceId": "ev.goal-1.slot-c",
+      "knowledgePointIds": [
+        "kp.course-world-modern-history.t1",
+        "kp.course-world-modern-history.t3"
+      ],
+      "sourceKpIds": [
+        "kp.course-world-modern-history.t1",
+        "kp.course-world-modern-history.t3"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "argument",
+        "affect",
+        "process"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.historic.climax",
+      "regionId": "region.historic.old-tower",
+      "interactableId": "int.historic.slot.slot-climax",
+      "activityId": "act.historic.slot-climax",
+      "objectiveId": "goal.2",
+      "objectiveIds": [
+        "goal.2"
+      ],
+      "assessmentId": "assess.goal-2.slot-climax",
+      "evidenceId": "ev.goal-2.slot-climax",
+      "knowledgePointIds": [
+        "kp.course-world-modern-history.t5"
+      ],
+      "sourceKpIds": [
+        "kp.course-world-modern-history.t5"
+      ],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 6,
+    "assessments": 6,
+    "coverage": 7
+  }
+}

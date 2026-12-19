@@ -1,0 +1,201 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save.test.rank-basin.001",
+    "worldId": "world.rank-basin",
+    "createdAt": "2026-12-06T10:00:00+08:00",
+    "updatedAt": "2026-12-06T04:31:34.201Z",
+    "runtime": "node/v22.23.2",
+    "storeVersion": "1.0",
+    "checksum": "sha256:30fd0d8a19b35f6492d8c6487100bc4db8183ac7ddb4404636cf23008c1e4698"
+  },
+  "state": {
+    "schemaVersion": "world-state/1.0",
+    "worldId": "world.rank-basin",
+    "worldVersion": "2.0.0",
+    "worldRevision": 0,
+    "stateVersion": "1.0.0",
+    "saveId": "save.test.rank-basin.001",
+    "createdAt": "2026-12-06T10:00:00+08:00",
+    "updatedAt": "2026-12-06T04:31:34.201Z",
+    "player": {
+      "scene": "region.arrival-dock",
+      "position": [
+        4,
+        0,
+        12
+      ],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 420
+    },
+    "quests": {
+      "quest.01.light-reaction": {
+        "status": "active",
+        "objectiveStates": {
+          "goal.1": {
+            "status": "active",
+            "progress": 0.5
+          }
+        },
+        "attempts": 1
+      }
+    },
+    "regions": {
+      "region.sunlit-garden": {
+        "unlocked": true,
+        "visited": true,
+        "visitCount": 1
+      }
+    },
+    "activities": {
+      "act.01.photon-sort": {
+        "status": "in-progress",
+        "attempts": 1,
+        "bestScore": 60,
+        "evidenceIds": []
+      }
+    },
+    "assessments": {
+      "assess.photon-sort": {
+        "status": "in-progress",
+        "score": 60,
+        "maxScore": 100,
+        "attempts": 1,
+        "evidenceIds": []
+      }
+    },
+    "evidence": {
+      "ev.photon-sort": {
+        "collected": false,
+        "valid": false
+      }
+    },
+    "flags": {
+      "flag.light-path": true
+    },
+    "learning": {
+      "courseId": "course.rank-basin",
+      "chapterId": "chap.rank-basin.base",
+      "objectives": [
+        {
+          "objectiveId": "goal.1",
+          "status": "learning",
+          "mastery": 0.4,
+          "evidenceIds": [],
+          "attempts": 1
+        }
+      ],
+      "knowledgePoints": {
+        "kp.light-reaction": {
+          "knowledgePointId": "kp.light-reaction",
+          "status": "learning",
+          "mastery": 0.5,
+          "attempts": 1,
+          "evidenceIds": []
+        }
+      },
+      "summary": {
+        "objectivesTotal": 1,
+        "objectivesPassed": 0,
+        "knowledgePointsTotal": 1,
+        "knowledgePointsMastered": 0,
+        "overallMastery": 0.4,
+        "timeOnTaskSeconds": 420
+      }
+    },
+    "appliedPatches": []
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.rank-basin",
+      "saveId": "save.test.rank-basin.001",
+      "courseId": "course.rank-basin",
+      "chapterId": "chap.rank-basin.base"
+    },
+    "world": {
+      "worldId": "world.rank-basin",
+      "worldVersion": "2.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-06T10:00:00+08:00",
+    "updatedAt": "2026-12-06T04:31:34.201Z",
+    "player": {
+      "sceneId": "region.arrival-dock",
+      "spawnPointId": null,
+      "position": [
+        4,
+        0,
+        12
+      ],
+      "facing": null,
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 420,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.01.light-reaction",
+        "status": "active",
+        "objectives": {
+          "goal.1": false
+        },
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 1
+      }
+    ],
+    "regions": {
+      "region.sunlit-garden": {
+        "unlocked": true,
+        "visited": true,
+        "visitCount": 1
+      }
+    },
+    "activities": {
+      "act.01.photon-sort": {
+        "status": "in-progress",
+        "attempts": 1,
+        "bestScore": 60,
+        "evidenceIds": []
+      }
+    },
+    "assessments": {
+      "assess.photon-sort": {
+        "status": "in-progress",
+        "score": 60,
+        "maxScore": 100,
+        "attempts": 1,
+        "evidenceIds": []
+      }
+    },
+    "evidenceRefs": [],
+    "flags": {
+      "flag.light-path": true
+    },
+    "learningLinks": {
+      "courseId": "course.rank-basin",
+      "chapterId": "chap.rank-basin.base",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [
+        "kp.light-reaction"
+      ],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 420,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-06T04:31:34.201Z"
+    }
+  }
+}

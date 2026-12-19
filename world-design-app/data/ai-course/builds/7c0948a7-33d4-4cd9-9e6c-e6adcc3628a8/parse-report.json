@@ -1,0 +1,172 @@
+{
+  "courseId": "course.topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8",
+  "courseName": "如何辨别历史日记、回忆录与转述材料的可信度",
+  "chapters": 1,
+  "topics": 5,
+  "objectives": 3,
+  "structureReady": true,
+  "usableForWorldGeneration": true,
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    },
+    {
+      "field": "assessmentRequirements",
+      "reason": "资料中未出现练习/考核/评价要求条目。"
+    }
+  ],
+  "warnings": [],
+  "deterministic": false,
+  "llmUsed": true,
+  "llmStatus": "done",
+  "llm": {
+    "provider": "gateway",
+    "model": "deepseek-v4.1-flash",
+    "usage": {
+      "inputTokens": 80,
+      "outputTokens": 343
+    }
+  },
+  "teaching": {
+    "source": "model",
+    "usage": {
+      "inputTokens": 3748,
+      "outputTokens": 3144
+    },
+    "agents": [
+      {
+        "id": "director",
+        "label": "课程导演",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2861
+      },
+      {
+        "id": "teacher",
+        "label": "主讲教师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 5447
+      },
+      {
+        "id": "visual",
+        "label": "演示设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3726
+      },
+      {
+        "id": "check",
+        "label": "随堂测验员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3629
+      },
+      {
+        "id": "game",
+        "label": "游戏设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3334
+      },
+      {
+        "id": "lab",
+        "label": "探究设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 7014
+      },
+      {
+        "id": "coach",
+        "label": "迁移教练",
+        "status": "done",
+        "attempts": 1,
+        "ms": 4433
+      }
+    ],
+    "calls": [
+      {
+        "generationStage": "teaching-director",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 400,
+        "outputTokens": 109,
+        "latencyMs": 2872
+      },
+      {
+        "generationStage": "teaching-teacher",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 453,
+        "outputTokens": 751,
+        "latencyMs": 5455
+      },
+      {
+        "generationStage": "teaching-visual",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 492,
+        "outputTokens": 466,
+        "latencyMs": 3734
+      },
+      {
+        "generationStage": "teaching-check",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 483,
+        "outputTokens": 369,
+        "latencyMs": 3637
+      },
+      {
+        "generationStage": "teaching-game",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 524,
+        "outputTokens": 383,
+        "latencyMs": 3341
+      },
+      {
+        "generationStage": "teaching-lab",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 520,
+        "outputTokens": 493,
+        "latencyMs": 7024
+      },
+      {
+        "generationStage": "teaching-coach",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 876,
+        "outputTokens": 573,
+        "latencyMs": 4440
+      }
+    ]
+  },
+  "validation": {
+    "courseSpecOk": true,
+    "courseSpecErrors": [],
+    "planSchemaOk": true,
+    "planSchemaErrors": [],
+    "designPlanOk": true,
+    "designPlanErrors": []
+  },
+  "audit": {
+    "status": "review",
+    "errors": 0,
+    "warnings": 1,
+    "checks": 21
+  }
+}

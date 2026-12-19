@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "worldId": "world.template.historic",
+  "courseId": "course.historic",
+  "chapterId": "chap.historic.base",
+  "revision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "mode": "generic",
+  "specHash": "08c05c0c2173fd240d1c3f7bc45bbe1a42b1b875519ed39ad0bcff52d141fe00",
+  "addedFields": [
+    "chapters",
+    "expansion",
+    "compatibility",
+    "dialogues"
+  ],
+  "counts": {
+    "regions": 7,
+    "buildings": 4,
+    "interiors": 2,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "interactables": 7,
+    "portals": 4,
+    "assetReferences": 39,
+    "manifestAssets": 39
+  },
+  "unreferencedAssets": 0,
+  "warnings": [],
+  "errors": []
+}

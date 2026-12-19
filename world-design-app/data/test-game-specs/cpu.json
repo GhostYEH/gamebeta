@@ -1,0 +1,192 @@
+{
+  "specVersion": "0.1",
+  "islandId": "island.control",
+  "title": "控制剧场：四门排灯",
+  "durationMinutes": 6,
+  "audience": "undergraduate",
+  "language": "zh-CN",
+  "learningObjectives": [
+    "玩家能根据当前指令、节拍和状态标志，为当前阶段选择必要的控制信号，并避免打开无关通路。",
+    "玩家能说明硬布线由组合逻辑直接形成控制信号、微程序按微指令序列逐步形成控制信号的基本差别。",
+    "玩家能沿同一条数据通路跟踪读存写回类指令从取指到写回，标出每一步数据流向和门灯依据。",
+    "玩家能解释运算器产生的状态标志如何反馈给控制器并影响后续门灯选择。"
+  ],
+  "knowledgePointIds": [
+    "kp.cpu.control",
+    "kp.cpu.datapath"
+  ],
+  "coreLoop": {
+    "verb": "route",
+    "goal": "为一条读存写回类指令按节拍调度四扇门，只开必要通路并让数据从取指走到写回形成闭合光环。",
+    "success": "四扇门只在各自有效节拍亮起电青，指令轮廓进入时序谱，地址计算结果引导访存数据回返，写回门把结果送入寄存器；状态屏同步显示运算标志，环形舞台留下闭合足迹并定格成控制器—运算器协作图，玩家证明自己能把指令、节拍和状态标志映射为控制信号并完成闭环。",
+    "failure": "错拍或多余开门时，控制信号灯带转为品红闪烁、对应门框断裂；访存门在地址未就绪时开启会触发边界警报，写回门在禁止写回节拍亮起会把数据挡在门前。玩家需关闭无关通路，再按当前指令、节拍和状态标志补齐有效控制信号，重走出错拍。",
+    "retry": "保留已选指令、四门通路、已获得的节拍章和协作图草图；清空门灯、品红警报和临时数据轨迹，只从出错节拍重新排灯。若失败源于混淆直接译码和微指令序列，只改变控制依据，不重画通路结构。"
+  },
+  "scene": {
+    "grammar": "studio",
+    "biome": "abstract",
+    "camera": "斜俯视，岛屿全貌可见",
+    "palette": [
+      "#0b0618",
+      "#6d28d9",
+      "#00e5ff",
+      "#ff2fb3",
+      "#f5d0ff"
+    ],
+    "materials": [
+      "主结构：紫黑半透明多面体框架，以 #6d28d9 发光边线搭出控制台、时序谱台和四座通路门。",
+      "强调：#00e5ff 电青发光导轨与细线脉冲，标示当前被选中的通路、节拍刻度和可写回节点。",
+      "危险/边界：#ff2fb3 品红闪烁薄片和边界环，标出错误开门、越界写回和不可通过的时刻。"
+    ],
+    "beats": 4,
+    "props": [
+      "取指门",
+      "运算通路门",
+      "访存门",
+      "写回门"
+    ],
+    "ambientEntities": [
+      {
+        "id": "ent.control.console",
+        "label": "双模控制台",
+        "role": "landmark"
+      },
+      {
+        "id": "ent.mode.switch",
+        "label": "模式旋钮",
+        "role": "interactable"
+      },
+      {
+        "id": "ent.timing.score",
+        "label": "时序谱台",
+        "role": "signage"
+      },
+      {
+        "id": "ent.signal.rail",
+        "label": "控制信号灯带",
+        "role": "light"
+      },
+      {
+        "id": "ent.flag.monitor",
+        "label": "状态标志屏",
+        "role": "ui-anchor"
+      },
+      {
+        "id": "ent.datapath.stage",
+        "label": "环形数据舞台",
+        "role": "hero"
+      },
+      {
+        "id": "ent.alu.core",
+        "label": "运算器棱镜",
+        "role": "interactable"
+      }
+    ]
+  },
+  "entities": [
+    {
+      "id": "ent.gate.fetch",
+      "label": "取指门",
+      "role": "gate",
+      "interaction": "route"
+    },
+    {
+      "id": "ent.gate.alu",
+      "label": "运算通路门",
+      "role": "gate",
+      "interaction": "connect"
+    },
+    {
+      "id": "ent.gate.mem",
+      "label": "访存门",
+      "role": "gate",
+      "interaction": "annotate"
+    },
+    {
+      "id": "ent.gate.writeback",
+      "label": "写回门",
+      "role": "gate",
+      "interaction": "connect"
+    }
+  ],
+  "assessment": {
+    "id": "as.datapath.gate",
+    "type": "gate-check",
+    "prompt": "在同一条数据通路上跟踪一条指令从取指到写回，标出每个阶段打开哪扇门、数据去向哪里、状态反馈给谁。",
+    "successCriteria": [
+      "完整覆盖本指令在取指、译码、执行、访存、写回中需要的阶段。",
+      "能说明运算器与寄存器、存储之间的数据方向。",
+      "能指出状态反馈会影响后续控制选择。"
+    ],
+    "feedback": {
+      "success": "四扇门只在各自有效节拍亮起电青，指令轮廓进入时序谱，地址计算结果引导访存数据回返，写回门把结果送入寄存器；状态屏同步显示运算标志，环形舞台留下闭合足迹并定格成控制器—运算器协作图，玩家证明自己能把指令、节拍和状态标志映射为控制信号并完成闭环。",
+      "failure": "错拍或多余开门时，控制信号灯带转为品红闪烁、对应门框断裂；访存门在地址未就绪时开启会触发边界警报，写回门在禁止写回节拍亮起会把数据挡在门前。玩家需关闭无关通路，再按当前指令、节拍和状态标志补齐有效控制信号，重走出错拍。"
+    },
+    "gate": true
+  },
+  "telemetry": [
+    "attempts",
+    "route-step",
+    "wrong-node",
+    "completion-time"
+  ],
+  "rustCore": {
+    "module": "world_core",
+    "tickHz": 30,
+    "entry": "world_core.wasm"
+  },
+  "accessibility": {
+    "keyboard": true,
+    "colorContrast": true,
+    "reducedMotion": false,
+    "textAlternatives": true
+  },
+  "mechanic": {
+    "type": "route",
+    "instruction": "每次只根据当前指令、节拍和状态标志做判断：当前节拍声明该阶段、当前指令需要该资源、状态标志允许继续时，才打开对应通路；硬布线模式看组合译码直接给出的控制线，微程序模式看当前微指令规定的控制线。运算器更新状态后，先重新判断下一拍门灯，再继续。",
+    "nodes": [
+      {
+        "entityId": "ent.gate.fetch",
+        "position": [
+          -3.24,
+          0,
+          0
+        ],
+        "color": "#00e5ff"
+      },
+      {
+        "entityId": "ent.gate.alu",
+        "position": [
+          -1.08,
+          0,
+          -1.6
+        ],
+        "color": "#ff2fb3"
+      },
+      {
+        "entityId": "ent.gate.mem",
+        "position": [
+          1.08,
+          0,
+          -1.6
+        ],
+        "color": "#f5d0ff"
+      },
+      {
+        "entityId": "ent.gate.writeback",
+        "position": [
+          3.24,
+          0,
+          0
+        ],
+        "color": "#00e5ff"
+      }
+    ],
+    "correctOrder": [
+      "ent.gate.fetch",
+      "ent.gate.alu",
+      "ent.gate.mem",
+      "ent.gate.writeback"
+    ]
+  }
+}

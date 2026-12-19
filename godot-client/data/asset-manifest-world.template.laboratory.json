@@ -1,0 +1,2099 @@
+{
+  "manifestVersion": "runtime-asset-manifest/1.0",
+  "generatedAt": "2026-12-06T03:16:04.886690+00:00",
+  "sourceIndex": "architecture/asset-database/asset-index.json",
+  "counts": {
+    "worldId": "world.template.laboratory",
+    "referenced": 31,
+    "exported": 31,
+    "missing": 0,
+    "copied": 0,
+    "skippedIdentical": 0,
+    "overwritten": 0,
+    "bytesCopied": 0
+  },
+  "assets": [
+    {
+      "id": "arch.laboratory-01",
+      "slug": "arch-laboratory-01",
+      "name": "实验楼 Laboratory",
+      "category": "building",
+      "group": "",
+      "slot": "",
+      "purpose": "建筑外壳预制体（开放地图外部体量，室内为独立场景）",
+      "tags": [
+        "实验楼",
+        "实验室",
+        "science building",
+        "laboratory",
+        "lab",
+        "prefab",
+        "shell",
+        "physics",
+        "实验楼 Laboratory"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/building-kit-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/architecture/arch.laboratory-01.glb",
+        "preview": "assets/previews/architecture/arch.laboratory-01.png",
+        "thumbnail": "assets/thumbnails/architecture/arch.laboratory-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          10.1,
+          6.06,
+          10.523
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "实验楼",
+        "实验室",
+        "science building",
+        "laboratory",
+        "lab",
+        "prefab",
+        "shell",
+        "physics",
+        "实验楼 Laboratory"
+      ],
+      "compositionSlots": [
+        "site.building"
+      ],
+      "performance": {
+        "triangleTier": "very-high",
+        "triangleCount": 9522,
+        "drawCallEstimate": 8,
+        "materialCount": 4,
+        "textureMemoryKB": 1600.0,
+        "webCostClass": "very-heavy",
+        "recommendedLod": "required"
+      }
+    },
+    {
+      "id": "arch.research-center-01",
+      "slug": "arch-research-center-01",
+      "name": "研究中心 Research Center",
+      "category": "building",
+      "group": "",
+      "slot": "",
+      "purpose": "建筑外壳预制体（开放地图外部体量，室内为独立场景）",
+      "tags": [
+        "研究中心",
+        "研究院",
+        "research center",
+        "institute",
+        "prefab",
+        "shell",
+        "observatory",
+        "研究中心 Research Center",
+        "Research",
+        "Center",
+        "research-center"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/building-kit-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/architecture/arch.research-center-01.glb",
+        "preview": "assets/previews/architecture/arch.research-center-01.png",
+        "thumbnail": "assets/thumbnails/architecture/arch.research-center-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          14.1,
+          8.4,
+          10.523
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "研究中心",
+        "研究院",
+        "research center",
+        "institute",
+        "prefab",
+        "shell",
+        "observatory",
+        "研究中心 Research Center",
+        "Research",
+        "Center",
+        "research-center"
+      ],
+      "compositionSlots": [
+        "site.building"
+      ],
+      "performance": {
+        "triangleTier": "very-high",
+        "triangleCount": 7314,
+        "drawCallEstimate": 11,
+        "materialCount": 4,
+        "textureMemoryKB": 1600.0,
+        "webCostClass": "very-heavy",
+        "recommendedLod": "required"
+      }
+    },
+    {
+      "id": "arch.tower-01",
+      "slug": "arch-tower-01",
+      "name": "钟塔 Tower",
+      "category": "building",
+      "group": "",
+      "slot": "",
+      "purpose": "建筑外壳预制体（开放地图外部体量，室内为独立场景）",
+      "tags": [
+        "钟塔",
+        "塔楼",
+        "地标",
+        "clock tower",
+        "tower",
+        "landmark",
+        "prefab",
+        "shell",
+        "钟塔 Tower"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/building-kit-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/architecture/arch.tower-01.glb",
+        "preview": "assets/previews/architecture/arch.tower-01.png",
+        "thumbnail": "assets/thumbnails/architecture/arch.tower-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          6.1,
+          8.46,
+          6.522
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "钟塔",
+        "塔楼",
+        "地标",
+        "clock tower",
+        "tower",
+        "landmark",
+        "prefab",
+        "shell",
+        "钟塔 Tower"
+      ],
+      "compositionSlots": [
+        "site.landmark"
+      ],
+      "performance": {
+        "triangleTier": "very-high",
+        "triangleCount": 8094,
+        "drawCallEstimate": 8,
+        "materialCount": 4,
+        "textureMemoryKB": 1600.0,
+        "webCostClass": "very-heavy",
+        "recommendedLod": "required"
+      }
+    },
+    {
+      "id": "char.npc-01",
+      "slug": "char-npc-01",
+      "name": "通用NPC Generic NPC",
+      "category": "character",
+      "group": "",
+      "slot": "",
+      "purpose": "可对话 NPC 角色（骨骼 + 10 段动画）",
+      "tags": [
+        "通用NPC",
+        "路人",
+        "generic npc",
+        "npc",
+        "humanoid",
+        "crowd",
+        "通用NPC Generic NPC",
+        "Generic"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/animated-characters-protagonists-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/characters/char.npc-01.glb",
+        "preview": "assets/previews/characters/char.npc-01.png",
+        "thumbnail": "assets/thumbnails/characters/char.npc-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          1.752,
+          1.76,
+          0.322
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "通用NPC",
+        "路人",
+        "generic npc",
+        "npc",
+        "humanoid",
+        "crowd",
+        "通用NPC Generic NPC",
+        "Generic"
+      ],
+      "compositionSlots": [
+        "npc.generic"
+      ],
+      "performance": {
+        "triangleTier": "high",
+        "triangleCount": 1772,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 4096.0,
+        "webCostClass": "heavy",
+        "recommendedLod": "recommended"
+      }
+    },
+    {
+      "id": "char.researcher-01",
+      "slug": "char-researcher-01",
+      "name": "研究员 Researcher",
+      "category": "character",
+      "group": "",
+      "slot": "",
+      "purpose": "可对话 NPC 角色（骨骼 + 10 段动画）",
+      "tags": [
+        "研究员",
+        "学者",
+        "researcher",
+        "scholar",
+        "npc",
+        "humanoid",
+        "研究员 Researcher"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/animated-characters-protagonists-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/characters/char.researcher-01.glb",
+        "preview": "assets/previews/characters/char.researcher-01.png",
+        "thumbnail": "assets/thumbnails/characters/char.researcher-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          1.618,
+          1.68,
+          0.295
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "研究员",
+        "学者",
+        "researcher",
+        "scholar",
+        "npc",
+        "humanoid",
+        "研究员 Researcher"
+      ],
+      "compositionSlots": [
+        "npc.researcher"
+      ],
+      "performance": {
+        "triangleTier": "high",
+        "triangleCount": 1772,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 4096.0,
+        "webCostClass": "heavy",
+        "recommendedLod": "recommended"
+      }
+    },
+    {
+      "id": "char.scientist-01",
+      "slug": "char-scientist-01",
+      "name": "科学家 Scientist",
+      "category": "character",
+      "group": "",
+      "slot": "",
+      "purpose": "可对话 NPC 角色（骨骼 + 10 段动画）",
+      "tags": [
+        "科学家",
+        "研究员",
+        "scientist",
+        "lab researcher",
+        "npc",
+        "humanoid",
+        "科学家 Scientist"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/animated-characters-protagonists-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/characters/char.scientist-01.glb",
+        "preview": "assets/previews/characters/char.scientist-01.png",
+        "thumbnail": "assets/thumbnails/characters/char.scientist-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          1.634,
+          1.7,
+          0.473
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "科学家",
+        "研究员",
+        "scientist",
+        "lab researcher",
+        "npc",
+        "humanoid",
+        "科学家 Scientist"
+      ],
+      "compositionSlots": [
+        "npc.scientist"
+      ],
+      "performance": {
+        "triangleTier": "high",
+        "triangleCount": 1604,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 4096.0,
+        "webCostClass": "heavy",
+        "recommendedLod": "recommended"
+      }
+    },
+    {
+      "id": "deco.plant-01",
+      "slug": "deco-plant-01",
+      "name": "盆栽",
+      "category": "decoration",
+      "group": "D",
+      "slot": "Plants",
+      "purpose": "直立式盆栽，为室内增加绿意与尺度参照。",
+      "tags": [
+        "盆栽",
+        "植物",
+        "绿植",
+        "potted plant",
+        "plant",
+        "greenery"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/decoration/deco-plant-01.glb",
+        "preview": "assets/previews/decoration/deco.plant-01.png",
+        "thumbnail": "assets/thumbnails/decoration/deco.plant-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.382,
+          1.177,
+          0.435
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "盆栽",
+        "植物",
+        "绿植",
+        "potted plant",
+        "plant",
+        "greenery"
+      ],
+      "compositionSlots": [
+        "decor.plant"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 60,
+        "drawCallEstimate": 3,
+        "materialCount": 3,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "deco.prop-01",
+      "slug": "deco-prop-01",
+      "name": "方尖碑摆件",
+      "category": "decoration",
+      "group": "D",
+      "slot": "Decorative Props",
+      "purpose": "方尖碑式装饰摆件，适合门厅与纪念角。",
+      "tags": [
+        "方尖碑",
+        "摆件",
+        "纪念物",
+        "obelisk",
+        "ornament",
+        "monument",
+        "方尖碑摆件"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/decoration/deco-prop-01.glb",
+        "preview": "assets/previews/decoration/deco.prop-01.png",
+        "thumbnail": "assets/thumbnails/decoration/deco.prop-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.368,
+          1.05,
+          0.368
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "方尖碑",
+        "摆件",
+        "纪念物",
+        "obelisk",
+        "ornament",
+        "monument",
+        "方尖碑摆件"
+      ],
+      "compositionSlots": [
+        "decor.ornament"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 38,
+        "drawCallEstimate": 2,
+        "materialCount": 2,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "env.door-01",
+      "slug": "env-door-01",
+      "name": "圆拱门",
+      "category": "structure",
+      "group": "A",
+      "slot": "Doors",
+      "purpose": "带圆拱顶的门扇，适合工坊与实验室入口。",
+      "tags": [
+        "圆拱门",
+        "门扇",
+        "拱形门",
+        "arched door",
+        "door",
+        "entrance",
+        "static"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/environment/env-door-01.glb",
+        "preview": "assets/previews/environment/env.door-01.png",
+        "thumbnail": "assets/thumbnails/environment/env.door-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.925,
+          2.1,
+          0.25
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": -90.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "圆拱门",
+        "门扇",
+        "拱形门",
+        "arched door",
+        "door",
+        "entrance",
+        "static"
+      ],
+      "compositionSlots": [
+        "shell.door"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 172,
+        "drawCallEstimate": 2,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "env.door-02",
+      "slug": "env-door-02",
+      "name": "方角门",
+      "category": "structure",
+      "group": "A",
+      "slot": "Doors",
+      "purpose": "方角门扇，与标准门洞墙配合使用。",
+      "tags": [
+        "方角门",
+        "门扇",
+        "方门",
+        "square door",
+        "door",
+        "entrance",
+        "static"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/environment/env-door-02.glb",
+        "preview": "assets/previews/environment/env.door-02.png",
+        "thumbnail": "assets/thumbnails/environment/env.door-02.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.925,
+          2.1,
+          0.25
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": -90.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "方角门",
+        "门扇",
+        "方门",
+        "square door",
+        "door",
+        "entrance",
+        "static"
+      ],
+      "compositionSlots": [
+        "shell.door"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 188,
+        "drawCallEstimate": 2,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "env.pillar-01",
+      "slug": "env-pillar-01",
+      "name": "标准方柱",
+      "category": "structure",
+      "group": "A",
+      "slot": "Pillars",
+      "purpose": "0.5 米直径、2.4 米高圆柱，用于结构支撑。",
+      "tags": [
+        "方柱",
+        "柱",
+        "结构柱",
+        "pillar",
+        "column",
+        "structural",
+        "标准方柱"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/environment/env-pillar-01.glb",
+        "preview": "assets/previews/environment/env.pillar-01.png",
+        "thumbnail": "assets/thumbnails/environment/env.pillar-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.5,
+          2.4,
+          0.5
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "方柱",
+        "柱",
+        "结构柱",
+        "pillar",
+        "column",
+        "structural",
+        "标准方柱"
+      ],
+      "compositionSlots": [
+        "shell.pillar"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 38,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "env.wall-01",
+      "slug": "env-wall-01",
+      "name": "标准墙体 2×2.4 m",
+      "category": "structure",
+      "group": "A",
+      "slot": "Walls",
+      "purpose": "2 米宽、2.4 米高的模块化墙体，室内隔断基础件。",
+      "tags": [
+        "墙",
+        "墙体",
+        "2x2.4",
+        "wall",
+        "modular",
+        "partition",
+        "标准墙体 2x2.4 m",
+        "标准墙体",
+        "m"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/environment/env-wall-01.glb",
+        "preview": "assets/previews/environment/env.wall-01.png",
+        "thumbnail": "assets/thumbnails/environment/env.wall-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          2.0,
+          2.4,
+          0.1
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": -90.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "墙",
+        "墙体",
+        "2x2.4",
+        "wall",
+        "modular",
+        "partition",
+        "标准墙体 2x2.4 m",
+        "标准墙体",
+        "m"
+      ],
+      "compositionSlots": [
+        "shell.wall"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 10,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "env.wall-low-01",
+      "slug": "env-wall-low-01",
+      "name": "半高墙 1.2 m",
+      "category": "structure",
+      "group": "A",
+      "slot": "Walls",
+      "purpose": "1.2 米高矮墙，用于分区而不遮挡视线。",
+      "tags": [
+        "半高墙",
+        "矮墙",
+        "隔断",
+        "low wall",
+        "half wall",
+        "1.2m",
+        "半高墙 1.2 m",
+        "1.2",
+        "m",
+        "low-wall"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/environment/env-wall-low-01.glb",
+        "preview": "assets/previews/environment/env.wall-low-01.png",
+        "thumbnail": "assets/thumbnails/environment/env.wall-low-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          2.0,
+          1.2,
+          0.1
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": -90.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "半高墙",
+        "矮墙",
+        "隔断",
+        "low wall",
+        "half wall",
+        "1.2m",
+        "半高墙 1.2 m",
+        "1.2",
+        "m",
+        "low-wall"
+      ],
+      "compositionSlots": [
+        "shell.wall.low"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 10,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "eq.computer-terminal-01",
+      "slug": "eq-computer-terminal-01",
+      "name": "计算机终端",
+      "category": "equipment",
+      "group": "C",
+      "slot": "Computer Terminal",
+      "purpose": "立式计算机终端，适合作为信息查询点。",
+      "tags": [
+        "计算机终端",
+        "终端",
+        "电脑",
+        "computer terminal",
+        "terminal",
+        "query",
+        "workstation"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/equipment/eq-computer-terminal-01.glb",
+        "preview": "assets/previews/equipment/eq.computer-terminal-01.png",
+        "thumbnail": "assets/thumbnails/equipment/eq.computer-terminal-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.571,
+          0.661,
+          0.554
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 5156.6,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "计算机终端",
+        "终端",
+        "电脑",
+        "computer terminal",
+        "terminal",
+        "query",
+        "workstation"
+      ],
+      "compositionSlots": [
+        "control.terminal"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 140,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "eq.display-screen-01",
+      "slug": "eq-display-screen-01",
+      "name": "壁挂显示屏",
+      "category": "equipment",
+      "group": "C",
+      "slot": "Display Screen",
+      "purpose": "大尺寸壁挂显示屏，适合任务板与数据看板。",
+      "tags": [
+        "显示屏",
+        "屏幕",
+        "壁挂",
+        "display screen",
+        "screen",
+        "wall mounted",
+        "briefing",
+        "壁挂显示屏"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/equipment/eq-display-screen-01.glb",
+        "preview": "assets/previews/equipment/eq.display-screen-01.png",
+        "thumbnail": "assets/thumbnails/equipment/eq.display-screen-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          1.2,
+          0.991,
+          0.657
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 180.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "显示屏",
+        "屏幕",
+        "壁挂",
+        "display screen",
+        "screen",
+        "wall mounted",
+        "briefing",
+        "壁挂显示屏"
+      ],
+      "compositionSlots": [
+        "display.wall"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 162,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "eq.lab-equipment-01",
+      "slug": "eq-lab-equipment-01",
+      "name": "实验扫描门",
+      "category": "equipment",
+      "group": "C",
+      "slot": "Laboratory Equipment",
+      "purpose": "拱形扫描舱，用于样品检测与实验流程。",
+      "tags": [
+        "扫描门",
+        "实验设备",
+        "检测门",
+        "scanner",
+        "scan gate",
+        "lab equipment",
+        "实验扫描门"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/equipment/eq-lab-equipment-01.glb",
+        "preview": "assets/previews/equipment/eq.lab-equipment-01.png",
+        "thumbnail": "assets/thumbnails/equipment/eq.lab-equipment-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          1.774,
+          1.27,
+          0.484
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": -90.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "扫描门",
+        "实验设备",
+        "检测门",
+        "scanner",
+        "scan gate",
+        "lab equipment",
+        "实验扫描门"
+      ],
+      "compositionSlots": [
+        "lab.scanner"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 240,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "eq.lab-equipment-02",
+      "slug": "eq-lab-equipment-02",
+      "name": "实验分析台",
+      "category": "equipment",
+      "group": "C",
+      "slot": "Laboratory Equipment",
+      "purpose": "带凹槽工作面的实验分析台，可摆放仪器。",
+      "tags": [
+        "实验台",
+        "分析台",
+        "实验分析台",
+        "analysis table",
+        "lab bench",
+        "low table",
+        "sample",
+        "lab-bench"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/equipment/eq-lab-equipment-02.glb",
+        "preview": "assets/previews/equipment/eq.lab-equipment-02.png",
+        "thumbnail": "assets/thumbnails/equipment/eq.lab-equipment-02.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          1.366,
+          0.44,
+          0.816
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "实验台",
+        "分析台",
+        "实验分析台",
+        "analysis table",
+        "lab bench",
+        "low table",
+        "sample",
+        "lab-bench"
+      ],
+      "compositionSlots": [
+        "lab.analysis-bench"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 122,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "eq.storage-equipment-01",
+      "slug": "eq-storage-equipment-01",
+      "name": "高储物罐",
+      "category": "equipment",
+      "group": "C",
+      "slot": "Storage Equipment",
+      "purpose": "带箍的高储物罐，适合原料与样品收纳。",
+      "tags": [
+        "储物罐",
+        "高罐",
+        "样本罐",
+        "storage canister",
+        "canister",
+        "cylinder",
+        "高储物罐",
+        "storage"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/equipment/eq-storage-equipment-01.glb",
+        "preview": "assets/previews/equipment/eq.storage-equipment-01.png",
+        "thumbnail": "assets/thumbnails/equipment/eq.storage-equipment-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.6,
+          0.9,
+          0.6
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "储物罐",
+        "高罐",
+        "样本罐",
+        "storage canister",
+        "canister",
+        "cylinder",
+        "高储物罐",
+        "storage"
+      ],
+      "compositionSlots": [
+        "storage.canister"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 116,
+        "drawCallEstimate": 2,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "eq.storage-equipment-02",
+      "slug": "eq-storage-equipment-02",
+      "name": "周转箱",
+      "category": "equipment",
+      "group": "C",
+      "slot": "Storage Equipment",
+      "purpose": "带束带的工业周转箱，适合物料暂存。",
+      "tags": [
+        "周转箱",
+        "储物箱",
+        "料箱",
+        "crate",
+        "storage bin",
+        "tote",
+        "storage"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/equipment/eq-storage-equipment-02.glb",
+        "preview": "assets/previews/equipment/eq.storage-equipment-02.png",
+        "thumbnail": "assets/thumbnails/equipment/eq.storage-equipment-02.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.595,
+          0.55,
+          1.0
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "周转箱",
+        "储物箱",
+        "料箱",
+        "crate",
+        "storage bin",
+        "tote",
+        "storage"
+      ],
+      "compositionSlots": [
+        "storage.crate"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 70,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "furn.workbench-01",
+      "slug": "furn-workbench-01",
+      "name": "工坊工作台",
+      "category": "furniture",
+      "group": "B",
+      "slot": "Workbench",
+      "purpose": "带背板和工具细节的木质工作台，工坊核心操作位。",
+      "tags": [
+        "工作台",
+        "实验台",
+        "操作台",
+        "workbench",
+        "lab bench",
+        "standing desk",
+        "1.07m",
+        "工坊工作台"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/furniture/furn-workbench-01.glb",
+        "preview": "assets/previews/furniture/furn.workbench-01.png",
+        "thumbnail": "assets/thumbnails/furniture/furn.workbench-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          1.213,
+          1.072,
+          1.129
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "工作台",
+        "实验台",
+        "操作台",
+        "workbench",
+        "lab bench",
+        "standing desk",
+        "1.07m",
+        "工坊工作台"
+      ],
+      "compositionSlots": [
+        "lab.workbench"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 226,
+        "drawCallEstimate": 5,
+        "materialCount": 4,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "int.holographic-projector-01",
+      "slug": "int-holographic-projector-01",
+      "name": "全息投影台",
+      "category": "interactive",
+      "group": "E",
+      "slot": "Holographic Projector",
+      "purpose": "投射行星全息影像的投影台，用于讲解与提示。",
+      "tags": [
+        "全息投影",
+        "投影台",
+        "全息",
+        "holographic projector",
+        "hologram",
+        "display",
+        "全息投影台",
+        "projector"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/interactive/int-holographic-projector-01.glb",
+        "preview": "assets/previews/interactive/int.holographic-projector-01.png",
+        "thumbnail": "assets/thumbnails/interactive/int.holographic-projector-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.8,
+          0.64,
+          0.8
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "全息投影",
+        "投影台",
+        "全息",
+        "holographic projector",
+        "hologram",
+        "display",
+        "全息投影台",
+        "projector"
+      ],
+      "compositionSlots": [
+        "interaction.hologram"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 140,
+        "drawCallEstimate": 3,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "int.interactive-pedestal-01",
+      "slug": "int-interactive-pedestal-01",
+      "name": "交互基座",
+      "category": "interactive",
+      "group": "E",
+      "slot": "Interactive Pedestal",
+      "purpose": "古典石质基座，用于承载可交互展品与核心道具。",
+      "tags": [
+        "交互基座",
+        "基座",
+        "操作台",
+        "interactive pedestal",
+        "pedestal",
+        "console base"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/interactive/int-interactive-pedestal-01.glb",
+        "preview": "assets/previews/interactive/int.interactive-pedestal-01.png",
+        "thumbnail": "assets/thumbnails/interactive/int.interactive-pedestal-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.697,
+          0.926,
+          0.697
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "交互基座",
+        "基座",
+        "操作台",
+        "interactive pedestal",
+        "pedestal",
+        "console base"
+      ],
+      "compositionSlots": [
+        "interaction.pedestal"
+      ],
+      "performance": {
+        "triangleTier": "medium",
+        "triangleCount": 1182,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "medium",
+        "recommendedLod": "optional"
+      }
+    },
+    {
+      "id": "nat-bush",
+      "slug": "nat-bush",
+      "name": "灌木",
+      "category": "nature",
+      "group": "",
+      "slot": "",
+      "purpose": "中灌木",
+      "tags": [
+        "灌木",
+        "绿篱",
+        "bush",
+        "shrub",
+        "hedge",
+        "vegetation"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/nature-kit-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/nature/nat.bush.glb",
+        "preview": "assets/previews/nature/nat-bush.png",
+        "thumbnail": "assets/thumbnails/nature/nat-bush.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          1.199,
+          0.717,
+          1.199
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "灌木",
+        "绿篱",
+        "bush",
+        "shrub",
+        "hedge",
+        "vegetation"
+      ],
+      "compositionSlots": [
+        "terrain.bush"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 104,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "nat-fence",
+      "slug": "nat-fence",
+      "name": "木栅栏 2 m",
+      "category": "nature",
+      "group": "",
+      "slot": "",
+      "purpose": "边界木栅栏",
+      "tags": [
+        "栅栏",
+        "围栏",
+        "栅栏门",
+        "fence",
+        "gate",
+        "boundary",
+        "木栅栏 2 m",
+        "木栅栏",
+        "2",
+        "m"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/nature-kit-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/nature/nat.fence.glb",
+        "preview": "assets/previews/nature/nat-fence.png",
+        "thumbnail": "assets/thumbnails/nature/nat-fence.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          2.0,
+          0.69,
+          0.14
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "栅栏",
+        "围栏",
+        "栅栏门",
+        "fence",
+        "gate",
+        "boundary",
+        "木栅栏 2 m",
+        "木栅栏",
+        "2",
+        "m"
+      ],
+      "compositionSlots": [
+        "terrain.fence"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 64,
+        "drawCallEstimate": 2,
+        "materialCount": 2,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "nat-grass-tuft",
+      "slug": "nat-grass-tuft",
+      "name": "草丛",
+      "category": "nature",
+      "group": "",
+      "slot": "",
+      "purpose": "高草丛",
+      "tags": [
+        "草丛",
+        "矮草",
+        "草簇",
+        "grass tuft",
+        "grass",
+        "detail"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/nature-kit-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/nature/nat.grass-tuft.glb",
+        "preview": "assets/previews/nature/nat-grass-tuft.png",
+        "thumbnail": "assets/thumbnails/nature/nat-grass-tuft.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.9,
+          0.559,
+          0.898
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "not-required",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "草丛",
+        "矮草",
+        "草簇",
+        "grass tuft",
+        "grass",
+        "detail"
+      ],
+      "compositionSlots": [
+        "terrain.grass.detail"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 224,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "nat-log",
+      "slug": "nat-log",
+      "name": "倒木",
+      "category": "nature",
+      "group": "",
+      "slot": "",
+      "purpose": "倒伏树干",
+      "tags": [
+        "倒木",
+        "树桩",
+        "枯木",
+        "fallen log",
+        "stump",
+        "deadwood",
+        "log"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/nature-kit-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/nature/nat.log.glb",
+        "preview": "assets/previews/nature/nat-log.png",
+        "thumbnail": "assets/thumbnails/nature/nat-log.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          2.2,
+          1.628,
+          6.675
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "倒木",
+        "树桩",
+        "枯木",
+        "fallen log",
+        "stump",
+        "deadwood",
+        "log"
+      ],
+      "compositionSlots": [
+        "terrain.deadwood"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 200,
+        "drawCallEstimate": 2,
+        "materialCount": 2,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "nat-rock-a",
+      "slug": "nat-rock-a",
+      "name": "大岩石 A",
+      "category": "nature",
+      "group": "",
+      "slot": "",
+      "purpose": "主景大岩石",
+      "tags": [
+        "岩石",
+        "大岩石",
+        "rock",
+        "boulder",
+        "nature",
+        "大岩石 A",
+        "A"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/nature-kit-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/nature/nat.rock-a.glb",
+        "preview": "assets/previews/nature/nat-rock-a.png",
+        "thumbnail": "assets/thumbnails/nature/nat-rock-a.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          1.392,
+          0.461,
+          1.801
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "岩石",
+        "大岩石",
+        "rock",
+        "boulder",
+        "nature",
+        "大岩石 A",
+        "A"
+      ],
+      "compositionSlots": [
+        "terrain.rock.large"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 80,
+        "drawCallEstimate": 2,
+        "materialCount": 2,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "nat-rock-b",
+      "slug": "nat-rock-b",
+      "name": "大岩石 B",
+      "category": "nature",
+      "group": "",
+      "slot": "",
+      "purpose": "次景大岩石",
+      "tags": [
+        "岩石",
+        "大岩石",
+        "rock",
+        "boulder",
+        "nature",
+        "大岩石 B",
+        "B"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/nature-kit-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/nature/nat.rock-b.glb",
+        "preview": "assets/previews/nature/nat-rock-b.png",
+        "thumbnail": "assets/thumbnails/nature/nat-rock-b.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          1.601,
+          0.483,
+          1.527
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "岩石",
+        "大岩石",
+        "rock",
+        "boulder",
+        "nature",
+        "大岩石 B",
+        "B"
+      ],
+      "compositionSlots": [
+        "terrain.rock.large"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 72,
+        "drawCallEstimate": 2,
+        "materialCount": 2,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "nat-rock-small",
+      "slug": "nat-rock-small",
+      "name": "小石块",
+      "category": "nature",
+      "group": "",
+      "slot": "",
+      "purpose": "地面碎石",
+      "tags": [
+        "小石块",
+        "碎石",
+        "rock",
+        "stone",
+        "small rock"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/nature-kit-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/nature/nat.rock-small.glb",
+        "preview": "assets/previews/nature/nat-rock-small.png",
+        "thumbnail": "assets/thumbnails/nature/nat-rock-small.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.35,
+          0.185,
+          0.35
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "not-required",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "小石块",
+        "碎石",
+        "rock",
+        "stone",
+        "small rock"
+      ],
+      "compositionSlots": [
+        "terrain.rock.small"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 16,
+        "drawCallEstimate": 2,
+        "materialCount": 2,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "nat-stone-tall",
+      "slug": "nat-stone-tall",
+      "name": "立石",
+      "category": "nature",
+      "group": "",
+      "slot": "",
+      "purpose": "竖立景观石",
+      "tags": [
+        "立石",
+        "石柱",
+        "standing stone",
+        "monolith",
+        "landmark",
+        "rock"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/nature-kit-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/nature/nat.stone-tall.glb",
+        "preview": "assets/previews/nature/nat-stone-tall.png",
+        "thumbnail": "assets/thumbnails/nature/nat-stone-tall.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          6.753,
+          1.802,
+          5.67
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "立石",
+        "石柱",
+        "standing stone",
+        "monolith",
+        "landmark",
+        "rock"
+      ],
+      "compositionSlots": [
+        "terrain.stone.tall"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 64,
+        "drawCallEstimate": 2,
+        "materialCount": 2,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "nat-tree-small",
+      "slug": "nat-tree-small",
+      "name": "小树",
+      "category": "nature",
+      "group": "",
+      "slot": "",
+      "purpose": "幼树/小乔木",
+      "tags": [
+        "树",
+        "乔木",
+        "橡树",
+        "松树",
+        "tree",
+        "oak",
+        "pine",
+        "canopy",
+        "vegetation",
+        "小树"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/nature-kit-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/nature/nat.tree-small.glb",
+        "preview": "assets/previews/nature/nat-tree-small.png",
+        "thumbnail": "assets/thumbnails/nature/nat-tree-small.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.703,
+          2.2,
+          0.812
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "树",
+        "乔木",
+        "橡树",
+        "松树",
+        "tree",
+        "oak",
+        "pine",
+        "canopy",
+        "vegetation",
+        "小树"
+      ],
+      "compositionSlots": [
+        "terrain.tree"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 62,
+        "drawCallEstimate": 2,
+        "materialCount": 2,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "light",
+        "recommendedLod": "recommended"
+      }
+    }
+  ]
+}

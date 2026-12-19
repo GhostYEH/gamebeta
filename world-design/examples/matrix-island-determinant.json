@@ -1,0 +1,2516 @@
+{
+  "schemaVersion": "1.0.0",
+  "islandId": "matrix.island.determinant-plaza",
+  "chapterId": "matrix.linear-transforms",
+  "specVersion": "1.0.0",
+  "status": "validated",
+  "meta": {
+    "title": "行列式广场",
+    "subtitle": "面积、可逆性与被压掉的维度",
+    "grammar": "laboratory",
+    "estimatedMinutes": 40,
+    "contentHash": "sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+    "generatedBy": "world-design-pipeline/island-scene 1.0",
+    "model": "doubao-seed-1.6",
+    "promptVersion": "island-scene-v3",
+    "createdAt": "2026-12-04T14:00:00Z"
+  },
+  "learning": {
+    "knowledgePointIds": [
+      "matrix.kp.determinant",
+      "matrix.kp.inverse",
+      "matrix.kp.rank",
+      "matrix.kp.null-space"
+    ],
+    "objectiveIds": [
+      "matrix.obj.determinant",
+      "matrix.obj.inverse",
+      "matrix.obj.rank"
+    ],
+    "coverage": [
+      {
+        "knowledgePointId": "matrix.kp.determinant",
+        "entityIds": [
+          "matrix.ent.plaza-floor",
+          "matrix.ent.scale-machine",
+          "matrix.ent.determinant-gate",
+          "matrix.ent.formula-stele"
+        ],
+        "interactionIds": [
+          "matrix.int.measure-area",
+          "matrix.int.tune-scale",
+          "matrix.int.predict-singular",
+          "matrix.int.gate-quiz"
+        ],
+        "assessmentIds": [
+          "matrix.as.gate-determinant"
+        ]
+      },
+      {
+        "knowledgePointId": "matrix.kp.inverse",
+        "entityIds": [
+          "matrix.ent.inverse-switch",
+          "matrix.ent.determinant-gate"
+        ],
+        "interactionIds": [
+          "matrix.int.flip-inverse",
+          "matrix.int.gate-quiz",
+          "matrix.int.predict-singular"
+        ],
+        "assessmentIds": [
+          "matrix.as.inverse-task",
+          "matrix.as.gate-determinant"
+        ]
+      },
+      {
+        "knowledgePointId": "matrix.kp.rank",
+        "entityIds": [
+          "matrix.ent.rank-cliff",
+          "matrix.ent.plaza-floor"
+        ],
+        "interactionIds": [
+          "matrix.int.compare-rank",
+          "matrix.int.teach-guide"
+        ],
+        "assessmentIds": [
+          "matrix.as.transfer-rank",
+          "matrix.as.reflect"
+        ]
+      },
+      {
+        "knowledgePointId": "matrix.kp.null-space",
+        "entityIds": [
+          "matrix.ent.null-pit"
+        ],
+        "interactionIds": [
+          "matrix.int.route-null",
+          "matrix.int.teach-guide"
+        ],
+        "assessmentIds": [
+          "matrix.as.transfer-rank",
+          "matrix.as.reflect"
+        ]
+      }
+    ],
+    "misconceptionsAddressed": [
+      {
+        "id": "matrix.mis.det-is-sum",
+        "handledBy": [
+          "matrix.int.measure-area",
+          "matrix.as.gate-determinant"
+        ]
+      },
+      {
+        "id": "matrix.mis.det-negative-area",
+        "handledBy": [
+          "matrix.int.tune-scale",
+          "matrix.as.gate-determinant"
+        ]
+      },
+      {
+        "id": "matrix.mis.inverse-always",
+        "handledBy": [
+          "matrix.int.predict-singular",
+          "matrix.int.flip-inverse",
+          "matrix.as.inverse-task"
+        ]
+      },
+      {
+        "id": "matrix.mis.rank-is-size",
+        "handledBy": [
+          "matrix.int.compare-rank",
+          "matrix.as.transfer-rank"
+        ]
+      },
+      {
+        "id": "matrix.mis.null-is-empty",
+        "handledBy": [
+          "matrix.int.route-null",
+          "matrix.as.transfer-rank"
+        ]
+      }
+    ]
+  },
+  "narrative": {
+    "entryState": "知道矩阵是变换，但不知道何时不可逆",
+    "exitState": "能用行列式、秩和零空间判断解的结构",
+    "beat": "rising-action",
+    "beats": [
+      {
+        "id": "matrix.beat.arrive",
+        "type": "setup",
+        "trigger": "玩家跨过桥",
+        "description": "广场看起来正常，但远处的楼在轻微抖动。"
+      },
+      {
+        "id": "matrix.beat.squeeze",
+        "type": "rising-action",
+        "trigger": "第一次拉动缩放手柄",
+        "description": "地面网格被压扁，玩家第一次看到面积倍率变成 0。"
+      },
+      {
+        "id": "matrix.beat.reveal",
+        "type": "climax",
+        "trigger": "打开零空间深井",
+        "description": "被压掉的方向从井里升起，组成一条通往观测台的路。"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "matrix.dlg.guide-intro",
+        "speaker": "测绘师向导",
+        "line": "别急着算。先看看脚下的格子，它比公式诚实。",
+        "trigger": "进入广场"
+      },
+      {
+        "id": "matrix.dlg.guide-singular",
+        "speaker": "测绘师向导",
+        "line": "当格子被压成一条线，你丢的不是数字，是一个维度。",
+        "trigger": "行列式变为 0"
+      },
+      {
+        "id": "matrix.dlg.guide-exit",
+        "speaker": "测绘师向导",
+        "line": "记住这口井。所有解不开的方程，答案都藏在它下面。",
+        "trigger": "打开出口"
+      }
+    ]
+  },
+  "space": {
+    "coordinateSystem": "three-y-up-right-handed",
+    "origin": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "bounds": {
+      "min": {
+        "x": -25,
+        "y": -2,
+        "z": -25
+      },
+      "max": {
+        "x": 25,
+        "y": 16,
+        "z": 25
+      }
+    },
+    "ground": {
+      "type": "platform",
+      "height": 0,
+      "materialRole": "Sandstone"
+    },
+    "ambience": {
+      "sky": "gradient",
+      "fog": "linear",
+      "audioRef": "matrix.asset.ambience-lab",
+      "fogColor": "#E8E2D6",
+      "fogDensity": 0.008
+    },
+    "lightingRig": {
+      "key": "暖白方向光，西南 45°，强度 2.2",
+      "fill": "冷蓝天光，强度 0.35",
+      "rim": "背后暖色轮廓光，强度 0.5",
+      "ambient": "半球光，强度 0.45",
+      "practicals": [
+        "门楣灯带",
+        "深井冷光"
+      ],
+      "shadows": {
+        "enabled": true,
+        "castingLights": 1,
+        "mapSize": 2048
+      }
+    },
+    "navigation": {
+      "navMeshRef": "nav/plaza.navmesh",
+      "walkableAreas": [
+        "plaza-floor",
+        "bridge-entry",
+        "stairs-exit"
+      ],
+      "blockedAreas": [
+        "null-pit",
+        "rank-cliff-edge"
+      ],
+      "maxSlope": 30,
+      "agentRadius": 0.45,
+      "stepHeight": 0.35
+    },
+    "layers": {
+      "near": [
+        "matrix.ent.guide-npc",
+        "matrix.ent.inverse-switch"
+      ],
+      "mid": [
+        "matrix.ent.player",
+        "matrix.ent.scale-machine",
+        "matrix.ent.determinant-gate",
+        "matrix.ent.rank-cliff"
+      ],
+      "far": [
+        "matrix.ent.formula-stele",
+        "matrix.ent.plaza-rim",
+        "matrix.ent.exit-portal"
+      ]
+    }
+  },
+  "entities": [
+    {
+      "id": "matrix.ent.player",
+      "role": "hero",
+      "label": "测绘师",
+      "conceptRefs": [],
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 8
+        },
+        "rotation": {
+          "x": 0,
+          "y": 180,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "visual": {
+        "assetRef": "matrix.asset.player",
+        "primitive": "imported",
+        "materialRole": "Cloth",
+        "lod": [
+          {
+            "level": 0,
+            "distance": 0,
+            "assetRef": "matrix.asset.player"
+          },
+          {
+            "level": 1,
+            "distance": 25,
+            "assetRef": "matrix.asset.player-low"
+          }
+        ],
+        "stateVariants": [
+          "idle",
+          "walk"
+        ]
+      },
+      "collision": {
+        "type": "capsule",
+        "size": {
+          "x": 0.6,
+          "y": 1.7,
+          "z": 0.6
+        }
+      },
+      "states": [
+        {
+          "id": "matrix.state.player.idle",
+          "initial": true,
+          "transitions": [
+            {
+              "to": "matrix.state.player.walk",
+              "trigger": "move",
+              "animation": "walk"
+            }
+          ]
+        },
+        {
+          "id": "matrix.state.player.walk",
+          "initial": false,
+          "transitions": [
+            {
+              "to": "matrix.state.player.idle",
+              "trigger": "stop",
+              "animation": "idle"
+            }
+          ]
+        }
+      ],
+      "interactions": [],
+      "accessibility": {
+        "altText": "穿着深色披风的测绘师，背着一个发光的测量仪。",
+        "highContrastVariant": true
+      },
+      "budget": {
+        "triangles": 12000,
+        "drawCalls": 3
+      },
+      "tags": [
+        "player"
+      ]
+    },
+    {
+      "id": "matrix.ent.plaza-floor",
+      "role": "terrain",
+      "label": "面积网格地面",
+      "conceptRefs": [
+        "matrix.kp.determinant",
+        "matrix.kp.rank"
+      ],
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "visual": {
+        "assetRef": "matrix.asset.area-grid",
+        "primitive": "instanced",
+        "materialRole": "Sandstone",
+        "lod": [
+          {
+            "level": 0,
+            "distance": 0,
+            "assetRef": "matrix.asset.area-grid"
+          },
+          {
+            "level": 1,
+            "distance": 35,
+            "assetRef": "matrix.asset.area-grid"
+          }
+        ],
+        "stateVariants": [
+          "identity",
+          "scaled",
+          "collapsed"
+        ]
+      },
+      "collision": {
+        "type": "box",
+        "size": {
+          "x": 50,
+          "y": 0.4,
+          "z": 50
+        }
+      },
+      "states": [
+        {
+          "id": "matrix.state.floor.identity",
+          "initial": true,
+          "transitions": [
+            {
+              "to": "matrix.state.floor.scaled",
+              "trigger": "scale",
+              "animation": "grid-stretch"
+            }
+          ]
+        },
+        {
+          "id": "matrix.state.floor.scaled",
+          "initial": false,
+          "transitions": [
+            {
+              "to": "matrix.state.floor.identity",
+              "trigger": "reset",
+              "animation": "grid-reset"
+            },
+            {
+              "to": "matrix.state.floor.collapsed",
+              "trigger": "singular",
+              "animation": "grid-flatten"
+            }
+          ]
+        },
+        {
+          "id": "matrix.state.floor.collapsed",
+          "initial": false,
+          "transitions": [
+            {
+              "to": "matrix.state.floor.identity",
+              "trigger": "reset",
+              "animation": "grid-reset"
+            }
+          ]
+        }
+      ],
+      "interactions": [
+        "matrix.int.measure-area",
+        "matrix.int.compare-rank"
+      ],
+      "accessibility": {
+        "altText": "铺满广场的方格地面，格子会随变换拉伸或压扁。",
+        "highContrastVariant": true
+      },
+      "budget": {
+        "triangles": 8000,
+        "drawCalls": 2
+      },
+      "tags": [
+        "ground",
+        "determinant"
+      ]
+    },
+    {
+      "id": "matrix.ent.determinant-gate",
+      "role": "gate",
+      "label": "行列式之门",
+      "conceptRefs": [
+        "matrix.kp.determinant",
+        "matrix.kp.inverse"
+      ],
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -12
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "visual": {
+        "assetRef": "matrix.asset.determinant-gate",
+        "primitive": "imported",
+        "materialRole": "DarkStone",
+        "lod": [
+          {
+            "level": 0,
+            "distance": 0,
+            "assetRef": "matrix.asset.determinant-gate"
+          },
+          {
+            "level": 1,
+            "distance": 30,
+            "assetRef": "matrix.asset.determinant-gate-low"
+          }
+        ],
+        "stateVariants": [
+          "closed",
+          "open",
+          "broken"
+        ]
+      },
+      "collision": {
+        "type": "box",
+        "size": {
+          "x": 6,
+          "y": 5,
+          "z": 1
+        }
+      },
+      "states": [
+        {
+          "id": "matrix.state.gate.closed",
+          "initial": true,
+          "transitions": [
+            {
+              "to": "matrix.state.gate.open",
+              "trigger": "gate-pass",
+              "animation": "gate-open"
+            },
+            {
+              "to": "matrix.state.gate.broken",
+              "trigger": "singular",
+              "animation": "gate-crumble"
+            }
+          ]
+        },
+        {
+          "id": "matrix.state.gate.open",
+          "initial": false,
+          "transitions": [
+            {
+              "to": "matrix.state.gate.closed",
+              "trigger": "reset",
+              "animation": "gate-close"
+            }
+          ]
+        },
+        {
+          "id": "matrix.state.gate.broken",
+          "initial": false,
+          "transitions": [
+            {
+              "to": "matrix.state.gate.closed",
+              "trigger": "reset",
+              "animation": "gate-restore"
+            }
+          ]
+        }
+      ],
+      "interactions": [
+        "matrix.int.predict-singular",
+        "matrix.int.gate-quiz"
+      ],
+      "accessibility": {
+        "altText": "一座深色石门，门楣刻着 2×2 矩阵，门后是通往观测台的台阶。",
+        "highContrastVariant": true
+      },
+      "budget": {
+        "triangles": 18000,
+        "drawCalls": 4
+      },
+      "tags": [
+        "gate",
+        "landmark"
+      ]
+    },
+    {
+      "id": "matrix.ent.scale-machine",
+      "role": "interactable",
+      "label": "缩放装置",
+      "conceptRefs": [
+        "matrix.kp.determinant"
+      ],
+      "transform": {
+        "position": {
+          "x": -8,
+          "y": 0,
+          "z": -2
+        },
+        "rotation": {
+          "x": 0,
+          "y": 45,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "visual": {
+        "assetRef": "matrix.asset.scale-machine",
+        "primitive": "imported",
+        "materialRole": "SignalGlass",
+        "lod": [
+          {
+            "level": 0,
+            "distance": 0,
+            "assetRef": "matrix.asset.scale-machine"
+          },
+          {
+            "level": 1,
+            "distance": 28,
+            "assetRef": "matrix.asset.scale-machine-low"
+          }
+        ],
+        "stateVariants": [
+          "idle",
+          "dragging"
+        ]
+      },
+      "collision": {
+        "type": "box",
+        "size": {
+          "x": 2,
+          "y": 2,
+          "z": 2
+        }
+      },
+      "states": [
+        {
+          "id": "matrix.state.scale.idle",
+          "initial": true,
+          "transitions": [
+            {
+              "to": "matrix.state.scale.dragging",
+              "trigger": "grab",
+              "animation": "handle-glow"
+            }
+          ]
+        },
+        {
+          "id": "matrix.state.scale.dragging",
+          "initial": false,
+          "transitions": [
+            {
+              "to": "matrix.state.scale.idle",
+              "trigger": "release",
+              "animation": "handle-rest"
+            }
+          ]
+        }
+      ],
+      "interactions": [
+        "matrix.int.measure-area",
+        "matrix.int.tune-scale",
+        "matrix.int.flip-inverse"
+      ],
+      "accessibility": {
+        "altText": "一台带两个滑块的青蓝色装置，可以分别拉伸横向和纵向。",
+        "highContrastVariant": true
+      },
+      "budget": {
+        "triangles": 9000,
+        "drawCalls": 5
+      },
+      "tags": [
+        "interactable",
+        "parameter"
+      ]
+    },
+    {
+      "id": "matrix.ent.inverse-switch",
+      "role": "interactable",
+      "label": "逆矩阵倒带机",
+      "conceptRefs": [
+        "matrix.kp.inverse"
+      ],
+      "transform": {
+        "position": {
+          "x": 8,
+          "y": 0,
+          "z": -2
+        },
+        "rotation": {
+          "x": 0,
+          "y": -45,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "visual": {
+        "assetRef": "matrix.asset.inverse-switch",
+        "primitive": "imported",
+        "materialRole": "SignalGlass",
+        "lod": [
+          {
+            "level": 0,
+            "distance": 0,
+            "assetRef": "matrix.asset.inverse-switch"
+          },
+          {
+            "level": 1,
+            "distance": 28,
+            "assetRef": "matrix.asset.inverse-switch-low"
+          }
+        ],
+        "stateVariants": [
+          "off",
+          "on"
+        ]
+      },
+      "collision": {
+        "type": "box",
+        "size": {
+          "x": 2.4,
+          "y": 2.6,
+          "z": 2.4
+        }
+      },
+      "states": [
+        {
+          "id": "matrix.state.inverse.off",
+          "initial": true,
+          "transitions": [
+            {
+              "to": "matrix.state.inverse.on",
+              "trigger": "connect",
+              "animation": "rings-spin-up"
+            }
+          ]
+        },
+        {
+          "id": "matrix.state.inverse.on",
+          "initial": false,
+          "transitions": [
+            {
+              "to": "matrix.state.inverse.off",
+              "trigger": "disconnect",
+              "animation": "rings-spin-down"
+            }
+          ]
+        }
+      ],
+      "interactions": [
+        "matrix.int.flip-inverse"
+      ],
+      "accessibility": {
+        "altText": "一台双环机器，环上有箭头，接通后会倒着转。",
+        "highContrastVariant": true
+      },
+      "budget": {
+        "triangles": 11000,
+        "drawCalls": 6
+      },
+      "tags": [
+        "interactable",
+        "inverse"
+      ]
+    },
+    {
+      "id": "matrix.ent.rank-cliff",
+      "role": "hazard",
+      "label": "维度悬崖",
+      "conceptRefs": [
+        "matrix.kp.rank"
+      ],
+      "transform": {
+        "position": {
+          "x": 14,
+          "y": 0,
+          "z": 6
+        },
+        "rotation": {
+          "x": 0,
+          "y": -20,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "visual": {
+        "assetRef": "matrix.asset.rank-cliff",
+        "primitive": "imported",
+        "materialRole": "HazardMetal",
+        "lod": [
+          {
+            "level": 0,
+            "distance": 0,
+            "assetRef": "matrix.asset.rank-cliff"
+          },
+          {
+            "level": 1,
+            "distance": 32,
+            "assetRef": "matrix.asset.rank-cliff-low"
+          }
+        ],
+        "stateVariants": [
+          "full",
+          "collapsed"
+        ]
+      },
+      "collision": {
+        "type": "box",
+        "size": {
+          "x": 8,
+          "y": 6,
+          "z": 8
+        }
+      },
+      "states": [
+        {
+          "id": "matrix.state.rank.full",
+          "initial": true,
+          "transitions": [
+            {
+              "to": "matrix.state.rank.collapsed",
+              "trigger": "rank-drop",
+              "animation": "cliff-collapse"
+            }
+          ]
+        },
+        {
+          "id": "matrix.state.rank.collapsed",
+          "initial": false,
+          "transitions": [
+            {
+              "to": "matrix.state.rank.full",
+              "trigger": "rank-restore",
+              "animation": "cliff-rise"
+            }
+          ]
+        }
+      ],
+      "interactions": [
+        "matrix.int.compare-rank"
+      ],
+      "accessibility": {
+        "altText": "一面被切成阶梯状的金属悬崖，每一层代表一个维度。",
+        "highContrastVariant": true
+      },
+      "budget": {
+        "triangles": 26000,
+        "drawCalls": 7
+      },
+      "tags": [
+        "hazard",
+        "rank"
+      ]
+    },
+    {
+      "id": "matrix.ent.null-pit",
+      "role": "hazard",
+      "label": "零空间深井",
+      "conceptRefs": [
+        "matrix.kp.null-space"
+      ],
+      "transform": {
+        "position": {
+          "x": -14,
+          "y": 0,
+          "z": 6
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "visual": {
+        "assetRef": "matrix.asset.null-pit",
+        "primitive": "lathe",
+        "materialRole": "HazardMetal",
+        "lod": [
+          {
+            "level": 0,
+            "distance": 0,
+            "assetRef": "matrix.asset.null-pit"
+          }
+        ],
+        "stateVariants": [
+          "sealed",
+          "open"
+        ]
+      },
+      "collision": {
+        "type": "sphere",
+        "size": {
+          "x": 6,
+          "y": 3,
+          "z": 6
+        }
+      },
+      "states": [
+        {
+          "id": "matrix.state.null.sealed",
+          "initial": true,
+          "transitions": [
+            {
+              "to": "matrix.state.null.open",
+              "trigger": "route",
+              "animation": "lid-open"
+            }
+          ]
+        },
+        {
+          "id": "matrix.state.null.open",
+          "initial": false,
+          "transitions": [
+            {
+              "to": "matrix.state.null.sealed",
+              "trigger": "close",
+              "animation": "lid-close"
+            }
+          ]
+        }
+      ],
+      "interactions": [
+        "matrix.int.route-null"
+      ],
+      "accessibility": {
+        "altText": "广场边上一口圆形深井，井口有缓慢旋转的零向量环。",
+        "highContrastVariant": true
+      },
+      "budget": {
+        "triangles": 15000,
+        "drawCalls": 4
+      },
+      "tags": [
+        "hazard",
+        "null-space"
+      ]
+    },
+    {
+      "id": "matrix.ent.guide-npc",
+      "role": "npc",
+      "label": "测绘师向导",
+      "conceptRefs": [
+        "matrix.kp.determinant",
+        "matrix.kp.rank"
+      ],
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 6
+        },
+        "rotation": {
+          "x": 0,
+          "y": 180,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "visual": {
+        "assetRef": "matrix.asset.guide-npc",
+        "primitive": "imported",
+        "materialRole": "Cloth",
+        "lod": [
+          {
+            "level": 0,
+            "distance": 0,
+            "assetRef": "matrix.asset.guide-npc"
+          },
+          {
+            "level": 1,
+            "distance": 20,
+            "assetRef": "matrix.asset.guide-npc-low"
+          }
+        ],
+        "stateVariants": [
+          "idle",
+          "talking"
+        ]
+      },
+      "collision": {
+        "type": "capsule",
+        "size": {
+          "x": 0.7,
+          "y": 1.75,
+          "z": 0.7
+        }
+      },
+      "states": [
+        {
+          "id": "matrix.state.npc.idle",
+          "initial": true,
+          "transitions": [
+            {
+              "to": "matrix.state.npc.talking",
+              "trigger": "talk",
+              "animation": "talk"
+            }
+          ]
+        },
+        {
+          "id": "matrix.state.npc.talking",
+          "initial": false,
+          "transitions": [
+            {
+              "to": "matrix.state.npc.idle",
+              "trigger": "silence",
+              "animation": "idle"
+            }
+          ]
+        }
+      ],
+      "interactions": [
+        "matrix.int.teach-guide"
+      ],
+      "accessibility": {
+        "altText": "一位披着沙色披风的向导，手里拿着一卷发光的图纸。",
+        "highContrastVariant": true
+      },
+      "budget": {
+        "triangles": 14000,
+        "drawCalls": 4
+      },
+      "tags": [
+        "npc",
+        "guide"
+      ]
+    },
+    {
+      "id": "matrix.ent.formula-stele",
+      "role": "signage",
+      "label": "公式石碑",
+      "conceptRefs": [
+        "matrix.kp.determinant"
+      ],
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -6
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "visual": {
+        "assetRef": "matrix.asset.signal-glass",
+        "primitive": "box",
+        "materialRole": "SignalGlass",
+        "lod": [],
+        "stateVariants": [
+          "default"
+        ]
+      },
+      "collision": {
+        "type": "none",
+        "size": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "accessibility": {
+        "altText": "一块半透明石碑，上面写着 det(A) 等于面积倍率。",
+        "highContrastVariant": true
+      },
+      "budget": {
+        "triangles": 12,
+        "drawCalls": 1
+      },
+      "tags": [
+        "signage"
+      ]
+    },
+    {
+      "id": "matrix.ent.plaza-rim",
+      "role": "boundary",
+      "label": "广场边界",
+      "conceptRefs": [],
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "visual": {
+        "assetRef": "",
+        "primitive": "torus",
+        "materialRole": "DarkStone",
+        "lod": [],
+        "stateVariants": [
+          "default"
+        ]
+      },
+      "collision": {
+        "type": "mesh",
+        "size": {
+          "x": 52,
+          "y": 3,
+          "z": 52
+        }
+      },
+      "accessibility": {
+        "altText": "环绕广场的低矮石墙。",
+        "highContrastVariant": false
+      },
+      "budget": {
+        "triangles": 6000,
+        "drawCalls": 1
+      },
+      "tags": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "matrix.ent.exit-portal",
+      "role": "portal",
+      "label": "观测台入口",
+      "conceptRefs": [
+        "matrix.kp.rank"
+      ],
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -24
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "visual": {
+        "assetRef": "",
+        "primitive": "torus",
+        "materialRole": "SignalGlass",
+        "lod": [],
+        "stateVariants": [
+          "locked",
+          "open"
+        ]
+      },
+      "collision": {
+        "type": "box",
+        "size": {
+          "x": 4,
+          "y": 5,
+          "z": 1
+        }
+      },
+      "states": [
+        {
+          "id": "matrix.state.exit.locked",
+          "initial": true,
+          "transitions": [
+            {
+              "to": "matrix.state.exit.open",
+              "trigger": "gate-pass",
+              "animation": "portal-open"
+            }
+          ]
+        },
+        {
+          "id": "matrix.state.exit.open",
+          "initial": false,
+          "transitions": []
+        }
+      ],
+      "interactions": [],
+      "accessibility": {
+        "altText": "门后悬着一条向上的光带，通往观测台。",
+        "highContrastVariant": true
+      },
+      "budget": {
+        "triangles": 2400,
+        "drawCalls": 2
+      },
+      "tags": [
+        "portal",
+        "exit"
+      ]
+    },
+    {
+      "id": "matrix.ent.spawn",
+      "role": "spawn-point",
+      "label": "出生点",
+      "conceptRefs": [],
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 8
+        },
+        "rotation": {
+          "x": 0,
+          "y": 180,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "visual": {
+        "assetRef": "",
+        "primitive": "none",
+        "materialRole": "Sandstone",
+        "lod": [],
+        "stateVariants": []
+      },
+      "collision": {
+        "type": "none",
+        "size": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "accessibility": {
+        "altText": "玩家进入广场的起始位置。",
+        "highContrastVariant": false
+      },
+      "budget": {
+        "triangles": 0,
+        "drawCalls": 0
+      },
+      "tags": [
+        "spawn"
+      ]
+    },
+    {
+      "id": "matrix.ent.key-light",
+      "role": "light",
+      "label": "主光",
+      "conceptRefs": [],
+      "transform": {
+        "position": {
+          "x": -18,
+          "y": 22,
+          "z": -10
+        },
+        "rotation": {
+          "x": 45,
+          "y": -30,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "visual": {
+        "assetRef": "",
+        "primitive": "none",
+        "materialRole": "SignalGlass",
+        "lod": [],
+        "stateVariants": []
+      },
+      "collision": {
+        "type": "none",
+        "size": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "accessibility": {
+        "altText": "场景主光源。",
+        "highContrastVariant": false
+      },
+      "budget": {
+        "triangles": 0,
+        "drawCalls": 0
+      },
+      "tags": [
+        "light"
+      ]
+    },
+    {
+      "id": "matrix.ent.hud-anchor",
+      "role": "ui-anchor",
+      "label": "HUD 锚点",
+      "conceptRefs": [],
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 2.2,
+          "z": 8
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        }
+      },
+      "visual": {
+        "assetRef": "",
+        "primitive": "none",
+        "materialRole": "SignalGlass",
+        "lod": [],
+        "stateVariants": []
+      },
+      "collision": {
+        "type": "none",
+        "size": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "accessibility": {
+        "altText": "抬头显示器的锚点。",
+        "highContrastVariant": true
+      },
+      "budget": {
+        "triangles": 0,
+        "drawCalls": 0
+      },
+      "tags": [
+        "ui"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "id": "matrix.int.measure-area",
+      "primitive": "measure",
+      "targetEntityIds": [
+        "matrix.ent.scale-machine",
+        "matrix.ent.plaza-floor"
+      ],
+      "conceptRefs": [
+        "matrix.kp.determinant"
+      ],
+      "learnerAction": {
+        "verb": "拖动测量尺，量出变换后网格的底和高",
+        "input": "drag",
+        "constraints": [
+          "测量尺只能沿网格边移动",
+          "最小刻度 0.1",
+          "一次只能量一条边"
+        ]
+      },
+      "systemResponse": {
+        "immediate": "网格高亮，尺子上出现实时读数。",
+        "onSuccess": "面积倍率显示为 |det(A)|，并给出方向翻转提示。",
+        "onFailure": "读数抖动并提示“先对齐网格边，再读数”。",
+        "onIdle": "向导指向底边，提示先量底再量高。"
+      },
+      "stateChanges": [
+        {
+          "target": "matrix.ent.plaza-floor",
+          "from": "matrix.state.floor.identity",
+          "to": "matrix.state.floor.scaled"
+        }
+      ],
+      "assessmentRef": "matrix.as.gate-determinant",
+      "narrativeCue": "测量是打开面积之门的第一把钥匙。",
+      "difficulty": 2,
+      "hints": [
+        {
+          "level": 1,
+          "text": "先量底边，再量高。",
+          "afterSeconds": 20
+        },
+        {
+          "level": 2,
+          "text": "面积倍率就是两个方向缩放倍数的乘积。",
+          "afterSeconds": 45
+        },
+        {
+          "level": 3,
+          "text": "行列式的绝对值等于面积倍率。",
+          "afterSeconds": 80
+        }
+      ],
+      "reducedMotionFallback": "网格不播放拉伸动画，直接显示前后两帧的静态对比和读数。",
+      "telemetryEvents": [
+        "matrix.tel.measure"
+      ]
+    },
+    {
+      "id": "matrix.int.tune-scale",
+      "primitive": "set-parameter",
+      "targetEntityIds": [
+        "matrix.ent.scale-machine"
+      ],
+      "conceptRefs": [
+        "matrix.kp.determinant"
+      ],
+      "learnerAction": {
+        "verb": "拖动两个滑块，分别改变横向和纵向缩放",
+        "input": "slider",
+        "constraints": [
+          "滑块范围 -3 到 3",
+          "步长 0.1"
+        ]
+      },
+      "systemResponse": {
+        "immediate": "地面网格实时变形，数字面板显示当前矩阵。",
+        "onSuccess": "当滑块组合使行列式为负时，面板提示“方向翻转”。",
+        "onFailure": "滑块到达 0 时，网格被压成一条线，出现警告。",
+        "onIdle": "面板闪烁，提示试着让其中一个滑块归零。"
+      },
+      "stateChanges": [
+        {
+          "target": "matrix.ent.scale-machine",
+          "from": "matrix.state.scale.idle",
+          "to": "matrix.state.scale.dragging"
+        }
+      ],
+      "assessmentRef": "matrix.as.gate-determinant",
+      "narrativeCue": "你能把广场拉多扁，决定了它还能不能恢复。",
+      "difficulty": 2,
+      "hints": [
+        {
+          "level": 1,
+          "text": "注意两个滑块相乘的结果。",
+          "afterSeconds": 25
+        },
+        {
+          "level": 2,
+          "text": "让其中一个滑块归零，看看会发生什么。",
+          "afterSeconds": 50
+        }
+      ],
+      "reducedMotionFallback": "不播放连续变形，改为每次调整后显示一张静态前后对比图。",
+      "telemetryEvents": [
+        "matrix.tel.measure"
+      ]
+    },
+    {
+      "id": "matrix.int.predict-singular",
+      "primitive": "predict",
+      "targetEntityIds": [
+        "matrix.ent.determinant-gate"
+      ],
+      "conceptRefs": [
+        "matrix.kp.determinant",
+        "matrix.kp.inverse"
+      ],
+      "learnerAction": {
+        "verb": "先预测矩阵是否可逆，再拉下门闩验证",
+        "input": "multi",
+        "constraints": [
+          "必须先选择“可逆”或“不可逆”",
+          "预测后才能拉门闩"
+        ]
+      },
+      "systemResponse": {
+        "immediate": "门楣上的矩阵亮起，出现两个选项。",
+        "onSuccess": "门闩顺利拉下，门后透出光。",
+        "onFailure": "门闩卡住，门楣显示“det = 0，空间被压扁了”。",
+        "onIdle": "向导提示先算行列式，再做预测。"
+      },
+      "stateChanges": [
+        {
+          "target": "matrix.ent.determinant-gate",
+          "from": "matrix.state.gate.closed",
+          "to": "matrix.state.gate.broken"
+        }
+      ],
+      "assessmentRef": "matrix.as.gate-determinant",
+      "narrativeCue": "门只认预测和证据，不认运气。",
+      "difficulty": 3,
+      "hints": [
+        {
+          "level": 1,
+          "text": "先算 det(A)。",
+          "afterSeconds": 20
+        },
+        {
+          "level": 2,
+          "text": "det(A) = 0 时，矩阵不可逆。",
+          "afterSeconds": 45
+        }
+      ],
+      "reducedMotionFallback": "门不播放破碎动画，直接切换为“卡住”静态状态并显示原因。",
+      "telemetryEvents": [
+        "matrix.tel.fail"
+      ]
+    },
+    {
+      "id": "matrix.int.flip-inverse",
+      "primitive": "connect",
+      "targetEntityIds": [
+        "matrix.ent.inverse-switch",
+        "matrix.ent.scale-machine"
+      ],
+      "conceptRefs": [
+        "matrix.kp.inverse"
+      ],
+      "learnerAction": {
+        "verb": "把倒带机的输出线接到缩放装置的输入端",
+        "input": "drag",
+        "constraints": [
+          "只能连接同色端口",
+          "连接前必须通过行列式门禁"
+        ]
+      },
+      "systemResponse": {
+        "immediate": "线缆出现，端口发出青蓝色光。",
+        "onSuccess": "双环倒转，被压扁的网格恢复原状。",
+        "onFailure": "端口拒绝连接，提示“逆矩阵不存在”。",
+        "onIdle": "向导提示先确认 det(A) 不为 0。"
+      },
+      "stateChanges": [
+        {
+          "target": "matrix.ent.inverse-switch",
+          "from": "matrix.state.inverse.off",
+          "to": "matrix.state.inverse.on"
+        }
+      ],
+      "assessmentRef": "matrix.as.inverse-task",
+      "narrativeCue": "倒带不是魔法，是逆矩阵。",
+      "difficulty": 3,
+      "hints": [
+        {
+          "level": 1,
+          "text": "先确认这个变换有没有逆。",
+          "afterSeconds": 25
+        },
+        {
+          "level": 2,
+          "text": "逆矩阵的作用是把变换后的点送回原位。",
+          "afterSeconds": 50
+        }
+      ],
+      "reducedMotionFallback": "双环不旋转，改为颜色从灰变青蓝并显示“已接通”。",
+      "telemetryEvents": [
+        "matrix.tel.measure"
+      ]
+    },
+    {
+      "id": "matrix.int.compare-rank",
+      "primitive": "compare",
+      "targetEntityIds": [
+        "matrix.ent.rank-cliff",
+        "matrix.ent.plaza-floor"
+      ],
+      "conceptRefs": [
+        "matrix.kp.rank"
+      ],
+      "learnerAction": {
+        "verb": "把三个矩阵拖到悬崖的三层剖面上，比较它们的秩",
+        "input": "drag",
+        "constraints": [
+          "每个矩阵只能放一层",
+          "放错会触发坍塌"
+        ]
+      },
+      "systemResponse": {
+        "immediate": "悬崖剖面高亮，显示当前层的维数。",
+        "onSuccess": "三层对齐，悬崖稳定，露出通往深井的路。",
+        "onFailure": "悬崖坍塌一层，矩阵滑回起点。",
+        "onIdle": "向导提示数一数线性无关的列。"
+      },
+      "stateChanges": [
+        {
+          "target": "matrix.ent.rank-cliff",
+          "from": "matrix.state.rank.full",
+          "to": "matrix.state.rank.collapsed"
+        }
+      ],
+      "assessmentRef": "matrix.as.transfer-rank",
+      "narrativeCue": "秩不是数字，是还剩几层空间。",
+      "difficulty": 3,
+      "hints": [
+        {
+          "level": 1,
+          "text": "秩等于线性无关的列的最大数目。",
+          "afterSeconds": 30
+        },
+        {
+          "level": 2,
+          "text": "如果两列成比例，秩最多是 1。",
+          "afterSeconds": 60
+        }
+      ],
+      "reducedMotionFallback": "悬崖不播放坍塌动画，直接切换层高并显示“秩 = 2”。",
+      "telemetryEvents": [
+        "matrix.tel.fail"
+      ]
+    },
+    {
+      "id": "matrix.int.route-null",
+      "primitive": "route",
+      "targetEntityIds": [
+        "matrix.ent.null-pit"
+      ],
+      "conceptRefs": [
+        "matrix.kp.null-space"
+      ],
+      "learnerAction": {
+        "verb": "把一束光从广场边缘导入深井，观察哪些方向消失",
+        "input": "drag",
+        "constraints": [
+          "光束必须穿过井口中心",
+          "一次只能导入一个方向"
+        ]
+      },
+      "systemResponse": {
+        "immediate": "光束在井口弯曲，部分方向被吞掉。",
+        "onSuccess": "井口升起一组零向量，组成一条光路。",
+        "onFailure": "光束被弹回，提示“这个方向没有被压成零”。",
+        "onIdle": "向导提示先找使 Av = 0 的非零向量。"
+      },
+      "stateChanges": [
+        {
+          "target": "matrix.ent.null-pit",
+          "from": "matrix.state.null.sealed",
+          "to": "matrix.state.null.open"
+        }
+      ],
+      "assessmentRef": "matrix.as.transfer-rank",
+      "narrativeCue": "被压掉的方向没有消失，它们都在井里。",
+      "difficulty": 4,
+      "hints": [
+        {
+          "level": 1,
+          "text": "解方程 Av = 0。",
+          "afterSeconds": 30
+        },
+        {
+          "level": 2,
+          "text": "如果两列成比例，零空间至少是一维的。",
+          "afterSeconds": 60
+        },
+        {
+          "level": 3,
+          "text": "零空间的维数等于列数减去秩。",
+          "afterSeconds": 90
+        }
+      ],
+      "reducedMotionFallback": "光束不播放弯曲动画，改为在井口显示一组静态箭头和“已捕获 1 个方向”。",
+      "telemetryEvents": [
+        "matrix.tel.measure"
+      ]
+    },
+    {
+      "id": "matrix.int.gate-quiz",
+      "primitive": "quiz-gate",
+      "targetEntityIds": [
+        "matrix.ent.determinant-gate"
+      ],
+      "conceptRefs": [
+        "matrix.kp.determinant",
+        "matrix.kp.inverse"
+      ],
+      "learnerAction": {
+        "verb": "回答门楣上的两道题，开启大门",
+        "input": "click",
+        "constraints": [
+          "每题只能选一次",
+          "两题都正确才开门"
+        ]
+      },
+      "systemResponse": {
+        "immediate": "门楣展开两块题板。",
+        "onSuccess": "大门打开，门后光带亮起。",
+        "onFailure": "题板变红，门保持关闭并给出诊断。",
+        "onIdle": "题板轻微闪烁，提示可以听向导的提示。"
+      },
+      "stateChanges": [
+        {
+          "target": "matrix.ent.determinant-gate",
+          "from": "matrix.state.gate.closed",
+          "to": "matrix.state.gate.open"
+        }
+      ],
+      "assessmentRef": "matrix.as.gate-determinant",
+      "narrativeCue": "门只认证据。",
+      "difficulty": 2,
+      "hints": [
+        {
+          "level": 1,
+          "text": "先算行列式，再判断可逆性。",
+          "afterSeconds": 20
+        }
+      ],
+      "reducedMotionFallback": "门不播放开启动画，直接切换为开启状态并显示“通过”。",
+      "telemetryEvents": [
+        "matrix.tel.gate-pass",
+        "matrix.tel.gate-fail"
+      ]
+    },
+    {
+      "id": "matrix.int.teach-guide",
+      "primitive": "teach-back",
+      "targetEntityIds": [
+        "matrix.ent.guide-npc"
+      ],
+      "conceptRefs": [
+        "matrix.kp.determinant",
+        "matrix.kp.rank",
+        "matrix.kp.null-space"
+      ],
+      "learnerAction": {
+        "verb": "用自己的话向向导解释：为什么 det 为 0 就不可逆",
+        "input": "voice",
+        "constraints": [
+          "至少说满 20 秒",
+          "不能只复述公式"
+        ]
+      },
+      "systemResponse": {
+        "immediate": "向导转头看向玩家，出现录音波纹。",
+        "onSuccess": "向导点头，补充一个反例。",
+        "onFailure": "向导追问“那零空间里有什么？”",
+        "onIdle": "向导提示可以从面积和维度两个角度讲。"
+      },
+      "stateChanges": [
+        {
+          "target": "matrix.ent.guide-npc",
+          "from": "matrix.state.npc.idle",
+          "to": "matrix.state.npc.talking"
+        }
+      ],
+      "assessmentRef": "matrix.as.reflect",
+      "narrativeCue": "讲给别人听，是最后一次检查自己。",
+      "difficulty": 4,
+      "hints": [
+        {
+          "level": 1,
+          "text": "从面积被压成零说起。",
+          "afterSeconds": 30
+        },
+        {
+          "level": 2,
+          "text": "再联系零空间：有些方向被压成了零。",
+          "afterSeconds": 60
+        }
+      ],
+      "reducedMotionFallback": "不使用语音波形动画，改为文字输入框和静态 NPC 立绘。",
+      "telemetryEvents": [
+        "matrix.tel.teach"
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "matrix.as.gate-determinant",
+      "blueprintId": "matrix.ab.gate-determinant",
+      "type": "gate-check",
+      "conceptRefs": [
+        "matrix.kp.determinant",
+        "matrix.kp.inverse"
+      ],
+      "gate": true,
+      "prompt": "通过行列式之门：算对面积倍率，并判断可逆性。",
+      "items": [
+        {
+          "id": "matrix.item.det-value",
+          "type": "numeric",
+          "stem": "矩阵 [[2,1],[0,3]] 的行列式是多少？",
+          "options": [],
+          "answer": 6,
+          "tolerance": 0.001,
+          "explanation": "det = 2×3 - 1×0 = 6，单位正方形面积变成 6 倍。"
+        },
+        {
+          "id": "matrix.item.invertible",
+          "type": "single-choice",
+          "stem": "矩阵 [[1,2],[2,4]] 是否可逆？",
+          "options": [
+            {
+              "id": "a",
+              "text": "可逆，因为它是 2×2 矩阵",
+              "correct": false,
+              "rationale": "矩阵大小不能决定可逆性。"
+            },
+            {
+              "id": "b",
+              "text": "不可逆，因为行列式为 0",
+              "correct": true,
+              "rationale": "det = 1×4 - 2×2 = 0，空间被压成一条线。"
+            },
+            {
+              "id": "c",
+              "text": "无法判断",
+              "correct": false,
+              "rationale": "行列式可以直接判断。"
+            }
+          ],
+          "answer": "b",
+          "explanation": "行列式为 0，零空间非平凡，因此不可逆。"
+        }
+      ],
+      "successCriteria": [
+        "行列式数值正确",
+        "能由 det = 0 推出不可逆"
+      ],
+      "rubric": [
+        {
+          "level": "novice",
+          "descriptor": "两个都错，或只记得公式不会用。"
+        },
+        {
+          "level": "developing",
+          "descriptor": "算对行列式，但无法解释可逆性。"
+        },
+        {
+          "level": "proficient",
+          "descriptor": "两题都对，能说出面积含义。"
+        },
+        {
+          "level": "exemplary",
+          "descriptor": "两题都对，并能联系零空间解释为什么不可逆。"
+        }
+      ],
+      "passThreshold": 0.7,
+      "feedback": {
+        "correct": "正确。行列式是面积倍率，等于 0 就意味着有一个维度被压没了。",
+        "incorrect": "再看一眼第二题：det = 1×4 - 2×2 = 0，空间被压成一条线，所以没有逆。",
+        "hint": "先算 det，再问自己：面积还在吗？"
+      },
+      "attempts": {
+        "max": 3,
+        "scoring": "best"
+      },
+      "evidenceType": "solve"
+    },
+    {
+      "id": "matrix.as.inverse-task",
+      "blueprintId": "matrix.ab.inverse",
+      "type": "performance-task",
+      "conceptRefs": [
+        "matrix.kp.inverse"
+      ],
+      "gate": false,
+      "prompt": "把被压扁的网格用逆变换装回去。",
+      "items": [],
+      "successCriteria": [
+        "正确接上倒带机",
+        "网格恢复到变换前",
+        "能说出逆矩阵存在的条件"
+      ],
+      "rubric": [
+        {
+          "level": "novice",
+          "descriptor": "无法接上线。"
+        },
+        {
+          "level": "developing",
+          "descriptor": "接上线但无法解释条件。"
+        },
+        {
+          "level": "proficient",
+          "descriptor": "完成恢复并说出 det ≠ 0。"
+        },
+        {
+          "level": "exemplary",
+          "descriptor": "完成恢复，并能用零空间解释。"
+        }
+      ],
+      "passThreshold": 0.6,
+      "feedback": {
+        "correct": "恢复成功。逆矩阵就是这次变换的倒带键。",
+        "incorrect": "端口拒绝了连接：先确认 det(A) 不为 0。",
+        "hint": "逆矩阵存在的条件是行列式不为零。"
+      },
+      "attempts": {
+        "max": 2,
+        "scoring": "best"
+      },
+      "evidenceType": "build"
+    },
+    {
+      "id": "matrix.as.transfer-rank",
+      "blueprintId": "matrix.ab.rank",
+      "type": "transfer-task",
+      "conceptRefs": [
+        "matrix.kp.rank",
+        "matrix.kp.null-space"
+      ],
+      "gate": true,
+      "prompt": "用秩和零空间判断下面方程组解的结构。",
+      "items": [
+        {
+          "id": "matrix.item.solution-structure",
+          "type": "single-choice",
+          "stem": "方程组 [[1,2],[2,4]]x = [3,6] 有多少解？",
+          "options": [
+            {
+              "id": "a",
+              "text": "唯一解",
+              "correct": false,
+              "rationale": "系数矩阵的秩只有 1，不可能唯一。"
+            },
+            {
+              "id": "b",
+              "text": "无穷多解",
+              "correct": true,
+              "rationale": "两行成比例且右端也成比例，秩 = 增广秩 = 1 < 2。"
+            },
+            {
+              "id": "c",
+              "text": "无解",
+              "correct": false,
+              "rationale": "右端满足同一比例，方程组相容。"
+            }
+          ],
+          "answer": "b",
+          "explanation": "系数矩阵秩为 1，零空间一维，因此解是一条直线。"
+        }
+      ],
+      "successCriteria": [
+        "能比较系数矩阵与增广矩阵的秩",
+        "能由零空间维数判断解的自由度"
+      ],
+      "rubric": [
+        {
+          "level": "novice",
+          "descriptor": "只看方程个数猜答案。"
+        },
+        {
+          "level": "developing",
+          "descriptor": "知道要算秩，但算错。"
+        },
+        {
+          "level": "proficient",
+          "descriptor": "判断正确并说明秩的关系。"
+        },
+        {
+          "level": "exemplary",
+          "descriptor": "判断正确，并能写出零空间的一组基。"
+        }
+      ],
+      "passThreshold": 0.75,
+      "feedback": {
+        "correct": "正确。秩告诉你还剩几个独立约束，零空间告诉你还有几个自由方向。",
+        "incorrect": "先看两行是否成比例：成比例意味着秩小于 2。",
+        "hint": "比较 rank(A) 和 rank([A|b])。"
+      },
+      "attempts": {
+        "max": 3,
+        "scoring": "best"
+      },
+      "evidenceType": "transfer"
+    },
+    {
+      "id": "matrix.as.reflect",
+      "blueprintId": "matrix.ab.reflect",
+      "type": "reflection",
+      "conceptRefs": [
+        "matrix.kp.determinant",
+        "matrix.kp.rank",
+        "matrix.kp.null-space"
+      ],
+      "gate": false,
+      "prompt": "讲给向导听：为什么行列式为 0 会让变换不可逆？",
+      "items": [],
+      "successCriteria": [
+        "提到面积被压成零",
+        "提到至少一个非零向量被映到零",
+        "语言是自己的话"
+      ],
+      "rubric": [
+        {
+          "level": "novice",
+          "descriptor": "只复述“det = 0 不可逆”。"
+        },
+        {
+          "level": "developing",
+          "descriptor": "提到面积，但没提零空间。"
+        },
+        {
+          "level": "proficient",
+          "descriptor": "面积和零空间都提到。"
+        },
+        {
+          "level": "exemplary",
+          "descriptor": "能用维度变化把两者串起来。"
+        }
+      ],
+      "passThreshold": 0.5,
+      "feedback": {
+        "correct": "讲清楚了。面积和零空间，是同一件事的两种说法。",
+        "incorrect": "再想想：如果有一个非零方向被压成零，你还能唯一地倒回去吗？",
+        "hint": "从‘丢失了一个维度’开始讲。"
+      },
+      "attempts": {
+        "max": 1,
+        "scoring": "last"
+      },
+      "evidenceType": "teach-back"
+    }
+  ],
+  "assets": {
+    "local": [
+      {
+        "id": "matrix.asset.player",
+        "type": "model-3d",
+        "path": "assets/models/player.glb"
+      },
+      {
+        "id": "matrix.asset.player-low",
+        "type": "model-3d",
+        "path": "assets/models/player-low.glb"
+      },
+      {
+        "id": "matrix.asset.guide-npc",
+        "type": "model-3d",
+        "path": "assets/models/guide-npc.glb"
+      },
+      {
+        "id": "matrix.asset.guide-npc-low",
+        "type": "model-3d",
+        "path": "assets/models/guide-npc-low.glb"
+      },
+      {
+        "id": "matrix.asset.area-grid",
+        "type": "procedural-geometry",
+        "path": "assets/geo/area-grid.glb"
+      },
+      {
+        "id": "matrix.asset.determinant-gate",
+        "type": "model-3d",
+        "path": "assets/models/determinant-gate.glb"
+      },
+      {
+        "id": "matrix.asset.determinant-gate-low",
+        "type": "model-3d",
+        "path": "assets/models/determinant-gate-low.glb"
+      },
+      {
+        "id": "matrix.asset.scale-machine",
+        "type": "model-3d",
+        "path": "assets/models/scale-machine.glb"
+      },
+      {
+        "id": "matrix.asset.scale-machine-low",
+        "type": "model-3d",
+        "path": "assets/models/scale-machine-low.glb"
+      },
+      {
+        "id": "matrix.asset.inverse-switch",
+        "type": "model-3d",
+        "path": "assets/models/inverse-switch.glb"
+      },
+      {
+        "id": "matrix.asset.inverse-switch-low",
+        "type": "model-3d",
+        "path": "assets/models/inverse-switch-low.glb"
+      },
+      {
+        "id": "matrix.asset.rank-cliff",
+        "type": "model-3d",
+        "path": "assets/models/rank-cliff.glb"
+      },
+      {
+        "id": "matrix.asset.rank-cliff-low",
+        "type": "model-3d",
+        "path": "assets/models/rank-cliff-low.glb"
+      },
+      {
+        "id": "matrix.asset.null-pit",
+        "type": "procedural-geometry",
+        "path": "assets/geo/null-pit.glb"
+      },
+      {
+        "id": "matrix.asset.signal-glass",
+        "type": "texture",
+        "path": "assets/textures/signal-glass.webp"
+      },
+      {
+        "id": "matrix.asset.ambience-lab",
+        "type": "audio-ambience",
+        "path": "assets/audio/ambience-lab.ogg"
+      }
+    ],
+    "requests": [
+      {
+        "id": "matrix.req.gate-inscription",
+        "type": "texture",
+        "description": "门楣矩阵刻纹的法线贴图，需要可读的 2×2 数字",
+        "priority": "high",
+        "reuseKey": "decal/gate-inscription-2x2",
+        "budgetKB": 1024,
+        "variants": [
+          "2k",
+          "1k"
+        ]
+      },
+      {
+        "id": "matrix.req.null-ring",
+        "type": "model-3d",
+        "description": "零空间深井内的零向量环，低面数，可实例化",
+        "priority": "normal",
+        "reuseKey": "model/null-ring",
+        "budgetKB": 512,
+        "variants": [
+          "desktop",
+          "mobile"
+        ]
+      },
+      {
+        "id": "matrix.req.guide-voice",
+        "type": "audio-voice",
+        "description": "向导三句提示的中文配音，冷静、偏低音",
+        "priority": "normal",
+        "reuseKey": "voice/guide-calm-zh",
+        "budgetKB": 768,
+        "variants": [
+          "ogg"
+        ]
+      }
+    ]
+  },
+  "telemetry": [
+    {
+      "id": "matrix.tel.enter",
+      "event": "enter-island",
+      "payloadSchema": {
+        "islandId": "string",
+        "fromIslandId": "string"
+      },
+      "learningSignal": "engagement",
+      "sampling": "every"
+    },
+    {
+      "id": "matrix.tel.measure",
+      "event": "inspect",
+      "entityRef": "matrix.ent.plaza-floor",
+      "interactionRef": "matrix.int.measure-area",
+      "payloadSchema": {
+        "value": "number",
+        "unit": "string"
+      },
+      "learningSignal": "mastery",
+      "sampling": "every"
+    },
+    {
+      "id": "matrix.tel.fail",
+      "event": "interact-failure",
+      "interactionRef": "matrix.int.predict-singular",
+      "payloadSchema": {
+        "reason": "string",
+        "attempt": "integer"
+      },
+      "learningSignal": "misconception",
+      "sampling": "every"
+    },
+    {
+      "id": "matrix.tel.hint",
+      "event": "hint-request",
+      "interactionRef": "matrix.int.tune-scale",
+      "payloadSchema": {
+        "level": "integer"
+      },
+      "learningSignal": "confusion",
+      "sampling": "every"
+    },
+    {
+      "id": "matrix.tel.gate-pass",
+      "event": "gate-pass",
+      "assessmentRef": "matrix.as.gate-determinant",
+      "payloadSchema": {
+        "score": "number",
+        "attempt": "integer"
+      },
+      "learningSignal": "mastery",
+      "sampling": "every"
+    },
+    {
+      "id": "matrix.tel.gate-fail",
+      "event": "gate-fail",
+      "assessmentRef": "matrix.as.gate-determinant",
+      "payloadSchema": {
+        "score": "number",
+        "failedItemId": "string"
+      },
+      "learningSignal": "misconception",
+      "sampling": "every"
+    },
+    {
+      "id": "matrix.tel.teach",
+      "event": "teach-back",
+      "assessmentRef": "matrix.as.reflect",
+      "payloadSchema": {
+        "durationSeconds": "number",
+        "keywordCount": "integer"
+      },
+      "learningSignal": "transfer-readiness",
+      "sampling": "session"
+    },
+    {
+      "id": "matrix.tel.exit",
+      "event": "exit-island",
+      "payloadSchema": {
+        "islandId": "string",
+        "nextIslandId": "string",
+        "elapsedSeconds": "number"
+      },
+      "learningSignal": "pacing",
+      "sampling": "every"
+    }
+  ],
+  "accessibility": {
+    "reducedMotion": true,
+    "colorBlindSafe": true,
+    "keyboardNav": true,
+    "screenReader": true,
+    "textAlternatives": true,
+    "contrastRatio": 7.2,
+    "captions": true,
+    "touchTargetMinPx": 48
+  },
+  "performance": {
+    "estimated": {
+      "drawCalls": 410,
+      "triangles": 520000,
+      "textures": 62,
+      "materials": 48
+    },
+    "measured": {
+      "fps": 58,
+      "drawCalls": 402,
+      "triangles": 505000,
+      "textureMemoryMB": 196
+    },
+    "optimizations": [
+      "面积网格使用 InstancedMesh，单次绘制",
+      "远景门框使用 LOD1，面数降低 70%",
+      "所有石材共用两张图集",
+      "深井粒子限制在 120 个，使用固定随机种子",
+      "阴影只由主方向光投射"
+    ],
+    "budgetStatus": "within"
+  },
+  "qa": {
+    "captures": [
+      {
+        "id": "matrix.qa.island.entry",
+        "viewportId": "desktop-1440",
+        "state": "entry",
+        "path": "qa/islands/determinant-plaza/entry-desktop.png",
+        "description": "从桥上看面积网格与行列式门"
+      },
+      {
+        "id": "matrix.qa.island.idle",
+        "viewportId": "desktop-1440",
+        "state": "idle",
+        "path": "qa/islands/determinant-plaza/idle-desktop.png",
+        "description": "广场中心默认视角"
+      },
+      {
+        "id": "matrix.qa.island.inspect",
+        "viewportId": "desktop-1440",
+        "state": "inspect",
+        "path": "qa/islands/determinant-plaza/inspect-desktop.png",
+        "description": "检视缩放装置与面积网格"
+      },
+      {
+        "id": "matrix.qa.island.start",
+        "viewportId": "desktop-1440",
+        "state": "interaction-start",
+        "path": "qa/islands/determinant-plaza/start-desktop.png",
+        "description": "拉动缩放手柄的瞬间"
+      },
+      {
+        "id": "matrix.qa.island.success",
+        "viewportId": "desktop-1440",
+        "state": "interaction-success",
+        "path": "qa/islands/determinant-plaza/success-desktop.png",
+        "description": "面积倍率正确显示"
+      },
+      {
+        "id": "matrix.qa.island.failure",
+        "viewportId": "desktop-1440",
+        "state": "interaction-failure",
+        "path": "qa/islands/determinant-plaza/failure-desktop.png",
+        "description": "奇异变换把广场压成一条线"
+      },
+      {
+        "id": "matrix.qa.island.gate-open",
+        "viewportId": "desktop-1440",
+        "state": "gate-open",
+        "path": "qa/islands/determinant-plaza/gate-open-desktop.png",
+        "description": "行列式门打开"
+      },
+      {
+        "id": "matrix.qa.island.gate-closed",
+        "viewportId": "desktop-1440",
+        "state": "gate-closed",
+        "path": "qa/islands/determinant-plaza/gate-closed-desktop.png",
+        "description": "未通过时门保持关闭"
+      },
+      {
+        "id": "matrix.qa.island.exit",
+        "viewportId": "desktop-1440",
+        "state": "exit",
+        "path": "qa/islands/determinant-plaza/exit-desktop.png",
+        "description": "通往观测台的台阶"
+      },
+      {
+        "id": "matrix.qa.island.reduced",
+        "viewportId": "desktop-1440",
+        "state": "reduced-motion",
+        "path": "qa/islands/determinant-plaza/reduced-desktop.png",
+        "description": "减少动态模式下的静态反馈"
+      },
+      {
+        "id": "matrix.qa.island.mobile",
+        "viewportId": "mobile-390",
+        "state": "entry",
+        "path": "qa/islands/determinant-plaza/entry-mobile.png",
+        "description": "移动端入口构图"
+      }
+    ],
+    "checks": [
+      {
+        "id": "matrix.check.schema",
+        "type": "schema",
+        "status": "pass",
+        "message": "WorldSpec 通过 world-spec.schema.json 校验。",
+        "evidence": [
+          "qa/islands/determinant-plaza/validation.json"
+        ]
+      },
+      {
+        "id": "matrix.check.ids",
+        "type": "id-uniqueness",
+        "status": "pass",
+        "message": "实体、交互、评估、遥测 ID 均唯一。",
+        "evidence": [
+          "qa/islands/determinant-plaza/ids.json"
+        ]
+      },
+      {
+        "id": "matrix.check.refs",
+        "type": "reference-integrity",
+        "status": "pass",
+        "message": "所有 targetEntityIds、assessmentRef、assetRef 均可解析。",
+        "evidence": [
+          "qa/islands/determinant-plaza/refs.json"
+        ]
+      },
+      {
+        "id": "matrix.check.coverage",
+        "type": "knowledge-coverage",
+        "status": "pass",
+        "message": "四个知识点均有实体、交互、评估三件套。",
+        "evidence": [
+          "qa/islands/determinant-plaza/coverage.json"
+        ]
+      },
+      {
+        "id": "matrix.check.objectives",
+        "type": "objective-alignment",
+        "status": "pass",
+        "message": "三个目标都能在本岛找到对应证据。",
+        "evidence": [
+          "qa/islands/determinant-plaza/objectives.json"
+        ]
+      },
+      {
+        "id": "matrix.check.assessment",
+        "type": "assessment-alignment",
+        "status": "pass",
+        "message": "门禁评估测的是行列式与可逆性，与目标一致。",
+        "evidence": [
+          "qa/islands/determinant-plaza/assessment.json"
+        ]
+      },
+      {
+        "id": "matrix.check.connectivity",
+        "type": "connectivity",
+        "status": "pass",
+        "message": "入口到出口连通，所有交互点可达。",
+        "evidence": [
+          "qa/islands/determinant-plaza/nav.json"
+        ]
+      },
+      {
+        "id": "matrix.check.narrative",
+        "type": "narrative-continuity",
+        "status": "pass",
+        "message": "入口状态接上变换之城，出口状态接上特征向量大道。",
+        "evidence": [
+          "qa/islands/determinant-plaza/narrative.json"
+        ]
+      },
+      {
+        "id": "matrix.check.style",
+        "type": "style-consistency",
+        "status": "pass",
+        "message": "材质角色全部来自世界圣经，无自创角色。",
+        "evidence": [
+          "qa/islands/determinant-plaza/style.json"
+        ]
+      },
+      {
+        "id": "matrix.check.budget",
+        "type": "budget",
+        "status": "pass",
+        "message": "估算与实测均在单岛预算内。",
+        "evidence": [
+          "qa/islands/determinant-plaza/budget.json"
+        ]
+      },
+      {
+        "id": "matrix.check.perf",
+        "type": "performance",
+        "status": "pass",
+        "message": "桌面 58 FPS，移动端 51 FPS。",
+        "evidence": [
+          "qa/islands/determinant-plaza/perf.json"
+        ]
+      },
+      {
+        "id": "matrix.check.a11y",
+        "type": "accessibility",
+        "status": "pass",
+        "message": "对比度 7.2，触控目标 48px，支持键盘与减少动态。",
+        "evidence": [
+          "qa/islands/determinant-plaza/a11y.json"
+        ]
+      },
+      {
+        "id": "matrix.check.smoke",
+        "type": "runtime-smoke",
+        "status": "pass",
+        "message": "加载、交互、门禁、退出全流程无报错。",
+        "evidence": [
+          "qa/islands/determinant-plaza/smoke.log"
+        ]
+      },
+      {
+        "id": "matrix.check.visual",
+        "type": "visual-regression",
+        "status": "warn",
+        "message": "移动端入口构图与基线有 3.2% 差异，在阈值内。",
+        "evidence": [
+          "qa/islands/determinant-plaza/visual.json"
+        ]
+      },
+      {
+        "id": "matrix.check.pedagogy",
+        "type": "pedagogical-review",
+        "status": "pass",
+        "message": "交互顺序符合从测量到预测再到迁移的难度阶梯。",
+        "evidence": [
+          "qa/islands/determinant-plaza/pedagogy.md"
+        ]
+      }
+    ],
+    "knownRisks": [
+      "移动端面积网格的实例数量仍然偏高，低端机可能掉到 45 FPS。",
+      "语音教回去依赖浏览器录音权限，部分课堂环境会被禁用。",
+      "零空间深井的视觉隐喻可能让学习者误以为零空间是一个地点而不是集合。",
+      "行列式门禁的数值题只有一道，重复尝试时可能记住答案。"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "id": "matrix.src.textbook",
+        "title": "线性代数及其应用（第五版）",
+        "url": "https://example.com/linear-algebra",
+        "accessedAt": "2026-12-04T09:00:00Z"
+      },
+      {
+        "id": "matrix.src.3b1b",
+        "title": "Essence of Linear Algebra",
+        "url": "https://www.3blue1brown.com/topics/linear-algebra",
+        "accessedAt": "2026-12-04T09:10:00Z"
+      }
+    ],
+    "assumptions": [
+      "学习者已经知道 2×2 矩阵的乘法",
+      "学习者能理解面积与绝对值的概念"
+    ],
+    "unresolved": [
+      "零空间深井的隐喻是否需要改成‘投影阴影’更准确，待教学评审确认。",
+      "语音教回去在无麦克风环境下的替代方案尚未实现。"
+    ],
+    "confidence": "high"
+  }
+}

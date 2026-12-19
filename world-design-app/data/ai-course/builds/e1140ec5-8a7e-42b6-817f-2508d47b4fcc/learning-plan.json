@@ -1,0 +1,532 @@
+{
+  "planVersion": 2,
+  "title": "初中物理：摆长如何影响单摆周期",
+  "subject": "物理学",
+  "subjectArea": "natural-science",
+  "bigIdea": "课程内容；第一章 单摆和对照实验；第二章 预测、测量与解释；第三章 排除干扰",
+  "essentialQuestions": [
+    "比较摆长的影响时；只改变摆长、保持摆球质量和初始摆角相同。测量变量是周期",
+    "能识别「单摆周期的定义」、「摆长的测量」的定义与关键特征；结合原文定位说明判定依据",
+    "能识别「对照实验的变量」的定义与关键特征；结合原文定位说明判定依据",
+    "能识别「多次往返计时」、「摆长与周期的关系」的定义与关键特征；结合原文定位说明判定依据",
+    "能识别「记录与比较测量结果」的定义与关键特征；结合原文定位说明判定依据",
+    "能识别「质量对照」、「识别混淆变量」的定义与关键特征；结合原文定位说明判定依据"
+  ],
+  "primaryMethodId": "method.workshop-style",
+  "methodRationale": "以讲解与工作坊结合的方式，从原文定义出发组织概念识别与课堂练习。",
+  "difficulty": 3,
+  "learningScope": {
+    "includes": [
+      "课程内容",
+      "第一章 单摆和对照实验",
+      "第二章 预测、测量与解释",
+      "第三章 排除干扰"
+    ],
+    "excludes": []
+  },
+  "prerequisiteGaps": [],
+  "knowledgePoints": [
+    {
+      "id": "kp.course-pendulum-period-trial.t1",
+      "title": "单摆周期的定义",
+      "type": "procedure",
+      "difficulty": 3,
+      "why": "单摆周期是摆球完成一次往返所需的时间，以秒为单位。",
+      "prerequisites": [],
+      "evidence": "学生能在课堂任务中复述「单摆周期的定义」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "单摆周期的定义",
+        "第一章 单摆和对照实验"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-pendulum-period-trial.t2",
+          "type": "part-of",
+          "description": "摆长的测量 与 单摆周期的定义 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "单摆周期是摆球完成一次往返所需的时间，以秒为单位。"
+      ],
+      "content": {
+        "coreClaim": "单摆周期是摆球完成一次往返所需的时间，以秒为单位。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「单摆周期的定义」展开，所属章节为第一章 单摆和对照实验；原文定位：第一章 单摆和对照实验 / 1.1 单摆周期的定义 · 第11行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    },
+    {
+      "id": "kp.course-pendulum-period-trial.t2",
+      "title": "摆长的测量",
+      "type": "procedure",
+      "difficulty": 3,
+      "why": "摆长是悬点到摆球质心的距离。调整悬线长度时，要把摆球半径计入摆长。",
+      "prerequisites": [
+        "kp.course-pendulum-period-trial.t1"
+      ],
+      "evidence": "学生能在课堂任务中复述「摆长的测量」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "摆长的测量",
+        "第一章 单摆和对照实验"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-pendulum-period-trial.t3",
+          "type": "part-of",
+          "description": "对照实验的变量 与 摆长的测量 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "摆长是悬点到摆球质心的距离。调整悬线长度时，要把摆球半径计入摆长。"
+      ],
+      "content": {
+        "coreClaim": "摆长是悬点到摆球质心的距离。调整悬线长度时，要把摆球半径计入摆长。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「摆长的测量」展开，所属章节为第一章 单摆和对照实验；原文定位：第一章 单摆和对照实验 / 1.2 摆长的测量 · 第14行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    },
+    {
+      "id": "kp.course-pendulum-period-trial.t3",
+      "title": "对照实验的变量",
+      "type": "procedure",
+      "difficulty": 3,
+      "why": "资料将「对照实验的变量」列为第一章 单摆和对照实验的知识点，依据见来源引用。",
+      "prerequisites": [
+        "kp.course-pendulum-period-trial.t2"
+      ],
+      "evidence": "学生能在课堂任务中复述「对照实验的变量」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "对照实验的变量",
+        "第一章 单摆和对照实验"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-pendulum-period-trial.t4",
+          "type": "part-of",
+          "description": "多次往返计时 与 对照实验的变量 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [],
+      "content": {
+        "coreClaim": "「对照实验的变量」的核心结论以教材原文为准。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「对照实验的变量」展开，所属章节为第一章 单摆和对照实验；原文定位：无。该知识点的完整解释需结合教材上下文复核。"
+      }
+    },
+    {
+      "id": "kp.course-pendulum-period-trial.t4",
+      "title": "多次往返计时",
+      "type": "procedure",
+      "difficulty": 3,
+      "why": "选择 25、50、100 厘米的摆长，在相同小摆角下分别测量完成十次往返所需的时间。每组总时间除以十，求得平均每次周期。",
+      "prerequisites": [
+        "kp.course-pendulum-period-trial.t3"
+      ],
+      "evidence": "学生能在课堂任务中复述「多次往返计时」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "多次往返计时",
+        "第二章 预测、测量与解释"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-pendulum-period-trial.t5",
+          "type": "part-of",
+          "description": "摆长与周期的关系 与 多次往返计时 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "选择 25、50、100 厘米的摆长，在相同小摆角下分别测量完成十次往返所需的时间。每组总时间除以十，求得平均每次周期。"
+      ],
+      "content": {
+        "coreClaim": "选择 25、50、100 厘米的摆长，在相同小摆角下分别测量完成十次往返所需的时间。每组总时间除以十，求得平均每次周期。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「多次往返计时」展开，所属章节为第二章 预测、测量与解释；原文定位：第二章 预测、测量与解释 / 2.1 多次往返计时 · 第22行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    },
+    {
+      "id": "kp.course-pendulum-period-trial.t5",
+      "title": "摆长与周期的关系",
+      "type": "relation",
+      "difficulty": 3,
+      "why": "小摆角条件下，摆长越长，周期越长。摆长从 25 厘米变为 100 厘米，单次周期约变成两倍。",
+      "prerequisites": [
+        "kp.course-pendulum-period-trial.t4"
+      ],
+      "evidence": "学生能在课堂任务中复述「摆长与周期的关系」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "摆长与周期的关系",
+        "第二章 预测、测量与解释"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-pendulum-period-trial.t6",
+          "type": "part-of",
+          "description": "记录与比较测量结果 与 摆长与周期的关系 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "小摆角条件下，摆长越长，周期越长。摆长从 25 厘米变为 100 厘米，单次周期约变成两倍。"
+      ],
+      "content": {
+        "coreClaim": "小摆角条件下，摆长越长，周期越长。摆长从 25 厘米变为 100 厘米，单次周期约变成两倍。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「摆长与周期的关系」展开，所属章节为第二章 预测、测量与解释；原文定位：第二章 预测、测量与解释 / 2.2 摆长与周期的关系 · 第25行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    },
+    {
+      "id": "kp.course-pendulum-period-trial.t6",
+      "title": "记录与比较测量结果",
+      "type": "procedure",
+      "difficulty": 3,
+      "why": "每组记录摆长、往返次数和总时间，比较计算所得的周期，并说明观测是否支持预测。",
+      "prerequisites": [
+        "kp.course-pendulum-period-trial.t5"
+      ],
+      "evidence": "学生能在课堂任务中复述「记录与比较测量结果」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "记录与比较测量结果",
+        "第二章 预测、测量与解释"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-pendulum-period-trial.t7",
+          "type": "part-of",
+          "description": "质量对照 与 记录与比较测量结果 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "每组记录摆长、往返次数和总时间，比较计算所得的周期，并说明观测是否支持预测。"
+      ],
+      "content": {
+        "coreClaim": "每组记录摆长、往返次数和总时间，比较计算所得的周期，并说明观测是否支持预测。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「记录与比较测量结果」展开，所属章节为第二章 预测、测量与解释；原文定位：第二章 预测、测量与解释 / 2.3 记录与比较测量结果 · 第28行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    },
+    {
+      "id": "kp.course-pendulum-period-trial.t7",
+      "title": "质量对照",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "保持摆长与小摆角相同，仅替换摆球质量，比较测得的周期，检查质量是否影响周期。",
+      "prerequisites": [
+        "kp.course-pendulum-period-trial.t6"
+      ],
+      "evidence": "学生能在课堂任务中复述「质量对照」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "质量对照",
+        "第三章 排除干扰"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [],
+      "sourceRefs": [
+        "保持摆长与小摆角相同，仅替换摆球质量，比较测得的周期，检查质量是否影响周期。"
+      ],
+      "content": {
+        "coreClaim": "保持摆长与小摆角相同，仅替换摆球质量，比较测得的周期，检查质量是否影响周期。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「质量对照」展开，所属章节为第三章 排除干扰；原文定位：第三章 排除干扰 / 3.1 质量对照 · 第33行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    }
+  ],
+  "goals": [
+    {
+      "id": "goal.1",
+      "objective": "对照教材原文，识别「单摆周期的定义」、「摆长的测量」、「对照实验的变量」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-pendulum-period-trial.t1",
+        "kp.course-pendulum-period-trial.t2",
+        "kp.course-pendulum-period-trial.t3"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「单摆周期的定义」、「摆长的测量」、「对照实验的变量」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「单摆周期的定义」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.1.m1",
+          "statement": "把「单摆周期的定义」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「单摆周期的定义」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-pendulum-period-trial.t1"
+        },
+        {
+          "id": "goal.1.m2",
+          "statement": "混淆「单摆周期的定义」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「单摆周期的定义」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-pendulum-period-trial.t1"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 单摆周期的定义 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 单摆周期的定义 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.1.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    },
+    {
+      "id": "goal.2",
+      "objective": "对照教材原文，识别「多次往返计时」、「摆长与周期的关系」、「记录与比较测量结果」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-pendulum-period-trial.t4",
+        "kp.course-pendulum-period-trial.t5",
+        "kp.course-pendulum-period-trial.t6"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「多次往返计时」、「摆长与周期的关系」、「记录与比较测量结果」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「多次往返计时」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.1"
+      ],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.2.m1",
+          "statement": "把「多次往返计时」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「多次往返计时」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-pendulum-period-trial.t4"
+        },
+        {
+          "id": "goal.2.m2",
+          "statement": "混淆「多次往返计时」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「多次往返计时」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-pendulum-period-trial.t4"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 多次往返计时 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 多次往返计时 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.2.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    },
+    {
+      "id": "goal.3",
+      "objective": "对照教材原文，识别「质量对照」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-pendulum-period-trial.t7"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「质量对照」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「质量对照」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.2"
+      ],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.3.m1",
+          "statement": "把「质量对照」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「质量对照」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-pendulum-period-trial.t7"
+        },
+        {
+          "id": "goal.3.m2",
+          "statement": "混淆「质量对照」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「质量对照」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-pendulum-period-trial.t7"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 质量对照 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 质量对照 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.3.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    }
+  ],
+  "lessonFlow": [
+    {
+      "id": "beat.1",
+      "phase": "launch",
+      "minutes": 12,
+      "title": "主题引入",
+      "teacherMove": "呈现课程主题与本章问题，激活已有认识。",
+      "studentMove": "阅读原文段落，写下对核心概念的初步理解。",
+      "artifact": "概念猜测卡",
+      "checkpoint": "能说出本章要解决的核心问题。",
+      "goalIds": [
+        "goal.1"
+      ]
+    },
+    {
+      "id": "beat.2",
+      "phase": "practice",
+      "minutes": 22,
+      "title": "概念识别与练习",
+      "teacherMove": "对照原文定义示范识别要点，组织课堂练习。",
+      "studentMove": "按定义逐项核对知识点并完成练习记录。",
+      "artifact": "课堂练习记录单",
+      "checkpoint": "知识点判定与原文依据一致。",
+      "goalIds": [
+        "goal.1",
+        "goal.2",
+        "goal.3"
+      ]
+    },
+    {
+      "id": "beat.3",
+      "phase": "feedback",
+      "minutes": 13,
+      "title": "反馈核对",
+      "teacherMove": "抽取典型作答，对照原文定义讲评。",
+      "studentMove": "根据反馈修正判断，标注遗漏的限定条件。",
+      "artifact": "订正记录",
+      "checkpoint": "误解点被识别并纠正。",
+      "goalIds": [
+        "goal.1",
+        "goal.2",
+        "goal.3"
+      ]
+    },
+    {
+      "id": "beat.4",
+      "phase": "transfer",
+      "minutes": 13,
+      "title": "迁移应用",
+      "teacherMove": "给出新的同类情境任务。",
+      "studentMove": "独立迁移知识点，说明适用条件与边界。",
+      "artifact": "迁移任务单",
+      "checkpoint": "能在新情境中正确应用知识点。",
+      "goalIds": [
+        "goal.3"
+      ]
+    }
+  ],
+  "timeBudget": {
+    "intro": 12,
+    "practice": 22,
+    "feedback": 13,
+    "transfer": 13
+  },
+  "warnings": [
+    "误解、世界化三件套、证据量规等脚手架字段由确定性适配层补全，需人工复核；事实性内容仅来自输入资料。"
+  ]
+}

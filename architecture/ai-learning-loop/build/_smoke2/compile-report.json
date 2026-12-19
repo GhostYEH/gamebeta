@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "worldId": "world.world-modern-history",
+  "courseId": "course.world-modern-history",
+  "chapterId": "chap.course-world-modern-history.1",
+  "revision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "mode": "generic",
+  "specHash": "c341aaac022daa25ac5b048ed60b10815baf9dfbffb1a2e5e9c02a9e785c0c2c",
+  "addedFields": [
+    "revision",
+    "chapters",
+    "expansion",
+    "compatibility",
+    "dialogues"
+  ],
+  "counts": {
+    "regions": 7,
+    "buildings": 4,
+    "interiors": 2,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "interactables": 7,
+    "portals": 4,
+    "assetReferences": 39,
+    "manifestAssets": 39
+  },
+  "unreferencedAssets": 0,
+  "warnings": [],
+  "errors": []
+}

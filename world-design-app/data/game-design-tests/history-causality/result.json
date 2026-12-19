@@ -1,0 +1,35 @@
+{
+  "summary": {
+    "designId": "gd-d4e12c3b878d",
+    "gameTitle": "工业革命先发之谜调查",
+    "subject": "历史学",
+    "topic": "工业革命为什么首先发生在英国",
+    "quality": "review",
+    "generationMode": "llm",
+    "tasks": 4,
+    "levels": 2,
+    "objects": 16,
+    "rewards": 4,
+    "modes": [
+      "exploration",
+      "challenge"
+    ],
+    "taskTypes": [
+      "classification",
+      "matching",
+      "diagnosis",
+      "challenge"
+    ],
+    "playableTasks": 0,
+    "plannedTasks": 4,
+    "unsupportedTasks": 0
+  },
+  "model": "deepseek-v4.1-flash",
+  "usage": {
+    "completion_tokens": 5817,
+    "prompt_tokens": 5090,
+    "source": "upstream",
+    "total_tokens": 10907
+  },
+  "elapsedMs": 38540
+}

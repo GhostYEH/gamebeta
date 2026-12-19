@@ -1,0 +1,133 @@
+{
+  "templateId": "tpl.historic",
+  "worldId": "world.history.modern-china",
+  "chapterId": "chap.history.modern.opening",
+  "courseId": "course.history.modern-china",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 4,
+    "boundPoints": 4,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.historic.outer-quarter",
+    "placed": 0
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.historic.a",
+      "regionId": "region.historic.archive-quarter",
+      "interactableId": "int.historic.slot.slot-a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.his.1",
+      "objectiveIds": [
+        "goal.his.1",
+        "goal.his.2"
+      ],
+      "assessmentId": "assess.goal-his-1.slot-a",
+      "evidenceId": "ev.goal-his-1.slot-a",
+      "knowledgePointIds": [
+        "kp.his.treaty",
+        "kp.his.revolution"
+      ],
+      "sourceKpIds": [
+        "kp.his.treaty",
+        "kp.his.revolution"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "argument",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.historic.b",
+      "regionId": "region.historic.council-quarter",
+      "interactableId": "int.historic.slot.slot-b",
+      "activityId": "act.historic.slot-b",
+      "objectiveId": "goal.his.3",
+      "objectiveIds": [
+        "goal.his.3"
+      ],
+      "assessmentId": "assess.goal-his-3.slot-b",
+      "evidenceId": "ev.goal-his-3.slot-b",
+      "knowledgePointIds": [
+        "kp.his.new-culture"
+      ],
+      "sourceKpIds": [
+        "kp.his.new-culture"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "argument",
+        "affect",
+        "metacognition"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.historic.c",
+      "regionId": "region.historic.market-lane",
+      "interactableId": "int.historic.slot.slot-c",
+      "activityId": "act.historic.slot-c",
+      "objectiveId": "goal.his.2",
+      "objectiveIds": [
+        "goal.his.2"
+      ],
+      "assessmentId": "assess.goal-his-2.slot-c",
+      "evidenceId": "ev.goal-his-2.slot-c",
+      "knowledgePointIds": [
+        "kp.his.self-strengthen"
+      ],
+      "sourceKpIds": [
+        "kp.his.self-strengthen"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "argument",
+        "affect",
+        "process"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.historic.climax",
+      "regionId": "region.historic.old-tower",
+      "interactableId": "int.historic.slot.slot-climax",
+      "activityId": "act.historic.slot-climax",
+      "objectiveId": "goal.his.1",
+      "objectiveIds": [
+        "goal.his.1"
+      ],
+      "assessmentId": "assess.goal-his-1.slot-climax",
+      "evidenceId": "ev.goal-his-1.slot-climax",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 5,
+    "assessments": 5,
+    "coverage": 4
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "total": 3,
+  "bound": 3,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t1",
+      "title": "来源分级与外部考订",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t2",
+      "title": "内容互证与反证",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t3",
+      "title": "处理主观性与记忆偏差",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.climax",
+      "activityId": "act.historic.slot-climax",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.goal-1.slot-climax",
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1"
+    }
+  ]
+}

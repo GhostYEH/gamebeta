@@ -1,0 +1,46 @@
+{
+  "total": 3,
+  "bound": 3,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.t1",
+      "title": "周期公式",
+      "kind": "parameter",
+      "status": "bound",
+      "slotId": "slot.lab.a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "chapterId": "chap.course-topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.1"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.t2",
+      "title": "平方根关系",
+      "kind": "relation",
+      "status": "bound",
+      "slotId": "slot.lab.a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "chapterId": "chap.course-topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.1"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.t3",
+      "title": "实验测量要点",
+      "kind": "procedure",
+      "status": "bound",
+      "slotId": "slot.lab.b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "chapterId": "chap.course-topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.1"
+    }
+  ]
+}

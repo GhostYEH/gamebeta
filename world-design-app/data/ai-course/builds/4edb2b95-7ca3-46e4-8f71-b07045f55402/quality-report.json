@@ -1,0 +1,251 @@
+{
+  "ok": true,
+  "bundleId": "world.linear-algebra",
+  "metrics": [
+    {
+      "id": "blank-area-ratio",
+      "label": "空白区域占比",
+      "value": 0.9236,
+      "unit": "ratio",
+      "threshold": "≤0.80 pass / ≤0.95 warn / 否则 fail",
+      "gate": false,
+      "status": "warn",
+      "method": "按区域 bounds 总面积与建筑/地标 footprint 占地估算；footprint 重叠未做并集，占用面积偏保守。"
+    },
+    {
+      "id": "building-density",
+      "label": "建筑密度",
+      "value": 0.044,
+      "unit": "buildings/100m²",
+      "threshold": "0<d≤1.5 pass / ≤3 warn / 否则 fail",
+      "gate": false,
+      "status": "pass",
+      "method": "建筑 4 座 / 可玩面积 9100 m²。"
+    },
+    {
+      "id": "road-connectivity",
+      "label": "道路连通性",
+      "value": 1,
+      "unit": "ratio",
+      "threshold": "1.0 pass / ≥0.8 warn / 否则 fail",
+      "gate": true,
+      "status": "pass",
+      "method": "基于 regions[].connections 与 paths[].from/to 建无向图；7/7 区域至少有一条邻接边。"
+    },
+    {
+      "id": "asset-duplication",
+      "label": "资产重复率",
+      "value": 0.6535,
+      "unit": "ratio",
+      "threshold": "≤0.85 pass / ≤0.95 warn / 否则 fail",
+      "gate": true,
+      "status": "pass",
+      "method": "实例 127 / 唯一资产 44；重复实例为模块化外壳的合法复用，阈值按基线最大复用率标定。"
+    },
+    {
+      "id": "asset-category-variety",
+      "label": "资产类别丰富度",
+      "value": 0.1818,
+      "unit": "ratio",
+      "threshold": "≥0.15 pass / ≥0.08 warn / 否则 fail",
+      "gate": false,
+      "status": "pass",
+      "method": "索引类别 8 种 / 唯一资产 44 件。"
+    },
+    {
+      "id": "npc-distribution",
+      "label": "NPC 区域覆盖率",
+      "value": 0.4286,
+      "unit": "ratio",
+      "threshold": "覆盖率 ≥0.40 pass / ≥0.20 warn / 否则 fail",
+      "gate": false,
+      "status": "pass",
+      "method": "口径（2026-12-06 标定）：覆盖率 = 至少 1 名 NPC 的室外区域数 / 室外区域总数。原 1−stddev/mean 均衡度口径在 5 NPC/7 区域结构下天然趋零、无区分度，故弃用；室内 NPC 不计入室外覆盖率。每区域计数：[1,1,0,0,0,1,0]。"
+    },
+    {
+      "id": "missing-collision",
+      "label": "缺失碰撞资产数",
+      "value": 0,
+      "unit": "assets",
+      "threshold": "0 pass / ≤2 warn / 否则 fail",
+      "gate": true,
+      "status": "pass",
+      "method": "检查 44 件资产的 collisionStatus / runtime.collision；有效状态含 embedded、proxy-valid、not-required。"
+    },
+    {
+      "id": "model-face-count",
+      "label": "模型三角面总数",
+      "value": 101524,
+      "unit": "triangles",
+      "threshold": "≤visibleMax pass / ≤totalSceneMax warn / 否则 fail",
+      "gate": false,
+      "status": "pass",
+      "method": "按实例数×单件三角面汇总；已联表 44 件资产。"
+    },
+    {
+      "id": "draw-calls",
+      "label": "估算 DrawCall 总数",
+      "value": 289,
+      "unit": "draw-calls",
+      "threshold": "≤visibleMax pass / ≤1.5×visibleMax warn / 否则 fail",
+      "gate": false,
+      "status": "warn",
+      "method": "按实例数×单件 DrawCall 估算（合并 MultiMesh 前的原始值）；已联表 44 件资产。"
+    },
+    {
+      "id": "lod-status",
+      "label": "LOD 覆盖率",
+      "value": 0,
+      "unit": "ratio",
+      "threshold": "无 required 缺 LOD 即 pass，否则 warn",
+      "gate": false,
+      "status": "warn",
+      "method": "LOD0 轻量模型可不含多级 LOD；3 件被标记 recommendedLod=required 但尚无后续 LOD。"
+    },
+    {
+      "id": "region-reachability",
+      "label": "区域可达率",
+      "value": 1,
+      "unit": "ratio",
+      "threshold": "1.0 pass / ≥0.8 warn / 否则 fail",
+      "gate": true,
+      "status": "pass",
+      "method": "从出生场景 region.academy.south-gate 沿 connections/paths BFS；可达 7/7 个室外区域。"
+    },
+    {
+      "id": "structural-integrity",
+      "label": "结构完整性",
+      "value": 1,
+      "unit": "ratio",
+      "threshold": "1.0 pass / ≥0.95 warn / 否则 fail",
+      "gate": true,
+      "status": "pass",
+      "method": "引用检查 43/43 通过；schema 校验器交叉核对：errors=0 warnings=0"
+    },
+    {
+      "id": "knowledge-coverage",
+      "label": "知识点承载覆盖率",
+      "value": 1,
+      "unit": "ratio",
+      "threshold": "complete=true 且 bound+pending>0 pass；否则 fail（列出未承载知识点）",
+      "gate": true,
+      "status": "pass",
+      "method": "bound=6/6，pending=0；必学知识点已绑定或已有可执行扩容计划。"
+    }
+  ],
+  "summary": {
+    "pass": 10,
+    "warn": 3,
+    "fail": 0,
+    "score": 0.8846,
+    "gateFail": 0,
+    "advisoryFail": 0
+  },
+  "calibration": {
+    "bundleSet": [
+      "world.rank-basin",
+      "world.physics.mechanics",
+      "world.template.academy",
+      "world.template.laboratory",
+      "world.template.workshop",
+      "world.template.historic",
+      "world.template.nature",
+      "world.template.nexus"
+    ],
+    "perMetric": {
+      "blank-area-ratio": {
+        "min": 0.7145,
+        "p50": 0.9288,
+        "max": 0.9433,
+        "threshold": "≤0.80 pass / ≤0.95 warn / 否则 fail",
+        "gate": false
+      },
+      "building-density": {
+        "min": 0.0231,
+        "p50": 0.044,
+        "max": 0.051,
+        "threshold": "0<d≤1.5 pass / ≤3 warn / 否则 fail",
+        "gate": false
+      },
+      "road-connectivity": {
+        "min": 1,
+        "p50": 1,
+        "max": 1,
+        "threshold": "1.0 pass / ≥0.8 warn / 否则 fail",
+        "gate": true
+      },
+      "asset-duplication": {
+        "min": 0.4524,
+        "p50": 0.6695,
+        "max": 0.7404,
+        "threshold": "≤0.85 pass / ≤0.95 warn / 否则 fail",
+        "gate": true
+      },
+      "asset-category-variety": {
+        "min": 0.0926,
+        "p50": 0.2051,
+        "max": 0.2609,
+        "threshold": "≥0.15 pass / ≥0.08 warn / 否则 fail",
+        "gate": false
+      },
+      "npc-distribution": {
+        "min": 0.3333,
+        "p50": 0.4286,
+        "max": 0.7143,
+        "threshold": "覆盖率 ≥0.40 pass / ≥0.20 warn / 否则 fail",
+        "gate": false
+      },
+      "missing-collision": {
+        "min": 0,
+        "p50": 0,
+        "max": 0,
+        "threshold": "0 pass / ≤2 warn / 否则 fail",
+        "gate": true
+      },
+      "model-face-count": {
+        "min": 8983,
+        "p50": 88476,
+        "max": 113158,
+        "threshold": "≤visibleMax pass / ≤totalSceneMax warn / 否则 fail",
+        "gate": false
+      },
+      "draw-calls": {
+        "min": 89,
+        "p50": 262,
+        "max": 358,
+        "threshold": "≤visibleMax pass / ≤1.5×visibleMax warn / 否则 fail",
+        "gate": false
+      },
+      "lod-status": {
+        "min": 0,
+        "p50": 0,
+        "max": 0,
+        "threshold": "无 required 缺 LOD 即 pass，否则 warn",
+        "gate": false
+      },
+      "region-reachability": {
+        "min": 1,
+        "p50": 1,
+        "max": 1,
+        "threshold": "1.0 pass / ≥0.8 warn / 否则 fail",
+        "gate": true
+      },
+      "structural-integrity": {
+        "min": 1,
+        "p50": 1,
+        "max": 1,
+        "threshold": "1.0 pass / ≥0.95 warn / 否则 fail",
+        "gate": true
+      },
+      "knowledge-coverage": {
+        "min": null,
+        "p50": null,
+        "max": null,
+        "threshold": "complete=true 且 bound+pending>0 pass；否则 fail（列出未承载知识点）",
+        "gate": true
+      }
+    }
+  },
+  "programmatic": true,
+  "visualAuditRequired": true
+}

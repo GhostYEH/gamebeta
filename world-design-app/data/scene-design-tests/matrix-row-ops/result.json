@@ -1,0 +1,28 @@
+{
+  "sceneDesignId": "sd-e7ad21518205",
+  "grammar": "workshop",
+  "biome": "industrial",
+  "focal": "matrix-board",
+  "focalTitle": "主矩阵 A 与目标行操作",
+  "generationMode": "llm",
+  "model": "deepseek-v4.1-flash",
+  "quality": "pass",
+  "validation": "pass",
+  "counts": {
+    "entities": 26,
+    "interactive": 11,
+    "props": 3,
+    "ambientEntities": 0,
+    "assets": 14
+  },
+  "blockout": "allowed-after-blockout",
+  "route": [
+    "scene.obj.task-1.target.1",
+    "scene.obj.task-2.tool.1",
+    "scene.obj.task-2.target.2",
+    "scene.obj.task-3.target.1",
+    "scene.obj.task-3.target.2",
+    "scene.obj.task-3.target.3"
+  ],
+  "elapsedMs": 39787
+}

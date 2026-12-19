@@ -1,0 +1,109 @@
+{
+  "templateId": "tpl.laboratory",
+  "worldId": "world.organic-chemistry",
+  "chapterId": "chap.organic.base",
+  "courseId": "course.organic-chemistry",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 4,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.lab.a",
+      "regionId": "region.lab.mechanics-yard",
+      "interactableId": "int.lab.slot.slot-a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "obj.act.lab.slot-a",
+      "assessmentId": "assess.obj-act-lab-slot-a",
+      "evidenceId": "ev.obj-act-lab-slot-a",
+      "knowledgePointIds": [
+        "kp.organic.group"
+      ],
+      "sourceKpIds": [
+        "kp.organic.group"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "parameter",
+        "relation",
+        "process"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.lab.b",
+      "regionId": "region.lab.analysis-yard",
+      "interactableId": "int.lab.slot.slot-b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "obj.act.lab.slot-b",
+      "assessmentId": "assess.obj-act-lab-slot-b",
+      "evidenceId": "ev.obj-act-lab-slot-b",
+      "knowledgePointIds": [
+        "kp.organic.hybrid",
+        "kp.organic.sn"
+      ],
+      "sourceKpIds": [
+        "kp.organic.hybrid",
+        "kp.organic.sn"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "procedure",
+        "parameter",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.lab.c",
+      "regionId": "region.lab.test-track",
+      "interactableId": "int.lab.slot.slot-c",
+      "activityId": "act.lab.slot-c",
+      "objectiveId": "obj.act.lab.slot-c",
+      "assessmentId": "assess.obj-act-lab-slot-c",
+      "evidenceId": "ev.obj-act-lab-slot-c",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 2,
+      "accepts": [
+        "procedure",
+        "process",
+        "metacognition"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.lab.climax",
+      "regionId": "region.lab.force-core",
+      "interactableId": "int.lab.slot.slot-climax",
+      "activityId": "act.lab.slot-climax",
+      "objectiveId": "obj.act.lab.slot-climax",
+      "assessmentId": "assess.obj-act-lab-slot-climax",
+      "evidenceId": "ev.obj-act-lab-slot-climax",
+      "knowledgePointIds": [
+        "kp.organic.isomer"
+      ],
+      "sourceKpIds": [
+        "kp.organic.isomer"
+      ],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 4,
+    "assessments": 4,
+    "coverage": 4
+  }
+}

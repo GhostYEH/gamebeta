@@ -1,0 +1,400 @@
+{
+  "planVersion": 2,
+  "title": "初中物理：摆长如何影响单摆周期",
+  "subject": "物理学",
+  "subjectArea": "natural-science",
+  "bigIdea": "课程内容；第一章：摆的周期与实验设计；第二章：预测、测量与解释；第三章：排除干扰",
+  "essentialQuestions": [
+    "能解释单摆周期；并指出对照实验的自变量、因变量和控制变量",
+    "能再用证据解释摆长对周期的影响；能预测、操作并记录三种摆长的测量结果",
+    "能识别同时更改摆长与摆球质量带来的混淆；并提出修正方案",
+    "能识别「知识点」的定义与关键特征；结合原文定位说明判定依据",
+    "「课程内容」的核心概念如何理解与应用？",
+    "「第一章：摆的周期与实验设计」的核心概念如何理解与应用？"
+  ],
+  "primaryMethodId": "method.workshop-style",
+  "methodRationale": "以讲解与工作坊结合的方式，从原文定义出发组织概念识别与课堂练习。",
+  "difficulty": 3,
+  "learningScope": {
+    "includes": [
+      "课程内容",
+      "第一章：摆的周期与实验设计",
+      "第二章：预测、测量与解释",
+      "第三章：排除干扰"
+    ],
+    "excludes": []
+  },
+  "prerequisiteGaps": [],
+  "knowledgePoints": [
+    {
+      "id": "kp.course-pendulum-period-trial.t1",
+      "title": "知识点",
+      "type": "procedure",
+      "difficulty": 3,
+      "why": "单摆周期是摆球完成一次往返所需的时间。连续计时十次往返，再除以十，可以降低手动计时误差。",
+      "prerequisites": [],
+      "evidence": "学生能在课堂任务中复述「知识点」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "知识点",
+        "第一章：摆的周期与实验设计"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-pendulum-period-trial.t2",
+          "type": "part-of",
+          "description": "知识点 与 知识点 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "单摆周期是摆球完成一次往返所需的时间。连续计时十次往返，再除以十，可以降低手动计时误差。",
+        "对照实验只改变摆长（悬点到摆球质心的距离），保持摆球质量和初始摆角相同。"
+      ],
+      "content": {
+        "coreClaim": "单摆周期是摆球完成一次往返所需的时间。连续计时十次往返，再除以十，可以降低手动计时误差。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「知识点」展开，所属章节为第一章：摆的周期与实验设计；原文定位：第一章：摆的周期与实验设计 / 知识点 · 第9行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    },
+    {
+      "id": "kp.course-pendulum-period-trial.t2",
+      "title": "知识点",
+      "type": "procedure",
+      "difficulty": 3,
+      "why": "分别选择 25、50、100 厘米的摆长，在相同小摆角下各测十次往返，并记录每组时间。",
+      "prerequisites": [
+        "kp.course-pendulum-period-trial.t1"
+      ],
+      "evidence": "学生能在课堂任务中复述「知识点」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "知识点",
+        "第二章：预测、测量与解释"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-pendulum-period-trial.t3",
+          "type": "part-of",
+          "description": "知识点 与 知识点 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "分别选择 25、50、100 厘米的摆长，在相同小摆角下各测十次往返，并记录每组时间。",
+        "小摆角条件下，摆线越长，周期越长。摆长从 25 厘米变为 100 厘米，单次周期大约变为两倍。"
+      ],
+      "content": {
+        "coreClaim": "分别选择 25、50、100 厘米的摆长，在相同小摆角下各测十次往返，并记录每组时间。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「知识点」展开，所属章节为第二章：预测、测量与解释；原文定位：第二章：预测、测量与解释 / 知识点 · 第16行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    },
+    {
+      "id": "kp.course-pendulum-period-trial.t3",
+      "title": "知识点",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "保持摆长与小摆角相同，仅替换摆球质量，比较周期，检查质量是否影响周期。",
+      "prerequisites": [
+        "kp.course-pendulum-period-trial.t2"
+      ],
+      "evidence": "学生能在课堂任务中复述「知识点」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "知识点",
+        "第三章：排除干扰"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [],
+      "sourceRefs": [
+        "保持摆长与小摆角相同，仅替换摆球质量，比较周期，检查质量是否影响周期。"
+      ],
+      "content": {
+        "coreClaim": "保持摆长与小摆角相同，仅替换摆球质量，比较周期，检查质量是否影响周期。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「知识点」展开，所属章节为第三章：排除干扰；原文定位：第三章：排除干扰 / 知识点 · 第23行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    }
+  ],
+  "goals": [
+    {
+      "id": "goal.1",
+      "objective": "对照教材原文，识别「知识点」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-pendulum-period-trial.t1"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「知识点」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「知识点」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.1.m1",
+          "statement": "把「知识点」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「知识点」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-pendulum-period-trial.t1"
+        },
+        {
+          "id": "goal.1.m2",
+          "statement": "混淆「知识点」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「知识点」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-pendulum-period-trial.t1"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 知识点 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 知识点 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.1.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    },
+    {
+      "id": "goal.2",
+      "objective": "对照教材原文，识别「知识点」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-pendulum-period-trial.t2"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「知识点」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「知识点」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.1"
+      ],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.2.m1",
+          "statement": "把「知识点」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「知识点」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-pendulum-period-trial.t2"
+        },
+        {
+          "id": "goal.2.m2",
+          "statement": "混淆「知识点」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「知识点」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-pendulum-period-trial.t2"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 知识点 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 知识点 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.2.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    },
+    {
+      "id": "goal.3",
+      "objective": "对照教材原文，识别「知识点」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-pendulum-period-trial.t3"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「知识点」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「知识点」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.2"
+      ],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.3.m1",
+          "statement": "把「知识点」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「知识点」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-pendulum-period-trial.t3"
+        },
+        {
+          "id": "goal.3.m2",
+          "statement": "混淆「知识点」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「知识点」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-pendulum-period-trial.t3"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 知识点 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 知识点 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.3.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    }
+  ],
+  "lessonFlow": [
+    {
+      "id": "beat.1",
+      "phase": "launch",
+      "minutes": 12,
+      "title": "主题引入",
+      "teacherMove": "呈现课程主题与本章问题，激活已有认识。",
+      "studentMove": "阅读原文段落，写下对核心概念的初步理解。",
+      "artifact": "概念猜测卡",
+      "checkpoint": "能说出本章要解决的核心问题。",
+      "goalIds": [
+        "goal.1"
+      ]
+    },
+    {
+      "id": "beat.2",
+      "phase": "practice",
+      "minutes": 22,
+      "title": "概念识别与练习",
+      "teacherMove": "对照原文定义示范识别要点，组织课堂练习。",
+      "studentMove": "按定义逐项核对知识点并完成练习记录。",
+      "artifact": "课堂练习记录单",
+      "checkpoint": "知识点判定与原文依据一致。",
+      "goalIds": [
+        "goal.1",
+        "goal.2",
+        "goal.3"
+      ]
+    },
+    {
+      "id": "beat.3",
+      "phase": "feedback",
+      "minutes": 13,
+      "title": "反馈核对",
+      "teacherMove": "抽取典型作答，对照原文定义讲评。",
+      "studentMove": "根据反馈修正判断，标注遗漏的限定条件。",
+      "artifact": "订正记录",
+      "checkpoint": "误解点被识别并纠正。",
+      "goalIds": [
+        "goal.1",
+        "goal.2",
+        "goal.3"
+      ]
+    },
+    {
+      "id": "beat.4",
+      "phase": "transfer",
+      "minutes": 13,
+      "title": "迁移应用",
+      "teacherMove": "给出新的同类情境任务。",
+      "studentMove": "独立迁移知识点，说明适用条件与边界。",
+      "artifact": "迁移任务单",
+      "checkpoint": "能在新情境中正确应用知识点。",
+      "goalIds": [
+        "goal.3"
+      ]
+    }
+  ],
+  "timeBudget": {
+    "intro": 12,
+    "practice": 22,
+    "feedback": 13,
+    "transfer": 13
+  },
+  "warnings": [
+    "误解、世界化三件套、证据量规等脚手架字段由确定性适配层补全，需人工复核；事实性内容仅来自输入资料。"
+  ]
+}

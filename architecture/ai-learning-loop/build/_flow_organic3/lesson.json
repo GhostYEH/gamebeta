@@ -1,0 +1,363 @@
+{
+  "schemaVersion": "teaching-lesson/1.0",
+  "lessonId": "lesson.template.organic-chemistry",
+  "worldId": "world.organic-chemistry",
+  "title": "有机化学导论",
+  "subtitle": "模板世界 · 杂化轨道·学习活动",
+  "knowledgePoint": {
+    "id": "kp.course-organic-chemistry.t1",
+    "title": "杂化轨道",
+    "summary": "杂化轨道是指原子中若干能量相近的轨道重新组合形成的等价新轨道。"
+  },
+  "npcId": "npc.gatekeeper",
+  "questId": "quest.organic-chemistry",
+  "estimatedMinutes": 10,
+  "steps": [
+    {
+      "stepId": "intro",
+      "kind": "introduction",
+      "title": "开场：有机化学导论",
+      "speaker": "引导员·有机化学",
+      "pages": [
+        "欢迎来到「有机化学导论」。",
+        "本节先建立核心概念，再用一条原文材料做例题，最后到杂化轨道·学习活动完成实践。"
+      ],
+      "objectives": [
+        "对照教材原文，识别「杂化轨道」、「σ 键与 π 键」、「键极性与官能团」的定义与关键特征，说明其判定依据并完成课堂练习。",
+        "对照教材原文，识别「烷烃与同分异构」、「烯烃与加成反应」、「炔烃与芳香烃」的定义与关键特征，说明其判定依据并完成课堂练习。",
+        "对照教材原文，识别「官能团的识别」的定义与关键特征，说明其判定依据并完成课堂练习。"
+      ]
+    },
+    {
+      "stepId": "concept",
+      "kind": "concept",
+      "title": "核心概念：杂化轨道",
+      "speaker": "引导员·有机化学",
+      "pages": [
+        "杂化轨道：杂化轨道是指原子中若干能量相近的轨道重新组合形成的等价新轨道。",
+        "σ 键与 π 键：σ 键是指沿键轴方向头碰头重叠形成的共价键，轨道重叠程度较大。",
+        "键极性与官能团：键极性：成键原子电负性差异导致电子云分布不均匀，键带有极性。"
+      ],
+      "keyTerms": [
+        {
+          "term": "杂化轨道",
+          "def": "杂化轨道是指原子中若干能量相近的轨道重新组合形成的等价新轨道。"
+        },
+        {
+          "term": "σ 键与 π 键",
+          "def": "σ 键是指沿键轴方向头碰头重叠形成的共价键，轨道重叠程度较大。"
+        },
+        {
+          "term": "键极性与官能团",
+          "def": "键极性：成键原子电负性差异导致电子云分布不均匀，键带有极性。"
+        },
+        {
+          "term": "烷烃与同分异构",
+          "def": "烷烃是指全部以单键相连的饱和烃，通式为 CnH2n+2。"
+        }
+      ]
+    },
+    {
+      "stepId": "explanation",
+      "kind": "explanation",
+      "title": "原理与公式：杂化轨道",
+      "speaker": "引导员·有机化学",
+      "pages": [
+        "杂化轨道是指原子中若干能量相近的轨道重新组合形成的等价新轨道。",
+        "判断这类问题时，先确认对象与条件，再看得出的关系或结论。"
+      ],
+      "formulas": []
+    },
+    {
+      "stepId": "example",
+      "kind": "worked_example",
+      "title": "例题：用原文材料走一遍",
+      "speaker": "引导员·有机化学",
+      "prompt": "用「杂化轨道」的定义，判断下面这段材料在讲什么。",
+      "pages": [
+        "杂化轨道是指原子中若干能量相近的轨道重新组合形成的等价新轨道。"
+      ],
+      "takeaway": "先找对象，再找对象发生的行为，最后核对条件；不要只凭关键词。"
+    },
+    {
+      "stepId": "check",
+      "kind": "knowledge_check",
+      "title": "理解检查",
+      "speaker": "引导员·有机化学",
+      "activityId": "act.organic-chemistry.check",
+      "prompt": "以下材料最直接对应哪个概念？\n杂化轨道是指原子中若干能量相近的轨道重新组合形成的等价新轨道。",
+      "hints": [
+        "先回忆「杂化轨道」的定义。",
+        "把材料中的对象、行为、条件分别圈出来。",
+        "如果两个选项都像，回到原文找限定词。"
+      ],
+      "success": "正确。这段材料在讲「杂化轨道」。",
+      "retry": "再选一次。先判断材料描述的对象，再核对条件。"
+    },
+    {
+      "stepId": "apply",
+      "kind": "application",
+      "title": "场景实践：杂化轨道·学习活动",
+      "speaker": "引导员·有机化学",
+      "pages": [
+        "概念清楚了，去现场动手。",
+        "到杂化轨道·学习活动，把本节知识点卡片放回它所属的章节或结构位置。",
+        "完成后回到导师处总结。"
+      ],
+      "activityId": "act.organic-chemistry.apply",
+      "guidance": "走到「杂化轨道·学习活动」，按 E 打开活动工作台。"
+    },
+    {
+      "stepId": "summary",
+      "kind": "summary",
+      "title": "本节总结",
+      "speaker": "引导员·有机化学",
+      "points": [
+        "杂化轨道：杂化轨道是指原子中若干能量相近的轨道重新组合形成的等价新轨道。",
+        "σ 键与 π 键：σ 键是指沿键轴方向头碰头重叠形成的共价键，轨道重叠程度较大。",
+        "键极性与官能团：键极性：成键原子电负性差异导致电子云分布不均匀，键带有极性。",
+        "烷烃与同分异构：烷烃是指全部以单键相连的饱和烃，通式为 CnH2n+2。"
+      ],
+      "next": "下一节可以继续看「σ 键与 π 键」。",
+      "completion": "你已完成本节：有机化学导论。"
+    }
+  ],
+  "activities": [
+    {
+      "activityId": "act.organic-chemistry.check",
+      "title": "理解检查：杂化轨道",
+      "type": "choice",
+      "knowledgePointId": "kp.course-organic-chemistry.t1",
+      "interaction": {
+        "type": "choice",
+        "validator": "choice",
+        "params": {
+          "prompt": "以下材料最直接对应哪个概念？\n杂化轨道是指原子中若干能量相近的轨道重新组合形成的等价新轨道。",
+          "options": [
+            {
+              "id": "a",
+              "text": "键极性与官能团",
+              "correct": false,
+              "diagnosis": "材料描述的不是「键极性与官能团」，请回到概念定义核对对象与条件。",
+              "remedy": "用“对象 → 行为 → 条件”三步对照原文。"
+            },
+            {
+              "id": "b",
+              "text": "烷烃与同分异构",
+              "correct": false,
+              "diagnosis": "材料描述的不是「烷烃与同分异构」，请回到概念定义核对对象与条件。",
+              "remedy": "用“对象 → 行为 → 条件”三步对照原文。"
+            },
+            {
+              "id": "c",
+              "text": "杂化轨道",
+              "correct": true,
+              "diagnosis": "正确：材料中的对象、行为或条件与该概念一致。"
+            },
+            {
+              "id": "d",
+              "text": "σ 键与 π 键",
+              "correct": false,
+              "diagnosis": "材料描述的不是「σ 键与 π 键」，请回到概念定义核对对象与条件。",
+              "remedy": "用“对象 → 行为 → 条件”三步对照原文。"
+            }
+          ],
+          "success": "正确。这段材料在讲「杂化轨道」。",
+          "failure": "先找材料描述的对象，再核对它发生的行为与条件。"
+        }
+      },
+      "evidence": {
+        "evidenceId": "ev.act.organic-chemistry.check",
+        "rubric": [
+          {
+            "id": "accuracy",
+            "label": "结果正确",
+            "weight": 50
+          },
+          {
+            "id": "independence",
+            "label": "独立完成",
+            "weight": 30
+          },
+          {
+            "id": "hintEconomy",
+            "label": "提示使用",
+            "weight": 20
+          }
+        ]
+      }
+    },
+    {
+      "activityId": "act.organic-chemistry.apply",
+      "title": "场景实践：把本节概念放回课程结构",
+      "type": "sort",
+      "knowledgePointId": "kp.course-organic-chemistry.t1",
+      "interaction": {
+        "type": "sort",
+        "validator": "sort",
+        "params": {
+          "prompt": "把本节的知识点卡片放回它所属的章节或结构位置。",
+          "categories": [
+            {
+              "id": "cat-1",
+              "label": "第一章 有机化合物与化学键"
+            },
+            {
+              "id": "cat-2",
+              "label": "第二章 烃"
+            },
+            {
+              "id": "cat-3",
+              "label": "第三章 立体化学与反应机理"
+            }
+          ],
+          "cards": [
+            {
+              "id": "card-1",
+              "label": "杂化轨道"
+            },
+            {
+              "id": "card-2",
+              "label": "σ 键与 π 键"
+            },
+            {
+              "id": "card-3",
+              "label": "键极性与官能团"
+            },
+            {
+              "id": "card-4",
+              "label": "烷烃与同分异构"
+            },
+            {
+              "id": "card-5",
+              "label": "烯烃与加成反应"
+            },
+            {
+              "id": "card-6",
+              "label": "炔烃与芳香烃"
+            }
+          ],
+          "answer": {
+            "card-1": "cat-1",
+            "card-2": "cat-1",
+            "card-3": "cat-1",
+            "card-4": "cat-2",
+            "card-5": "cat-2",
+            "card-6": "cat-2"
+          },
+          "feedback": "先判断这个知识点在回答哪一类问题，再选择对应的章节位置。",
+          "success": "分类正确。你已经把本节知识点放回课程结构。"
+        }
+      },
+      "evidence": {
+        "evidenceId": "ev.act.organic-chemistry.apply",
+        "rubric": [
+          {
+            "id": "accuracy",
+            "label": "结果正确",
+            "weight": 50
+          },
+          {
+            "id": "independence",
+            "label": "独立完成",
+            "weight": 30
+          },
+          {
+            "id": "hintEconomy",
+            "label": "提示使用",
+            "weight": 20
+          }
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "questId": "quest.organic-chemistry",
+      "title": "有机化学导论",
+      "summary": "完成「有机化学导论」的理解检查与场景实践。",
+      "status": "available",
+      "prerequisites": [],
+      "activityIds": [
+        "act.organic-chemistry.check",
+        "act.organic-chemistry.apply"
+      ],
+      "objectives": [
+        {
+          "objectiveId": "obj.check",
+          "title": "通过理解检查",
+          "activityIds": [
+            "act.organic-chemistry.check"
+          ],
+          "required": true,
+          "knowledgePointIds": [
+            "kp.course-organic-chemistry.t1"
+          ]
+        },
+        {
+          "objectiveId": "obj.apply",
+          "title": "完成场景实践",
+          "activityIds": [
+            "act.organic-chemistry.apply"
+          ],
+          "required": true,
+          "knowledgePointIds": [
+            "kp.course-organic-chemistry.t1",
+            "kp.course-organic-chemistry.t2",
+            "kp.course-organic-chemistry.t3"
+          ]
+        },
+        {
+          "objectiveId": "obj.learning.1",
+          "title": "对照教材原文，识别「杂化轨道」、「σ 键与 π 键」、「键极性与官能团」的定义与关键特征，说明其判定依据并完成课堂练习。",
+          "activityIds": [
+            "act.organic-chemistry.check"
+          ],
+          "required": false,
+          "knowledgePointIds": [
+            "kp.course-organic-chemistry.t1",
+            "kp.course-organic-chemistry.t2",
+            "kp.course-organic-chemistry.t3"
+          ]
+        },
+        {
+          "objectiveId": "obj.learning.2",
+          "title": "对照教材原文，识别「烷烃与同分异构」、「烯烃与加成反应」、「炔烃与芳香烃」的定义与关键特征，说明其判定依据并完成课堂练习。",
+          "activityIds": [
+            "act.organic-chemistry.check"
+          ],
+          "required": false,
+          "knowledgePointIds": [
+            "kp.course-organic-chemistry.t4",
+            "kp.course-organic-chemistry.t5",
+            "kp.course-organic-chemistry.t6"
+          ]
+        }
+      ],
+      "evidence": [],
+      "rewards": {
+        "items": [],
+        "unlockQuests": []
+      },
+      "lessonId": "lesson.template.organic-chemistry"
+    }
+  ],
+  "stationBinding": {
+    "facilityId": null,
+    "interactableId": "int.lab.quest-board",
+    "worldActivityId": "act.organic-chemistry.apply",
+    "lessonActivityId": "act.organic-chemistry.apply",
+    "stationName": "杂化轨道·学习活动",
+    "promptReady": "E 进入杂化轨道·学习活动 · 完成本节实践",
+    "promptLocked": "杂化轨道·学习活动待机 · 先完成课堂理解检查",
+    "promptDone": "实践已完成 · 回导师处听总结",
+    "promptReview": "E 复习 · 杂化轨道·学习活动"
+  },
+  "provenance": {
+    "mode": "deterministic-course-package",
+    "llmGenerated": false,
+    "source": "course-spec + learning-design + game-design",
+    "worldMode": "template",
+    "generatedAt": "2026-12-08T10:21:05.005Z"
+  }
+}

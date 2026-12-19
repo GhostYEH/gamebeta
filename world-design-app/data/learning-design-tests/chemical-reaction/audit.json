@@ -1,0 +1,130 @@
+{
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    {
+      "id": "identity",
+      "status": "pass",
+      "detail": "designId=ld-2e905a762e03"
+    },
+    {
+      "id": "ids.unique",
+      "status": "pass",
+      "detail": "6 个知识点、2 个目标"
+    },
+    {
+      "id": "refs.integrity",
+      "status": "pass",
+      "detail": "引用完整"
+    },
+    {
+      "id": "prerequisites.dag",
+      "status": "pass",
+      "detail": "先修关系无环且顺序合理"
+    },
+    {
+      "id": "objectives.prerequisites",
+      "status": "pass",
+      "detail": "目标先修顺序合理"
+    },
+    {
+      "id": "objectives.verifiable",
+      "status": "pass",
+      "detail": "2 个目标均含可观察动作与证据要求"
+    },
+    {
+      "id": "knowledge.fields",
+      "status": "pass",
+      "detail": "关键概念与掌握证据已检查"
+    },
+    {
+      "id": "knowledge.connected",
+      "status": "pass",
+      "detail": "6 个节点、14 条边、1 个连通分量"
+    },
+    {
+      "id": "knowledge.duplicates",
+      "status": "pass",
+      "detail": "重复对：0"
+    },
+    {
+      "id": "knowledge.count",
+      "status": "pass",
+      "detail": "6 个知识点，平均 10 分钟/个"
+    },
+    {
+      "id": "knowledge.depth-fit",
+      "status": "pass",
+      "detail": "平均 2.8 / 最高 4，上限 4"
+    },
+    {
+      "id": "misconceptions.quality",
+      "status": "pass",
+      "detail": "4 条误解"
+    },
+    {
+      "id": "assessment.aligned",
+      "status": "pass",
+      "detail": "2 个考核与 2 个目标一一对应"
+    },
+    {
+      "id": "teaching.complete",
+      "status": "pass",
+      "detail": "6 条概念解释、6 组示例、8 条联系"
+    },
+    {
+      "id": "subject.consistency",
+      "status": "pass",
+      "detail": "本学科方法命中 6 个知识点；最强外部学科 mathematics 主题词命中 1 个"
+    },
+    {
+      "id": "formulas.fit",
+      "status": "pass",
+      "detail": "2 条公式通过结构检查"
+    },
+    {
+      "id": "source.grounding",
+      "status": "pass",
+      "detail": "6/6 个知识点可追溯到原文"
+    },
+    {
+      "id": "scope.present",
+      "status": "pass",
+      "detail": "包含 5 项，排除 3 项"
+    },
+    {
+      "id": "prerequisite.gaps",
+      "status": "pass",
+      "detail": "1 项先修缺口"
+    },
+    {
+      "id": "audience.fit",
+      "status": "pass",
+      "detail": "高中学习者 / 60 分钟"
+    },
+    {
+      "id": "compatibility.plan-v2",
+      "status": "pass",
+      "detail": "6 个知识点、2 个目标与 V2 完全一致"
+    }
+  ],
+  "stats": {
+    "subjectFamily": "chemistry",
+    "knowledgePoints": 6,
+    "objectives": 2,
+    "misconceptions": 4,
+    "assessments": 2,
+    "formulas": 2,
+    "rules": 12,
+    "relationships": 6,
+    "prerequisiteEdges": 6,
+    "connections": 8,
+    "sourceRefs": 8,
+    "sourceCoverage": 1,
+    "graphComponents": 1,
+    "duplicatePairs": 0,
+    "difficultyMean": 2.8,
+    "difficultyMax": 4
+  }
+}

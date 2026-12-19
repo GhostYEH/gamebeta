@@ -1,0 +1,162 @@
+{
+  "courseId": "course.topic-bbe66a46-6169-4552-815d-d90164c26ff5",
+  "courseName": "摆长如何影响单摆周期",
+  "chapters": 1,
+  "topics": 3,
+  "objectives": 2,
+  "structureReady": true,
+  "usableForWorldGeneration": true,
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    },
+    {
+      "field": "assessmentRequirements",
+      "reason": "资料中未出现练习/考核/评价要求条目。"
+    }
+  ],
+  "warnings": [],
+  "deterministic": false,
+  "llmUsed": true,
+  "llmStatus": "done",
+  "llm": {
+    "provider": "gateway",
+    "model": "deepseek-v4.1-flash",
+    "usage": {
+      "inputTokens": 74,
+      "outputTokens": 226
+    }
+  },
+  "teaching": {
+    "source": "model",
+    "usage": {
+      "inputTokens": 3231,
+      "outputTokens": 1374
+    },
+    "agents": [
+      {
+        "id": "director",
+        "label": "课程导演",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3477
+      },
+      {
+        "id": "visual",
+        "label": "演示与实验计算",
+        "status": "computed",
+        "attempts": 0
+      },
+      {
+        "id": "teacher",
+        "label": "主讲教师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3353
+      },
+      {
+        "id": "check",
+        "label": "随堂测验员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3262
+      },
+      {
+        "id": "game",
+        "label": "游戏设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2395
+      },
+      {
+        "id": "stations",
+        "label": "地图任务设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 5057
+      },
+      {
+        "id": "coach",
+        "label": "迁移教练",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2718
+      }
+    ],
+    "calls": [
+      {
+        "generationStage": "teaching-director",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 438,
+        "outputTokens": 96,
+        "latencyMs": 3476
+      },
+      {
+        "generationStage": "teaching-teacher",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 478,
+        "outputTokens": 309,
+        "latencyMs": 3318
+      },
+      {
+        "generationStage": "teaching-check",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 522,
+        "outputTokens": 168,
+        "latencyMs": 3262
+      },
+      {
+        "generationStage": "teaching-game",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 548,
+        "outputTokens": 235,
+        "latencyMs": 2397
+      },
+      {
+        "generationStage": "teaching-stations",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 518,
+        "outputTokens": 371,
+        "latencyMs": 5059
+      },
+      {
+        "generationStage": "teaching-coach",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 727,
+        "outputTokens": 195,
+        "latencyMs": 2718
+      }
+    ]
+  },
+  "validation": {
+    "courseSpecOk": true,
+    "courseSpecErrors": [],
+    "planSchemaOk": true,
+    "planSchemaErrors": [],
+    "designPlanOk": true,
+    "designPlanErrors": []
+  },
+  "audit": {
+    "status": "pass",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 21
+  }
+}

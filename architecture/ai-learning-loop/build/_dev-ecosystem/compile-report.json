@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "worldId": "world.biology.ecosystem",
+  "courseId": "course.biology.ecosystem",
+  "chapterId": "chap.bio.ecosystem.field",
+  "revision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "mode": "generic",
+  "specHash": "0df6da0f0f249cbf10278514cbbc5791ff854cd672a55dda1e3d583fc52eec47",
+  "addedFields": [
+    "revision",
+    "chapters",
+    "expansion",
+    "compatibility",
+    "dialogues"
+  ],
+  "counts": {
+    "regions": 7,
+    "buildings": 4,
+    "interiors": 2,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "interactables": 7,
+    "portals": 4,
+    "assetReferences": 43,
+    "manifestAssets": 43
+  },
+  "unreferencedAssets": 0,
+  "warnings": [],
+  "errors": []
+}

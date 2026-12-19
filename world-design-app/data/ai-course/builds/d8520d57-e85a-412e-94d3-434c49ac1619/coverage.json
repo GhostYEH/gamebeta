@@ -1,0 +1,80 @@
+{
+  "total": 5,
+  "bound": 5,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t1",
+      "title": "二分查找的有序性前提",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nexus.a",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.1",
+      "regionId": "island.workshop",
+      "interactableId": "int.facility.13.engineering-workbench"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t2",
+      "title": "单调性与二段性判定条件",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nexus.a",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.1",
+      "regionId": "island.workshop",
+      "interactableId": "int.facility.13.engineering-workbench"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t3",
+      "title": "闭区间与半开区间的写法",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nexus.c",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-c",
+      "evidenceId": "ev.discovery.1",
+      "chapterId": "chap.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.1",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t4",
+      "title": "中点计算与溢出防范",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nexus.c",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-c",
+      "evidenceId": "ev.discovery.1",
+      "chapterId": "chap.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.1",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t5",
+      "title": "边界收缩的正确性维护",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nexus.climax",
+      "activityId": "act.discovery.2",
+      "objectiveId": "goal.2",
+      "assessmentId": "assess.goal-2.slot-climax",
+      "evidenceId": "ev.discovery.2",
+      "chapterId": "chap.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.1",
+      "regionId": "island.workshop",
+      "interactableId": "int.facility.30.interactive-workshop"
+    }
+  ]
+}

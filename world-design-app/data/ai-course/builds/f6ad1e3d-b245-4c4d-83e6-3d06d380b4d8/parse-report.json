@@ -1,0 +1,56 @@
+{
+  "courseId": "course.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+  "courseName": "历史课：怎样比较私人日记与官方档案，并核实同一个历史事件？",
+  "chapters": 1,
+  "topics": 3,
+  "objectives": 2,
+  "structureReady": true,
+  "usableForWorldGeneration": true,
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    },
+    {
+      "field": "assessmentRequirements",
+      "reason": "资料中未出现练习/考核/评价要求条目。"
+    }
+  ],
+  "warnings": [],
+  "deterministic": false,
+  "llmUsed": true,
+  "llmStatus": "done",
+  "llm": {
+    "provider": "gateway",
+    "model": "deepseek-v4.1-flash",
+    "usage": {
+      "inputTokens": 77,
+      "outputTokens": 875
+    }
+  },
+  "teaching": {
+    "source": "model",
+    "usage": {
+      "inputTokens": 436,
+      "outputTokens": 2143
+    }
+  },
+  "validation": {
+    "courseSpecOk": true,
+    "courseSpecErrors": [],
+    "planSchemaOk": true,
+    "planSchemaErrors": [],
+    "designPlanOk": true,
+    "designPlanErrors": []
+  },
+  "audit": {
+    "status": "review",
+    "errors": 0,
+    "warnings": 1,
+    "checks": 21
+  }
+}

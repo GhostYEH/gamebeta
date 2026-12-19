@@ -1,0 +1,460 @@
+{
+  "courseId": "course.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+  "courseName": "怎样判断两份史料能不能互相证明？",
+  "chapters": 1,
+  "topics": 3,
+  "objectives": 2,
+  "structureReady": true,
+  "usableForWorldGeneration": true,
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    },
+    {
+      "field": "assessmentRequirements",
+      "reason": "资料中未出现练习/考核/评价要求条目。"
+    }
+  ],
+  "warnings": [],
+  "deterministic": false,
+  "llmUsed": true,
+  "llmStatus": "done",
+  "llm": {
+    "provider": "gateway",
+    "model": "deepseek-v4.1-flash",
+    "usage": {
+      "inputTokens": 492,
+      "outputTokens": 261
+    }
+  },
+  "outline": {
+    "attempts": 1,
+    "requested": 3,
+    "received": 3,
+    "review": {
+      "status": "done",
+      "corrected": 0
+    }
+  },
+  "teaching": {
+    "source": "model",
+    "usage": {
+      "inputTokens": 14708,
+      "outputTokens": 3685
+    },
+    "agents": [
+      {
+        "id": "director",
+        "label": "课程导演",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2342
+      },
+      {
+        "id": "teacher",
+        "label": "主讲教师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 5567
+      },
+      {
+        "id": "check",
+        "label": "随堂测验员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2469
+      },
+      {
+        "id": "visual",
+        "label": "演示设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 5126
+      },
+      {
+        "id": "game",
+        "label": "游戏设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3199
+      },
+      {
+        "id": "stations",
+        "label": "地图任务设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3646,
+        "expected": 3,
+        "accepted": 3
+      },
+      {
+        "id": "narrator",
+        "label": "对话导师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3274,
+        "expected": 3,
+        "accepted": 3
+      },
+      {
+        "id": "lab",
+        "label": "探究设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 9970
+      },
+      {
+        "id": "work",
+        "label": "成果任务设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1975
+      },
+      {
+        "id": "coach",
+        "label": "迁移教练",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3314
+      },
+      {
+        "id": "expedition",
+        "label": "群岛向导",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1891
+      },
+      {
+        "id": "review",
+        "label": "课堂审校员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1349
+      },
+      {
+        "id": "work-audit",
+        "label": "独立解题员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 5446
+      },
+      {
+        "id": "activity",
+        "label": "课堂玩法编排 · 推理接龙",
+        "status": "local",
+        "attempts": 0
+      }
+    ],
+    "calls": [
+      {
+        "generationStage": "teaching-director",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 664,
+        "outputTokens": 205,
+        "latencyMs": 2341
+      },
+      {
+        "generationStage": "teaching-teacher",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 880,
+        "outputTokens": 434,
+        "latencyMs": 5567
+      },
+      {
+        "generationStage": "teaching-check",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 903,
+        "outputTokens": 179,
+        "latencyMs": 2469
+      },
+      {
+        "generationStage": "teaching-visual",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 1155,
+        "outputTokens": 307,
+        "latencyMs": 5127
+      },
+      {
+        "generationStage": "teaching-game",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 1197,
+        "outputTokens": 348,
+        "latencyMs": 3199
+      },
+      {
+        "generationStage": "teaching-stations",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 1170,
+        "outputTokens": 420,
+        "latencyMs": 3647
+      },
+      {
+        "generationStage": "teaching-narrator",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 1209,
+        "outputTokens": 232,
+        "latencyMs": 3274
+      },
+      {
+        "generationStage": "teaching-lab",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 1226,
+        "outputTokens": 858,
+        "latencyMs": 9970
+      },
+      {
+        "generationStage": "teaching-work",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 1218,
+        "outputTokens": 153,
+        "latencyMs": 1976
+      },
+      {
+        "generationStage": "teaching-coach",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 1167,
+        "outputTokens": 233,
+        "latencyMs": 3312
+      },
+      {
+        "generationStage": "teaching-expedition",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 725,
+        "outputTokens": 188,
+        "latencyMs": 1891
+      },
+      {
+        "generationStage": "teaching-review",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 2750,
+        "outputTokens": 5,
+        "latencyMs": 1357
+      },
+      {
+        "generationStage": "teaching-work-audit",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 444,
+        "outputTokens": 123,
+        "latencyMs": 5446
+      }
+    ],
+    "plan": {
+      "version": 1,
+      "kind": "reasoning",
+      "topic": "怎样判断两份史料能不能互相证明？",
+      "path": {
+        "id": "reasoning-proof",
+        "kind": "reasoning",
+        "name": "证明与反例",
+        "action": "从前提逐步推出结论，再试着拿掉一个条件。",
+        "check": "每一步都有依据，能说明删掉条件后是否仍成立。"
+      },
+      "methodId": "method.understanding-by-design",
+      "label": "表示与推理",
+      "level": "general",
+      "selection": {
+        "kind": "reasoning",
+        "basis": "topic",
+        "path": {
+          "id": "reasoning-proof",
+          "kind": "reasoning",
+          "name": "证明与反例",
+          "action": "从前提逐步推出结论，再试着拿掉一个条件。",
+          "check": "每一步都有依据，能说明删掉条件后是否仍成立。"
+        },
+        "supportingModel": false,
+        "reason": "根据课题要求，最后提交推理过程。"
+      },
+      "activity": {
+        "type": "justify",
+        "title": "推理接龙",
+        "teacher": "给出本课的条件。",
+        "action": "写出一个推断，再用反例或验算复查。",
+        "checkpoint": "保留推理和复查过程。"
+      },
+      "focusId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3",
+      "misstep": "学生认为两份材料来源独立且内容一致，就能直接判定事情为真。",
+      "rescue": "不发答案，让学生删去“来源独立”或“内容一致”中的一个条件，换成反例材料复推结论，再比较结论是否仍成立。",
+      "work": {
+        "source": "model",
+        "prompt": "馆长请你在档案馆判断两则材料能否互相证明。材料甲：某年某河堤决口淹村。材料乙：同年同河堤决口淹村，乙注明“转抄甲”。请写推理过程，用箭头或算式表示关系，每步写理由，换一种方式验算；3分钟内用短句完成。",
+        "criteria": [
+          "明确写出已知条件和要判断的目标。",
+          "每一步推理后都写出所依据的条件或理由。",
+          "能用箭头、算式或删条件后的反例进行验算。"
+        ],
+        "hint": "先把两则材料的关系画出来，再逐步推出结论。"
+      },
+      "coverage": {
+        "total": 3,
+        "narrated": 3,
+        "stations": 3
+      },
+      "stages": [
+        {
+          "tab": "intro",
+          "phase": "launch",
+          "title": "问题导入",
+          "teacher": "提出本节问题，讲解关键概念。",
+          "action": "从例子里找出需要解释的现象。",
+          "checkpoint": "能说清本节要解决的问题",
+          "pointIds": [
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+          ],
+          "optional": false,
+          "minutes": 4
+        },
+        {
+          "tab": "demo",
+          "phase": "model",
+          "title": "示范推演",
+          "teacher": "从具体数量或图形开始，每帧变换一种表示，最后验证结果。",
+          "action": "对照变化前后，解释变化的原因。",
+          "checkpoint": "能说出改变的条件和结果",
+          "pointIds": [
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+          ],
+          "optional": false,
+          "minutes": 3
+        },
+        {
+          "tab": "quiz",
+          "phase": "feedback",
+          "title": "诊断误区",
+          "teacher": "围绕容易出错的地方提问。",
+          "action": "独立判断，答错时按提示订正。",
+          "checkpoint": "能纠正这一误解：学生认为两份材料来源独立且内容一致，就能直接判定事情为真。",
+          "pointIds": [
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+          ],
+          "optional": false,
+          "minutes": 2
+        },
+        {
+          "tab": "lab",
+          "phase": "practice",
+          "title": "解法对照",
+          "teacher": "展示可对照的条件，要求先预测后核对。",
+          "action": "比较具体材料，选择有依据的解释。",
+          "checkpoint": "完成各组记录并能解释差别",
+          "pointIds": [
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+          ],
+          "optional": true,
+          "minutes": 0
+        },
+        {
+          "tab": "game",
+          "phase": "practice",
+          "title": "推理接龙",
+          "teacher": "给出本课的条件。",
+          "action": "写出一个推断，再用反例或验算复查。",
+          "checkpoint": "保留推理和复查过程。",
+          "pointIds": [
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+          ],
+          "optional": false,
+          "minutes": 3
+        },
+        {
+          "tab": "review",
+          "phase": "transfer",
+          "title": "迁移判断",
+          "teacher": "改变情境，检验能否独立判断。",
+          "action": "在新情境中选择做法并核对理由。",
+          "checkpoint": "能说明原有方法何时适用",
+          "pointIds": [
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+          ],
+          "optional": false,
+          "minutes": 2
+        },
+        {
+          "tab": "work",
+          "phase": "transfer",
+          "title": "推理过程",
+          "teacher": "展示任务与自查要求。",
+          "action": "馆长请你在档案馆判断两则材料能否互相证明。材料甲：某年某河堤决口淹村。材料乙：同年同河堤决口淹村，乙注明“转抄甲”。请写推理过程，用箭头或算式表示关系，每步写理由，换一种方式验算；3分钟内用短句完成。",
+          "checkpoint": "明确写出已知条件和要判断的目标。、每一步推理后都写出所依据的条件或理由。、能用箭头、算式或删条件后的反例进行验算。",
+          "pointIds": [
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+          ],
+          "optional": false,
+          "minutes": 4
+        },
+        {
+          "tab": "recap",
+          "phase": "consolidate",
+          "title": "课堂回顾",
+          "teacher": "归纳要点，指出下一步练习。",
+          "action": "对照目标复盘错误和适用条件。",
+          "checkpoint": "学生能写出判断两份史料能否互相证明的推理过程：先明确已知条件与目标，逐步推出结论并写出每一步依据，再用删去一个条件的方法或举反例验算。",
+          "pointIds": [
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+          ],
+          "optional": false,
+          "minutes": 2
+        }
+      ],
+      "extensionCount": 0,
+      "focus": "独立印证不等于定论：一致之外还要排除共同错误"
+    }
+  },
+  "validation": {
+    "courseSpecOk": true,
+    "courseSpecErrors": [],
+    "planSchemaOk": true,
+    "planSchemaErrors": [],
+    "designPlanOk": true,
+    "designPlanErrors": []
+  },
+  "audit": {
+    "status": "pass",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 21
+  }
+}

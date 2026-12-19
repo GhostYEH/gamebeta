@@ -1,0 +1,222 @@
+{
+  "specVersion": "0.1",
+  "islandId": "island.electron.factory",
+  "title": "电子急流值班：装好两枚能量封签",
+  "durationMinutes": 4,
+  "audience": "k12-senior",
+  "language": "zh-CN",
+  "learningObjectives": [
+    "玩家能用探针追踪吸光后电子从叶绿素天线阵跳到急流轨道，并说明电子传递释放的能量用于建立质子梯度。",
+    "玩家能在水裂解后观察氧气、质子和电子三种产物，并把排气塔来源标为水。",
+    "玩家能用压差探头确认质子差达标，并说明 ATP 封签由质子梯度驱动涡轮生成。",
+    "玩家能把末端电子线接到 NADP 接收坞并接入质子接口，生成 NADPH 封签，且说明 ATP 提供能量、NADPH 提供还原力。"
+  ],
+  "knowledgePointIds": [
+    "kp.light.excitation",
+    "kp.light.atp.nadph",
+    "kp.water.oxygen"
+  ],
+  "coreLoop": {
+    "verb": "route",
+    "goal": "让电子急流工厂稳定产出 ATP 与 NADPH 两枚封签，并给氧气排气塔贴上正确来源标签。",
+    "success": "双封签出货箱咔哒锁定，ATP 与 NADPH 封签并列亮起；氧气排气塔显示“来自水”的绿色铭牌，基质车间闸门开启。玩家证明自己能把光能转成 ATP 中的能量和 NADPH 中的还原力，并辨明氧气来自水。",
+    "failure": "错序或错接时设备会给出可见报警：弱光或过强光下轨道只闪烁或触发保护，探针回弹提示先吸光；接收通道未就绪时水阀停机，排气塔错标来源时标签滑落；压差不足时涡轮空转，接口只接一线时显示缺少电子或质子。玩家需按报警恢复对应前置条件后重试该步。",
+    "retry": "重试保留膜结构地图、已识别的装置位置和已发现的报警原因；清空未锁定封签、光强设置、阀门与接口状态，只改变上一次失败工序的参数、连接或标签，再继续稳定出货。"
+  },
+  "scene": {
+    "grammar": "workshop",
+    "biome": "industrial",
+    "camera": "斜俯视，岛屿全貌可见",
+    "palette": [
+      "#2b3339",
+      "#0f4c5c",
+      "#2fb6b1",
+      "#f2a93b",
+      "#d95d39"
+    ],
+    "materials": [
+      "主结构：哑光铁灰钢架、铆接格栅和厚重金属平台，构成冷湿沉重的工业骨架。",
+      "强调：冷青半透明导管与琥珀发光刻度沿着急流路径排布，让可操作位置清楚跳亮。",
+      "危险/边界：橙红警戒漆包住高压阀、热雾喷口和栏杆边缘，用醒目暖色标出误操作区域。"
+    ],
+    "beats": 6,
+    "props": [
+      "光子滑块",
+      "叶绿素天线阵",
+      "水裂解阀",
+      "氧气排气塔",
+      "质子蓄压池",
+      "NADP 接收坞"
+    ],
+    "ambientEntities": [
+      {
+        "id": "ent.electron.rail",
+        "label": "电子急流轨道",
+        "role": "terrain"
+      },
+      {
+        "id": "ent.atp.turbine",
+        "label": "ATP 合成涡轮",
+        "role": "hero"
+      },
+      {
+        "id": "ent.energy.crate",
+        "label": "双封签出货箱",
+        "role": "reward"
+      },
+      {
+        "id": "ent.pressure.gauge",
+        "label": "压差表",
+        "role": "signage"
+      },
+      {
+        "id": "ent.safety.rail",
+        "label": "高压警戒栏",
+        "role": "hazard"
+      },
+      {
+        "id": "ent.exit.gate",
+        "label": "基质车间闸门",
+        "role": "portal"
+      }
+    ]
+  },
+  "entities": [
+    {
+      "id": "ent.photon.slider",
+      "label": "光子滑块",
+      "role": "interactable",
+      "interaction": "set-parameter"
+    },
+    {
+      "id": "ent.chl.antennas",
+      "label": "叶绿素天线阵",
+      "role": "landmark",
+      "interaction": "observe"
+    },
+    {
+      "id": "ent.water.valve",
+      "label": "水裂解阀",
+      "role": "interactable",
+      "interaction": "run"
+    },
+    {
+      "id": "ent.oxygen.vent",
+      "label": "氧气排气塔",
+      "role": "vfx-socket",
+      "interaction": "annotate"
+    },
+    {
+      "id": "ent.proton.basin",
+      "label": "质子蓄压池",
+      "role": "interactable",
+      "interaction": "measure"
+    },
+    {
+      "id": "ent.nadp.dock",
+      "label": "NADP 接收坞",
+      "role": "interactable",
+      "interaction": "connect"
+    }
+  ],
+  "assessment": {
+    "id": "as.energy.carriers",
+    "type": "performance-task",
+    "prompt": "在离岛闸门前演示一次稳定出货：让 ATP 涡轮达标、让 NADP 接收坞接通，并用一句话说明两枚封签送给下一站做什么。",
+    "successCriteria": [
+      "能说明 ATP 提供能量，NADPH 提供还原力",
+      "能把 ATP 与 NADPH 都放入双封签出货箱",
+      "能说明下一站是基质车间"
+    ],
+    "feedback": {
+      "success": "双封签出货箱咔哒锁定，ATP 与 NADPH 封签并列亮起；氧气排气塔显示“来自水”的绿色铭牌，基质车间闸门开启。玩家证明自己能把光能转成 ATP 中的能量和 NADPH 中的还原力，并辨明氧气来自水。",
+      "failure": "错序或错接时设备会给出可见报警：弱光或过强光下轨道只闪烁或触发保护，探针回弹提示先吸光；接收通道未就绪时水阀停机，排气塔错标来源时标签滑落；压差不足时涡轮空转，接口只接一线时显示缺少电子或质子。玩家需按报警恢复对应前置条件后重试该步。"
+    },
+    "gate": true
+  },
+  "telemetry": [
+    "attempts",
+    "route-step",
+    "wrong-node",
+    "completion-time"
+  ],
+  "rustCore": {
+    "module": "world_core",
+    "tickHz": 30,
+    "entry": "world_core.wasm"
+  },
+  "accessibility": {
+    "keyboard": true,
+    "colorContrast": true,
+    "reducedMotion": false,
+    "textAlternatives": true
+  },
+  "mechanic": {
+    "type": "route",
+    "instruction": "把工厂当作逐级供能的流水线。每道工序都要先让它的前置条件成立：有稳定能量输入后才追踪电子，有可补位来源后才核对排气，压差达标后才封装能量，两枚封签齐备后才出货；不要凭颜色或位置猜路线，按设备报警修正。",
+    "nodes": [
+      {
+        "entityId": "ent.photon.slider",
+        "position": [
+          -5.4,
+          0,
+          0
+        ],
+        "color": "#2fb6b1"
+      },
+      {
+        "entityId": "ent.chl.antennas",
+        "position": [
+          -3.24,
+          0,
+          1.57
+        ],
+        "color": "#f2a93b"
+      },
+      {
+        "entityId": "ent.water.valve",
+        "position": [
+          -1.08,
+          0,
+          0.97
+        ],
+        "color": "#d95d39"
+      },
+      {
+        "entityId": "ent.oxygen.vent",
+        "position": [
+          1.08,
+          0,
+          -0.97
+        ],
+        "color": "#2fb6b1"
+      },
+      {
+        "entityId": "ent.proton.basin",
+        "position": [
+          3.24,
+          0,
+          -1.57
+        ],
+        "color": "#f2a93b"
+      },
+      {
+        "entityId": "ent.nadp.dock",
+        "position": [
+          5.4,
+          0,
+          0
+        ],
+        "color": "#d95d39"
+      }
+    ],
+    "correctOrder": [
+      "ent.photon.slider",
+      "ent.chl.antennas",
+      "ent.water.valve",
+      "ent.oxygen.vent",
+      "ent.proton.basin",
+      "ent.nadp.dock"
+    ]
+  }
+}

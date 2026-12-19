@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "worldId": "world.photosynthesis-001",
+  "courseId": "course.biology",
+  "chapterId": "chap.photosynthesis",
+  "revision": 2,
+  "schemaVersion": "world-spec/2.0",
+  "mode": "generic",
+  "specHash": "34e5a2f45197b1298906320cc90cc2634831a166e5e32e21fe012b58830a3ece",
+  "addedFields": [],
+  "counts": {
+    "regions": 2,
+    "buildings": 1,
+    "interiors": 1,
+    "npcs": 1,
+    "quests": 1,
+    "activities": 1,
+    "interactables": 1,
+    "portals": 2,
+    "assetReferences": 5,
+    "manifestAssets": 5
+  },
+  "unreferencedAssets": 49,
+  "warnings": [],
+  "errors": []
+}

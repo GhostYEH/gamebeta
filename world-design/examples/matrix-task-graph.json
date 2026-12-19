@@ -1,0 +1,1845 @@
+{
+  "schemaVersion": "1.0.0",
+  "graphId": "matrix.linear-transforms.pipeline",
+  "chapterId": "matrix.linear-transforms",
+  "pipelineVersion": "1.0.0",
+  "createdAt": "2026-12-04T09:30:00Z",
+  "budget": {
+    "maxWallClockMinutes": 120,
+    "maxUsd": 45,
+    "maxAssets": 60
+  },
+  "nodes": [
+    {
+      "id": "matrix.task.outline",
+      "type": "outline",
+      "title": "生成课程大纲与知识点图谱",
+      "concurrencyClass": "serial-spine",
+      "dependsOn": [],
+      "inputs": [
+        {
+          "kind": "artifact",
+          "ref": "course-input/matrix",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "chapter-spec",
+          "ref": "matrix.chapter.draft",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+      "retry": {
+        "strategy": "exponential-backoff",
+        "maxAttempts": 2,
+        "backoffSeconds": 30,
+        "regenerateOn": [
+          "schema-invalid",
+          "content-accuracy"
+        ]
+      },
+      "timeoutSeconds": 180,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.outline.objectives",
+          "type": "objective-alignment",
+          "required": true,
+          "description": "每个学习目标都有可观察的证据"
+        },
+        {
+          "id": "matrix.check.outline.coverage",
+          "type": "knowledge-coverage",
+          "required": true,
+          "description": "每个知识点至少有一条证据"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "agent",
+        "role": "curriculum-planner",
+        "model": "doubao-seed-1.6"
+      },
+      "status": "succeeded",
+      "priority": 10
+    },
+    {
+      "id": "matrix.task.bible",
+      "type": "world-bible",
+      "title": "生成世界圣经：美术、叙事、技术约束",
+      "concurrencyClass": "serial-spine",
+      "dependsOn": [
+        "matrix.task.outline"
+      ],
+      "inputs": [
+        {
+          "kind": "chapter-spec",
+          "ref": "matrix.chapter.draft",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "artifact",
+          "ref": "matrix.world-bible",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+      "retry": {
+        "strategy": "bounded-regenerate",
+        "maxAttempts": 2,
+        "backoffSeconds": 60,
+        "regenerateOn": [
+          "style-drift",
+          "budget-exceeded"
+        ]
+      },
+      "timeoutSeconds": 240,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.bible.palette",
+          "type": "style-consistency",
+          "required": true,
+          "description": "调色板不超过 8 色，材质角色不超过 12 个"
+        },
+        {
+          "id": "matrix.check.bible.budget",
+          "type": "budget",
+          "required": true,
+          "description": "渲染预算与章节规模匹配"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "agent",
+        "role": "art-director",
+        "model": "doubao-seed-1.6"
+      },
+      "status": "succeeded",
+      "priority": 9
+    },
+    {
+      "id": "matrix.task.map",
+      "type": "world-map",
+      "title": "生成世界地图：岛屿、路径、门禁、幕",
+      "concurrencyClass": "serial-spine",
+      "dependsOn": [
+        "matrix.task.bible"
+      ],
+      "inputs": [
+        {
+          "kind": "chapter-spec",
+          "ref": "matrix.chapter.draft",
+          "required": true
+        },
+        {
+          "kind": "artifact",
+          "ref": "matrix.world-bible",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "artifact",
+          "ref": "matrix.world-map",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+      "retry": {
+        "strategy": "bounded-regenerate",
+        "maxAttempts": 2,
+        "backoffSeconds": 60,
+        "regenerateOn": [
+          "connectivity-broken",
+          "pedagogical-gap"
+        ]
+      },
+      "timeoutSeconds": 180,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.map.connectivity",
+          "type": "connectivity",
+          "required": true,
+          "description": "所有岛屿从起点可达，门禁图无环"
+        },
+        {
+          "id": "matrix.check.map.coverage",
+          "type": "knowledge-coverage",
+          "required": true,
+          "description": "每个知识点都被分配到且只分配到一个岛"
+        },
+        {
+          "id": "matrix.check.map.narrative",
+          "type": "narrative-continuity",
+          "required": true,
+          "description": "每幕的入口状态等于上一幕的出口状态"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "agent",
+        "role": "world-designer",
+        "model": "doubao-seed-1.6"
+      },
+      "status": "succeeded",
+      "priority": 9
+    },
+    {
+      "id": "matrix.task.blockout.city",
+      "type": "blockout",
+      "title": "灰盒：变换之城",
+      "concurrencyClass": "parallel-content",
+      "dependsOn": [
+        "matrix.task.map"
+      ],
+      "inputs": [
+        {
+          "kind": "artifact",
+          "ref": "matrix.world-map",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "scene-bundle",
+          "ref": "matrix.blockout.city",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:4444444444444444444444444444444444444444444444444444444444444444",
+      "retry": {
+        "strategy": "bounded-regenerate",
+        "maxAttempts": 2,
+        "backoffSeconds": 45,
+        "regenerateOn": [
+          "connectivity-broken",
+          "render-error"
+        ]
+      },
+      "timeoutSeconds": 240,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.blockout.city.nav",
+          "type": "connectivity",
+          "required": true,
+          "description": "入口到出口可走通，所有交互点可达"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "agent",
+        "role": "level-designer",
+        "model": "doubao-seed-1.6"
+      },
+      "status": "succeeded",
+      "priority": 8
+    },
+    {
+      "id": "matrix.task.blockout.plaza",
+      "type": "blockout",
+      "title": "灰盒：行列式广场",
+      "concurrencyClass": "parallel-content",
+      "dependsOn": [
+        "matrix.task.map"
+      ],
+      "inputs": [
+        {
+          "kind": "artifact",
+          "ref": "matrix.world-map",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "scene-bundle",
+          "ref": "matrix.blockout.plaza",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+      "retry": {
+        "strategy": "bounded-regenerate",
+        "maxAttempts": 2,
+        "backoffSeconds": 45,
+        "regenerateOn": [
+          "connectivity-broken",
+          "render-error"
+        ]
+      },
+      "timeoutSeconds": 300,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.blockout.plaza.nav",
+          "type": "connectivity",
+          "required": true,
+          "description": "面积网格、深井、悬崖、门禁全部可达"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "agent",
+        "role": "level-designer",
+        "model": "doubao-seed-1.6"
+      },
+      "status": "succeeded",
+      "priority": 8
+    },
+    {
+      "id": "matrix.task.blockout.eigen",
+      "type": "blockout",
+      "title": "灰盒：特征向量大道",
+      "concurrencyClass": "parallel-content",
+      "dependsOn": [
+        "matrix.task.map"
+      ],
+      "inputs": [
+        {
+          "kind": "artifact",
+          "ref": "matrix.world-map",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "scene-bundle",
+          "ref": "matrix.blockout.eigen",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:6666666666666666666666666666666666666666666666666666666666666666",
+      "retry": {
+        "strategy": "bounded-regenerate",
+        "maxAttempts": 2,
+        "backoffSeconds": 45,
+        "regenerateOn": [
+          "connectivity-broken",
+          "render-error"
+        ]
+      },
+      "timeoutSeconds": 240,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.blockout.eigen.nav",
+          "type": "connectivity",
+          "required": true,
+          "description": "观测台入口到出口可走通"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "agent",
+        "role": "level-designer",
+        "model": "doubao-seed-1.6"
+      },
+      "status": "succeeded",
+      "priority": 8
+    },
+    {
+      "id": "matrix.task.brief.city",
+      "type": "island-brief",
+      "title": "岛屿任务书：变换之城",
+      "concurrencyClass": "parallel-content",
+      "dependsOn": [
+        "matrix.task.blockout.city"
+      ],
+      "inputs": [
+        {
+          "kind": "artifact",
+          "ref": "matrix.world-map",
+          "required": true
+        },
+        {
+          "kind": "scene-bundle",
+          "ref": "matrix.blockout.city",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "island-brief",
+          "ref": "matrix.brief.transform-city",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:7777777777777777777777777777777777777777777777777777777777777777",
+      "retry": {
+        "strategy": "bounded-regenerate",
+        "maxAttempts": 2,
+        "backoffSeconds": 30,
+        "regenerateOn": [
+          "pedagogical-gap",
+          "narrative-discontinuity"
+        ]
+      },
+      "timeoutSeconds": 150,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.brief.city.coverage",
+          "type": "knowledge-coverage",
+          "required": true,
+          "description": "三个知识点全部写入 brief，且不重叠"
+        },
+        {
+          "id": "matrix.check.brief.city.narrative",
+          "type": "narrative-continuity",
+          "required": true,
+          "description": "入口状态与世界地图一致"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "agent",
+        "role": "island-brief-writer",
+        "model": "doubao-seed-1.6"
+      },
+      "status": "succeeded",
+      "priority": 7
+    },
+    {
+      "id": "matrix.task.brief.plaza",
+      "type": "island-brief",
+      "title": "岛屿任务书：行列式广场",
+      "concurrencyClass": "parallel-content",
+      "dependsOn": [
+        "matrix.task.blockout.plaza"
+      ],
+      "inputs": [
+        {
+          "kind": "artifact",
+          "ref": "matrix.world-map",
+          "required": true
+        },
+        {
+          "kind": "scene-bundle",
+          "ref": "matrix.blockout.plaza",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "island-brief",
+          "ref": "matrix.brief.determinant-plaza",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:8888888888888888888888888888888888888888888888888888888888888888",
+      "retry": {
+        "strategy": "bounded-regenerate",
+        "maxAttempts": 2,
+        "backoffSeconds": 30,
+        "regenerateOn": [
+          "pedagogical-gap",
+          "narrative-discontinuity"
+        ]
+      },
+      "timeoutSeconds": 180,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.brief.plaza.coverage",
+          "type": "knowledge-coverage",
+          "required": true,
+          "description": "四个知识点全部写入 brief，且不重叠"
+        },
+        {
+          "id": "matrix.check.brief.plaza.assessment",
+          "type": "assessment-alignment",
+          "required": true,
+          "description": "门禁评估覆盖行列式与可逆性"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "agent",
+        "role": "island-brief-writer",
+        "model": "doubao-seed-1.6"
+      },
+      "status": "succeeded",
+      "priority": 7
+    },
+    {
+      "id": "matrix.task.brief.eigen",
+      "type": "island-brief",
+      "title": "岛屿任务书：特征向量大道",
+      "concurrencyClass": "parallel-content",
+      "dependsOn": [
+        "matrix.task.blockout.eigen"
+      ],
+      "inputs": [
+        {
+          "kind": "artifact",
+          "ref": "matrix.world-map",
+          "required": true
+        },
+        {
+          "kind": "scene-bundle",
+          "ref": "matrix.blockout.eigen",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "island-brief",
+          "ref": "matrix.brief.eigen-avenue",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:9999999999999999999999999999999999999999999999999999999999999999",
+      "retry": {
+        "strategy": "bounded-regenerate",
+        "maxAttempts": 2,
+        "backoffSeconds": 30,
+        "regenerateOn": [
+          "pedagogical-gap",
+          "narrative-discontinuity"
+        ]
+      },
+      "timeoutSeconds": 150,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.brief.eigen.coverage",
+          "type": "knowledge-coverage",
+          "required": true,
+          "description": "特征值知识点写入 brief"
+        },
+        {
+          "id": "matrix.check.brief.eigen.narrative",
+          "type": "narrative-continuity",
+          "required": true,
+          "description": "入口状态接上广场的出口状态"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "agent",
+        "role": "island-brief-writer",
+        "model": "doubao-seed-1.6"
+      },
+      "status": "succeeded",
+      "priority": 7
+    },
+    {
+      "id": "matrix.task.scene.city",
+      "type": "island-scene",
+      "title": "生成世界：变换之城",
+      "concurrencyClass": "parallel-scene",
+      "dependsOn": [
+        "matrix.task.brief.city"
+      ],
+      "inputs": [
+        {
+          "kind": "island-brief",
+          "ref": "matrix.brief.transform-city",
+          "required": true
+        },
+        {
+          "kind": "asset-manifest",
+          "ref": "matrix.asset-manifest.shared",
+          "required": false
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "world-spec",
+          "ref": "matrix.island.transform-city.spec",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "retry": {
+        "strategy": "bounded-regenerate",
+        "maxAttempts": 2,
+        "backoffSeconds": 90,
+        "regenerateOn": [
+          "schema-invalid",
+          "reference-unresolved",
+          "render-error"
+        ]
+      },
+      "timeoutSeconds": 900,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.scene.city.schema",
+          "type": "schema",
+          "required": true,
+          "description": "通过 world-spec.schema.json"
+        },
+        {
+          "id": "matrix.check.scene.city.coverage",
+          "type": "knowledge-coverage",
+          "required": true,
+          "description": "三个知识点都有实体、交互、评估"
+        },
+        {
+          "id": "matrix.check.scene.city.budget",
+          "type": "budget",
+          "required": true,
+          "description": "估算不超过单岛预算"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "mark-gap",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "agent",
+        "role": "island-scene-worker",
+        "model": "doubao-seed-1.6",
+        "skill": "island-scene"
+      },
+      "status": "succeeded",
+      "priority": 6
+    },
+    {
+      "id": "matrix.task.scene.plaza",
+      "type": "island-scene",
+      "title": "生成世界：行列式广场",
+      "concurrencyClass": "parallel-scene",
+      "dependsOn": [
+        "matrix.task.brief.plaza"
+      ],
+      "inputs": [
+        {
+          "kind": "island-brief",
+          "ref": "matrix.brief.determinant-plaza",
+          "required": true
+        },
+        {
+          "kind": "asset-manifest",
+          "ref": "matrix.asset-manifest.shared",
+          "required": false
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "world-spec",
+          "ref": "matrix.island.determinant-plaza.spec",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "retry": {
+        "strategy": "bounded-regenerate",
+        "maxAttempts": 2,
+        "backoffSeconds": 90,
+        "regenerateOn": [
+          "schema-invalid",
+          "reference-unresolved",
+          "render-error"
+        ]
+      },
+      "timeoutSeconds": 1200,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.scene.plaza.schema",
+          "type": "schema",
+          "required": true,
+          "description": "通过 world-spec.schema.json"
+        },
+        {
+          "id": "matrix.check.scene.plaza.coverage",
+          "type": "knowledge-coverage",
+          "required": true,
+          "description": "四个知识点都有实体、交互、评估"
+        },
+        {
+          "id": "matrix.check.scene.plaza.budget",
+          "type": "budget",
+          "required": true,
+          "description": "估算不超过单岛预算"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "mark-gap",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "agent",
+        "role": "island-scene-worker",
+        "model": "doubao-seed-1.6",
+        "skill": "island-scene"
+      },
+      "status": "running",
+      "priority": 6
+    },
+    {
+      "id": "matrix.task.scene.eigen",
+      "type": "island-scene",
+      "title": "生成世界：特征向量大道",
+      "concurrencyClass": "parallel-scene",
+      "dependsOn": [
+        "matrix.task.brief.eigen"
+      ],
+      "inputs": [
+        {
+          "kind": "island-brief",
+          "ref": "matrix.brief.eigen-avenue",
+          "required": true
+        },
+        {
+          "kind": "asset-manifest",
+          "ref": "matrix.asset-manifest.shared",
+          "required": false
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "world-spec",
+          "ref": "matrix.island.eigen-avenue.spec",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "retry": {
+        "strategy": "bounded-regenerate",
+        "maxAttempts": 2,
+        "backoffSeconds": 90,
+        "regenerateOn": [
+          "schema-invalid",
+          "reference-unresolved",
+          "render-error"
+        ]
+      },
+      "timeoutSeconds": 900,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.scene.eigen.schema",
+          "type": "schema",
+          "required": true,
+          "description": "通过 world-spec.schema.json"
+        },
+        {
+          "id": "matrix.check.scene.eigen.coverage",
+          "type": "knowledge-coverage",
+          "required": true,
+          "description": "特征值知识点有实体、交互、评估"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "mark-gap",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "agent",
+        "role": "island-scene-worker",
+        "model": "doubao-seed-1.6",
+        "skill": "island-scene"
+      },
+      "status": "running",
+      "priority": 6
+    },
+    {
+      "id": "matrix.task.assets",
+      "type": "asset-batch",
+      "title": "资产去重、生成与入库",
+      "concurrencyClass": "queued-asset",
+      "dependsOn": [
+        "matrix.task.scene.city",
+        "matrix.task.scene.plaza",
+        "matrix.task.scene.eigen"
+      ],
+      "inputs": [
+        {
+          "kind": "asset-manifest",
+          "ref": "matrix.asset-manifest.requests",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "asset-manifest",
+          "ref": "matrix.asset-manifest.resolved",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "retry": {
+        "strategy": "exponential-backoff",
+        "maxAttempts": 4,
+        "backoffSeconds": 20,
+        "regenerateOn": [
+          "asset-missing",
+          "timeout",
+          "rate-limited",
+          "provider-error"
+        ]
+      },
+      "timeoutSeconds": 1800,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.assets.critical",
+          "type": "reference-integrity",
+          "required": true,
+          "description": "所有 critical 资产都有可解析路径"
+        },
+        {
+          "id": "matrix.check.assets.license",
+          "type": "budget",
+          "required": true,
+          "description": "license 完整，资产总量不超过 60"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "fallback-placeholder",
+        "producesGap": true,
+        "gapSeverity": "degraded"
+      },
+      "assignee": {
+        "kind": "service",
+        "role": "asset-pipeline",
+        "model": "image-gen-3"
+      },
+      "status": "running",
+      "priority": 5
+    },
+    {
+      "id": "matrix.task.audio",
+      "type": "audio-batch",
+      "title": "环境音、音效与配音",
+      "concurrencyClass": "queued-asset",
+      "dependsOn": [
+        "matrix.task.scene.city",
+        "matrix.task.scene.plaza",
+        "matrix.task.scene.eigen"
+      ],
+      "inputs": [
+        {
+          "kind": "audio-manifest",
+          "ref": "matrix.audio-manifest.requests",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "audio-manifest",
+          "ref": "matrix.audio-manifest.resolved",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "retry": {
+        "strategy": "exponential-backoff",
+        "maxAttempts": 3,
+        "backoffSeconds": 30,
+        "regenerateOn": [
+          "timeout",
+          "rate-limited",
+          "provider-error"
+        ]
+      },
+      "timeoutSeconds": 1200,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.audio.complete",
+          "type": "reference-integrity",
+          "required": true,
+          "description": "环境音与三句向导配音可解析"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "fallback-placeholder",
+        "producesGap": true,
+        "gapSeverity": "degraded"
+      },
+      "assignee": {
+        "kind": "service",
+        "role": "audio-pipeline",
+        "model": "tts-2"
+      },
+      "status": "pending",
+      "priority": 4
+    },
+    {
+      "id": "matrix.task.compile",
+      "type": "compile",
+      "title": "编译整章世界包",
+      "concurrencyClass": "serial-integration",
+      "dependsOn": [
+        "matrix.task.scene.city",
+        "matrix.task.scene.plaza",
+        "matrix.task.scene.eigen",
+        "matrix.task.assets",
+        "matrix.task.audio"
+      ],
+      "inputs": [
+        {
+          "kind": "world-spec",
+          "ref": "matrix.island.transform-city.spec",
+          "required": true
+        },
+        {
+          "kind": "world-spec",
+          "ref": "matrix.island.determinant-plaza.spec",
+          "required": true
+        },
+        {
+          "kind": "world-spec",
+          "ref": "matrix.island.eigen-avenue.spec",
+          "required": true
+        },
+        {
+          "kind": "asset-manifest",
+          "ref": "matrix.asset-manifest.resolved",
+          "required": true
+        },
+        {
+          "kind": "audio-manifest",
+          "ref": "matrix.audio-manifest.resolved",
+          "required": false
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "scene-bundle",
+          "ref": "matrix.chapter.bundle",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "retry": {
+        "strategy": "none",
+        "maxAttempts": 1,
+        "backoffSeconds": 0,
+        "regenerateOn": []
+      },
+      "timeoutSeconds": 300,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.compile.deterministic",
+          "type": "runtime-smoke",
+          "required": true,
+          "description": "同样输入得到同样输出哈希"
+        },
+        {
+          "id": "matrix.check.compile.assets",
+          "type": "reference-integrity",
+          "required": true,
+          "description": "所有 assetRef 解析到实际文件"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-same-key",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "service",
+        "role": "world-compiler"
+      },
+      "status": "pending",
+      "priority": 9
+    },
+    {
+      "id": "matrix.task.validate-schema",
+      "type": "validate-schema",
+      "title": "校验章节包结构",
+      "concurrencyClass": "serial-integration",
+      "dependsOn": [
+        "matrix.task.compile"
+      ],
+      "inputs": [
+        {
+          "kind": "scene-bundle",
+          "ref": "matrix.chapter.bundle",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "validation-report",
+          "ref": "matrix.validation.schema",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:1010101010101010101010101010101010101010101010101010101010101010",
+      "retry": {
+        "strategy": "none",
+        "maxAttempts": 1,
+        "backoffSeconds": 0,
+        "regenerateOn": []
+      },
+      "timeoutSeconds": 120,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.validate.schema",
+          "type": "schema",
+          "required": true,
+          "description": "章节包符合 scene-bundle 1.0"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-same-key",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "service",
+        "role": "validator"
+      },
+      "status": "pending",
+      "priority": 8
+    },
+    {
+      "id": "matrix.task.validate-refs",
+      "type": "validate-references",
+      "title": "校验跨岛引用完整性",
+      "concurrencyClass": "serial-integration",
+      "dependsOn": [
+        "matrix.task.compile"
+      ],
+      "inputs": [
+        {
+          "kind": "scene-bundle",
+          "ref": "matrix.chapter.bundle",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "validation-report",
+          "ref": "matrix.validation.references",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:2020202020202020202020202020202020202020202020202020202020202020",
+      "retry": {
+        "strategy": "none",
+        "maxAttempts": 1,
+        "backoffSeconds": 0,
+        "regenerateOn": []
+      },
+      "timeoutSeconds": 120,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.validate.refs",
+          "type": "reference-integrity",
+          "required": true,
+          "description": "所有实体、评估、资产引用可解析"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-same-key",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "service",
+        "role": "validator"
+      },
+      "status": "pending",
+      "priority": 8
+    },
+    {
+      "id": "matrix.task.validate-coverage",
+      "type": "validate-coverage",
+      "title": "校验知识点覆盖矩阵",
+      "concurrencyClass": "serial-integration",
+      "dependsOn": [
+        "matrix.task.compile"
+      ],
+      "inputs": [
+        {
+          "kind": "scene-bundle",
+          "ref": "matrix.chapter.bundle",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "validation-report",
+          "ref": "matrix.validation.coverage",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:3030303030303030303030303030303030303030303030303030303030303030",
+      "retry": {
+        "strategy": "none",
+        "maxAttempts": 1,
+        "backoffSeconds": 0,
+        "regenerateOn": []
+      },
+      "timeoutSeconds": 120,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.validate.coverage",
+          "type": "knowledge-coverage",
+          "required": true,
+          "description": "每个知识点都有实体、交互、评估"
+        },
+        {
+          "id": "matrix.check.validate.assessment",
+          "type": "assessment-alignment",
+          "required": true,
+          "description": "评估蓝图总量与目标匹配"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-same-key",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "service",
+        "role": "validator"
+      },
+      "status": "pending",
+      "priority": 8
+    },
+    {
+      "id": "matrix.task.validate-connectivity",
+      "type": "validate-connectivity",
+      "title": "校验岛屿拼接与门禁连通",
+      "concurrencyClass": "serial-integration",
+      "dependsOn": [
+        "matrix.task.compile"
+      ],
+      "inputs": [
+        {
+          "kind": "scene-bundle",
+          "ref": "matrix.chapter.bundle",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "validation-report",
+          "ref": "matrix.validation.connectivity",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:4040404040404040404040404040404040404040404040404040404040404040",
+      "retry": {
+        "strategy": "none",
+        "maxAttempts": 1,
+        "backoffSeconds": 0,
+        "regenerateOn": []
+      },
+      "timeoutSeconds": 180,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.validate.connectivity",
+          "type": "connectivity",
+          "required": true,
+          "description": "mapSlot 不重叠，入口出口接力，门禁无死锁"
+        },
+        {
+          "id": "matrix.check.validate.narrative",
+          "type": "narrative-continuity",
+          "required": true,
+          "description": "三幕的入口/出口状态链完整"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-same-key",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "service",
+        "role": "validator"
+      },
+      "status": "pending",
+      "priority": 8
+    },
+    {
+      "id": "matrix.task.qa-visual",
+      "type": "qa-visual",
+      "title": "视觉 QA：截图、构图与回归",
+      "concurrencyClass": "serial-integration",
+      "dependsOn": [
+        "matrix.task.validate-schema",
+        "matrix.task.validate-refs"
+      ],
+      "inputs": [
+        {
+          "kind": "scene-bundle",
+          "ref": "matrix.chapter.bundle",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "screenshot",
+          "ref": "matrix.qa.screenshots",
+          "required": true
+        },
+        {
+          "kind": "qa-report",
+          "ref": "matrix.qa.visual-report",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:5050505050505050505050505050505050505050505050505050505050505050",
+      "retry": {
+        "strategy": "bounded-regenerate",
+        "maxAttempts": 2,
+        "backoffSeconds": 30,
+        "regenerateOn": [
+          "render-error",
+          "runtime-error"
+        ]
+      },
+      "timeoutSeconds": 600,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.qa.visual.coverage",
+          "type": "visual-regression",
+          "required": true,
+          "description": "每个岛屿的 10 个状态截图齐全"
+        },
+        {
+          "id": "matrix.check.qa.visual.contrast",
+          "type": "accessibility",
+          "required": true,
+          "description": "对比度不低于 4.5，移动端无文字溢出"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "mark-gap",
+        "producesGap": true,
+        "gapSeverity": "degraded"
+      },
+      "assignee": {
+        "kind": "service",
+        "role": "qa-browser",
+        "model": "playwright"
+      },
+      "status": "pending",
+      "priority": 7
+    },
+    {
+      "id": "matrix.task.qa-functional",
+      "type": "qa-functional",
+      "title": "功能 QA：交互、门禁、存档",
+      "concurrencyClass": "serial-integration",
+      "dependsOn": [
+        "matrix.task.validate-schema",
+        "matrix.task.validate-refs"
+      ],
+      "inputs": [
+        {
+          "kind": "scene-bundle",
+          "ref": "matrix.chapter.bundle",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "qa-report",
+          "ref": "matrix.qa.functional-report",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:6060606060606060606060606060606060606060606060606060606060606060",
+      "retry": {
+        "strategy": "bounded-regenerate",
+        "maxAttempts": 2,
+        "backoffSeconds": 30,
+        "regenerateOn": [
+          "runtime-error",
+          "render-error"
+        ]
+      },
+      "timeoutSeconds": 600,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.qa.functional.smoke",
+          "type": "runtime-smoke",
+          "required": true,
+          "description": "三岛全流程无报错，存档可恢复"
+        },
+        {
+          "id": "matrix.check.qa.functional.assessment",
+          "type": "assessment-alignment",
+          "required": true,
+          "description": "门禁失败可重试，分数计算正确"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-with-backoff",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "service",
+        "role": "qa-browser",
+        "model": "playwright"
+      },
+      "status": "pending",
+      "priority": 7
+    },
+    {
+      "id": "matrix.task.qa-pedagogical",
+      "type": "qa-pedagogical",
+      "title": "教学 QA：难度阶梯与证据链",
+      "concurrencyClass": "serial-integration",
+      "dependsOn": [
+        "matrix.task.validate-coverage",
+        "matrix.task.validate-connectivity"
+      ],
+      "inputs": [
+        {
+          "kind": "validation-report",
+          "ref": "matrix.validation.coverage",
+          "required": true
+        },
+        {
+          "kind": "validation-report",
+          "ref": "matrix.validation.connectivity",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "qa-report",
+          "ref": "matrix.qa.pedagogical-report",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:7070707070707070707070707070707070707070707070707070707070707070",
+      "retry": {
+        "strategy": "none",
+        "maxAttempts": 1,
+        "backoffSeconds": 0,
+        "regenerateOn": []
+      },
+      "timeoutSeconds": 300,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.qa.pedagogy.alignment",
+          "type": "pedagogical-review",
+          "required": true,
+          "description": "每个目标都有评估证据，难度从 2 到 5 递进"
+        },
+        {
+          "id": "matrix.check.qa.pedagogy.misconceptions",
+          "type": "pedagogical-review",
+          "required": true,
+          "description": "五个误解都有可触发错误路径的处理"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-same-key",
+        "onTerminal": "ask-human",
+        "producesGap": true,
+        "gapSeverity": "degraded"
+      },
+      "assignee": {
+        "kind": "agent",
+        "role": "pedagogy-reviewer",
+        "model": "doubao-seed-1.6"
+      },
+      "status": "pending",
+      "priority": 7
+    },
+    {
+      "id": "matrix.task.human-review",
+      "type": "human-review",
+      "title": "人审：学习、可玩、风格、安全",
+      "concurrencyClass": "serial-integration",
+      "dependsOn": [
+        "matrix.task.qa-visual",
+        "matrix.task.qa-functional",
+        "matrix.task.qa-pedagogical"
+      ],
+      "inputs": [
+        {
+          "kind": "qa-report",
+          "ref": "matrix.qa.visual-report",
+          "required": true
+        },
+        {
+          "kind": "qa-report",
+          "ref": "matrix.qa.functional-report",
+          "required": true
+        },
+        {
+          "kind": "qa-report",
+          "ref": "matrix.qa.pedagogical-report",
+          "required": true
+        },
+        {
+          "kind": "screenshot",
+          "ref": "matrix.qa.screenshots",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "human-approval",
+          "ref": "matrix.review.release",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:8080808080808080808080808080808080808080808080808080808080808080",
+      "retry": {
+        "strategy": "manual",
+        "maxAttempts": 1,
+        "backoffSeconds": 0,
+        "regenerateOn": [
+          "human-rejected"
+        ]
+      },
+      "timeoutSeconds": 1800,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.review.evidence",
+          "type": "pedagogical-review",
+          "required": true,
+          "description": "四件事都有明确结论：学习、可玩、风格、安全"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "pause-and-ask",
+        "onTerminal": "ask-human",
+        "producesGap": false,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "human",
+        "role": "release-reviewer"
+      },
+      "status": "pending",
+      "priority": 10
+    },
+    {
+      "id": "matrix.task.publish",
+      "type": "publish",
+      "title": "发布到版本化路径",
+      "concurrencyClass": "serial-integration",
+      "dependsOn": [
+        "matrix.task.human-review"
+      ],
+      "inputs": [
+        {
+          "kind": "human-approval",
+          "ref": "matrix.review.release",
+          "required": true
+        },
+        {
+          "kind": "scene-bundle",
+          "ref": "matrix.chapter.bundle",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "artifact",
+          "ref": "matrix.release.1.0.0",
+          "required": true
+        }
+      ],
+      "idempotencyKey": "sha256:9090909090909090909090909090909090909090909090909090909090909090",
+      "retry": {
+        "strategy": "none",
+        "maxAttempts": 1,
+        "backoffSeconds": 0,
+        "regenerateOn": []
+      },
+      "timeoutSeconds": 300,
+      "acceptanceChecks": [
+        {
+          "id": "matrix.check.publish.rollback",
+          "type": "runtime-smoke",
+          "required": true,
+          "description": "存在可回滚的上一版本，current 指针可切换"
+        }
+      ],
+      "failurePolicy": {
+        "onRetryable": "retry-same-key",
+        "onTerminal": "block-dependents",
+        "producesGap": true,
+        "gapSeverity": "blocking"
+      },
+      "assignee": {
+        "kind": "service",
+        "role": "release-service"
+      },
+      "status": "pending",
+      "priority": 10
+    }
+  ],
+  "edges": [
+    {
+      "from": "matrix.task.outline",
+      "to": "matrix.task.bible",
+      "type": "data",
+      "required": true,
+      "label": "ChapterSpec.goals/knowledge"
+    },
+    {
+      "from": "matrix.task.bible",
+      "to": "matrix.task.map",
+      "type": "data",
+      "required": true,
+      "label": "worldBible"
+    },
+    {
+      "from": "matrix.task.map",
+      "to": "matrix.task.blockout.city",
+      "type": "control",
+      "required": true
+    },
+    {
+      "from": "matrix.task.map",
+      "to": "matrix.task.blockout.plaza",
+      "type": "control",
+      "required": true
+    },
+    {
+      "from": "matrix.task.map",
+      "to": "matrix.task.blockout.eigen",
+      "type": "control",
+      "required": true
+    },
+    {
+      "from": "matrix.task.blockout.city",
+      "to": "matrix.task.brief.city",
+      "type": "data",
+      "required": true
+    },
+    {
+      "from": "matrix.task.blockout.plaza",
+      "to": "matrix.task.brief.plaza",
+      "type": "data",
+      "required": true
+    },
+    {
+      "from": "matrix.task.blockout.eigen",
+      "to": "matrix.task.brief.eigen",
+      "type": "data",
+      "required": true
+    },
+    {
+      "from": "matrix.task.brief.city",
+      "to": "matrix.task.scene.city",
+      "type": "data",
+      "required": true
+    },
+    {
+      "from": "matrix.task.brief.plaza",
+      "to": "matrix.task.scene.plaza",
+      "type": "data",
+      "required": true
+    },
+    {
+      "from": "matrix.task.brief.eigen",
+      "to": "matrix.task.scene.eigen",
+      "type": "data",
+      "required": true
+    },
+    {
+      "from": "matrix.task.scene.city",
+      "to": "matrix.task.assets",
+      "type": "data",
+      "required": true
+    },
+    {
+      "from": "matrix.task.scene.plaza",
+      "to": "matrix.task.assets",
+      "type": "data",
+      "required": true
+    },
+    {
+      "from": "matrix.task.scene.eigen",
+      "to": "matrix.task.assets",
+      "type": "data",
+      "required": true
+    },
+    {
+      "from": "matrix.task.scene.city",
+      "to": "matrix.task.audio",
+      "type": "data",
+      "required": false
+    },
+    {
+      "from": "matrix.task.scene.plaza",
+      "to": "matrix.task.audio",
+      "type": "data",
+      "required": false
+    },
+    {
+      "from": "matrix.task.scene.eigen",
+      "to": "matrix.task.audio",
+      "type": "data",
+      "required": false
+    },
+    {
+      "from": "matrix.task.scene.city",
+      "to": "matrix.task.compile",
+      "type": "data",
+      "required": true
+    },
+    {
+      "from": "matrix.task.scene.plaza",
+      "to": "matrix.task.compile",
+      "type": "data",
+      "required": true
+    },
+    {
+      "from": "matrix.task.scene.eigen",
+      "to": "matrix.task.compile",
+      "type": "data",
+      "required": true
+    },
+    {
+      "from": "matrix.task.assets",
+      "to": "matrix.task.compile",
+      "type": "data",
+      "required": true
+    },
+    {
+      "from": "matrix.task.audio",
+      "to": "matrix.task.compile",
+      "type": "data",
+      "required": false
+    },
+    {
+      "from": "matrix.task.compile",
+      "to": "matrix.task.validate-schema",
+      "type": "control",
+      "required": true
+    },
+    {
+      "from": "matrix.task.compile",
+      "to": "matrix.task.validate-refs",
+      "type": "control",
+      "required": true
+    },
+    {
+      "from": "matrix.task.compile",
+      "to": "matrix.task.validate-coverage",
+      "type": "control",
+      "required": true
+    },
+    {
+      "from": "matrix.task.compile",
+      "to": "matrix.task.validate-connectivity",
+      "type": "control",
+      "required": true
+    },
+    {
+      "from": "matrix.task.validate-schema",
+      "to": "matrix.task.qa-visual",
+      "type": "gate",
+      "required": true
+    },
+    {
+      "from": "matrix.task.validate-refs",
+      "to": "matrix.task.qa-visual",
+      "type": "gate",
+      "required": true
+    },
+    {
+      "from": "matrix.task.validate-schema",
+      "to": "matrix.task.qa-functional",
+      "type": "gate",
+      "required": true
+    },
+    {
+      "from": "matrix.task.validate-refs",
+      "to": "matrix.task.qa-functional",
+      "type": "gate",
+      "required": true
+    },
+    {
+      "from": "matrix.task.validate-coverage",
+      "to": "matrix.task.qa-pedagogical",
+      "type": "gate",
+      "required": true
+    },
+    {
+      "from": "matrix.task.validate-connectivity",
+      "to": "matrix.task.qa-pedagogical",
+      "type": "gate",
+      "required": true
+    },
+    {
+      "from": "matrix.task.qa-visual",
+      "to": "matrix.task.human-review",
+      "type": "gate",
+      "required": true
+    },
+    {
+      "from": "matrix.task.qa-functional",
+      "to": "matrix.task.human-review",
+      "type": "gate",
+      "required": true
+    },
+    {
+      "from": "matrix.task.qa-pedagogical",
+      "to": "matrix.task.human-review",
+      "type": "gate",
+      "required": true
+    },
+    {
+      "from": "matrix.task.human-review",
+      "to": "matrix.task.publish",
+      "type": "gate",
+      "required": true,
+      "label": "人审通过"
+    }
+  ],
+  "policies": {
+    "maxConcurrency": {
+      "llm": 12,
+      "scene": 4,
+      "asset": 6,
+      "browser": 3
+    },
+    "rateLimits": [
+      {
+        "provider": "llm",
+        "requestsPerMinute": 60,
+        "burst": 10
+      },
+      {
+        "provider": "image",
+        "requestsPerMinute": 20,
+        "burst": 5
+      },
+      {
+        "provider": "tts",
+        "requestsPerMinute": 30,
+        "burst": 6
+      }
+    ],
+    "gapHandling": {
+      "allowCompileWithGaps": true,
+      "placeholderAsset": true,
+      "reportGaps": true,
+      "blockReleaseOn": [
+        "blocking"
+      ]
+    },
+    "versioning": {
+      "freezeOn": [
+        "outline-approved",
+        "bible-approved",
+        "map-approved"
+      ],
+      "invalidateOn": [
+        "outline-change",
+        "bible-change",
+        "map-change",
+        "asset-contract-change",
+        "schema-change"
+      ]
+    },
+    "humanGates": [
+      {
+        "gate": "G1-outline",
+        "required": true,
+        "approverRole": "课程负责人"
+      },
+      {
+        "gate": "G2-map",
+        "required": true,
+        "approverRole": "教学设计"
+      },
+      {
+        "gate": "G3-blockout",
+        "required": true,
+        "approverRole": "关卡设计"
+      },
+      {
+        "gate": "G4-island-acceptance",
+        "required": true,
+        "approverRole": "关卡设计"
+      },
+      {
+        "gate": "G5-integration",
+        "required": false,
+        "approverRole": "整合负责人"
+      },
+      {
+        "gate": "G6-release",
+        "required": true,
+        "approverRole": "发布负责人"
+      }
+    ],
+    "costLimits": {
+      "maxUsd": 45,
+      "maxTokens": 500000,
+      "maxAssets": 60,
+      "maxRegenerationsPerNode": 2
+    },
+    "observability": {
+      "trace": true,
+      "logLevel": "info",
+      "metrics": [
+        "latency",
+        "token-usage",
+        "cost",
+        "retry-count",
+        "gap-count",
+        "asset-cache-hit-rate",
+        "scene-draw-calls",
+        "scene-triangles",
+        "qa-pass-rate"
+      ]
+    }
+  }
+}

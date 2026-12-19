@@ -1,0 +1,227 @@
+{
+  "courseId": "course.topic-38dcef8f-b586-4982-87d1-7190de3d3b15",
+  "courseName": "阅读故事时，怎样从人物的动作和语言推断心情",
+  "chapters": 1,
+  "topics": 3,
+  "objectives": 2,
+  "structureReady": true,
+  "usableForWorldGeneration": true,
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    },
+    {
+      "field": "assessmentRequirements",
+      "reason": "资料中未出现练习/考核/评价要求条目。"
+    }
+  ],
+  "warnings": [],
+  "deterministic": false,
+  "llmUsed": true,
+  "llmStatus": "done",
+  "llm": {
+    "provider": "gateway",
+    "model": "deepseek-v4.1-flash",
+    "usage": {
+      "inputTokens": 79,
+      "outputTokens": 214
+    },
+    "attempts": 1,
+    "requested": 3,
+    "received": 3
+  },
+  "teaching": {
+    "source": "model",
+    "usage": {
+      "inputTokens": 5237,
+      "outputTokens": 1923
+    },
+    "agents": [
+      {
+        "id": "director",
+        "label": "课程导演",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2352
+      },
+      {
+        "id": "teacher",
+        "label": "主讲教师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 5297
+      },
+      {
+        "id": "visual",
+        "label": "演示设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 5491
+      },
+      {
+        "id": "check",
+        "label": "随堂测验员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 4211
+      },
+      {
+        "id": "game",
+        "label": "游戏设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3133
+      },
+      {
+        "id": "stations",
+        "label": "地图任务设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2927
+      },
+      {
+        "id": "narrator",
+        "label": "课堂讲解员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3773
+      },
+      {
+        "id": "lab",
+        "label": "探究设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2668
+      },
+      {
+        "id": "coach",
+        "label": "迁移教练",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3175
+      },
+      {
+        "id": "review",
+        "label": "课堂审校员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2090
+      }
+    ],
+    "calls": [
+      {
+        "generationStage": "teaching-director",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 315,
+        "outputTokens": 74,
+        "latencyMs": 2353
+      },
+      {
+        "generationStage": "teaching-teacher",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 345,
+        "outputTokens": 207,
+        "latencyMs": 5301
+      },
+      {
+        "generationStage": "teaching-visual",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 387,
+        "outputTokens": 225,
+        "latencyMs": 5489
+      },
+      {
+        "generationStage": "teaching-check",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 389,
+        "outputTokens": 155,
+        "latencyMs": 4211
+      },
+      {
+        "generationStage": "teaching-game",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 415,
+        "outputTokens": 254,
+        "latencyMs": 3133
+      },
+      {
+        "generationStage": "teaching-stations",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 385,
+        "outputTokens": 304,
+        "latencyMs": 2926
+      },
+      {
+        "generationStage": "teaching-narrator",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 437,
+        "outputTokens": 312,
+        "latencyMs": 3772
+      },
+      {
+        "generationStage": "teaching-lab",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 459,
+        "outputTokens": 197,
+        "latencyMs": 2668
+      },
+      {
+        "generationStage": "teaching-coach",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 558,
+        "outputTokens": 189,
+        "latencyMs": 3176
+      },
+      {
+        "generationStage": "teaching-review",
+        "provider": "gateway",
+        "status": "ok",
+        "model": "deepseek-v4.1-flash",
+        "inputTokens": 1547,
+        "outputTokens": 6,
+        "latencyMs": 2092
+      }
+    ]
+  },
+  "validation": {
+    "courseSpecOk": false,
+    "courseSpecErrors": [
+      "$.parseMetadata.llm 包含未知字段 attempts",
+      "$.parseMetadata.llm 包含未知字段 requested",
+      "$.parseMetadata.llm 包含未知字段 received"
+    ],
+    "planSchemaOk": true,
+    "planSchemaErrors": [],
+    "designPlanOk": true,
+    "designPlanErrors": []
+  },
+  "audit": {
+    "status": "review",
+    "errors": 0,
+    "warnings": 1,
+    "checks": 21
+  }
+}

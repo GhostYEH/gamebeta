@@ -1,0 +1,269 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.topic-d5e87105-9876-4842-be39-a942656afb08-888ad1ed7301b9e1e9fc8fb4",
+    "worldId": "world.topic-d5e87105-9876-4842-be39-a942656afb08",
+    "createdAt": "2026-12-13T12:23:48Z",
+    "updatedAt": "2026-12-13T12:25:39.881Z",
+    "runtime": "node/v24.21.0",
+    "storeVersion": "1.0",
+    "checksum": "sha256:acbe9c965a89b35471b16bf838376813b6df38de20c92a1173627638c7b78e3e"
+  },
+  "state": {
+    "activities": {
+      "act.generated.check": {
+        "attempts": 3,
+        "evidenceIds": [
+          "ev.generated.check"
+        ],
+        "status": "completed"
+      }
+    },
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-13T12:23:48Z",
+    "evidence": {
+      "ev.generated.check": {
+        "collected": true,
+        "payload": {
+          "activityId": "act.generated.check",
+          "attempts": 3,
+          "code": "correct",
+          "detail": {
+            "attempts": 3,
+            "choiceId": "2",
+            "correctId": "2",
+            "firstTry": false,
+            "repeated": false
+          },
+          "durationSec": 0,
+          "evidenceId": "ev.generated.check",
+          "hintsUsed": 0,
+          "kind": "activity.evidence",
+          "knowledgePointId": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t2",
+          "lessonId": "lesson.generated",
+          "level": "exceeds",
+          "ok": true,
+          "provider": "",
+          "rubric": {
+            "criteria": [
+              {
+                "id": "accuracy",
+                "label": "结果正确",
+                "max": 50,
+                "met": true,
+                "score": 50,
+                "weight": 50
+              },
+              {
+                "id": "independence",
+                "label": "独立完成",
+                "max": 30,
+                "met": false,
+                "score": 15,
+                "weight": 30
+              },
+              {
+                "id": "hintEconomy",
+                "label": "提示经济",
+                "max": 20,
+                "met": true,
+                "score": 20,
+                "weight": 20
+              }
+            ],
+            "level": "exceeds",
+            "max": 100,
+            "ratio": 0.85,
+            "score": 85
+          },
+          "timestamp": "2026-12-13T20:25:23+08:00",
+          "validator": "choice"
+        }
+      }
+    },
+    "flags": {
+      "flag.talked": true,
+      "teach.active": "lesson.generated",
+      "world.shell.stamp.central": true
+    },
+    "learning": {
+      "knowledgePoints": {
+        "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t2": {
+          "id": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t2",
+          "lastEvidenceId": "ev.generated.check",
+          "lessons": [
+            "lesson.generated"
+          ],
+          "level": "exceeds",
+          "mastery": 0.85,
+          "status": "mastered",
+          "title": "控制变量与固定电压条件",
+          "updatedAt": "2026-12-13T20:25:23+08:00"
+        }
+      },
+      "objectives": [],
+      "summary": {
+        "lessons": {
+          "lesson.generated": {
+            "applicationDone": false,
+            "checkAttempts": 3,
+            "checkPassed": true,
+            "completed": false,
+            "evidenceIds": [
+              "ev.generated.check"
+            ],
+            "hintLevel": 0,
+            "hintsUsed": 0,
+            "lessonId": "lesson.generated",
+            "pageIndex": 0,
+            "stage": "application",
+            "stepIndex": 5,
+            "updatedAt": 1797164726
+          }
+        }
+      }
+    },
+    "player": {
+      "facing": [
+        -0.935171067714691,
+        0,
+        -0.354196429252625
+      ],
+      "inventory": [],
+      "position": [
+        36.143856048584,
+        0.746705055236816,
+        106.862915039062
+      ],
+      "scene": "island.central"
+    },
+    "quests": {
+      "quest.discovery.1": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.nature.arrival": {
+        "objectiveStates": {},
+        "status": "active"
+      },
+      "quest.shell.orientation": {
+        "objectiveStates": {},
+        "status": "active"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.topic-d5e87105-9876-4842-be39-a942656afb08-888ad1ed7301b9e1e9fc8fb4",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-13T12:25:39.881Z",
+    "worldId": "world.topic-d5e87105-9876-4842-be39-a942656afb08",
+    "worldRevision": 0,
+    "worldVersion": "2.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.topic-d5e87105-9876-4842-be39-a942656afb08",
+      "saveId": "save-world.topic-d5e87105-9876-4842-be39-a942656afb08-888ad1ed7301b9e1e9fc8fb4",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.topic-d5e87105-9876-4842-be39-a942656afb08",
+      "worldVersion": "2.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-13T12:23:48Z",
+    "updatedAt": "2026-12-13T12:25:39.881Z",
+    "player": {
+      "sceneId": "island.central",
+      "spawnPointId": null,
+      "position": [
+        36.143856048584,
+        0.746705055236816,
+        106.862915039062
+      ],
+      "facing": [
+        -0.935171067714691,
+        0,
+        -0.354196429252625
+      ],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.discovery.1",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.nature.arrival",
+        "status": "active",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.shell.orientation",
+        "status": "active",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {
+      "act.generated.check": {
+        "attempts": 3,
+        "evidenceIds": [
+          "ev.generated.check"
+        ],
+        "status": "completed"
+      }
+    },
+    "assessments": {},
+    "evidenceRefs": [
+      {
+        "evidenceId": "ev.generated.check",
+        "collectedAt": null,
+        "valid": null
+      }
+    ],
+    "flags": {
+      "flag.talked": true,
+      "teach.active": "lesson.generated",
+      "world.shell.stamp.central": true
+    },
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [
+        "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t2"
+      ],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-13T12:25:39.881Z"
+    }
+  }
+}

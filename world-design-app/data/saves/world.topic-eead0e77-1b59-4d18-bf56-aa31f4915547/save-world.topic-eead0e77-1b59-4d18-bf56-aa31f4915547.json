@@ -1,0 +1,153 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.topic-eead0e77-1b59-4d18-bf56-aa31f4915547",
+    "worldId": "world.topic-eead0e77-1b59-4d18-bf56-aa31f4915547",
+    "createdAt": "2026-12-13T17:03:24+08:00",
+    "updatedAt": "2026-12-13T09:03:24.801Z",
+    "runtime": "node/v24.21.0",
+    "storeVersion": "1.0",
+    "checksum": "sha256:325ca175f80f31e14e653ba1821bce7b368ed84470a8ba6eb0797e541136998c"
+  },
+  "state": {
+    "activities": {},
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-13T17:03:24+08:00",
+    "evidence": {},
+    "flags": {},
+    "learning": {
+      "knowledgePoints": {},
+      "objectives": [],
+      "summary": {
+        "lessons": {}
+      }
+    },
+    "player": {
+      "facing": [],
+      "inventory": [],
+      "position": [
+        25.2700004577637,
+        0.0799998790025711,
+        105.940002441406
+      ],
+      "scene": "island.central"
+    },
+    "quests": {
+      "quest.discovery.1": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.discovery.2": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.nexus.arrival": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.shell.orientation": {
+        "objectiveStates": {},
+        "status": "active"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.topic-eead0e77-1b59-4d18-bf56-aa31f4915547",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-13T09:03:24.801Z",
+    "worldId": "world.topic-eead0e77-1b59-4d18-bf56-aa31f4915547",
+    "worldRevision": 0,
+    "worldVersion": "2.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.topic-eead0e77-1b59-4d18-bf56-aa31f4915547",
+      "saveId": "save-world.topic-eead0e77-1b59-4d18-bf56-aa31f4915547",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.topic-eead0e77-1b59-4d18-bf56-aa31f4915547",
+      "worldVersion": "2.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-13T17:03:24+08:00",
+    "updatedAt": "2026-12-13T09:03:24.801Z",
+    "player": {
+      "sceneId": "island.central",
+      "spawnPointId": null,
+      "position": [
+        25.2700004577637,
+        0.0799998790025711,
+        105.940002441406
+      ],
+      "facing": [],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.discovery.1",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.discovery.2",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.nexus.arrival",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.shell.orientation",
+        "status": "active",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {},
+    "assessments": {},
+    "evidenceRefs": [],
+    "flags": {},
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-13T09:03:24.801Z"
+    }
+  }
+}

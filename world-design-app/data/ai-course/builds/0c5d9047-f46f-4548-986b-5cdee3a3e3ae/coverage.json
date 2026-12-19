@@ -1,0 +1,52 @@
+{
+  "total": 3,
+  "bound": 3,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+      "title": "史料的独立性：两份材料是否互相证明的前提",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.25.archive"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+      "title": "相关性：两份史料是否指向同一事件或同一事实要素",
+      "kind": "relation",
+      "status": "bound",
+      "slotId": "slot.historic.climax",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.discovery.1",
+      "chapterId": "chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.23.ruins"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3",
+      "title": "独立印证不等于定论：一致之外还要排除共同错误",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.25.archive"
+    }
+  ]
+}

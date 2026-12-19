@@ -1,0 +1,429 @@
+{
+  "designVersion": "1.0",
+  "contract": "learning-design",
+  "designId": "ld-fba84dfebe86",
+  "basicInformation": {
+    "subject": "工程学",
+    "subjectArea": "engineering",
+    "topic": "锁轮滑车做对照：滑动摩擦系数怎样影响停止距离？",
+    "targetAudience": "终身学习者",
+    "audienceCode": "lifelong",
+    "difficulty": 3,
+    "estimatedDuration": 20,
+    "learningScope": {
+      "includes": [
+        "第1章 主题讲解与应用",
+        "定量关系",
+        "对照实验控制",
+        "误差与图像分析"
+      ],
+      "excludes": []
+    },
+    "language": "zh-CN"
+  },
+  "prerequisiteGaps": [],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.1",
+      "description": "对照教材原文，识别「定量关系」、「对照实验控制」、「误差与图像分析」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "understand",
+      "expectedEvidence": "提交能说明「定量关系」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [],
+      "knowledgePointIds": [
+        "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t1",
+        "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t2",
+        "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t3"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ]
+    }
+  ],
+  "knowledgeStructure": [
+    {
+      "knowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t1",
+      "title": "定量关系",
+      "explanation": "初速度相同时，由动能定理 \\(\\mu mgd=\\frac12mv^2\\) 得 \\(d=\\frac{v^2}{2\\mu g}\\)。因此停止距离与滑动摩擦系数近似成反比：\\(\\mu\\) 越大，停止距离越短；\\(\\mu\\) 越小，滑行越远。",
+      "keyConcepts": [
+        "定量关系",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t2",
+          "type": "part-of",
+          "description": "对照实验控制 与 定量关系 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "relation",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「定量关系」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "初速度相同时，由动能定理 \\(\\mu mgd=\\frac12mv^2\\) 得 \\(d=\\frac{v^2}{2\\mu g}\\)。因此停止距离与滑动摩擦系数近似成反比：\\(\\mu\\) 越大，停止距离越短；\\(\\mu\\) 越小，滑行越远。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t2",
+      "title": "对照实验控制",
+      "explanation": "用同一锁轮滑车、同一释放高度/初速度、同一地面和正压力，只改变接触材料或锁轮状态来改变滑动摩擦系数。记录从制动开始到停止的距离，重复多次取平均，保证对照公平。",
+      "keyConcepts": [
+        "对照实验控制",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t1"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t3",
+          "type": "part-of",
+          "description": "误差与图像分析 与 对照实验控制 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "procedure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「对照实验控制」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "用同一锁轮滑车、同一释放高度/初速度、同一地面和正压力，只改变接触材料或锁轮状态来改变滑动摩擦系数。记录从制动开始到停止的距离，重复多次取平均，保证对照公平。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t3",
+      "title": "误差与图像分析",
+      "explanation": "实验要防止轮子半锁、地面不洁和释放位置不一致。可作 \\(d-\\mu\\) 或 \\(d-1/\\mu\\) 图像检验关系；若轮子仍转动或发生侧滑，则实际不是理想纯滑动，需在结论中说明模型假设。",
+      "keyConcepts": [
+        "误差与图像分析",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t2"
+      ],
+      "relationships": [],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「误差与图像分析」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "实验要防止轮子半锁、地面不洁和释放位置不一致。可作 \\(d-\\mu\\) 或 \\(d-1/\\mu\\) 图像检验关系；若轮子仍转动或发生侧滑，则实际不是理想纯滑动，需在结论中说明模型假设。"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconceptionId": "goal.1.m1",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t1",
+      "description": "把「定量关系」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「定量关系」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.1.m2",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t1",
+      "description": "混淆「定量关系」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「定量关系」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    }
+  ],
+  "teachingContent": {
+    "conceptExplanations": [
+      {
+        "knowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t1",
+        "text": "初速度相同时，由动能定理 \\(\\mu mgd=\\frac12mv^2\\) 得 \\(d=\\frac{v^2}{2\\mu g}\\)。因此停止距离与滑动摩擦系数近似成反比：\\(\\mu\\) 越大，停止距离越短；\\(\\mu\\) 越小，滑行越远。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t2",
+        "text": "用同一锁轮滑车、同一释放高度/初速度、同一地面和正压力，只改变接触材料或锁轮状态来改变滑动摩擦系数。记录从制动开始到停止的距离，重复多次取平均，保证对照公平。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t3",
+        "text": "实验要防止轮子半锁、地面不洁和释放位置不一致。可作 \\(d-\\mu\\) 或 \\(d-1/\\mu\\) 图像检验关系；若轮子仍转动或发生侧滑，则实际不是理想纯滑动，需在结论中说明模型假设。"
+      }
+    ],
+    "formulasAndRules": [],
+    "workedExamples": [
+      {
+        "knowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t1",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t2",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t3",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      }
+    ],
+    "connections": [
+      {
+        "fromKnowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t1",
+        "toKnowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t2",
+        "type": "part-of",
+        "description": "对照实验控制 与 定量关系 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t1",
+        "toKnowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t2",
+        "type": "prerequisite",
+        "description": "先修知识：定量关系"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t2",
+        "toKnowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t3",
+        "type": "part-of",
+        "description": "误差与图像分析 与 对照实验控制 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t2",
+        "toKnowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t3",
+        "type": "prerequisite",
+        "description": "先修知识：对照实验控制"
+      }
+    ],
+    "keyTips": [
+      {
+        "objectiveId": "goal.1",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.1",
+        "text": "对照定义句中的关键词逐项核对。"
+      }
+    ]
+  },
+  "assessmentDesign": [
+    {
+      "assessmentId": "ab.goal.1",
+      "objectiveId": "goal.1",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「定量关系」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 定量关系 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t1",
+        "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t2",
+        "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t3"
+      ],
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    }
+  ],
+  "quality": {
+    "status": "review",
+    "errors": [],
+    "warnings": [
+      {
+        "code": "objective-level-mismatch",
+        "message": "goal.1 声明 understand，但动作更像 analyze",
+        "ref": "goal.1"
+      }
+    ],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "designId=ld-fba84dfebe86"
+      },
+      {
+        "id": "ids.unique",
+        "status": "pass",
+        "detail": "3 个知识点、1 个目标"
+      },
+      {
+        "id": "refs.integrity",
+        "status": "pass",
+        "detail": "引用完整"
+      },
+      {
+        "id": "prerequisites.dag",
+        "status": "pass",
+        "detail": "先修关系无环且顺序合理"
+      },
+      {
+        "id": "objectives.prerequisites",
+        "status": "pass",
+        "detail": "目标先修顺序合理"
+      },
+      {
+        "id": "objectives.verifiable",
+        "status": "warn",
+        "detail": "1 个目标均含可观察动作与证据要求"
+      },
+      {
+        "id": "knowledge.fields",
+        "status": "pass",
+        "detail": "关键概念与掌握证据已检查"
+      },
+      {
+        "id": "knowledge.connected",
+        "status": "pass",
+        "detail": "3 个节点、6 条边、1 个连通分量"
+      },
+      {
+        "id": "knowledge.duplicates",
+        "status": "pass",
+        "detail": "重复对：0"
+      },
+      {
+        "id": "knowledge.count",
+        "status": "pass",
+        "detail": "3 个知识点，平均 6.7 分钟/个"
+      },
+      {
+        "id": "knowledge.depth-fit",
+        "status": "pass",
+        "detail": "平均 3 / 最高 3，上限 5"
+      },
+      {
+        "id": "misconceptions.quality",
+        "status": "pass",
+        "detail": "2 条误解"
+      },
+      {
+        "id": "assessment.aligned",
+        "status": "pass",
+        "detail": "1 个考核与 1 个目标一一对应"
+      },
+      {
+        "id": "teaching.complete",
+        "status": "pass",
+        "detail": "3 条概念解释、3 组示例、4 条联系"
+      },
+      {
+        "id": "subject.consistency",
+        "status": "pass",
+        "detail": "本学科方法命中 0 个知识点；最强外部学科 mathematics 主题词命中 1 个"
+      },
+      {
+        "id": "formulas.fit",
+        "status": "pass",
+        "detail": "0 条公式通过结构检查"
+      },
+      {
+        "id": "source.grounding",
+        "status": "pass",
+        "detail": "3/3 个知识点可追溯到原文"
+      },
+      {
+        "id": "scope.present",
+        "status": "pass",
+        "detail": "包含 4 项，排除 0 项"
+      },
+      {
+        "id": "prerequisite.gaps",
+        "status": "pass",
+        "detail": "未发现外部先修缺口"
+      },
+      {
+        "id": "audience.fit",
+        "status": "pass",
+        "detail": "终身学习者 / 20 分钟"
+      },
+      {
+        "id": "compatibility.plan-v2",
+        "status": "pass",
+        "detail": "3 个知识点、1 个目标与 V2 完全一致"
+      }
+    ],
+    "stats": {
+      "subjectFamily": "engineering",
+      "knowledgePoints": 3,
+      "objectives": 1,
+      "misconceptions": 2,
+      "assessments": 1,
+      "formulas": 0,
+      "rules": 0,
+      "relationships": 2,
+      "prerequisiteEdges": 2,
+      "connections": 4,
+      "sourceRefs": 3,
+      "sourceCoverage": 1,
+      "graphComponents": 1,
+      "duplicatePairs": 0,
+      "difficultyMean": 3,
+      "difficultyMax": 3
+    }
+  },
+  "provenance": {
+    "sourceMode": "material",
+    "sourceChars": 404,
+    "generatedAt": "2026-12-06T09:26:56.914Z",
+    "model": "plan-projection",
+    "planVersion": 2,
+    "projection": "native",
+    "derivedFields": []
+  },
+  "compatibility": {
+    "planVersion": 2,
+    "planSchema": "learning-plan-v2",
+    "idSchemes": {
+      "knowledgePoint": "kp.*",
+      "objective": "goal.N",
+      "assessment": "ab.goal.N",
+      "misconception": "goal.N.mK"
+    }
+  }
+}

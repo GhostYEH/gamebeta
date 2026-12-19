@@ -1,0 +1,757 @@
+{
+  "ok": true,
+  "runId": "dc0ef475-3c00-4661-a3d3-b2896205548b",
+  "pipelineVersion": "ai-learning-loop/2.4.1",
+  "generatedAt": "2026-12-17T05:34:10.886Z",
+  "startedAt": "2026-12-17T05:33:50.142Z",
+  "elapsedMs": 20522,
+  "cached": false,
+  "cacheKey": "3bfb697386194f06a8972b0ab1b554e0a3da351bb362733333dfd0b88bd79506",
+  "courseId": "course.topic-57b47f1d-6496-4917-af4c-1c44539d6c23",
+  "courseName": "云为什么会变成雨？",
+  "subject": "综合",
+  "subjectArea": "general",
+  "educationLevel": "general",
+  "worldId": "world.topic-57b47f1d-6496-4917-af4c-1c44539d6c23",
+  "chapterId": "chap.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.1",
+  "worldRevision": 0,
+  "geometryHash": "b11dae6c9441880df2412fb1898a15f1fda008f37c37c2e4876f726ebc27e45b",
+  "generationMode": "hybrid",
+  "aiUsed": true,
+  "llm": {
+    "status": "done",
+    "used": true,
+    "model": "deepseek-v4.1-flash",
+    "provider": "gateway",
+    "latencyMs": null,
+    "httpStatus": null,
+    "usage": {
+      "inputTokens": 171,
+      "outputTokens": 243
+    },
+    "errorCode": null
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true
+  },
+  "teaching": {
+    "agents": [
+      {
+        "id": "director",
+        "label": "课程导演",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3250
+      },
+      {
+        "id": "teacher",
+        "label": "主讲教师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1846
+      },
+      {
+        "id": "check",
+        "label": "随堂测验员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1473
+      },
+      {
+        "id": "visual",
+        "label": "演示设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2802
+      },
+      {
+        "id": "game",
+        "label": "游戏设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2176
+      },
+      {
+        "id": "stations",
+        "label": "地图任务设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2027,
+        "expected": 3,
+        "accepted": 3
+      },
+      {
+        "id": "narrator",
+        "label": "对话导师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2978,
+        "expected": 3,
+        "accepted": 3
+      },
+      {
+        "id": "lab",
+        "label": "探究设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2433
+      },
+      {
+        "id": "work",
+        "label": "成果任务设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1533
+      },
+      {
+        "id": "coach",
+        "label": "迁移教练",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2634
+      },
+      {
+        "id": "expedition",
+        "label": "群岛向导",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1275
+      },
+      {
+        "id": "review",
+        "label": "课堂审校员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 753
+      },
+      {
+        "id": "work-audit",
+        "label": "独立解题员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1321
+      },
+      {
+        "id": "activity",
+        "label": "课堂玩法编排 · 补上关键一步",
+        "status": "local",
+        "attempts": 0
+      }
+    ],
+    "studio": {
+      "frames": 4,
+      "quizzes": 2,
+      "lab": "有云是否一定下雨：三组因果推演比较",
+      "cards": 4
+    },
+    "lessonCount": 2,
+    "source": "model",
+    "mainLesson": {
+      "title": "云为什么会下雨：从上升、降温到雨滴落下",
+      "practice": "classification",
+      "model": null
+    },
+    "experiments": [],
+    "plan": {
+      "version": 1,
+      "kind": "explanation",
+      "topic": "云为什么会变成雨？",
+      "path": {
+        "id": "explanation-cause",
+        "kind": "explanation",
+        "name": "因果推演",
+        "action": "串起起始条件、中间变化和最终结果。",
+        "check": "解释删去一个关键条件，结果会怎样改变。"
+      },
+      "methodId": "method.feynman-learning",
+      "label": "解释与迁移",
+      "level": "general",
+      "selection": {
+        "kind": "explanation",
+        "basis": "topic-hint",
+        "path": {
+          "id": "explanation-cause",
+          "kind": "explanation",
+          "name": "因果推演",
+          "action": "串起起始条件、中间变化和最终结果。",
+          "check": "解释删去一个关键条件，结果会怎样改变。"
+        },
+        "supportingModel": false,
+        "reason": "根据课题中的活动线索，最后提交我的讲解。"
+      },
+      "activity": {
+        "type": "link",
+        "title": "补上关键一步",
+        "teacher": "隐去推演中间的一步，按需揭示结果。",
+        "action": "从起始条件推测接下来的变化。需要时揭开结果再推理。",
+        "checkpoint": "能用条件、变化、结果讲清过程。"
+      },
+      "focusId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3",
+      "misstep": "学生常以为“云里水多就会下雨”，忽略云滴必须先长大，并且上升气流托不住、云滴穿过云底时未蒸发完，才会落到地面。",
+      "rescue": "不直接给答案，用对比情境追问：同一团云，如果上升气流一直很强会怎样？如果云滴始终很小会怎样？再让学生把“是否有云滴长大”和“上升气流是否托得住”分别删去一项，推演结果如何变化，从而自己补出缺失的条件。",
+      "work": {
+        "source": "model",
+        "prompt": "你是雪山观测站的来访探索者。气象员问你：一团湿空气被地面热力抬升，空气升高时体积膨胀变冷；水汽达到饱和后凝结成云滴；云滴会彼此碰并变大。请用2—3句话讲清云为何能变成雨，并举一个下雨的例子，再说一种有云却不下雨的情形。",
+        "criteria": [
+          "两至三句话能串起起始、中间和最后结果。",
+          "所举下雨例子能对应材料中的条件变化。",
+          "所举有云不下雨情形说明缺少哪一环。"
+        ],
+        "hint": "先定一团空气的起点，再按顺序说清它身上每一步发生的变化。"
+      },
+      "coverage": {
+        "total": 3,
+        "narrated": 3,
+        "stations": 3
+      },
+      "stages": [
+        {
+          "tab": "intro",
+          "phase": "launch",
+          "title": "问题导入",
+          "teacher": "提出本节问题，讲解关键概念。",
+          "action": "从例子里找出需要解释的现象。",
+          "checkpoint": "能说清本节要解决的问题",
+          "pointIds": [
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3"
+          ],
+          "optional": false,
+          "minutes": 4
+        },
+        {
+          "tab": "demo",
+          "phase": "model",
+          "title": "示范推演",
+          "teacher": "从具体例子提炼关键关系，再给出相似但不符合条件的反例。",
+          "action": "对照变化前后，解释变化的原因。",
+          "checkpoint": "能说出改变的条件和结果",
+          "pointIds": [
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3"
+          ],
+          "optional": false,
+          "minutes": 3
+        },
+        {
+          "tab": "quiz",
+          "phase": "feedback",
+          "title": "诊断误区",
+          "teacher": "围绕容易出错的地方提问。",
+          "action": "独立判断，答错时按提示订正。",
+          "checkpoint": "能纠正这一误解：学生常以为“云里水多就会下雨”，忽略云滴必须先长大，并且上升气流托不住、云滴穿过云底时未蒸发完，才会落到地面。",
+          "pointIds": [
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3"
+          ],
+          "optional": false,
+          "minutes": 2
+        },
+        {
+          "tab": "lab",
+          "phase": "practice",
+          "title": "案例比较",
+          "teacher": "展示可对照的条件，要求先预测后核对。",
+          "action": "比较具体材料，选择有依据的解释。",
+          "checkpoint": "完成各组记录并能解释差别",
+          "pointIds": [
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3"
+          ],
+          "optional": true,
+          "minutes": 0
+        },
+        {
+          "tab": "game",
+          "phase": "practice",
+          "title": "补上关键一步",
+          "teacher": "隐去推演中间的一步，按需揭示结果。",
+          "action": "从起始条件推测接下来的变化。需要时揭开结果再推理。",
+          "checkpoint": "能用条件、变化、结果讲清过程。",
+          "pointIds": [
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3"
+          ],
+          "optional": false,
+          "minutes": 3
+        },
+        {
+          "tab": "review",
+          "phase": "transfer",
+          "title": "迁移判断",
+          "teacher": "改变情境，检验能否独立判断。",
+          "action": "在新情境中选择做法并核对理由。",
+          "checkpoint": "能说明原有方法何时适用",
+          "pointIds": [
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3"
+          ],
+          "optional": false,
+          "minutes": 2
+        },
+        {
+          "tab": "work",
+          "phase": "transfer",
+          "title": "我的讲解",
+          "teacher": "展示任务与自查要求。",
+          "action": "你是雪山观测站的来访探索者。气象员问你：一团湿空气被地面热力抬升，空气升高时体积膨胀变冷；水汽达到饱和后凝结成云滴；云滴会彼此碰并变大。请用2—3句话讲清云为何能变成雨，并举一个下雨的例子，再说一种有云却不下雨的情形。",
+          "checkpoint": "两至三句话能串起起始、中间和最后结果。、所举下雨例子能对应材料中的条件变化。、所举有云不下雨情形说明缺少哪一环。",
+          "pointIds": [
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3"
+          ],
+          "optional": false,
+          "minutes": 4
+        },
+        {
+          "tab": "recap",
+          "phase": "consolidate",
+          "title": "课堂回顾",
+          "teacher": "归纳要点，指出下一步练习。",
+          "action": "对照目标复盘错误和适用条件。",
+          "checkpoint": "学生能用2—3句话串起“空气上升→降温饱和凝结成云滴→云滴变大到上升气流托不住并落到地面”这条因果链，举一个下雨的例子，并说明“有云但未下雨”为何不适用，从而完成“我的讲解”。",
+          "pointIds": [
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+            "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3"
+          ],
+          "optional": false,
+          "minutes": 2
+        }
+      ],
+      "extensionCount": 0,
+      "focus": "云滴长大后才能落为雨"
+    }
+  },
+  "mapDesign": {
+    "source": "world-shell",
+    "fixed": true,
+    "shellId": "shell.hewang",
+    "shellHash": "b11dae6c9441880df2412fb1898a15f1fda008f37c37c2e4876f726ebc27e45b",
+    "roadKit": "islands",
+    "paths": 37,
+    "roadTiles": 0,
+    "route": "先在雪山观测岛 · 气象观测站与「气象员·云」按 E 对话。去气象观测站看看。把每条线索分到你认为合适的一栏，想想为什么。回来跟我说说你的发现吧。",
+    "sites": [
+      {
+        "role": "entry",
+        "name": "引导员·阿禾"
+      },
+      {
+        "role": "practice",
+        "name": "雪山观测岛 · 气象观测站"
+      },
+      {
+        "role": "review",
+        "name": "自然森林岛 · 水文实验台"
+      }
+    ],
+    "itinerary": [
+      {
+        "lessonId": "lesson.generated",
+        "questId": "quest.academy.arrival",
+        "title": "云为什么会下雨：从上升、降温到雨滴落下",
+        "teacher": "气象员·云",
+        "npcId": "npc.anchor.snow.meteorologist",
+        "facilityId": "facility.21.weather-station",
+        "mission": "分清条件和结果",
+        "question": "同一团空气往上走时，为什么会越来越凉？",
+        "start": "雪山观测岛 · 气象观测站",
+        "location": "雪山观测岛 · 气象观测站",
+        "activityId": "act.academy.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "knowledgePointIds": [
+          "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+          "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2"
+        ]
+      },
+      {
+        "lessonId": "lesson.study.001",
+        "questId": "quest.discovery.1",
+        "title": "另一条线索 · 云滴长大后才能落为雨",
+        "teacher": "水文研究员·溪",
+        "npcId": "npc.anchor.hydrology.researcher",
+        "facilityId": "facility.16.hydrology-bench",
+        "mission": "分清条件和结果",
+        "question": "水汽到了什么状态才会聚成云滴？",
+        "start": "自然森林岛 · 水文实验台",
+        "location": "自然森林岛 · 水文实验台",
+        "activityId": "act.discovery.1",
+        "evidenceId": "ev.discovery.1",
+        "knowledgePointIds": [
+          "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3"
+        ]
+      }
+    ]
+  },
+  "worldShell": "shell.hewang",
+  "fixedMap": true,
+  "template": "tpl.academy",
+  "templateConfidence": 0.4878,
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 3,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "expansionSuggestions": [],
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23",
+  "bundlePath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\bundle.json",
+  "artifactPaths": {
+    "courseSpec": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\course-spec.json",
+    "learningDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\learning-design.json",
+    "templateSelection": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\template-selection.json",
+    "gameDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\game-design.json",
+    "mapPlan": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\map-plan.json",
+    "bindings": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\bindings.json",
+    "bundle": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\bundle.json",
+    "assetReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\asset-report.json",
+    "qualityReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\quality-report.json",
+    "gateReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\gate-report.json",
+    "coverage": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\coverage.json",
+    "tokenReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\token-report.json",
+    "tokenLedger": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\token-ledger.jsonl"
+  },
+  "counts": {
+    "chapters": 1,
+    "knowledgePoints": 3,
+    "learningObjectives": 2,
+    "regions": 12,
+    "npcs": 32,
+    "quests": 3,
+    "activities": 8,
+    "assets": 24
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "errorsList": []
+  },
+  "assets": {
+    "ok": true,
+    "resolvedRate": 1,
+    "missing": 0,
+    "totalRefs": 108
+  },
+  "quality": {
+    "ok": true,
+    "gateFail": 0,
+    "advisoryFail": 1,
+    "pass": 11,
+    "warn": 1,
+    "fail": 1,
+    "unavailable": null,
+    "score": 0.8846,
+    "visualAuditRequired": true,
+    "programmaticOnly": true,
+    "coverage": {
+      "total": 3,
+      "bound": 3,
+      "pendingExpansion": 0,
+      "optionalSkipped": 0,
+      "excluded": 0,
+      "complete": true
+    },
+    "dualGate": {
+      "programmatic": {
+        "ok": true,
+        "gateFail": 0,
+        "advisoryFail": 1,
+        "pass": 11,
+        "warn": 1,
+        "fail": 1
+      },
+      "visual": {
+        "ok": null,
+        "status": "available",
+        "level": null,
+        "source": {
+          "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+          "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+          "bytes": 50311,
+          "mtime": "2026-12-06T05:09:48.000Z",
+          "machineReadableLevel": false
+        },
+        "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+      },
+      "overall": "programmatic-pass/visual-pending",
+      "statement": "程序化检查与视觉审查是两道独立门禁；programmatic 通过不等于美术通过"
+    },
+    "programmatic": {
+      "ok": true,
+      "gateFail": 0,
+      "advisoryFail": 1,
+      "pass": 11,
+      "warn": 1,
+      "fail": 1
+    },
+    "visualAudit": {
+      "ok": null,
+      "status": "available",
+      "level": null,
+      "source": {
+        "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+        "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+        "bytes": 50311,
+        "mtime": "2026-12-06T05:09:48.000Z",
+        "machineReadableLevel": false
+      },
+      "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+    }
+  },
+  "tokenSummary": {
+    "calls": 21,
+    "inputTokens": 13850,
+    "outputTokens": 3432,
+    "cachedTokens": 0,
+    "retryTokens": 0,
+    "estimatedCost": null,
+    "totalLatencyMs": null,
+    "status": "ok",
+    "currency": "CNY",
+    "pricing": "unavailable",
+    "stages": 7,
+    "byStage": {
+      "first-world-generation": {
+        "calls": 21,
+        "inputTokens": 13850,
+        "outputTokens": 3432,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-chapter": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-region": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "existing-region-edit": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "re-entry": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "course-switch": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "unmapped": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      }
+    },
+    "byCategory": {
+      "first-world-generation": {
+        "calls": 21,
+        "inputTokens": 13850,
+        "outputTokens": 3432,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-chapter": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-region": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "existing-region-edit": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "re-entry": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "course-switch": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "unmapped": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      }
+    },
+    "byStatus": {
+      "ok": 14,
+      "blocked": 0,
+      "unavailable": 0,
+      "deterministic": 7
+    },
+    "byMode": {
+      "deterministic": 0,
+      "ai": 0,
+      "hybrid": 21
+    },
+    "costEstimate": {
+      "available": false,
+      "currency": "CNY",
+      "amount": null,
+      "reason": "no-pricing-table"
+    },
+    "blockedCount": 0,
+    "unavailableCount": 0,
+    "deterministicCount": 7
+  },
+  "progressPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\progress.json",
+  "published": true,
+  "publishRecord": {
+    "worldId": "world.topic-57b47f1d-6496-4917-af4c-1c44539d6c23",
+    "title": "云为什么会变成雨？ · 河湾学苑",
+    "courseId": "course.topic-57b47f1d-6496-4917-af4c-1c44539d6c23",
+    "chapterId": "chap.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.1",
+    "worldRevision": 0,
+    "mode": "shell",
+    "entryScene": {
+      "sceneKey": "island.central",
+      "spawnId": "spawn.player.start",
+      "position": [
+        0,
+        0,
+        102.6
+      ],
+      "facing": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "manifestCount": 24,
+    "studio": true,
+    "bundlePath": "data/bundle.world.topic-57b47f1d-6496-4917-af4c-1c44539d6c23.json",
+    "publishedAt": "2026-12-17T05:34:10.757Z"
+  },
+  "warnings": [
+    "CourseSpec 标记缺失信息 3 条（未编造补齐）"
+  ],
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 19313,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\57b47f1d-6496-4917-af4c-1c44539d6c23\\topic.txt --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23 --json --use-llm --course-name 云为什么会变成雨？ --course-id course.topic-57b47f1d-6496-4917-af4c-1c44539d6c23 --duration 20 --expedition --topic-only --make-playable",
+      "cached": false
+    },
+    {
+      "name": "world-compose",
+      "status": "done",
+      "ms": 689,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\course-spec.json --learning-design G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\learning-design.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23 --json --world-id world.topic-57b47f1d-6496-4917-af4c-1c44539d6c23 --world-shell shell.hewang --playable-lesson G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\playable-lesson.json --map-agent --chapter-id chap.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.1",
+      "cached": false
+    },
+    {
+      "name": "schema-validation",
+      "status": "done",
+      "ms": 74,
+      "exitCode": 0,
+      "command": "node architecture/schema/validate-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\bundle.json --json",
+      "cached": false,
+      "detail": {
+        "ok": true,
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "done",
+      "ms": 78,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/asset/asset-retriever.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\asset-report.json --json",
+      "cached": false
+    },
+    {
+      "name": "quality-control",
+      "status": "done",
+      "ms": 172,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/quality/quality-control.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\quality-report.json --json",
+      "cached": false
+    },
+    {
+      "name": "publish",
+      "status": "done",
+      "ms": 123,
+      "exitCode": 0,
+      "command": "node godot-client/tools/publish-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\bundle.json",
+      "cached": false
+    },
+    {
+      "name": "token-summary",
+      "status": "done",
+      "ms": 73,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/token/token-cost.mjs --ledger G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\token-ledger.jsonl --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\57b47f1d-6496-4917-af4c-1c44539d6c23\\token-report.json --json",
+      "cached": false
+    }
+  ]
+}

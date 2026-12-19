@@ -1,0 +1,137 @@
+{
+  "templateId": "tpl.historic",
+  "worldId": "world.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+  "chapterId": "chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+  "courseId": "course.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 3,
+    "boundPoints": 3,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.historic.outer-quarter",
+    "placed": 0
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+        "title": "史料的独立性：两份材料是否互相证明的前提",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+        "regionId": "island.history",
+        "interactableId": "int.facility.25.archive"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+        "title": "相关性：两份史料是否指向同一事件或同一事实要素",
+        "kind": "relation",
+        "status": "bound",
+        "slotId": "slot.historic.climax",
+        "activityId": "act.discovery.1",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-climax",
+        "evidenceId": "ev.discovery.1",
+        "chapterId": "chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+        "regionId": "island.history",
+        "interactableId": "int.facility.23.ruins"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3",
+        "title": "独立印证不等于定论：一致之外还要排除共同错误",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+        "regionId": "island.history",
+        "interactableId": "int.facility.25.archive"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.historic.a",
+      "regionId": "island.history",
+      "interactableId": "int.facility.25.archive",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "knowledgePointIds": [
+        "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+        "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+        "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "argument",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.historic.climax",
+      "regionId": "island.history",
+      "interactableId": "int.facility.23.ruins",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.discovery.1",
+      "knowledgePointIds": [
+        "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2"
+      ],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 2,
+    "mappings": 2,
+    "assessments": 2,
+    "coverage": 3
+  }
+}

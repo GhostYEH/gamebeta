@@ -1,0 +1,84 @@
+{
+  "templateId": "tpl.academy",
+  "worldId": "world.template.academy",
+  "chapterId": "chap.academy.base",
+  "courseId": "course.academy",
+  "knowledgeSource": "world-design-app/data/learning-design-tests/newton-laws/design.json",
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.academy.a",
+      "regionId": "region.academy.library-court",
+      "interactableId": "int.academy.slot.slot-a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "obj.act.academy.slot-a",
+      "assessmentId": "assess.obj-act-academy-slot-a",
+      "evidenceId": "ev.obj-act-academy-slot-a",
+      "knowledgePointIds": [
+        "kp.force-motion-relation"
+      ],
+      "sourceKpIds": [
+        "kp.force-motion-relation"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.academy.b",
+      "regionId": "region.academy.research-court",
+      "interactableId": "int.academy.slot.slot-b",
+      "activityId": "act.academy.slot-b",
+      "objectiveId": "obj.act.academy.slot-b",
+      "assessmentId": "assess.obj-act-academy-slot-b",
+      "evidenceId": "ev.obj-act-academy-slot-b",
+      "knowledgePointIds": [
+        "kp.net-force-fbd"
+      ],
+      "sourceKpIds": [
+        "kp.net-force-fbd"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.academy.c",
+      "regionId": "region.academy.open-lecture",
+      "interactableId": "int.academy.slot.slot-c",
+      "activityId": "act.academy.slot-c",
+      "objectiveId": "obj.act.academy.slot-c",
+      "assessmentId": "assess.obj-act-academy-slot-c",
+      "evidenceId": "ev.obj-act-academy-slot-c",
+      "knowledgePointIds": [
+        "kp.newton-second-law"
+      ],
+      "sourceKpIds": [
+        "kp.newton-second-law"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.academy.climax",
+      "regionId": "region.academy.bachelor-tower",
+      "interactableId": "int.academy.slot.slot-climax",
+      "activityId": "act.academy.slot-climax",
+      "objectiveId": "obj.act.academy.slot-climax",
+      "assessmentId": "assess.obj-act-academy-slot-climax",
+      "evidenceId": "ev.obj-act-academy-slot-climax",
+      "knowledgePointIds": [
+        "kp.interaction-pairs",
+        "kp.third-law",
+        "kp.system-modeling"
+      ],
+      "sourceKpIds": [
+        "kp.interaction-pairs",
+        "kp.third-law",
+        "kp.system-modeling"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 4,
+    "assessments": 4,
+    "coverage": 6,
+    "objectivesGenerated": 6
+  }
+}

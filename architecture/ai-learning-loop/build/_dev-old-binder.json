@@ -1,0 +1,77 @@
+{
+  "templateId": "tpl.laboratory",
+  "chapterId": "chap.organic.bonding",
+  "knowledgeSource": "architecture/ai-learning-loop/world/fixtures/organic-chemistry/learning-design.json",
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.lab.a",
+      "regionId": "region.lab.mechanics-yard",
+      "interactableId": "int.lab.slot.slot-a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "obj.act.lab.slot-a",
+      "assessmentId": "assess.obj-act-lab-slot-a",
+      "evidenceId": "ev.obj-act-lab-slot-a",
+      "knowledgePointIds": [
+        "kp.organic.hybrid"
+      ],
+      "sourceKpIds": [
+        "kp.organic.hybrid"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.lab.b",
+      "regionId": "region.lab.analysis-yard",
+      "interactableId": "int.lab.slot.slot-b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "obj.act.lab.slot-b",
+      "assessmentId": "assess.obj-act-lab-slot-b",
+      "evidenceId": "ev.obj-act-lab-slot-b",
+      "knowledgePointIds": [
+        "kp.organic.group"
+      ],
+      "sourceKpIds": [
+        "kp.organic.group"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.lab.c",
+      "regionId": "region.lab.test-track",
+      "interactableId": "int.lab.slot.slot-c",
+      "activityId": "act.lab.slot-c",
+      "objectiveId": "obj.act.lab.slot-c",
+      "assessmentId": "assess.obj-act-lab-slot-c",
+      "evidenceId": "ev.obj-act-lab-slot-c",
+      "knowledgePointIds": [
+        "kp.organic.sn"
+      ],
+      "sourceKpIds": [
+        "kp.organic.sn"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.lab.climax",
+      "regionId": "region.lab.force-core",
+      "interactableId": "int.lab.slot.slot-climax",
+      "activityId": "act.lab.slot-climax",
+      "objectiveId": "obj.act.lab.slot-climax",
+      "assessmentId": "assess.obj-act-lab-slot-climax",
+      "evidenceId": "ev.obj-act-lab-slot-climax",
+      "knowledgePointIds": [
+        "kp.organic.isomer"
+      ],
+      "sourceKpIds": [
+        "kp.organic.isomer"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 4,
+    "assessments": 4,
+    "coverage": 4
+  }
+}

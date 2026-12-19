@@ -1,0 +1,181 @@
+{
+  "islandId": "island.tree",
+  "title": "树塔工坊：点查与页分裂",
+  "grammar": "workshop",
+  "oneLine": "在树塔中沿键导航，并亲手触发一次页分裂。",
+  "entryState": "玩家带着上一岛关于页内有序布局的认识，作为树塔见习导航员进入。",
+  "exitState": "玩家能独立走完一次点查路径并完成一次满页插入后的分裂演示，带着树塔工坊徽记离岛。",
+  "story": {
+    "premise": "树塔工坊今天同时接到加急点查和一批新键入库；货架拥挤、警报闪烁，路径秩序眼看要失控。",
+    "beat": "玩家先受命把一份急件送到正确叶页，再被叫去处理装满的货架；当压机轰鸣结束时，塔顶重新亮起。",
+    "obstacle": "刺眼的假箭头、重复的层号和满页警报会诱使玩家凭直觉跳层或硬塞。",
+    "reveal": "离岛时玩家发现，塔的可靠并不来自记忆每个位置，而来自每一次选择都留下可追溯的秩序。"
+  },
+  "art": {
+    "mood": "程序化金属塔身、青蓝导向灯与熔金警灯交织，像一座正在校准秩序的工业钟塔。",
+    "palette": [
+      "#0a0a1a",
+      "#18e0ff",
+      "#ffb020"
+    ],
+    "materials": [
+      "程序化深色钢架",
+      "纯色青蓝发光导轨",
+      "熔金警报涂层"
+    ]
+  },
+  "entities": [
+    {
+      "id": "ent.root.gate",
+      "label": "根层闸门",
+      "role": "gate",
+      "description": "树塔的第一道分岔闸门，所有查询令牌都从这里开始寻找去向。",
+      "interactionPrimitive": "trace"
+    },
+    {
+      "id": "ent.divider.dial",
+      "label": "分隔键转盘",
+      "role": "interactable",
+      "description": "刻着分隔键区间标记的黄铜转盘，负责把玩家的选择导向下一层。",
+      "interactionPrimitive": "set-parameter"
+    },
+    {
+      "id": "ent.level.rails",
+      "label": "层级导轨灯",
+      "role": "signage",
+      "description": "从塔顶垂下的青蓝灯带，用明暗标出玩家已经走过的层数。",
+      "interactionPrimitive": "highlight"
+    },
+    {
+      "id": "ent.query.token",
+      "label": "加急查询令牌",
+      "role": "prop",
+      "description": "工坊收到的急件凭证，上面写着要定位的目标键。",
+      "interactionPrimitive": "annotate"
+    },
+    {
+      "id": "ent.leaf.shelf",
+      "label": "叶页货架",
+      "role": "prop",
+      "description": "存放实际键值条目的抽屉架，抽屉上贴着有序标签。",
+      "interactionPrimitive": "inspect"
+    },
+    {
+      "id": "ent.insert.chute",
+      "label": "入库滑槽",
+      "role": "interactable",
+      "description": "把新键送往叶页的工业滑槽，入口处有一枚待插入的熔金键牌。",
+      "interactionPrimitive": "run"
+    },
+    {
+      "id": "ent.full.page",
+      "label": "满叶页压力舱",
+      "role": "hazard",
+      "description": "已经塞满键值条目的透明舱，舱壁红灯提示没有空位。",
+      "interactionPrimitive": "predict"
+    },
+    {
+      "id": "ent.split.press",
+      "label": "页分裂压机",
+      "role": "interactable",
+      "description": "工坊中央的双臂压机，能在插入后把拥挤的一页整理成两页。",
+      "interactionPrimitive": "assemble"
+    },
+    {
+      "id": "ent.promoted.key",
+      "label": "提升键升降台",
+      "role": "interactable",
+      "description": "连接叶页与上层横梁的小型升降台，负责把新产生的分隔标记送到上方。",
+      "interactionPrimitive": "connect"
+    },
+    {
+      "id": "ent.parent.shelf",
+      "label": "父节点横梁",
+      "role": "terrain",
+      "description": "横跨塔身的钢梁，挂着上一层需要的分隔标记与子页接口。",
+      "interactionPrimitive": "zoom"
+    },
+    {
+      "id": "ent.balance.lamp",
+      "label": "有序平衡监视灯",
+      "role": "ui-anchor",
+      "description": "工坊的巡检灯，用绿光表示顺序、容量与层级关系都处于可控状态。",
+      "interactionPrimitive": "observe"
+    }
+  ],
+  "interactions": [
+    {
+      "id": "int.query.route",
+      "primitive": "trace",
+      "target": "ent.root.gate",
+      "learnerAction": "领取查询令牌，从根层闸门开始，按每层分隔标记追踪通往目标键的分支，直到叶页货架，并记录走过的层数。",
+      "feedback": "路径正确时层灯逐段亮起，叶页抽屉弹出并显示访问层数；选错时该层闸门闭合，红色箭头退回当前节点，玩家可重试。"
+    },
+    {
+      "id": "int.divider.set",
+      "primitive": "set-parameter",
+      "target": "ent.divider.dial",
+      "learnerAction": "把转盘旋到目标键所属区间，再确认下一段导轨。",
+      "feedback": "区间匹配时转盘发出青光并锁定下一层；区间不匹配时数值抖动，转盘提示重新比较目标键与分隔键。"
+    },
+    {
+      "id": "int.fullpage.predict",
+      "primitive": "inspect",
+      "target": "ent.full.page",
+      "learnerAction": "观察满叶页压力舱中的有序键牌与新键，标出应插入的位置，并判断舱内是否还有空位。",
+      "feedback": "位置和容量判断都正确时舱壁显示“无空位”并解锁压机；若位置错误或无空位判断错误，键牌排列闪烁，要求重新按序检查。"
+    },
+    {
+      "id": "int.split.run",
+      "primitive": "run",
+      "target": "ent.split.press",
+      "learnerAction": "启动压机完成插入与页分裂，观察新叶页、父节点分隔标记和左右连接。",
+      "feedback": "分裂成功时双臂压机分别推出两页、提升键升到父节点，平衡灯变绿；若顺序或连接错误，压机停在中途并高亮出错的键牌或接口。"
+    },
+    {
+      "id": "int.order.reflect",
+      "primitive": "teach-back",
+      "target": "ent.balance.lamp",
+      "learnerAction": "面对巡检灯复述一次点查为何只需少量页访问，以及一次插入分裂为何能维持有序与平衡、同时带来写入成本。",
+      "feedback": "三项都讲清时巡检灯亮起三枚徽章；遗漏任一项时对应灯光保持暗色并提示补讲。"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "as.search.path",
+      "type": "formative-inline",
+      "prompt": "给定一棵小型树塔与目标键，逐层选择正确分支，到达对应叶页，并写出总共访问了几层。",
+      "successCriteria": [
+        "每次选择都与当前节点的分隔键区间一致",
+        "最终到达包含目标键的叶页",
+        "层数统计与所走过的节点层数一致"
+      ],
+      "gate": false
+    },
+    {
+      "id": "as.split.perform",
+      "type": "performance-task",
+      "prompt": "在满叶页压力舱中插入指定新键，完成分裂、提升分隔标记，并检查父节点是否需要继续分裂。",
+      "successCriteria": [
+        "新键被放入正确的有序位置",
+        "分裂后两侧叶页都未超过容量",
+        "提升的分隔标记放入正确父节点",
+        "能说明父节点若已满需要继续向上分裂"
+      ],
+      "gate": true
+    },
+    {
+      "id": "as.transfer.cost",
+      "type": "transfer-task",
+      "prompt": "把工坊经历迁移到数据库索引：用两到三句话说明高扇出平衡树为什么能减少查询页访问，以及页分裂为什么会增加写入成本。",
+      "successCriteria": [
+        "说明查找依靠有序分隔键逐层缩小范围",
+        "说明平衡结构让查询路径长度可预测且层级少",
+        "说明分裂保持有序和平衡但需要调整页与父节点",
+        "提到可能伴随额外空间占用或碎片"
+      ],
+      "gate": false
+    }
+  ],
+  "qaRisks": []
+}

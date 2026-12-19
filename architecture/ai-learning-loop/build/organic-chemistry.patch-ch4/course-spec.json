@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "course-spec/1.0",
+  "courseId": "course.organic-chemistry",
+  "courseName": "有机化学导论·力场实验场",
+  "subject": "化学",
+  "subjectArea": "chemistry",
+  "educationLevel": "general",
+  "description": "第四章 含氧化合物",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "chapterId": "chap.course-organic-chemistry.1",
+      "index": 1,
+      "title": "第四章 含氧化合物",
+      "summary": "",
+      "topics": [
+        "醇与氢键",
+        "醛与酮的羰基",
+        "羧酸与酸性"
+      ],
+      "learningObjectives": [
+        {
+          "objectiveId": "goal.course-organic-chemistry.c1.1",
+          "statement": "能识别「醇与氢键」、「醛与酮的羰基」的定义与关键特征；结合原文定位说明判定依据",
+          "cognitiveLevel": "understand",
+          "sourceReferences": [
+            {
+              "documentId": "doc.1",
+              "locator": "第四章 含氧化合物 / 4.1 醇与氢键 · 第7行",
+              "quote": "醇是指烃基与羟基相连形成的含氧化合物，官能团为羟基（-OH）。"
+            }
+          ]
+        },
+        {
+          "objectiveId": "goal.course-organic-chemistry.c1.2",
+          "statement": "能识别「羧酸与酸性」的定义与关键特征；结合原文定位说明判定依据",
+          "cognitiveLevel": "understand",
+          "sourceReferences": [
+            {
+              "documentId": "doc.1",
+              "locator": "第四章 含氧化合物 / 4.3 羧酸与酸性 · 第17行",
+              "quote": "羧酸是指含有羧基（-COOH）的有机化合物，羧基由羰基与羟基相连而成。"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [],
+      "difficulty": null,
+      "assessmentRequirements": [
+        "比较醇、醛、酮、羧酸中官能团的结构差异。",
+        "说明氢键为什么会使醇的沸点高于相近分子量的烃。",
+        "写出羧酸与氢氧化钠发生中和反应的产物类型。"
+      ],
+      "sourceReferences": []
+    }
+  ],
+  "topics": [
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t1",
+      "title": "醇与氢键",
+      "chapterId": "chap.course-organic-chemistry.1",
+      "cognitiveLevel": "understand",
+      "kind": "relation",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第四章 含氧化合物 / 4.1 醇与氢键 · 第7行",
+          "quote": "醇是指烃基与羟基相连形成的含氧化合物，官能团为羟基（-OH）。"
+        },
+        {
+          "documentId": "doc.1",
+          "locator": "第四章 含氧化合物 / 4.1 醇与氢键 · 第8行",
+          "quote": "氢键：醇分子中羟基氢与另一分子的氧原子之间形成的较强分子间作用力，使沸点升高。"
+        }
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t2",
+      "title": "醛与酮的羰基",
+      "chapterId": "chap.course-organic-chemistry.1",
+      "cognitiveLevel": "understand",
+      "kind": "relation",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第四章 含氧化合物 / 4.2 醛与酮的羰基 · 第12行",
+          "quote": "羰基是指碳氧双键（C=O）构成的官能团，醛的羰基位于链端，酮的羰基位于链中。"
+        },
+        {
+          "documentId": "doc.1",
+          "locator": "第四章 含氧化合物 / 4.2 醛与酮的羰基 · 第13行",
+          "quote": "羰基加成：亲核试剂进攻羰基碳，π 键断裂，生成加成产物。"
+        }
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t3",
+      "title": "羧酸与酸性",
+      "chapterId": "chap.course-organic-chemistry.1",
+      "cognitiveLevel": "understand",
+      "kind": "concept",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第四章 含氧化合物 / 4.3 羧酸与酸性 · 第17行",
+          "quote": "羧酸是指含有羧基（-COOH）的有机化合物，羧基由羰基与羟基相连而成。"
+        },
+        {
+          "documentId": "doc.1",
+          "locator": "第四章 含氧化合物 / 4.3 羧酸与酸性 · 第18行",
+          "quote": "羧酸的酸性：羧基中的羟基氢可以电离，羧酸酸性强于醇，能与碱发生中和反应。"
+        }
+      ]
+    }
+  ],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.course-organic-chemistry.c1.1",
+      "statement": "能识别「醇与氢键」、「醛与酮的羰基」的定义与关键特征；结合原文定位说明判定依据",
+      "cognitiveLevel": "understand",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第四章 含氧化合物 / 4.1 醇与氢键 · 第7行",
+          "quote": "醇是指烃基与羟基相连形成的含氧化合物，官能团为羟基（-OH）。"
+        }
+      ]
+    },
+    {
+      "objectiveId": "goal.course-organic-chemistry.c1.2",
+      "statement": "能识别「羧酸与酸性」的定义与关键特征；结合原文定位说明判定依据",
+      "cognitiveLevel": "understand",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第四章 含氧化合物 / 4.3 羧酸与酸性 · 第17行",
+          "quote": "羧酸是指含有羧基（-COOH）的有机化合物，羧基由羰基与羟基相连而成。"
+        }
+      ]
+    }
+  ],
+  "prerequisites": [],
+  "difficulty": null,
+  "assessmentRequirements": [
+    "比较醇、醛、酮、羧酸中官能团的结构差异。",
+    "说明氢键为什么会使醇的沸点高于相近分子量的烃。",
+    "写出羧酸与氢氧化钠发生中和反应的产物类型。"
+  ],
+  "sourceReferences": [],
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    }
+  ],
+  "parseMetadata": {
+    "inputMode": "file",
+    "documentTypeLabel": "new-chapter",
+    "documents": [
+      {
+        "documentId": "doc.1",
+        "path": "G:\\组件测试\\architecture\\ai-learning-loop\\course\\fixtures\\organic-chemistry.chapter4.md",
+        "format": "md",
+        "chars": 414,
+        "extraction": "native",
+        "qualityWarning": null
+      }
+    ],
+    "deterministic": true,
+    "llmUsed": false,
+    "llmStatus": "deterministic",
+    "warnings": []
+  }
+}

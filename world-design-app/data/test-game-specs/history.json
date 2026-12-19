@@ -1,0 +1,222 @@
+{
+  "specVersion": "0.1",
+  "islandId": "island.factory",
+  "title": "纺织车间的节拍",
+  "durationMinutes": 4,
+  "audience": "k12-senior",
+  "language": "zh-CN",
+  "learningObjectives": [
+    "玩家能把家庭纺织与工厂生产在产出速度、控制方式和工序集中度上作对照。",
+    "玩家能重建从原料到成品的工序依赖关系，并说明工厂生产为什么不是更大的家庭作坊。",
+    "玩家能用机器节奏或工序依赖解释固定工时、换班和准时要求为什么会形成。",
+    "玩家能用节拍钟和工资牌等至少两类证据说明工人获得与失去，并连回机器、工厂和城市劳动的关系。"
+  ],
+  "knowledgePointIds": [
+    "kp.uk.textile",
+    "kp.uk.labor"
+  ],
+  "coreLoop": {
+    "verb": "route",
+    "goal": "完成一张工厂订单：让布匹按正确工序产出，并用劳动证据打开通往城市劳动区的闸门。",
+    "success": "布卷从动力织机落下，工序光带连续亮起，节拍钟换班灯平稳切换；工时与工资牌同时显示工资柱上升、自主时间条缩短。玩家在闸门前用节拍钟和工资牌等至少两类证据说明劳动纪律的成因与代价后，闸门钥匙落入手中、城市闸门打开。",
+    "failure": "若工序依赖错了，卡片锁住并在错误节点打结；若节拍过快，断纱增多，过慢则订单牌堆积、车间灯变暗；若离岛说明只引用一种记录，闸门保持关闭并高亮缺失证据。玩家需回到对应装置重排工序、重调班次或补充第二类证据。",
+    "retry": "重试保留已正确点亮的对照牌、工序卡和订单牌进度；清空错误连线、节拍设置和工资牌标注，让班次、产量、罚款与证据选择重新计算。"
+  },
+  "scene": {
+    "grammar": "workshop",
+    "biome": "industrial",
+    "camera": "斜俯视，岛屿全貌可见",
+    "palette": [
+      "#39434a",
+      "#6f8f96",
+      "#d69b3c",
+      "#1f2b31",
+      "#b7c7c4"
+    ],
+    "materials": [
+      "主结构：铁灰铆接钢梁、煤烟熏黑的木地板和冷青灰金属机架，呼应 #39434a、#1f2b31 与 #6f8f96。",
+      "强调：琥珀色班次灯、发光传动皮带和浅灰金属仪表盘，让关键机器与节拍点从暗处浮现。",
+      "危险/边界：黑琥珀警示条、高压蒸汽阀和冷白停机环，用 #d69b3c 与 #b7c7c4 划出不能靠近的边界。"
+    ],
+    "beats": 6,
+    "props": [
+      "家庭纺车",
+      "分工台",
+      "动力织机",
+      "节拍钟",
+      "工时与工资牌",
+      "通往城市的闸门"
+    ],
+    "ambientEntities": [
+      {
+        "id": "ent.cotton-bale",
+        "label": "原料棉包",
+        "role": "prop"
+      },
+      {
+        "id": "ent.carding-machine",
+        "label": "梳棉机",
+        "role": "interactable"
+      },
+      {
+        "id": "ent.mule-frame",
+        "label": "走锭纺纱机",
+        "role": "interactable"
+      },
+      {
+        "id": "ent.line-shaft",
+        "label": "传动轴与皮带",
+        "role": "landmark"
+      },
+      {
+        "id": "ent.rules-board",
+        "label": "厂规公告板",
+        "role": "signage"
+      },
+      {
+        "id": "ent.foreman",
+        "label": "监工工位",
+        "role": "npc"
+      }
+    ]
+  },
+  "entities": [
+    {
+      "id": "ent.home-loom",
+      "label": "家庭纺车",
+      "role": "interactable",
+      "interaction": "compare"
+    },
+    {
+      "id": "ent.division-bench",
+      "label": "分工台",
+      "role": "interactable",
+      "interaction": "order"
+    },
+    {
+      "id": "ent.power-loom",
+      "label": "动力织机",
+      "role": "hero",
+      "interaction": "run"
+    },
+    {
+      "id": "ent.clock",
+      "label": "节拍钟",
+      "role": "interactable",
+      "interaction": "set-parameter"
+    },
+    {
+      "id": "ent.worker-ledger",
+      "label": "工时与工资牌",
+      "role": "interactable",
+      "interaction": "measure"
+    },
+    {
+      "id": "ent.city-gate",
+      "label": "通往城市的闸门",
+      "role": "portal",
+      "interaction": "navigate"
+    }
+  ],
+  "assessment": {
+    "id": "as.labor.exit",
+    "type": "gate-check",
+    "prompt": "离岛前用厂规板、节拍钟和工资牌中的至少两类证据，说明工厂劳动让工人获得和失去了什么。",
+    "successCriteria": [
+      "至少引用两类指定证据，并把证据与结论对应起来",
+      "能说出获得项，如较稳定的现金工资、专门技能机会或进入城市劳动力市场的渠道",
+      "能说出失去项，如自主安排节奏的空间减少、罚款约束或家庭副业独立性下降",
+      "能把结论连回机器、工厂和城市劳动的关系"
+    ],
+    "feedback": {
+      "success": "布卷从动力织机落下，工序光带连续亮起，节拍钟换班灯平稳切换；工时与工资牌同时显示工资柱上升、自主时间条缩短。玩家在闸门前用节拍钟和工资牌等至少两类证据说明劳动纪律的成因与代价后，闸门钥匙落入手中、城市闸门打开。",
+      "failure": "若工序依赖错了，卡片锁住并在错误节点打结；若节拍过快，断纱增多，过慢则订单牌堆积、车间灯变暗；若离岛说明只引用一种记录，闸门保持关闭并高亮缺失证据。玩家需回到对应装置重排工序、重调班次或补充第二类证据。"
+    },
+    "gate": true
+  },
+  "telemetry": [
+    "attempts",
+    "route-step",
+    "wrong-node",
+    "completion-time"
+  ],
+  "rustCore": {
+    "module": "world_core",
+    "tickHz": 30,
+    "entry": "world_core.wasm"
+  },
+  "accessibility": {
+    "keyboard": true,
+    "colorContrast": true,
+    "reducedMotion": false,
+    "textAlternatives": true
+  },
+  "mechanic": {
+    "type": "route",
+    "instruction": "每到一个装置，只看它是否给订单增加了可追踪的状态：对照依据、工序依赖、成布结果、机器节奏或劳动代价；没有留下上一环节的可用状态时不要前进。调钟以不断纱且不压订单为界，离岛前必须把“工人得到什么”和“让出什么”分别对应到现场记录。",
+    "nodes": [
+      {
+        "entityId": "ent.home-loom",
+        "position": [
+          -5.4,
+          0,
+          0
+        ],
+        "color": "#6f8f96"
+      },
+      {
+        "entityId": "ent.division-bench",
+        "position": [
+          -3.24,
+          0,
+          1.57
+        ],
+        "color": "#d69b3c"
+      },
+      {
+        "entityId": "ent.power-loom",
+        "position": [
+          -1.08,
+          0,
+          0.97
+        ],
+        "color": "#b7c7c4"
+      },
+      {
+        "entityId": "ent.clock",
+        "position": [
+          1.08,
+          0,
+          -0.97
+        ],
+        "color": "#6f8f96"
+      },
+      {
+        "entityId": "ent.worker-ledger",
+        "position": [
+          3.24,
+          0,
+          -1.57
+        ],
+        "color": "#d69b3c"
+      },
+      {
+        "entityId": "ent.city-gate",
+        "position": [
+          5.4,
+          0,
+          0
+        ],
+        "color": "#b7c7c4"
+      }
+    ],
+    "correctOrder": [
+      "ent.home-loom",
+      "ent.division-bench",
+      "ent.power-loom",
+      "ent.clock",
+      "ent.worker-ledger",
+      "ent.city-gate"
+    ]
+  }
+}

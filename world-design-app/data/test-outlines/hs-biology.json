@@ -1,0 +1,312 @@
+{
+  "title": "把光装进糖：光合作用能量转换岛链",
+  "subtitle": "穿过类囊体膜与卡尔文循环，追踪光能如何成为有机物中的化学能。",
+  "subjectArea": "natural-science",
+  "audience": "k12-senior",
+  "estimatedMinutes": 45,
+  "bigIdea": "光合作用先在类囊体膜把光能转成 ATP 与 NADPH 中的能量和还原力，再由叶绿体基质中的卡尔文循环固定二氧化碳，把这部分能量储存在有机物中。",
+  "essentialQuestions": [
+    "在同一片叶子中，物质流和能量流怎样相互依赖，又为什么不能混为一谈？",
+    "如果我们改变光源、水分或二氧化碳，哪一步会最先限制整座光合作用工厂？"
+  ],
+  "knowledgePoints": [
+    {
+      "id": "kp.photosynthesis.overview",
+      "title": "光合作用的总图景：输入、输出与能量账本",
+      "type": "relation",
+      "difficulty": 2,
+      "why": "先建立全图，学习者才不会把光反应和卡尔文循环背成两段孤立反应，并能区分物质来源与能量去向。",
+      "prerequisites": [],
+      "evidence": "能用箭头图说明光、水、二氧化碳进入系统，氧气释放，碳进入有机物，光能最终转入有机物中的化学能。"
+    },
+    {
+      "id": "kp.light.thylakoid",
+      "title": "类囊体膜与光反应装置",
+      "type": "structure",
+      "difficulty": 2,
+      "why": "理解能量转换发生的空间舞台，知道色素、光系统和膜上装置为什么必须嵌在类囊体膜中。",
+      "prerequisites": [
+        "kp.photosynthesis.overview"
+      ],
+      "evidence": "能在类囊体膜图上标出光系统、电子传递链和 ATP 合酶，并说明光反应主要发生在膜上。"
+    },
+    {
+      "id": "kp.light.excitation",
+      "title": "光子激发与电子传递",
+      "type": "process",
+      "difficulty": 3,
+      "why": "把叶绿素吸光推进到可观察的电子流动，解释光能如何被转化为可做功的电位差。",
+      "prerequisites": [
+        "kp.light.thylakoid"
+      ],
+      "evidence": "能按顺序叙述光子激发叶绿素、电子离开并沿传递链移动、释放的能量用于建立质子梯度。"
+    },
+    {
+      "id": "kp.light.atp.nadph",
+      "title": "ATP 与 NADPH 的形成",
+      "type": "process",
+      "difficulty": 3,
+      "why": "这是光反应与卡尔文循环之间的能量桥，决定后续碳同化能否获得能量和还原力。",
+      "prerequisites": [
+        "kp.light.excitation"
+      ],
+      "evidence": "能说明质子梯度驱动 ATP 合成酶生成 ATP，NADP+ 接收电子和质子形成 NADPH，并区分二者作用。"
+    },
+    {
+      "id": "kp.water.oxygen",
+      "title": "水的光解与氧气来源",
+      "type": "process",
+      "difficulty": 3,
+      "why": "解释氧气来源这个常见误区，同时说明水如何补充光系统失去的电子。",
+      "prerequisites": [
+        "kp.light.excitation"
+      ],
+      "evidence": "能说明水裂解释放氧气、质子和电子；能判断氧气中的氧来自水而不是二氧化碳。"
+    },
+    {
+      "id": "kp.calvin.fixation",
+      "title": "卡尔文循环中的碳固定",
+      "type": "process",
+      "difficulty": 3,
+      "why": "把外界二氧化碳引入生物圈有机物，是物质转换的关键入口。",
+      "prerequisites": [
+        "kp.photosynthesis.overview",
+        "kp.light.atp.nadph"
+      ],
+      "evidence": "能说明 RuBisCO 催化二氧化碳与 RuBP 结合，形成三碳化合物。"
+    },
+    {
+      "id": "kp.calvin.reduction",
+      "title": "三碳化合物的还原与糖的形成",
+      "type": "process",
+      "difficulty": 4,
+      "why": "这一步把固定后的碳从较低能状态转为可形成糖的三碳糖，是能量真正进入有机物的关键。",
+      "prerequisites": [
+        "kp.calvin.fixation"
+      ],
+      "evidence": "能说明 ATP 与 NADPH 参与三碳化合物的还原，部分产物可离开循环用于合成糖等有机物。"
+    },
+    {
+      "id": "kp.calvin.regeneration",
+      "title": "RuBP 再生与循环持续",
+      "type": "process",
+      "difficulty": 4,
+      "why": "解释循环为何能持续运转，避免把卡尔文循环误认为一次性直线反应。",
+      "prerequisites": [
+        "kp.calvin.reduction"
+      ],
+      "evidence": "能说明大部分三碳糖在消耗 ATP 的条件下再生 RuBP，使二氧化碳固定得以继续。"
+    },
+    {
+      "id": "kp.integration.energy",
+      "title": "光反应与卡尔文循环的能量耦合",
+      "type": "relation",
+      "difficulty": 4,
+      "why": "把两段反应合并成一个能量与物质耦合系统，帮助学习者在陌生情境中迁移判断。",
+      "prerequisites": [
+        "kp.light.atp.nadph",
+        "kp.calvin.reduction",
+        "kp.calvin.regeneration"
+      ],
+      "evidence": "能用一张双向流程图区分物质流和能量流，并解释光能如何经由 ATP、NADPH 转移到有机物中的化学能。"
+    }
+  ],
+  "islands": [
+    {
+      "id": "island.light.port",
+      "title": "光能入口港",
+      "grammar": "laboratory",
+      "knowledgePointIds": [
+        "kp.photosynthesis.overview",
+        "kp.light.thylakoid"
+      ],
+      "position": {
+        "x": 20,
+        "y": 28
+      },
+      "radius": 12,
+      "biome": "nature",
+      "oneLine": "用可调光源和类囊体膜模型，看清光合作用需要一个捕获光能的结构舞台。",
+      "storyBeat": "玩家进入光能入口港时，先调光颜色照向天线色素，发现叶绿素主要吸收红光和蓝紫光；离开时意识到真正的问题不是有光就行，而是光能必须被特定膜结构捕获。"
+    },
+    {
+      "id": "island.electron.factory",
+      "title": "电子急流工厂",
+      "grammar": "workshop",
+      "knowledgePointIds": [
+        "kp.light.excitation",
+        "kp.light.atp.nadph",
+        "kp.water.oxygen"
+      ],
+      "position": {
+        "x": 52,
+        "y": 25
+      },
+      "radius": 13,
+      "biome": "industrial",
+      "oneLine": "把电子传递链当成一条会发电的瀑布，亲手验证水、氧气、ATP、NADPH 的关系。",
+      "storyBeat": "玩家进入电子急流工厂，推动电子滑块、打开水裂解阀门，看到氧气从水中冒出、质子梯度推动 ATP 合成酶转动；离岛时揭开光反应产物如何为下一步供能和供氢。"
+    },
+    {
+      "id": "island.calvin.workshop",
+      "title": "卡尔文循环工坊",
+      "grammar": "workshop",
+      "knowledgePointIds": [
+        "kp.calvin.fixation",
+        "kp.calvin.reduction",
+        "kp.calvin.regeneration"
+      ],
+      "position": {
+        "x": 75,
+        "y": 62
+      },
+      "radius": 14,
+      "biome": "nature",
+      "oneLine": "转动卡尔文循环转盘，把二氧化碳一步步装进三碳糖。",
+      "storyBeat": "玩家进入循环工坊，给 RuBP 转盘接入二氧化碳，再用 ATP 与 NADPH 完成还原和再生；离岛时发现 RuBP 再生不是重复劳动，而是让碳固定持续进行的必要条件。"
+    },
+    {
+      "id": "island.energy.studio",
+      "title": "能量账本工作室",
+      "grammar": "studio",
+      "knowledgePointIds": [
+        "kp.integration.energy"
+      ],
+      "position": {
+        "x": 28,
+        "y": 74
+      },
+      "radius": 11,
+      "biome": "abstract",
+      "oneLine": "在能量账本前把光反应和卡尔文循环连成一条完整能量链。",
+      "storyBeat": "玩家进入能量账本工作室，拖动光能、ATP/NADPH、有机物能量卡并排除氧气来自二氧化碳等错误标签；离岛时能用一张图解释能量流与物质流如何耦合。"
+    }
+  ],
+  "paths": [
+    {
+      "from": "island.light.port",
+      "to": "island.electron.factory",
+      "type": "bridge",
+      "label": "沿电子河道前进：看看被捕获的光怎样推动电荷流动。",
+      "travelSeconds": 18
+    },
+    {
+      "from": "island.electron.factory",
+      "to": "island.calvin.workshop",
+      "type": "cable",
+      "label": "ATP 与 NADPH 缆车把能量和还原力送往碳固定车间。",
+      "travelSeconds": 22
+    },
+    {
+      "from": "island.calvin.workshop",
+      "to": "island.energy.studio",
+      "type": "portal",
+      "label": "带着三碳糖和疑问，进入能量账本重新连线。",
+      "travelSeconds": 16
+    }
+  ],
+  "acts": [
+    {
+      "id": "act.1",
+      "title": "第一幕：捕获光能",
+      "goal": "建立总图景并理解光反应发生的结构基础与电子流。",
+      "islandIds": [
+        "island.light.port",
+        "island.electron.factory"
+      ]
+    },
+    {
+      "id": "act.2",
+      "title": "第二幕：固定碳",
+      "goal": "用光反应产物驱动卡尔文循环，理解碳如何进入有机物。",
+      "islandIds": [
+        "island.calvin.workshop"
+      ]
+    },
+    {
+      "id": "act.3",
+      "title": "第三幕：连成能量链",
+      "goal": "整合光反应与卡尔文循环，形成可迁移的能量流和物质流解释。",
+      "islandIds": [
+        "island.energy.studio"
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ab.light.port",
+      "type": "formative-inline",
+      "knowledgePointIds": [
+        "kp.photosynthesis.overview",
+        "kp.light.thylakoid"
+      ],
+      "description": "在光能入口港的入口台，用箭头标出光、水、二氧化碳、氧气和糖的进出方向，并把类囊体膜放到正确位置；至少说明糖中的碳来自二氧化碳、氧气来自水才算通过。",
+      "gate": false
+    },
+    {
+      "id": "ab.electron.gate",
+      "type": "gate-check",
+      "knowledgePointIds": [
+        "kp.light.excitation",
+        "kp.water.oxygen"
+      ],
+      "description": "在电子急流工厂完成门禁操作：按顺序放置光系统、电子传递链、ATP 合酶，并说明水裂解释放氧气、电子传递建立质子梯度；顺序或氧气来源说错需重做。",
+      "gate": true
+    },
+    {
+      "id": "ab.atp.maker",
+      "type": "formative-inline",
+      "knowledgePointIds": [
+        "kp.light.atp.nadph"
+      ],
+      "description": "调节光强滑块，记录 ATP 与 NADPH 的生成变化，并用一句话说明 ATP 提供能量、NADPH 提供还原力。",
+      "gate": false
+    },
+    {
+      "id": "ab.calvin.gate",
+      "type": "gate-check",
+      "knowledgePointIds": [
+        "kp.calvin.fixation"
+      ],
+      "description": "在循环工坊门禁处把二氧化碳接到 RuBP 上，指出固定后的碳进入三碳化合物；若把氧气当作碳来源，则不能通过。",
+      "gate": true
+    },
+    {
+      "id": "ab.calvin.sugar",
+      "type": "formative-inline",
+      "knowledgePointIds": [
+        "kp.calvin.reduction",
+        "kp.calvin.regeneration"
+      ],
+      "description": "操作还原与再生两段转盘，说明 ATP/NADPH 如何帮助形成三碳糖，以及为什么大部分产物要用于再生 RuBP。",
+      "gate": false
+    },
+    {
+      "id": "ab.energy.check",
+      "type": "formative-inline",
+      "knowledgePointIds": [
+        "kp.integration.energy"
+      ],
+      "description": "在能量账本工作室做即时讲解，把光能、ATP/NADPH、二氧化碳、有机物和氧气放到正确位置，并说明 ATP/NADPH 是连接两阶段的桥梁。",
+      "gate": false
+    },
+    {
+      "id": "ab.final.transfer",
+      "type": "transfer-task",
+      "knowledgePointIds": [
+        "kp.photosynthesis.overview",
+        "kp.light.thylakoid",
+        "kp.light.excitation",
+        "kp.light.atp.nadph",
+        "kp.water.oxygen",
+        "kp.calvin.fixation",
+        "kp.calvin.reduction",
+        "kp.calvin.regeneration",
+        "kp.integration.energy"
+      ],
+      "description": "最终迁移任务：面对一盏人工光源和一套未知藻类培养数据，预测改变光色、水和二氧化碳后氧气释放与有机物积累分别怎样变化，并用光反应与卡尔文循环两条证据链解释；覆盖全部九个知识点才算完成。",
+      "gate": false
+    }
+  ],
+  "warnings": []
+}

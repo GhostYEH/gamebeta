@@ -1,0 +1,40 @@
+{
+  "summary": {
+    "designId": "gd-937e56098bf5",
+    "gameTitle": "定语从句侦探工坊",
+    "subject": "英语语法",
+    "topic": "英语定语从句",
+    "quality": "review",
+    "generationMode": "llm",
+    "tasks": 4,
+    "levels": 2,
+    "objects": 17,
+    "rewards": 4,
+    "modes": [
+      "exploration",
+      "challenge"
+    ],
+    "taskTypes": [
+      "classification",
+      "matching",
+      "construction",
+      "challenge"
+    ],
+    "playableTasks": 0,
+    "plannedTasks": 4,
+    "unsupportedTasks": 0
+  },
+  "model": "deepseek-v4.1-flash",
+  "usage": {
+    "cache_read_tokens": 4864,
+    "completion_tokens": 8755,
+    "prompt_cache_hit_tokens": 4864,
+    "prompt_tokens": 5049,
+    "prompt_tokens_details": {
+      "cached_tokens": 4864
+    },
+    "source": "upstream",
+    "total_tokens": 13804
+  },
+  "elapsedMs": 41171
+}

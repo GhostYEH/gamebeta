@@ -1,0 +1,35 @@
+{
+  "summary": {
+    "designId": "gd-4dab5f1c7c33",
+    "gameTitle": "B+树索引档案馆",
+    "subject": "计算机科学",
+    "topic": "B+ 树的索引结构与查找",
+    "quality": "review",
+    "generationMode": "llm",
+    "tasks": 4,
+    "levels": 2,
+    "objects": 17,
+    "rewards": 4,
+    "modes": [
+      "exploration",
+      "challenge"
+    ],
+    "taskTypes": [
+      "inspection",
+      "classification",
+      "sequencing",
+      "puzzle-solving"
+    ],
+    "playableTasks": 2,
+    "plannedTasks": 2,
+    "unsupportedTasks": 0
+  },
+  "model": "deepseek-v4.1-flash",
+  "usage": {
+    "completion_tokens": 7162,
+    "prompt_tokens": 5440,
+    "source": "upstream",
+    "total_tokens": 12602
+  },
+  "elapsedMs": 45413
+}

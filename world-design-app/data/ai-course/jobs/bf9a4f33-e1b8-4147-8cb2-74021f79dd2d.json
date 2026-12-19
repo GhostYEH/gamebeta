@@ -1,0 +1,453 @@
+{
+  "id": "bf9a4f33-e1b8-4147-8cb2-74021f79dd2d",
+  "status": "done",
+  "stage": null,
+  "progress": {
+    "done": 7,
+    "total": 7
+  },
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 134
+    },
+    {
+      "name": "world-compose",
+      "status": "done",
+      "ms": 500
+    },
+    {
+      "name": "schema-validation",
+      "status": "done",
+      "ms": 107
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "done",
+      "ms": 102
+    },
+    {
+      "name": "quality-control",
+      "status": "done",
+      "ms": 221
+    },
+    {
+      "name": "publish",
+      "status": "done",
+      "ms": 118
+    },
+    {
+      "name": "token-summary",
+      "status": "done",
+      "ms": 81
+    }
+  ],
+  "result": {
+    "ok": true,
+    "runId": "2b6f3394-f254-4bdb-9a44-35212bd90c67",
+    "pipelineVersion": "ai-learning-loop/1.1.0",
+    "generatedAt": "2026-12-06T06:40:08.570Z",
+    "startedAt": "2026-12-06T06:40:07.260Z",
+    "elapsedMs": 1263,
+    "cached": false,
+    "cacheKey": "f0595ba3861b3a87208eae69ac04d9b24de04912435e54079ad5bcca7ae05961",
+    "courseId": "course.world-modern-history",
+    "courseName": "世界近代史：从大航海到工业革命",
+    "subject": "历史",
+    "subjectArea": "history",
+    "educationLevel": "general",
+    "worldId": "world.world-modern-history",
+    "chapterId": "chap.course-world-modern-history.1",
+    "worldRevision": 0,
+    "generationMode": "deterministic",
+    "aiUsed": false,
+    "llm": {
+      "status": "deterministic",
+      "used": false,
+      "model": null,
+      "provider": null,
+      "latencyMs": null,
+      "httpStatus": null,
+      "usage": null,
+      "errorCode": null
+    },
+    "coverage": {
+      "total": 7,
+      "bound": 7,
+      "pendingExpansion": 0,
+      "optionalSkipped": 0,
+      "excluded": 0,
+      "complete": true
+    },
+    "template": "tpl.historic",
+    "templateConfidence": 0.7753,
+    "capacity": {
+      "knowledgeSlots": 4,
+      "slotCapacity": 2,
+      "totalCapacity": 7,
+      "requiredSlots": 4,
+      "requiredPoints": 7,
+      "overflowPoints": 0
+    },
+    "overflow": false,
+    "expansionSuggestions": [],
+    "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d",
+    "bundlePath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\bundle.json",
+    "artifactPaths": {
+      "courseSpec": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\course-spec.json",
+      "learningDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\learning-design.json",
+      "templateSelection": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\template-selection.json",
+      "gameDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\game-design.json",
+      "bindings": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\bindings.json",
+      "bundle": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\bundle.json",
+      "assetReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\asset-report.json",
+      "qualityReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\quality-report.json",
+      "gateReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\gate-report.json",
+      "coverage": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\coverage.json",
+      "tokenReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\token-report.json",
+      "tokenLedger": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\token-ledger.jsonl"
+    },
+    "counts": {
+      "chapters": 3,
+      "knowledgePoints": 7,
+      "learningObjectives": 4,
+      "regions": 7,
+      "npcs": 5,
+      "quests": 2,
+      "activities": 11,
+      "assets": 39
+    },
+    "validation": {
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "errorsList": []
+    },
+    "assets": {
+      "ok": true,
+      "resolvedRate": 1,
+      "missing": 0,
+      "totalRefs": 118
+    },
+    "quality": {
+      "ok": true,
+      "gateFail": 0,
+      "advisoryFail": 0,
+      "pass": 10,
+      "warn": 3,
+      "fail": 0,
+      "unavailable": null,
+      "score": 0.8846,
+      "visualAuditRequired": true,
+      "programmaticOnly": true,
+      "coverage": {
+        "total": 7,
+        "bound": 7,
+        "pendingExpansion": 0,
+        "optionalSkipped": 0,
+        "excluded": 0,
+        "complete": true
+      },
+      "dualGate": {
+        "programmatic": {
+          "ok": true,
+          "gateFail": 0,
+          "advisoryFail": 0,
+          "pass": 10,
+          "warn": 3,
+          "fail": 0
+        },
+        "visual": {
+          "ok": null,
+          "status": "available",
+          "level": null,
+          "source": {
+            "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+            "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+            "bytes": 50311,
+            "mtime": "2026-12-06T05:09:48.000Z",
+            "machineReadableLevel": false
+          },
+          "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+        },
+        "overall": "programmatic-pass/visual-pending",
+        "statement": "程序化检查与视觉审查是两道独立门禁；programmatic 通过不等于美术通过"
+      },
+      "programmatic": {
+        "ok": true,
+        "gateFail": 0,
+        "advisoryFail": 0,
+        "pass": 10,
+        "warn": 3,
+        "fail": 0
+      },
+      "visualAudit": {
+        "ok": null,
+        "status": "available",
+        "level": null,
+        "source": {
+          "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+          "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+          "bytes": 50311,
+          "mtime": "2026-12-06T05:09:48.000Z",
+          "machineReadableLevel": false
+        },
+        "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+      }
+    },
+    "tokenSummary": {
+      "calls": 7,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cachedTokens": 0,
+      "retryTokens": 0,
+      "estimatedCost": null,
+      "totalLatencyMs": null,
+      "status": "deterministic",
+      "currency": "CNY",
+      "pricing": "unavailable",
+      "stages": 7,
+      "byStage": {
+        "first-world-generation": {
+          "calls": 7,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-chapter": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-region": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "existing-region-edit": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "re-entry": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "course-switch": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "unmapped": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        }
+      },
+      "byCategory": {
+        "first-world-generation": {
+          "calls": 7,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-chapter": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-region": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "existing-region-edit": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "re-entry": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "course-switch": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "unmapped": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        }
+      },
+      "byStatus": {
+        "ok": 0,
+        "blocked": 0,
+        "unavailable": 0,
+        "deterministic": 7
+      },
+      "byMode": {
+        "deterministic": 7,
+        "ai": 0,
+        "hybrid": 0
+      },
+      "costEstimate": {
+        "available": false,
+        "currency": "CNY",
+        "amount": null,
+        "reason": "no-pricing-table"
+      },
+      "blockedCount": 0,
+      "unavailableCount": 0,
+      "deterministicCount": 7
+    },
+    "progressPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\progress.json",
+    "published": true,
+    "publishRecord": {
+      "worldId": "world.world-modern-history",
+      "title": "世界近代史：从大航海到工业革命·旧城档案区",
+      "courseId": "course.world-modern-history",
+      "chapterId": "chap.course-world-modern-history.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.historic.south-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 39,
+      "bundlePath": "data/bundle.world.world-modern-history.json",
+      "publishedAt": "2026-12-06T06:40:08.443Z"
+    },
+    "warnings": [
+      "CourseSpec 标记缺失信息 3 条（未编造补齐）"
+    ],
+    "stages": [
+      {
+        "name": "course-parse",
+        "status": "done",
+        "ms": 134,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\world-modern-history.md --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d --json --course-name 世界近代史：从大航海到工业革命",
+        "cached": false
+      },
+      {
+        "name": "world-compose",
+        "status": "done",
+        "ms": 500,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\course-spec.json --learning-design G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\learning-design.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d --json --world-id world.world-modern-history --chapter-id chap.course-world-modern-history.1",
+        "cached": false
+      },
+      {
+        "name": "schema-validation",
+        "status": "done",
+        "ms": 107,
+        "exitCode": 0,
+        "command": "node architecture/schema/validate-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\bundle.json --json",
+        "cached": false,
+        "detail": {
+          "ok": true,
+          "errors": 0,
+          "warnings": 0
+        }
+      },
+      {
+        "name": "asset-retrieval",
+        "status": "done",
+        "ms": 102,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/asset/asset-retriever.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\asset-report.json --json",
+        "cached": false
+      },
+      {
+        "name": "quality-control",
+        "status": "done",
+        "ms": 221,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/quality/quality-control.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\quality-report.json --json",
+        "cached": false
+      },
+      {
+        "name": "publish",
+        "status": "done",
+        "ms": 118,
+        "exitCode": 0,
+        "command": "node godot-client/tools/publish-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\bundle.json",
+        "cached": false
+      },
+      {
+        "name": "token-summary",
+        "status": "done",
+        "ms": 81,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/token/token-cost.mjs --ledger G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\token-ledger.jsonl --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\token-report.json --json",
+        "cached": false
+      }
+    ]
+  },
+  "error": null,
+  "failedStage": null,
+  "createdAt": "2026-12-06T06:40:07.079Z",
+  "updatedAt": "2026-12-06T06:40:08.587Z",
+  "mode": "deterministic",
+  "kind": "generate",
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d",
+  "uploadPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\bf9a4f33-e1b8-4147-8cb2-74021f79dd2d\\world-modern-history.md",
+  "worldId": "world.world-modern-history",
+  "courseName": "世界近代史：从大航海到工业革命",
+  "godotUrl": "http://127.0.0.1:8777/index.html?world=world.world-modern-history"
+}

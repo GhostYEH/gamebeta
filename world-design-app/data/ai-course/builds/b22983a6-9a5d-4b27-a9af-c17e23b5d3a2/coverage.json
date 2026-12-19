@@ -1,0 +1,80 @@
+{
+  "total": 5,
+  "bound": 5,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t1",
+      "title": "比喻的判定标准",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t2",
+      "title": "拟人的判定标准",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t3",
+      "title": "比喻与拟人的核心区别",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.climax",
+      "activityId": "act.discovery.2",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.discovery.2",
+      "chapterId": "chap.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.1",
+      "regionId": "island.workshop",
+      "interactableId": "int.facility.30.interactive-workshop"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t4",
+      "title": "含“像”字未必是比喻",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.b",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.2",
+      "assessmentId": "assess.goal-2.slot-b",
+      "evidenceId": "ev.discovery.1",
+      "chapterId": "chap.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.1",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t5",
+      "title": "拟人与比喻的混合辨析",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.b",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.2",
+      "assessmentId": "assess.goal-2.slot-b",
+      "evidenceId": "ev.discovery.1",
+      "chapterId": "chap.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.1",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree"
+    }
+  ]
+}

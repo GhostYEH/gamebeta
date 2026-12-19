@@ -1,0 +1,249 @@
+{
+  "id": "history-causality",
+  "label": "历史事件因果关系",
+  "topic": "工业革命为什么首先发生在英国",
+  "audience": "k12-junior",
+  "duration": 60,
+  "dir": "data/learning-design-tests/history-causality",
+  "subject": "历史学",
+  "subjectArea": "humanities-history",
+  "subjectFamily": "history",
+  "qualityStatus": "review",
+  "stats": {
+    "subjectFamily": "history",
+    "knowledgePoints": 6,
+    "objectives": 2,
+    "misconceptions": 4,
+    "assessments": 2,
+    "formulas": 0,
+    "rules": 16,
+    "relationships": 12,
+    "prerequisiteEdges": 8,
+    "connections": 17,
+    "sourceRefs": 0,
+    "sourceCoverage": 0,
+    "graphComponents": 1,
+    "duplicatePairs": 0,
+    "difficultyMean": 3.3,
+    "difficultyMax": 4
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "subject-mixed-examples",
+      "message": "检测到 business-economics 主题词出现在 2 个知识点中；若只是情境或例子可忽略",
+      "ref": "knowledgeStructure"
+    }
+  ],
+  "checks": [
+    {
+      "id": "identity",
+      "status": "pass",
+      "detail": "designId=ld-e59123f63840"
+    },
+    {
+      "id": "ids.unique",
+      "status": "pass",
+      "detail": "6 个知识点、2 个目标"
+    },
+    {
+      "id": "refs.integrity",
+      "status": "pass",
+      "detail": "引用完整"
+    },
+    {
+      "id": "prerequisites.dag",
+      "status": "pass",
+      "detail": "先修关系无环且顺序合理"
+    },
+    {
+      "id": "objectives.prerequisites",
+      "status": "pass",
+      "detail": "目标先修顺序合理"
+    },
+    {
+      "id": "objectives.verifiable",
+      "status": "pass",
+      "detail": "2 个目标均含可观察动作与证据要求"
+    },
+    {
+      "id": "knowledge.fields",
+      "status": "pass",
+      "detail": "关键概念与掌握证据已检查"
+    },
+    {
+      "id": "knowledge.connected",
+      "status": "pass",
+      "detail": "6 个节点、25 条边、1 个连通分量"
+    },
+    {
+      "id": "knowledge.duplicates",
+      "status": "pass",
+      "detail": "重复对：0"
+    },
+    {
+      "id": "knowledge.count",
+      "status": "pass",
+      "detail": "6 个知识点，平均 10 分钟/个"
+    },
+    {
+      "id": "knowledge.depth-fit",
+      "status": "pass",
+      "detail": "平均 3.3 / 最高 4，上限 4"
+    },
+    {
+      "id": "misconceptions.quality",
+      "status": "pass",
+      "detail": "4 条误解"
+    },
+    {
+      "id": "assessment.aligned",
+      "status": "pass",
+      "detail": "2 个考核与 2 个目标一一对应"
+    },
+    {
+      "id": "teaching.complete",
+      "status": "pass",
+      "detail": "6 条概念解释、6 组示例、17 条联系"
+    },
+    {
+      "id": "subject.consistency",
+      "status": "warn",
+      "detail": "本学科方法命中 6 个知识点；最强外部学科 business-economics 主题词命中 2 个"
+    },
+    {
+      "id": "formulas.fit",
+      "status": "pass",
+      "detail": "0 条公式通过结构检查"
+    },
+    {
+      "id": "source.grounding",
+      "status": "pass",
+      "detail": "主题生成模式，未引用外部材料"
+    },
+    {
+      "id": "scope.present",
+      "status": "pass",
+      "detail": "包含 5 项，排除 3 项"
+    },
+    {
+      "id": "prerequisite.gaps",
+      "status": "pass",
+      "detail": "未发现外部先修缺口"
+    },
+    {
+      "id": "audience.fit",
+      "status": "pass",
+      "detail": "初中学习者 / 60 分钟"
+    },
+    {
+      "id": "compatibility.plan-v2",
+      "status": "pass",
+      "detail": "6 个知识点、2 个目标与 V2 完全一致"
+    }
+  ],
+  "assertions": [
+    {
+      "name": "contract",
+      "pass": true,
+      "detail": "learning-design"
+    },
+    {
+      "name": "no quality errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "subject area",
+      "pass": true,
+      "detail": "humanities-history vs humanities-history"
+    },
+    {
+      "name": "subject family",
+      "pass": true,
+      "detail": "history vs history"
+    },
+    {
+      "name": "knowledge point count",
+      "pass": true,
+      "detail": "6"
+    },
+    {
+      "name": "objective count",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "no duplicate knowledge points",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "connected knowledge graph",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "objectives verifiable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cognitive levels present",
+      "pass": true,
+      "detail": "analyze,evaluate"
+    },
+    {
+      "name": "assessments one-to-one",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "key concepts present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "examples present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "misconceptions specific",
+      "pass": true,
+      "detail": "4 条误解"
+    },
+    {
+      "name": "no subject contamination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no formula subject mismatch",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "formulas <= 0",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "cause-effect connections >= 1",
+      "pass": true,
+      "detail": "1"
+    }
+  ],
+  "pass": true,
+  "elapsedMs": 318452,
+  "model": "deepseek-v4.1-flash",
+  "usage": {
+    "completion_tokens": 14851,
+    "prompt_tokens": 9582,
+    "source": "upstream",
+    "total_tokens": 24433
+  },
+  "attempts": 2,
+  "gaps": 0,
+  "designId": "ld-e59123f63840"
+}

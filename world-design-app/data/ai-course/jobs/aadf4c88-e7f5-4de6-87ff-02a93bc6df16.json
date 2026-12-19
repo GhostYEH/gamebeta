@@ -1,0 +1,591 @@
+{
+  "agents": [
+    {
+      "id": "director",
+      "label": "课程导演",
+      "status": "done",
+      "attempts": 1,
+      "ms": 2037
+    },
+    {
+      "id": "teacher",
+      "label": "主讲教师",
+      "status": "done",
+      "attempts": 2,
+      "ms": 8904
+    },
+    {
+      "id": "visual",
+      "label": "演示设计师",
+      "status": "fallback",
+      "attempts": 2,
+      "reason": "invalid_fields",
+      "ms": 6041
+    },
+    {
+      "id": "check",
+      "label": "随堂测验员",
+      "status": "done",
+      "attempts": 1,
+      "ms": 2607
+    },
+    {
+      "id": "game",
+      "label": "游戏设计师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 2816
+    },
+    {
+      "id": "coach",
+      "label": "迁移教练",
+      "status": "done",
+      "attempts": 1,
+      "ms": 3931
+    }
+  ],
+  "id": "aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+  "status": "done",
+  "stage": null,
+  "progress": {
+    "done": 7,
+    "total": 7
+  },
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 21192
+    },
+    {
+      "name": "world-compose",
+      "status": "done",
+      "ms": 644
+    },
+    {
+      "name": "schema-validation",
+      "status": "done",
+      "ms": 88
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "done",
+      "ms": 88
+    },
+    {
+      "name": "quality-control",
+      "status": "done",
+      "ms": 178
+    },
+    {
+      "name": "publish",
+      "status": "done",
+      "ms": 212
+    },
+    {
+      "name": "token-summary",
+      "status": "done",
+      "ms": 74
+    }
+  ],
+  "result": {
+    "ok": true,
+    "runId": "17f00740-a760-4b61-9b47-fbb7ea850511",
+    "pipelineVersion": "ai-learning-loop/2.0.0",
+    "generatedAt": "2026-12-13T02:52:29.484Z",
+    "startedAt": "2026-12-13T02:52:06.827Z",
+    "elapsedMs": 22476,
+    "cached": false,
+    "cacheKey": "676ae6f7020cfc271e60406c8e4fbc61fbd6bb5d4d39a475db142dace8d40bd0",
+    "courseId": "course.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+    "courseName": "二分查找如何缩小搜索范围",
+    "subject": "计算机科学",
+    "subjectArea": "computer-science",
+    "educationLevel": "general",
+    "worldId": "world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+    "chapterId": "chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+    "worldRevision": 0,
+    "geometryHash": "cf0f8ac494122a6280ae48743a622db4a93bb712fdeb3b98a9c81169fa0d607b",
+    "generationMode": "hybrid",
+    "aiUsed": true,
+    "llm": {
+      "status": "done",
+      "used": true,
+      "model": "deepseek-v4.1-flash",
+      "provider": "gateway",
+      "latencyMs": null,
+      "httpStatus": null,
+      "usage": {
+        "inputTokens": 73,
+        "outputTokens": 180
+      },
+      "errorCode": null
+    },
+    "coverage": {
+      "total": 3,
+      "bound": 3,
+      "pendingExpansion": 0,
+      "optionalSkipped": 0,
+      "excluded": 0,
+      "complete": true
+    },
+    "teaching": {
+      "agents": [
+        {
+          "id": "director",
+          "label": "课程导演",
+          "status": "done",
+          "attempts": 1,
+          "ms": 2037
+        },
+        {
+          "id": "teacher",
+          "label": "主讲教师",
+          "status": "done",
+          "attempts": 2,
+          "ms": 8904
+        },
+        {
+          "id": "visual",
+          "label": "演示设计师",
+          "status": "fallback",
+          "attempts": 2,
+          "reason": "invalid_fields",
+          "ms": 6041
+        },
+        {
+          "id": "check",
+          "label": "随堂测验员",
+          "status": "done",
+          "attempts": 1,
+          "ms": 2607
+        },
+        {
+          "id": "game",
+          "label": "游戏设计师",
+          "status": "done",
+          "attempts": 1,
+          "ms": 2816
+        },
+        {
+          "id": "coach",
+          "label": "迁移教练",
+          "status": "done",
+          "attempts": 1,
+          "ms": 3931
+        }
+      ],
+      "studio": {
+        "frames": 3,
+        "quizzes": 2,
+        "lab": "折半查找实验",
+        "cards": 4
+      },
+      "lessonCount": 5,
+      "source": "model",
+      "mainLesson": {
+        "title": "折半查找·20分钟",
+        "practice": "classification",
+        "model": null
+      },
+      "experiments": []
+    },
+    "mapDesign": {
+      "source": "world-shell",
+      "fixed": true,
+      "shellId": "shell.hewang",
+      "shellHash": "cf0f8ac494122a6280ae48743a622db4a93bb712fdeb3b98a9c81169fa0d607b",
+      "roadKit": "islands",
+      "paths": 37,
+      "roadTiles": 0,
+      "route": "先在世界之门旁与「引导员·阿禾」按 E 对话。通过检查后，按 M 查找「工坊制造岛 · 工程工作台」，到设施前按 E 实践，再回到引导员处总结。",
+      "sites": [
+        {
+          "role": "entry",
+          "name": "引导员·阿禾"
+        },
+        {
+          "role": "practice",
+          "name": "工坊制造岛 · 工程工作台"
+        },
+        {
+          "role": "review",
+          "name": "工程导师·械"
+        }
+      ]
+    },
+    "worldShell": "shell.hewang",
+    "fixedMap": true,
+    "template": "tpl.nexus",
+    "templateConfidence": 0.7649,
+    "capacity": {
+      "knowledgeSlots": 4,
+      "slotCapacity": 2,
+      "totalCapacity": 7,
+      "requiredSlots": 2,
+      "requiredPoints": 3,
+      "overflowPoints": 0
+    },
+    "overflow": false,
+    "expansionSuggestions": [],
+    "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+    "bundlePath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\bundle.json",
+    "artifactPaths": {
+      "courseSpec": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\course-spec.json",
+      "learningDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\learning-design.json",
+      "templateSelection": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\template-selection.json",
+      "gameDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\game-design.json",
+      "mapPlan": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\map-plan.json",
+      "bindings": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\bindings.json",
+      "bundle": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\bundle.json",
+      "assetReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\asset-report.json",
+      "qualityReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\quality-report.json",
+      "gateReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\gate-report.json",
+      "coverage": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\coverage.json",
+      "tokenReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\token-report.json",
+      "tokenLedger": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\token-ledger.jsonl"
+    },
+    "counts": {
+      "chapters": 1,
+      "knowledgePoints": 3,
+      "learningObjectives": 2,
+      "regions": 12,
+      "npcs": 32,
+      "quests": 2,
+      "activities": 7,
+      "assets": 24
+    },
+    "validation": {
+      "ok": true,
+      "errors": 0,
+      "warnings": 16,
+      "errorsList": []
+    },
+    "assets": {
+      "ok": true,
+      "resolvedRate": 1,
+      "missing": 0,
+      "totalRefs": 108
+    },
+    "quality": {
+      "ok": true,
+      "gateFail": 0,
+      "advisoryFail": 1,
+      "pass": 11,
+      "warn": 1,
+      "fail": 1,
+      "unavailable": null,
+      "score": 0.8846,
+      "visualAuditRequired": true,
+      "programmaticOnly": true,
+      "coverage": {
+        "total": 3,
+        "bound": 3,
+        "pendingExpansion": 0,
+        "optionalSkipped": 0,
+        "excluded": 0,
+        "complete": true
+      },
+      "dualGate": {
+        "programmatic": {
+          "ok": true,
+          "gateFail": 0,
+          "advisoryFail": 1,
+          "pass": 11,
+          "warn": 1,
+          "fail": 1
+        },
+        "visual": {
+          "ok": null,
+          "status": "available",
+          "level": null,
+          "source": {
+            "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+            "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+            "bytes": 50311,
+            "mtime": "2026-12-06T05:09:48.000Z",
+            "machineReadableLevel": false
+          },
+          "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+        },
+        "overall": "programmatic-pass/visual-pending",
+        "statement": "程序化检查与视觉审查是两道独立门禁；programmatic 通过不等于美术通过"
+      },
+      "programmatic": {
+        "ok": true,
+        "gateFail": 0,
+        "advisoryFail": 1,
+        "pass": 11,
+        "warn": 1,
+        "fail": 1
+      },
+      "visualAudit": {
+        "ok": null,
+        "status": "available",
+        "level": null,
+        "source": {
+          "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+          "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+          "bytes": 50311,
+          "mtime": "2026-12-06T05:09:48.000Z",
+          "machineReadableLevel": false
+        },
+        "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+      }
+    },
+    "tokenSummary": {
+      "calls": 16,
+      "inputTokens": 3986,
+      "outputTokens": 2643,
+      "cachedTokens": 0,
+      "retryTokens": 0,
+      "estimatedCost": null,
+      "totalLatencyMs": null,
+      "status": "unavailable",
+      "currency": "CNY",
+      "pricing": "unavailable",
+      "stages": 7,
+      "byStage": {
+        "first-world-generation": {
+          "calls": 16,
+          "inputTokens": 3986,
+          "outputTokens": 2643,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-chapter": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-region": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "existing-region-edit": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "re-entry": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "course-switch": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "unmapped": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        }
+      },
+      "byCategory": {
+        "first-world-generation": {
+          "calls": 16,
+          "inputTokens": 3986,
+          "outputTokens": 2643,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-chapter": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-region": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "existing-region-edit": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "re-entry": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "course-switch": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "unmapped": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        }
+      },
+      "byStatus": {
+        "ok": 8,
+        "blocked": 0,
+        "unavailable": 1,
+        "deterministic": 7
+      },
+      "byMode": {
+        "deterministic": 0,
+        "ai": 0,
+        "hybrid": 16
+      },
+      "costEstimate": {
+        "available": false,
+        "currency": "CNY",
+        "amount": null,
+        "reason": "no-pricing-table"
+      },
+      "blockedCount": 0,
+      "unavailableCount": 1,
+      "deterministicCount": 7
+    },
+    "progressPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\progress.json",
+    "published": true,
+    "publishRecord": {
+      "worldId": "world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+      "title": "二分查找如何缩小搜索范围 · 河湾学苑",
+      "courseId": "course.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+      "chapterId": "chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "bundlePath": "data/bundle.world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.json",
+      "publishedAt": "2026-12-13T02:52:29.277Z"
+    },
+    "warnings": [
+      "演示设计师输出不可用，已按课程材料补齐对应环节。",
+      "CourseSpec 标记缺失信息 3 条（未编造补齐）"
+    ],
+    "stages": [
+      {
+        "name": "course-parse",
+        "status": "done",
+        "ms": 21192,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\topic.txt --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16 --json --use-llm --course-name 二分查找如何缩小搜索范围 --course-id course.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16 --duration 20 --topic-only --make-playable",
+        "cached": false
+      },
+      {
+        "name": "world-compose",
+        "status": "done",
+        "ms": 644,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\course-spec.json --learning-design G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\learning-design.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16 --json --world-id world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16 --world-shell shell.hewang --playable-lesson G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\playable-lesson.json --map-agent --chapter-id chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+        "cached": false
+      },
+      {
+        "name": "schema-validation",
+        "status": "done",
+        "ms": 88,
+        "exitCode": 0,
+        "command": "node architecture/schema/validate-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\bundle.json --json",
+        "cached": false,
+        "detail": {
+          "ok": true,
+          "errors": 0,
+          "warnings": 16
+        }
+      },
+      {
+        "name": "asset-retrieval",
+        "status": "done",
+        "ms": 88,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/asset/asset-retriever.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\asset-report.json --json",
+        "cached": false
+      },
+      {
+        "name": "quality-control",
+        "status": "done",
+        "ms": 178,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/quality/quality-control.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\quality-report.json --json",
+        "cached": false
+      },
+      {
+        "name": "publish",
+        "status": "done",
+        "ms": 212,
+        "exitCode": 0,
+        "command": "node godot-client/tools/publish-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\bundle.json",
+        "cached": false
+      },
+      {
+        "name": "token-summary",
+        "status": "done",
+        "ms": 74,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/token/token-cost.mjs --ledger G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\token-ledger.jsonl --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\token-report.json --json",
+        "cached": false
+      }
+    ]
+  },
+  "error": null,
+  "failedStage": null,
+  "createdAt": "2026-12-13T02:52:06.645Z",
+  "updatedAt": "2026-12-13T02:52:29.531Z",
+  "mode": "hybrid",
+  "kind": "generate",
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+  "uploadPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\aadf4c88-e7f5-4de6-87ff-02a93bc6df16\\topic.txt",
+  "worldId": "world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+  "courseName": "二分查找如何缩小搜索范围",
+  "godotUrl": "/play/index.html?world=world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16"
+}

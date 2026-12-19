@@ -1,0 +1,364 @@
+{
+  "ok": true,
+  "runId": "10b093ce-f3e3-40fe-916e-15d40f2d62ac",
+  "pipelineVersion": "ai-learning-loop/1.1.0",
+  "generatedAt": "2026-12-06T06:19:17.800Z",
+  "startedAt": "2026-12-06T06:19:16.585Z",
+  "elapsedMs": 1157,
+  "cached": false,
+  "cacheKey": "f0595ba3861b3a87208eae69ac04d9b24de04912435e54079ad5bcca7ae05961",
+  "courseId": "course.world-modern-history",
+  "courseName": "世界近代史：从大航海到工业革命",
+  "subject": "历史",
+  "subjectArea": "history",
+  "educationLevel": "general",
+  "worldId": "world.world-modern-history",
+  "chapterId": "chap.course-world-modern-history.1",
+  "worldRevision": 0,
+  "generationMode": "deterministic",
+  "aiUsed": false,
+  "llm": {
+    "status": "deterministic",
+    "used": false,
+    "model": null,
+    "provider": null,
+    "latencyMs": null,
+    "httpStatus": null,
+    "usage": null,
+    "errorCode": null
+  },
+  "coverage": {
+    "total": 7,
+    "bound": 7,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true
+  },
+  "template": "tpl.historic",
+  "templateConfidence": 0.7753,
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 4,
+    "requiredPoints": 7,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "expansionSuggestions": [],
+  "outDir": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3",
+  "bundlePath": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\bundle.json",
+  "artifactPaths": {
+    "courseSpec": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\course-spec.json",
+    "learningDesign": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\learning-design.json",
+    "templateSelection": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\template-selection.json",
+    "gameDesign": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\game-design.json",
+    "bindings": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\bindings.json",
+    "bundle": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\bundle.json",
+    "assetReport": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\asset-report.json",
+    "qualityReport": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\quality-report.json",
+    "gateReport": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\gate-report.json",
+    "coverage": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\coverage.json",
+    "tokenReport": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\token-report.json",
+    "tokenLedger": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\token-ledger.jsonl"
+  },
+  "counts": {
+    "chapters": 3,
+    "knowledgePoints": 7,
+    "learningObjectives": 4,
+    "regions": 7,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "assets": 39
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "errorsList": []
+  },
+  "assets": {
+    "ok": true,
+    "resolvedRate": 1,
+    "missing": 0,
+    "totalRefs": 118
+  },
+  "quality": {
+    "ok": true,
+    "gateFail": 0,
+    "advisoryFail": 0,
+    "pass": 10,
+    "warn": 3,
+    "fail": 0,
+    "unavailable": null,
+    "score": 0.8846,
+    "visualAuditRequired": true,
+    "programmaticOnly": true,
+    "coverage": {
+      "total": 7,
+      "bound": 7,
+      "pendingExpansion": 0,
+      "optionalSkipped": 0,
+      "excluded": 0,
+      "complete": true
+    },
+    "dualGate": {
+      "programmatic": {
+        "ok": true,
+        "gateFail": 0,
+        "advisoryFail": 0,
+        "pass": 10,
+        "warn": 3,
+        "fail": 0
+      },
+      "visual": {
+        "ok": null,
+        "status": "available",
+        "level": null,
+        "source": {
+          "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+          "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+          "bytes": 50311,
+          "mtime": "2026-12-06T05:09:48.000Z",
+          "machineReadableLevel": false
+        },
+        "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+      },
+      "overall": "programmatic-pass/visual-pending",
+      "statement": "程序化检查与视觉审查是两道独立门禁；programmatic 通过不等于美术通过"
+    },
+    "programmatic": {
+      "ok": true,
+      "gateFail": 0,
+      "advisoryFail": 0,
+      "pass": 10,
+      "warn": 3,
+      "fail": 0
+    },
+    "visualAudit": {
+      "ok": null,
+      "status": "available",
+      "level": null,
+      "source": {
+        "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+        "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+        "bytes": 50311,
+        "mtime": "2026-12-06T05:09:48.000Z",
+        "machineReadableLevel": false
+      },
+      "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+    }
+  },
+  "tokenSummary": {
+    "calls": 7,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cachedTokens": 0,
+    "retryTokens": 0,
+    "estimatedCost": null,
+    "totalLatencyMs": null,
+    "status": "deterministic",
+    "currency": "CNY",
+    "pricing": "unavailable",
+    "stages": 7,
+    "byStage": {
+      "first-world-generation": {
+        "calls": 7,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-chapter": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-region": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "existing-region-edit": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "re-entry": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "course-switch": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "unmapped": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      }
+    },
+    "byCategory": {
+      "first-world-generation": {
+        "calls": 7,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-chapter": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-region": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "existing-region-edit": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "re-entry": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "course-switch": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "unmapped": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      }
+    },
+    "byStatus": {
+      "ok": 0,
+      "blocked": 0,
+      "unavailable": 0,
+      "deterministic": 7
+    },
+    "byMode": {
+      "deterministic": 0,
+      "ai": 0,
+      "hybrid": 0
+    },
+    "costEstimate": {
+      "available": false,
+      "currency": "CNY",
+      "amount": null,
+      "reason": "no-pricing-table"
+    },
+    "blockedCount": 0,
+    "unavailableCount": 0,
+    "deterministicCount": 7
+  },
+  "progressPath": null,
+  "published": false,
+  "publishRecord": null,
+  "warnings": [
+    "CourseSpec 标记缺失信息 3 条（未编造补齐）"
+  ],
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 141,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\integration\\ai-learning-loop\\fixtures\\world-modern-history.md --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3 --json",
+      "cached": false
+    },
+    {
+      "name": "world-compose",
+      "status": "done",
+      "ms": 464,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\course-spec.json --learning-design G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\learning-design.json --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3 --json --world-id world.world-modern-history --chapter-id chap.course-world-modern-history.1",
+      "cached": false
+    },
+    {
+      "name": "schema-validation",
+      "status": "done",
+      "ms": 107,
+      "exitCode": 0,
+      "command": "node architecture/schema/validate-world.mjs --bundle G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\bundle.json --json",
+      "cached": false,
+      "detail": {
+        "ok": true,
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "done",
+      "ms": 117,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/asset/asset-retriever.mjs --bundle G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\bundle.json --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\asset-report.json --json",
+      "cached": false
+    },
+    {
+      "name": "quality-control",
+      "status": "done",
+      "ms": 231,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/quality/quality-control.mjs --bundle G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\bundle.json --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\quality-report.json --json",
+      "cached": false
+    },
+    {
+      "name": "token-summary",
+      "status": "done",
+      "ms": 97,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/token/token-cost.mjs --ledger G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\token-ledger.jsonl --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke3\\token-report.json --json",
+      "cached": false
+    }
+  ]
+}

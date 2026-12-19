@@ -1,0 +1,28 @@
+{
+  "sceneDesignId": "sd-f047eb378c8d",
+  "grammar": "laboratory",
+  "biome": "industrial",
+  "focal": "apparatus",
+  "focalTitle": "受力图与合外力装配校准台",
+  "generationMode": "llm",
+  "model": "deepseek-v4.1-flash",
+  "quality": "review",
+  "validation": "review",
+  "counts": {
+    "entities": 16,
+    "interactive": 7,
+    "props": 3,
+    "ambientEntities": 2,
+    "assets": 13
+  },
+  "blockout": "allowed-after-blockout",
+  "route": [
+    "scene.obj.task-1.tool.1",
+    "scene.obj.task-1.target.2",
+    "scene.obj.task-1.obstacle.3",
+    "scene.obj.task-2.target.1",
+    "scene.obj.task-2.target.2",
+    "scene.obj.task-3.target.1"
+  ],
+  "elapsedMs": 73227
+}

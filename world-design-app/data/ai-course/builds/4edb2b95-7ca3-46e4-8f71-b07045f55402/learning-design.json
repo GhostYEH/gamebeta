@@ -1,0 +1,752 @@
+{
+  "designVersion": "1.0",
+  "contract": "learning-design",
+  "designId": "ld-d77475827800",
+  "basicInformation": {
+    "subject": "数学",
+    "subjectArea": "mathematics",
+    "topic": "线性代数基础（8790 自测）",
+    "targetAudience": "终身学习者",
+    "audienceCode": "lifelong",
+    "difficulty": 3,
+    "estimatedDuration": 60,
+    "learningScope": {
+      "includes": [
+        "第一章 向量与线性组合",
+        "第二章 矩阵与线性变换",
+        "第三章 线性方程组与秩"
+      ],
+      "excludes": []
+    },
+    "language": "zh-CN"
+  },
+  "prerequisiteGaps": [],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.1",
+      "description": "对照教材原文，识别「向量及其运算」、「线性相关性」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "remember",
+      "expectedEvidence": "提交能说明「向量及其运算」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [],
+      "knowledgePointIds": [
+        "kp.course-linear-algebra.t1",
+        "kp.course-linear-algebra.t2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ]
+    },
+    {
+      "objectiveId": "goal.2",
+      "description": "对照教材原文，识别「矩阵乘法」、「线性变换」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "understand",
+      "expectedEvidence": "提交能说明「矩阵乘法」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [
+        "kp.course-linear-algebra.t3",
+        "kp.course-linear-algebra.t4"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.2.m1",
+        "goal.2.m2"
+      ]
+    },
+    {
+      "objectiveId": "goal.3",
+      "description": "对照教材原文，识别「高斯消元」、「主元与秩」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "understand",
+      "expectedEvidence": "写出给定向量组的两个不同线性组合。",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.2"
+      ],
+      "knowledgePointIds": [
+        "kp.course-linear-algebra.t5",
+        "kp.course-linear-algebra.t6"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.3.m1",
+        "goal.3.m2"
+      ]
+    }
+  ],
+  "knowledgeStructure": [
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t1",
+      "title": "向量及其运算",
+      "explanation": "资料围绕「向量及其运算」展开，所属章节为第一章 向量与线性组合；原文定位：第一章 向量与线性组合 / 1.1 向量及其运算 · 第9行。该知识点的完整解释需结合教材上下文复核。",
+      "keyConcepts": [
+        "向量及其运算",
+        "第一章 向量与线性组合"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-linear-algebra.t2",
+          "type": "part-of",
+          "description": "线性相关性 与 向量及其运算 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "procedure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「向量及其运算」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "向量加法：两个向量按对应分量相加，结果仍是同维向量。",
+        "数乘向量：一个实数与向量相乘，按分量缩放向量的长度与方向。",
+        "线性组合是指若干向量分别乘以系数后相加得到的表达式。",
+        "张成空间：由一组向量的全部线性组合构成的集合，称为这组向量的张成空间。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t2",
+      "title": "线性相关性",
+      "explanation": "资料围绕「线性相关性」展开，所属章节为第一章 向量与线性组合；原文定位：第一章 向量与线性组合 / 1.2 线性相关性 · 第16行。该知识点的完整解释需结合教材上下文复核。",
+      "keyConcepts": [
+        "线性相关性",
+        "第一章 向量与线性组合"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-linear-algebra.t1"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-linear-algebra.t3",
+          "type": "part-of",
+          "description": "矩阵乘法 与 线性相关性 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "relation",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「线性相关性」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "线性相关是指存在不全为零的系数，使一组向量的线性组合等于零向量。",
+        "线性无关：若只有系数全为零时线性组合才等于零向量，则称这组向量线性无关。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t3",
+      "title": "矩阵乘法",
+      "explanation": "资料围绕「矩阵乘法」展开，所属章节为第二章 矩阵与线性变换；原文定位：第二章 矩阵与线性变换 / 2.1 矩阵乘法 · 第23行。该知识点的完整解释需结合教材上下文复核。",
+      "keyConcepts": [
+        "矩阵乘法",
+        "第二章 矩阵与线性变换"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-linear-algebra.t2"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-linear-algebra.t4",
+          "type": "part-of",
+          "description": "线性变换 与 矩阵乘法 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "procedure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「矩阵乘法」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "矩阵乘法按行乘列规则计算，乘积矩阵的每个元素来自左矩阵行向量与右矩阵列向量的内积。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t4",
+      "title": "线性变换",
+      "explanation": "资料围绕「线性变换」展开，所属章节为第二章 矩阵与线性变换；原文定位：第二章 矩阵与线性变换 / 2.2 线性变换 · 第27行。该知识点的完整解释需结合教材上下文复核。",
+      "keyConcepts": [
+        "线性变换",
+        "第二章 矩阵与线性变换"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-linear-algebra.t3"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-linear-algebra.t5",
+          "type": "part-of",
+          "description": "高斯消元 与 线性变换 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "process",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「线性变换」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "线性变换是指保持向量加法与数乘运算的映射。",
+        "变换矩阵：一个线性变换在给定基下对应的矩阵，称为该变换的矩阵表示。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t5",
+      "title": "高斯消元",
+      "explanation": "资料围绕「高斯消元」展开，所属章节为第三章 线性方程组与秩；原文定位：第三章 线性方程组与秩 / 3.1 高斯消元 · 第34行。该知识点的完整解释需结合教材上下文复核。",
+      "keyConcepts": [
+        "高斯消元",
+        "第三章 线性方程组与秩"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-linear-algebra.t4"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-linear-algebra.t6",
+          "type": "part-of",
+          "description": "主元与秩 与 高斯消元 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "procedure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「高斯消元」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "高斯消元：通过交换、倍乘、倍加三类初等行变换把方程组化为行阶梯形。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t6",
+      "title": "主元与秩",
+      "explanation": "资料围绕「主元与秩」展开，所属章节为第三章 线性方程组与秩；原文定位：第三章 线性方程组与秩 / 3.2 主元与秩 · 第38行。该知识点的完整解释需结合教材上下文复核。",
+      "keyConcepts": [
+        "主元与秩",
+        "第三章 线性方程组与秩"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-linear-algebra.t5"
+      ],
+      "relationships": [],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「主元与秩」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "主元：行阶梯形中每一个非零行的首个非零元素。",
+        "秩：矩阵中线性无关的行向量个数，等于主元的个数。"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconceptionId": "goal.1.m1",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-linear-algebra.t1",
+      "description": "把「向量及其运算」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「向量及其运算」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.1.m2",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-linear-algebra.t1",
+      "description": "混淆「向量及其运算」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「向量及其运算」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    },
+    {
+      "misconceptionId": "goal.2.m1",
+      "objectiveId": "goal.2",
+      "relatedKnowledgePoint": "kp.course-linear-algebra.t3",
+      "description": "把「矩阵乘法」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「矩阵乘法」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.2.m2",
+      "objectiveId": "goal.2",
+      "relatedKnowledgePoint": "kp.course-linear-algebra.t3",
+      "description": "混淆「矩阵乘法」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「矩阵乘法」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    },
+    {
+      "misconceptionId": "goal.3.m1",
+      "objectiveId": "goal.3",
+      "relatedKnowledgePoint": "kp.course-linear-algebra.t5",
+      "description": "把「高斯消元」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「高斯消元」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.3.m2",
+      "objectiveId": "goal.3",
+      "relatedKnowledgePoint": "kp.course-linear-algebra.t5",
+      "description": "混淆「高斯消元」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「高斯消元」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    }
+  ],
+  "teachingContent": {
+    "conceptExplanations": [
+      {
+        "knowledgePointId": "kp.course-linear-algebra.t1",
+        "text": "资料围绕「向量及其运算」展开，所属章节为第一章 向量与线性组合；原文定位：第一章 向量与线性组合 / 1.1 向量及其运算 · 第9行。该知识点的完整解释需结合教材上下文复核。"
+      },
+      {
+        "knowledgePointId": "kp.course-linear-algebra.t2",
+        "text": "资料围绕「线性相关性」展开，所属章节为第一章 向量与线性组合；原文定位：第一章 向量与线性组合 / 1.2 线性相关性 · 第16行。该知识点的完整解释需结合教材上下文复核。"
+      },
+      {
+        "knowledgePointId": "kp.course-linear-algebra.t3",
+        "text": "资料围绕「矩阵乘法」展开，所属章节为第二章 矩阵与线性变换；原文定位：第二章 矩阵与线性变换 / 2.1 矩阵乘法 · 第23行。该知识点的完整解释需结合教材上下文复核。"
+      },
+      {
+        "knowledgePointId": "kp.course-linear-algebra.t4",
+        "text": "资料围绕「线性变换」展开，所属章节为第二章 矩阵与线性变换；原文定位：第二章 矩阵与线性变换 / 2.2 线性变换 · 第27行。该知识点的完整解释需结合教材上下文复核。"
+      },
+      {
+        "knowledgePointId": "kp.course-linear-algebra.t5",
+        "text": "资料围绕「高斯消元」展开，所属章节为第三章 线性方程组与秩；原文定位：第三章 线性方程组与秩 / 3.1 高斯消元 · 第34行。该知识点的完整解释需结合教材上下文复核。"
+      },
+      {
+        "knowledgePointId": "kp.course-linear-algebra.t6",
+        "text": "资料围绕「主元与秩」展开，所属章节为第三章 线性方程组与秩；原文定位：第三章 线性方程组与秩 / 3.2 主元与秩 · 第38行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    ],
+    "formulasAndRules": [],
+    "workedExamples": [
+      {
+        "knowledgePointId": "kp.course-linear-algebra.t1",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-linear-algebra.t2",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-linear-algebra.t3",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-linear-algebra.t4",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-linear-algebra.t5",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-linear-algebra.t6",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      }
+    ],
+    "connections": [
+      {
+        "fromKnowledgePointId": "kp.course-linear-algebra.t1",
+        "toKnowledgePointId": "kp.course-linear-algebra.t2",
+        "type": "part-of",
+        "description": "线性相关性 与 向量及其运算 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-linear-algebra.t1",
+        "toKnowledgePointId": "kp.course-linear-algebra.t2",
+        "type": "prerequisite",
+        "description": "先修知识：向量及其运算"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-linear-algebra.t2",
+        "toKnowledgePointId": "kp.course-linear-algebra.t3",
+        "type": "part-of",
+        "description": "矩阵乘法 与 线性相关性 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-linear-algebra.t2",
+        "toKnowledgePointId": "kp.course-linear-algebra.t3",
+        "type": "prerequisite",
+        "description": "先修知识：线性相关性"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-linear-algebra.t3",
+        "toKnowledgePointId": "kp.course-linear-algebra.t4",
+        "type": "part-of",
+        "description": "线性变换 与 矩阵乘法 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-linear-algebra.t3",
+        "toKnowledgePointId": "kp.course-linear-algebra.t4",
+        "type": "prerequisite",
+        "description": "先修知识：矩阵乘法"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-linear-algebra.t4",
+        "toKnowledgePointId": "kp.course-linear-algebra.t5",
+        "type": "part-of",
+        "description": "高斯消元 与 线性变换 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-linear-algebra.t4",
+        "toKnowledgePointId": "kp.course-linear-algebra.t5",
+        "type": "prerequisite",
+        "description": "先修知识：线性变换"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-linear-algebra.t5",
+        "toKnowledgePointId": "kp.course-linear-algebra.t6",
+        "type": "part-of",
+        "description": "主元与秩 与 高斯消元 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-linear-algebra.t5",
+        "toKnowledgePointId": "kp.course-linear-algebra.t6",
+        "type": "prerequisite",
+        "description": "先修知识：高斯消元"
+      }
+    ],
+    "keyTips": [
+      {
+        "objectiveId": "goal.1",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.1",
+        "text": "对照定义句中的关键词逐项核对。"
+      },
+      {
+        "objectiveId": "goal.2",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.2",
+        "text": "对照定义句中的关键词逐项核对。"
+      },
+      {
+        "objectiveId": "goal.3",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.3",
+        "text": "对照定义句中的关键词逐项核对。"
+      }
+    ]
+  },
+  "assessmentDesign": [
+    {
+      "assessmentId": "ab.goal.1",
+      "objectiveId": "goal.1",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「向量及其运算」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 向量及其运算 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-linear-algebra.t1",
+        "kp.course-linear-algebra.t2"
+      ],
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    },
+    {
+      "assessmentId": "ab.goal.2",
+      "objectiveId": "goal.2",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「矩阵乘法」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 矩阵乘法 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-linear-algebra.t3",
+        "kp.course-linear-algebra.t4"
+      ],
+      "misconceptionIds": [
+        "goal.2.m1",
+        "goal.2.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    },
+    {
+      "assessmentId": "ab.goal.3",
+      "objectiveId": "goal.3",
+      "assessmentType": "quiz",
+      "expectedResult": "写出给定向量组的两个不同线性组合。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 高斯消元 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-linear-algebra.t5",
+        "kp.course-linear-algebra.t6"
+      ],
+      "misconceptionIds": [
+        "goal.3.m1",
+        "goal.3.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    }
+  ],
+  "quality": {
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "designId=ld-d77475827800"
+      },
+      {
+        "id": "ids.unique",
+        "status": "pass",
+        "detail": "6 个知识点、3 个目标"
+      },
+      {
+        "id": "refs.integrity",
+        "status": "pass",
+        "detail": "引用完整"
+      },
+      {
+        "id": "prerequisites.dag",
+        "status": "pass",
+        "detail": "先修关系无环且顺序合理"
+      },
+      {
+        "id": "objectives.prerequisites",
+        "status": "pass",
+        "detail": "目标先修顺序合理"
+      },
+      {
+        "id": "objectives.verifiable",
+        "status": "pass",
+        "detail": "3 个目标均含可观察动作与证据要求"
+      },
+      {
+        "id": "knowledge.fields",
+        "status": "pass",
+        "detail": "关键概念与掌握证据已检查"
+      },
+      {
+        "id": "knowledge.connected",
+        "status": "pass",
+        "detail": "6 个节点、15 条边、1 个连通分量"
+      },
+      {
+        "id": "knowledge.duplicates",
+        "status": "pass",
+        "detail": "重复对：0"
+      },
+      {
+        "id": "knowledge.count",
+        "status": "pass",
+        "detail": "6 个知识点，平均 10 分钟/个"
+      },
+      {
+        "id": "knowledge.depth-fit",
+        "status": "pass",
+        "detail": "平均 3 / 最高 3，上限 5"
+      },
+      {
+        "id": "misconceptions.quality",
+        "status": "pass",
+        "detail": "6 条误解"
+      },
+      {
+        "id": "assessment.aligned",
+        "status": "pass",
+        "detail": "3 个考核与 3 个目标一一对应"
+      },
+      {
+        "id": "teaching.complete",
+        "status": "pass",
+        "detail": "6 条概念解释、6 组示例、10 条联系"
+      },
+      {
+        "id": "subject.consistency",
+        "status": "pass",
+        "detail": "本学科方法命中 0 个知识点；最强外部学科 null 主题词命中 0 个"
+      },
+      {
+        "id": "formulas.fit",
+        "status": "pass",
+        "detail": "0 条公式通过结构检查"
+      },
+      {
+        "id": "source.grounding",
+        "status": "pass",
+        "detail": "6/6 个知识点可追溯到原文"
+      },
+      {
+        "id": "scope.present",
+        "status": "pass",
+        "detail": "包含 3 项，排除 0 项"
+      },
+      {
+        "id": "prerequisite.gaps",
+        "status": "pass",
+        "detail": "未发现外部先修缺口"
+      },
+      {
+        "id": "audience.fit",
+        "status": "pass",
+        "detail": "终身学习者 / 60 分钟"
+      },
+      {
+        "id": "compatibility.plan-v2",
+        "status": "pass",
+        "detail": "6 个知识点、3 个目标与 V2 完全一致"
+      }
+    ],
+    "stats": {
+      "subjectFamily": "mathematics",
+      "knowledgePoints": 6,
+      "objectives": 3,
+      "misconceptions": 6,
+      "assessments": 3,
+      "formulas": 0,
+      "rules": 0,
+      "relationships": 5,
+      "prerequisiteEdges": 5,
+      "connections": 10,
+      "sourceRefs": 12,
+      "sourceCoverage": 1,
+      "graphComponents": 1,
+      "duplicatePairs": 0,
+      "difficultyMean": 3,
+      "difficultyMax": 3
+    }
+  },
+  "provenance": {
+    "sourceMode": "material",
+    "sourceChars": 832,
+    "generatedAt": "2026-12-06T06:24:01.589Z",
+    "model": "plan-projection",
+    "planVersion": 2,
+    "projection": "native",
+    "derivedFields": []
+  },
+  "compatibility": {
+    "planVersion": 2,
+    "planSchema": "learning-plan-v2",
+    "idSchemes": {
+      "knowledgePoint": "kp.*",
+      "objective": "goal.N",
+      "assessment": "ab.goal.N",
+      "misconception": "goal.N.mK"
+    }
+  }
+}

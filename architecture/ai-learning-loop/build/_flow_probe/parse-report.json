@@ -1,0 +1,36 @@
+{
+  "courseId": "course.physics-mechanics",
+  "courseName": "大学物理：力学基础",
+  "chapters": 3,
+  "topics": 7,
+  "objectives": 4,
+  "structureReady": true,
+  "usableForWorldGeneration": false,
+  "missingInformation": [
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    }
+  ],
+  "warnings": [],
+  "deterministic": true,
+  "llmUsed": false,
+  "llmStatus": "deterministic",
+  "teaching": null,
+  "validation": {
+    "courseSpecOk": true,
+    "courseSpecErrors": [],
+    "planSchemaOk": true,
+    "planSchemaErrors": [],
+    "designPlanOk": false,
+    "designPlanErrors": [
+      "kp.course-physics-mechanics.t6 缺少有效的概念解释"
+    ]
+  },
+  "audit": {
+    "status": "fail",
+    "errors": 1,
+    "warnings": 0,
+    "checks": 21
+  }
+}

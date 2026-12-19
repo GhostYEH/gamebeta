@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "designId": "gd-73e695283c1f",
+    "gameTitle": "矩阵行变换工坊",
+    "subject": "数学",
+    "topic": "矩阵的初等行变换",
+    "quality": "pass",
+    "generationMode": "llm",
+    "tasks": 6,
+    "levels": 3,
+    "objects": 26,
+    "rewards": 6,
+    "modes": [
+      "exploration",
+      "simulation",
+      "challenge"
+    ],
+    "taskTypes": [
+      "inspection",
+      "simulation",
+      "sequencing",
+      "diagnosis",
+      "decision-making",
+      "challenge"
+    ],
+    "playableTasks": 1,
+    "plannedTasks": 5,
+    "unsupportedTasks": 0
+  },
+  "model": "deepseek-v4.1-flash",
+  "usage": {
+    "completion_tokens": 10023,
+    "prompt_tokens": 6907,
+    "source": "upstream",
+    "total_tokens": 16930
+  },
+  "elapsedMs": 58704
+}

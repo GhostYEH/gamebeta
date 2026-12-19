@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "ten-step-flow/1.0",
+  "generatedAt": "2026-12-08T10:22:58.769Z",
+  "worldMode": "shell",
+  "outDir": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3",
+  "course": {
+    "courseId": "course.world-modern-history",
+    "courseName": "世界近代史：从大航海到工业革命",
+    "subjectArea": "history"
+  },
+  "stages": [
+    {
+      "id": "01-course-parse",
+      "name": "课程输入与解析",
+      "status": "pass",
+      "ms": 8,
+      "evidence": {
+        "courseId": "course.world-modern-history",
+        "courseName": "世界近代史：从大航海到工业革命",
+        "subjectArea": "history",
+        "chapters": 3,
+        "topics": 7,
+        "missingInformation": 3
+      },
+      "details": {
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\course-spec.json"
+      }
+    },
+    {
+      "id": "02-learning-design",
+      "name": "学习设计",
+      "status": "pass",
+      "ms": 17,
+      "evidence": {
+        "objectives": 3,
+        "knowledgePoints": 7,
+        "misconceptions": 6,
+        "assessments": 3
+      },
+      "details": {
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\learning-design.json"
+      }
+    },
+    {
+      "id": "03-game-design",
+      "name": "游戏设计",
+      "status": "pass",
+      "ms": 6,
+      "evidence": {
+        "levels": 3,
+        "tasks": 3,
+        "activities": 0,
+        "validation": true
+      },
+      "details": {
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\game-design.json"
+      }
+    },
+    {
+      "id": "04-world-scene",
+      "name": "世界与场景",
+      "status": "pass",
+      "ms": 6,
+      "evidence": {
+        "mode": "shell",
+        "shellId": "shell.hewang.archipelago",
+        "worldId": "world.shell.hewang",
+        "islands": 12,
+        "facilities": 36,
+        "anchors": 22,
+        "selectedAnchor": "npc.anchor.history.curator",
+        "selectedFacility": "facility.24.museum"
+      },
+      "details": {
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\shell-binding.json"
+      }
+    },
+    {
+      "id": "05-asset-match",
+      "name": "资产匹配",
+      "status": "pass",
+      "ms": 21,
+      "evidence": {
+        "totalRefs": 108,
+        "uniqueAssetIds": 24,
+        "resolvedRate": 1,
+        "missing": 0,
+        "categories": 4
+      },
+      "details": {
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\asset-audit.json"
+      }
+    },
+    {
+      "id": "06-compile-validate",
+      "name": "编译与校验",
+      "status": "fail",
+      "ms": 91,
+      "evidence": {
+        "mode": "shell",
+        "bundle": "G:\\组件测试\\godot-client\\data\\bundle.world.shell.hewang.json",
+        "schemaOk": false,
+        "errors": 18,
+        "warnings": 54,
+        "quality": null
+      },
+      "details": {
+        "sample": [
+          "SCHEMA: $.courseId — 类型应为 string，实际为 null",
+          "SCHEMA: $.chapterId — 类型应为 string，实际为 null",
+          "SCHEMA: $.assetManifest.manifestVersion — 缺少必填字段 manifestVersion",
+          "SCHEMA: $.assetManifest.schemaVersion — 不允许的字段 schemaVersion",
+          "SCHEMA: $.assetManifest.project — 不允许的字段 project"
+        ],
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\schema-report.json"
+      }
+    },
+    {
+      "id": "07-course-package",
+      "name": "课包编排",
+      "status": "pass",
+      "ms": 12,
+      "evidence": {
+        "lessonId": "lesson.shell.world-modern-history",
+        "worldId": "world.shell.hewang",
+        "steps": 7,
+        "activities": 2,
+        "objectives": 4,
+        "formulas": 0,
+        "publish": "not-published"
+      },
+      "details": {
+        "issues": [],
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\lesson.json"
+      }
+    },
+    {
+      "id": "08-runtime-check",
+      "name": "运行时检查",
+      "status": "pass",
+      "ms": 1,
+      "evidence": {
+        "steps": 7,
+        "activities": 2,
+        "npcId": "npc.anchor.history.curator",
+        "station": "文化展馆（历史事件展示）",
+        "validators": [
+          "choice",
+          "sort"
+        ]
+      },
+      "details": {
+        "issues": [],
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\runtime-check.json"
+      }
+    },
+    {
+      "id": "09-evaluation-save",
+      "name": "评价与存档",
+      "status": "pass",
+      "ms": 2,
+      "evidence": {
+        "rubricDims": [
+          3,
+          3
+        ],
+        "questObjectives": 4,
+        "persistence": {
+          "schemaExists": true,
+          "saveClientExists": true
+        }
+      },
+      "details": {
+        "issues": [],
+        "artifact": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\evaluation-check.json"
+      }
+    },
+    {
+      "id": "10-acceptance-delivery",
+      "name": "验收与交付",
+      "status": "fail",
+      "ms": 0,
+      "evidence": {
+        "schema": "fail",
+        "coursePackage": "pass",
+        "runtimeContract": "pass",
+        "evaluation": "pass",
+        "browserE2E": "not-run",
+        "tokenLedger": "deterministic-no-llm",
+        "note": "真实浏览器未跑时记 partial，不写 PASS"
+      }
+    }
+  ],
+  "artifactPaths": {
+    "courseSpec": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\course-spec.json",
+    "learningDesign": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\learning-design.json",
+    "gameDesign": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\game-design.json",
+    "worldSpec": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\world-spec.json",
+    "bundle": null,
+    "lesson": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\lesson.json",
+    "acceptance": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history3\\acceptance-report.json"
+  },
+  "acceptanceVerdict": "fail"
+}

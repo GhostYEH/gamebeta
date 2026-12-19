@@ -1,0 +1,34 @@
+{
+  "name": "world-design-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "课程 → 世界骨架 → 单岛草案 → 可玩 3D 路线关卡",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node scripts/check-outline.mjs data/outline-latest.json",
+    "check:game": "node scripts/check-game-spec.mjs data/game-spec-latest.json",
+    "test:content": "node scripts/test-content-generation.mjs",
+    "test:lesson": "node --test scripts/test-lesson.mjs",
+    "test:cpu": "node --test scripts/test-cpu.mjs",
+    "test:design": "node --test scripts/test-learning-design-unit.mjs",
+    "test:design:live": "node scripts/test-learning-design.mjs",
+    "export:design-schema": "node scripts/export-learning-design-schema.mjs",
+    "check:world": "node scripts/check-world.mjs",
+    "test:game-design": "node --test scripts/test-game-design-unit.mjs",
+    "test:game-design:live": "node scripts/test-game-design.mjs",
+    "export:game-design-schema": "node scripts/export-game-design-schema.mjs",
+    "test:scene-design": "node --test scripts/test-scene-design-unit.mjs",
+    "test:scene-design:live": "node scripts/test-scene-design.mjs",
+    "export:scene-design-schema": "node scripts/export-scene-design-schema.mjs",
+    "test:classroom": "node --test scripts/test-classroom-unit.mjs"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.0",
+    "pngjs": "^7.0.0"
+  }
+}

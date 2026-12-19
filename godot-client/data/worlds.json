@@ -1,0 +1,863 @@
+{
+  "schemaVersion": "runtime-world-index/1.0",
+  "worlds": [
+    {
+      "worldId": "world.shell.hewang",
+      "title": "河湾学苑 · 探索学习世界",
+      "courseId": "course.hewang",
+      "chapterId": "chap.orientation",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "bundlePath": "data/bundle.world.shell.hewang.json",
+      "publishedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "worldId": "world.rank-basin",
+      "title": "秩域 · 主元盆地",
+      "courseId": "course.rank-basin",
+      "chapterId": "chap.rank-basin.base",
+      "worldRevision": 0,
+      "mode": "legacy",
+      "entryScene": {
+        "sceneKey": "region.arrival-dock",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          34
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 54,
+      "bundlePath": "data/bundle.world.rank-basin.json",
+      "publishedAt": "2026-12-06T03:47:14.868Z"
+    },
+    {
+      "worldId": "world.physics.mechanics",
+      "title": "物理学 · 牛顿运动定律",
+      "courseId": "course.university-physics",
+      "chapterId": "chap.newton-laws",
+      "worldRevision": 1,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.mechanics-plaza",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          34
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 23,
+      "bundlePath": "data/bundle.world.physics.mechanics.json",
+      "publishedAt": "2026-12-06T03:57:49.297Z"
+    },
+    {
+      "worldId": "world.template.academy",
+      "title": "河湾学院",
+      "courseId": "course.academy",
+      "chapterId": "chap.academy.base",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.academy.south-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          44
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 44,
+      "bundlePath": "data/templates/bundles/tpl.academy.bundle.json",
+      "publishedAt": "2026-12-17T06:01:10.244Z"
+    },
+    {
+      "worldId": "world.template.laboratory",
+      "title": "力场实验场",
+      "courseId": "course.lab",
+      "chapterId": "chap.lab.base",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.lab.meter-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 31,
+      "bundlePath": "data/templates/bundles/tpl.laboratory.bundle.json",
+      "publishedAt": "2026-12-17T06:01:10.245Z"
+    },
+    {
+      "worldId": "world.template.workshop",
+      "title": "工序工坊镇",
+      "courseId": "course.workshop",
+      "chapterId": "chap.workshop.base",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.workshop.clock-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 35,
+      "bundlePath": "data/templates/bundles/tpl.workshop.bundle.json",
+      "publishedAt": "2026-12-17T06:01:10.247Z"
+    },
+    {
+      "worldId": "world.template.historic",
+      "title": "旧城档案区",
+      "courseId": "course.historic",
+      "chapterId": "chap.historic.base",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.historic.south-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 39,
+      "bundlePath": "data/templates/bundles/tpl.historic.bundle.json",
+      "publishedAt": "2026-12-17T06:01:10.248Z"
+    },
+    {
+      "worldId": "world.template.nature",
+      "title": "河谷观测站",
+      "courseId": "course.nature",
+      "chapterId": "chap.nature.base",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.nature.river-camp",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 43,
+      "bundlePath": "data/templates/bundles/tpl.nature.bundle.json",
+      "publishedAt": "2026-12-17T06:01:10.249Z"
+    },
+    {
+      "worldId": "world.template.nexus",
+      "title": "数字抽象枢纽",
+      "courseId": "course.nexus",
+      "chapterId": "chap.nexus.base",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.nexus.interface-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 30,
+      "bundlePath": "data/templates/bundles/tpl.nexus.bundle.json",
+      "publishedAt": "2026-12-17T06:01:10.250Z"
+    },
+    {
+      "worldId": "world.organic-chemistry",
+      "title": "有机化学导论·力场实验场",
+      "courseId": "course.organic-chemistry",
+      "chapterId": "chap.course-organic-chemistry.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.lab.meter-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 31,
+      "bundlePath": "data/bundle.world.organic-chemistry.json",
+      "publishedAt": "2026-12-06T06:00:08.028Z"
+    },
+    {
+      "worldId": "world.linear-algebra",
+      "title": "线性代数基础·河湾学院",
+      "courseId": "course.linear-algebra",
+      "chapterId": "chap.course-linear-algebra.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.academy.south-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          44
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 44,
+      "bundlePath": "data/bundle.world.linear-algebra.json",
+      "publishedAt": "2026-12-06T06:30:44.368Z"
+    },
+    {
+      "worldId": "world.world-modern-history",
+      "title": "世界近代史：从大航海到工业革命·旧城档案区",
+      "courseId": "course.world-modern-history",
+      "chapterId": "chap.course-world-modern-history.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.historic.south-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 39,
+      "bundlePath": "data/bundle.world.world-modern-history.json",
+      "publishedAt": "2026-12-06T07:08:43.012Z"
+    },
+    {
+      "worldId": "world.pendulum-period-trial",
+      "title": "初中物理：摆长如何影响单摆周期·力场实验场",
+      "courseId": "course.pendulum-period-trial",
+      "chapterId": "chap.course-pendulum-period-trial.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.lab.meter-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 31,
+      "bundlePath": "data/bundle.world.pendulum-period-trial.json",
+      "publishedAt": "2026-12-06T09:07:21.661Z"
+    },
+    {
+      "worldId": "world.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+      "title": "摆长如何影响单摆周期·力场实验场",
+      "courseId": "course.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+      "chapterId": "chap.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.lab.meter-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 31,
+      "bundlePath": "data/bundle.world.topic-776805e0-c8f8-4362-8103-54f720d57a6c.json",
+      "publishedAt": "2026-12-06T08:52:21.707Z"
+    },
+    {
+      "worldId": "world.topic-d1a7897f-09f7-448d-a46c-becb69367aab",
+      "title": "分数加法为什么要先通分·河谷观测站",
+      "courseId": "course.topic-d1a7897f-09f7-448d-a46c-becb69367aab",
+      "chapterId": "chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.nature.river-camp",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 43,
+      "bundlePath": "data/bundle.world.topic-d1a7897f-09f7-448d-a46c-becb69367aab.json",
+      "publishedAt": "2026-12-06T09:05:23.985Z"
+    },
+    {
+      "worldId": "world.topic-83a869ee-2f65-4589-aa11-3961a7e73eda",
+      "title": "为什么粗糙表面会让小车滑得更短？滑动摩擦对照实验·力场实验场",
+      "courseId": "course.topic-83a869ee-2f65-4589-aa11-3961a7e73eda",
+      "chapterId": "chap.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.lab.meter-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 31,
+      "bundlePath": "data/bundle.world.topic-83a869ee-2f65-4589-aa11-3961a7e73eda.json",
+      "publishedAt": "2026-12-06T09:19:44.449Z"
+    },
+    {
+      "worldId": "world.topic-22363b71-1b3d-49d2-b38b-2e3f39e8d464",
+      "title": "锁轮滑车做对照：滑动摩擦系数怎样影响停止距离？·力场实验场",
+      "courseId": "course.topic-22363b71-1b3d-49d2-b38b-2e3f39e8d464",
+      "chapterId": "chap.course-topic-22363b71-1b3d-49d2-b38b-2e3f39e8d464.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.lab.meter-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 31,
+      "bundlePath": "data/bundle.world.topic-22363b71-1b3d-49d2-b38b-2e3f39e8d464.json",
+      "publishedAt": "2026-12-06T09:24:07.299Z"
+    },
+    {
+      "worldId": "world.topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f",
+      "title": "锁轮滑车做对照：滑动摩擦系数怎样影响停止距离？·力场实验场",
+      "courseId": "course.topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f",
+      "chapterId": "chap.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.lab.meter-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 31,
+      "bundlePath": "data/bundle.world.topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.json",
+      "publishedAt": "2026-12-06T09:27:21.168Z"
+    },
+    {
+      "worldId": "world.topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6",
+      "title": "摆长如何影响单摆周期 · 学习世界",
+      "courseId": "course.topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6",
+      "chapterId": "chap.course-topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.course.entry",
+        "spawnId": "spawn.player.start",
+        "position": [
+          -24,
+          0.08,
+          -11.1
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 19,
+      "bundlePath": "data/bundle.world.topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.json",
+      "publishedAt": "2026-12-06T09:39:49.985Z"
+    },
+    {
+      "worldId": "world.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+      "title": "日记、回忆录与档案互证 · 学习世界",
+      "courseId": "course.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.course.entry",
+        "spawnId": "spawn.player.start",
+        "position": [
+          -9,
+          0.08,
+          3.9
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 21,
+      "bundlePath": "data/bundle.world.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.json",
+      "publishedAt": "2026-12-06T09:40:23.062Z"
+    },
+    {
+      "worldId": "world.topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1",
+      "title": "摆长如何改变单摆周期 · 学习世界",
+      "courseId": "course.topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1",
+      "chapterId": "chap.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.course.entry",
+        "spawnId": "spawn.player.start",
+        "position": [
+          -26.1,
+          0.08,
+          9
+        ],
+        "facing": [
+          -1,
+          0,
+          0
+        ]
+      },
+      "manifestCount": 19,
+      "bundlePath": "data/bundle.world.topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.json",
+      "publishedAt": "2026-12-06T09:44:51.976Z"
+    },
+    {
+      "worldId": "world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+      "title": "日记与档案互证 · 学习世界",
+      "courseId": "course.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.course.entry",
+        "spawnId": "spawn.player.start",
+        "position": [
+          -3.9,
+          0.08,
+          -9
+        ],
+        "facing": [
+          1,
+          0,
+          0
+        ]
+      },
+      "manifestCount": 21,
+      "bundlePath": "data/bundle.world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.json",
+      "publishedAt": "2026-12-06T09:45:00.393Z"
+    },
+    {
+      "worldId": "world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+      "title": "二分查找如何缩小搜索范围 · 河湾学苑",
+      "courseId": "course.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+      "chapterId": "chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "bundlePath": "data/bundle.world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.json",
+      "publishedAt": "2026-12-13T02:52:29.277Z"
+    },
+    {
+      "worldId": "world.topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8",
+      "title": "如何辨别历史日记、回忆录与转述材料的可信度 · 河湾学苑",
+      "courseId": "course.topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8",
+      "chapterId": "chap.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.1",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "bundlePath": "data/bundle.world.topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.json",
+      "publishedAt": "2026-12-13T02:53:25.418Z"
+    },
+    {
+      "worldId": "world.topic-bbe66a46-6169-4552-815d-d90164c26ff5",
+      "title": "摆长如何影响单摆周期 · 河湾学苑",
+      "courseId": "course.topic-bbe66a46-6169-4552-815d-d90164c26ff5",
+      "chapterId": "chap.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.1",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "bundlePath": "data/bundle.world.topic-bbe66a46-6169-4552-815d-d90164c26ff5.json",
+      "publishedAt": "2026-12-13T08:25:08.909Z"
+    },
+    {
+      "worldId": "world.topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9",
+      "title": "历史课如何用不同史料交叉验证一件事 · 河湾学苑",
+      "courseId": "course.topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9",
+      "chapterId": "chap.course-topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.1",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "bundlePath": "data/bundle.world.topic-90705e36-fd7c-4eee-a3bf-49ecbb05acb9.json",
+      "publishedAt": "2026-12-13T08:26:13.155Z"
+    },
+    {
+      "worldId": "world.topic-eead0e77-1b59-4d18-bf56-aa31f4915547",
+      "title": "二分查找的适用条件与区间更新 · 河湾学苑",
+      "courseId": "course.topic-eead0e77-1b59-4d18-bf56-aa31f4915547",
+      "chapterId": "chap.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.1",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "studio": true,
+      "bundlePath": "data/bundle.world.topic-eead0e77-1b59-4d18-bf56-aa31f4915547.json",
+      "publishedAt": "2026-12-13T08:52:43.274Z"
+    },
+    {
+      "worldId": "world.topic-de808f06-130f-42c5-99bc-f12eaf733ccd",
+      "title": "初中语文修辞手法：比喻与拟人的区别 · 河湾学苑",
+      "courseId": "course.topic-de808f06-130f-42c5-99bc-f12eaf733ccd",
+      "chapterId": "chap.course-topic-de808f06-130f-42c5-99bc-f12eaf733ccd.1",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "studio": true,
+      "bundlePath": "data/bundle.world.topic-de808f06-130f-42c5-99bc-f12eaf733ccd.json",
+      "publishedAt": "2026-12-13T11:58:14.241Z"
+    },
+    {
+      "worldId": "world.topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2",
+      "title": "初中语文：用具体例句区分比喻和拟人 · 河湾学苑",
+      "courseId": "course.topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2",
+      "chapterId": "chap.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.1",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "studio": true,
+      "bundlePath": "data/bundle.world.topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.json",
+      "publishedAt": "2026-12-13T12:01:33.342Z"
+    },
+    {
+      "worldId": "world.topic-d5e87105-9876-4842-be39-a942656afb08",
+      "title": "欧姆定律：固定电压下电阻如何影响电流 · 河湾学苑",
+      "courseId": "course.topic-d5e87105-9876-4842-be39-a942656afb08",
+      "chapterId": "chap.course-topic-d5e87105-9876-4842-be39-a942656afb08.1",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "studio": true,
+      "bundlePath": "data/bundle.world.topic-d5e87105-9876-4842-be39-a942656afb08.json",
+      "publishedAt": "2026-12-13T12:10:19.400Z"
+    },
+    {
+      "worldId": "world.topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b",
+      "title": "初中物理：欧姆定律，电阻变大时电流为什么变小？ · 河湾学苑",
+      "courseId": "course.topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b",
+      "chapterId": "chap.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.1",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "studio": true,
+      "bundlePath": "data/bundle.world.topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.json",
+      "publishedAt": "2026-12-13T12:37:42.760Z"
+    },
+    {
+      "worldId": "world.topic-38dcef8f-b586-4982-87d1-7190de3d3b15",
+      "title": "阅读故事时，怎样从人物的动作和语言推断心情 · 河湾学苑",
+      "courseId": "course.topic-38dcef8f-b586-4982-87d1-7190de3d3b15",
+      "chapterId": "chap.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.1",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "studio": true,
+      "bundlePath": "data/bundle.world.topic-38dcef8f-b586-4982-87d1-7190de3d3b15.json",
+      "publishedAt": "2026-12-14T05:59:04.269Z"
+    },
+    {
+      "worldId": "world.topic-57b47f1d-6496-4917-af4c-1c44539d6c23",
+      "title": "云为什么会变成雨？ · 河湾学苑",
+      "courseId": "course.topic-57b47f1d-6496-4917-af4c-1c44539d6c23",
+      "chapterId": "chap.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.1",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "studio": true,
+      "bundlePath": "data/bundle.world.topic-57b47f1d-6496-4917-af4c-1c44539d6c23.json",
+      "publishedAt": "2026-12-17T05:34:10.757Z"
+    },
+    {
+      "worldId": "world.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+      "title": "怎样判断两份史料能不能互相证明？ · 河湾学苑",
+      "courseId": "course.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+      "chapterId": "chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "studio": true,
+      "bundlePath": "data/bundle.world.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.json",
+      "publishedAt": "2026-12-17T06:01:10.242Z"
+    }
+  ]
+}

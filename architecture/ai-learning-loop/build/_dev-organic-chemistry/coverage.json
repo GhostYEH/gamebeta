@@ -1,0 +1,58 @@
+{
+  "total": 4,
+  "bound": 4,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.organic.hybrid",
+      "title": "杂化轨道与分子构型",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.lab.b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "goal.organic.1",
+      "assessmentId": "assess.goal-organic-1.slot-b",
+      "evidenceId": "ev.goal-organic-1.slot-b",
+      "chapterId": "chap.organic.bonding"
+    },
+    {
+      "knowledgePointId": "kp.organic.group",
+      "title": "官能团与反应类型",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.lab.a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "goal.organic.2",
+      "assessmentId": "assess.goal-organic-2.slot-a",
+      "evidenceId": "ev.goal-organic-2.slot-a",
+      "chapterId": "chap.organic.bonding"
+    },
+    {
+      "knowledgePointId": "kp.organic.sn",
+      "title": "亲核取代反应",
+      "kind": "process",
+      "status": "bound",
+      "slotId": "slot.lab.b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "goal.organic.1",
+      "assessmentId": "assess.goal-organic-1.slot-b",
+      "evidenceId": "ev.goal-organic-1.slot-b",
+      "chapterId": "chap.organic.bonding"
+    },
+    {
+      "knowledgePointId": "kp.organic.isomer",
+      "title": "同分异构现象",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.lab.climax",
+      "activityId": "act.lab.slot-climax",
+      "objectiveId": "goal.organic.3",
+      "assessmentId": "assess.goal-organic-3.slot-climax",
+      "evidenceId": "ev.goal-organic-3.slot-climax",
+      "chapterId": "chap.organic.bonding"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "ok": true,
+  "bundleId": "world.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+  "metrics": [
+    {
+      "id": "blank-area-ratio",
+      "label": "空白区域占比",
+      "value": 0.98,
+      "unit": "ratio",
+      "threshold": "≤0.80 pass / ≤0.95 warn / 否则 fail",
+      "gate": false,
+      "status": "fail",
+      "method": "按区域 bounds 总面积与建筑/地标 footprint 占地估算；footprint 重叠未做并集，占用面积偏保守。"
+    },
+    {
+      "id": "building-density",
+      "label": "建筑密度",
+      "value": 0.0121,
+      "unit": "buildings/100m²",
+      "threshold": "0<d≤1.5 pass / ≤3 warn / 否则 fail",
+      "gate": false,
+      "status": "pass",
+      "method": "建筑 36 座 / 可玩面积 298455.83999999997 m²。"
+    },
+    {
+      "id": "road-connectivity",
+      "label": "道路连通性",
+      "value": 1,
+      "unit": "ratio",
+      "threshold": "1.0 pass / ≥0.8 warn / 否则 fail",
+      "gate": true,
+      "status": "pass",
+      "method": "基于 regions[].connections 与 paths[].from/to 建无向图；12/12 区域至少有一条邻接边。"
+    },
+    {
+      "id": "asset-duplication",
+      "label": "资产重复率",
+      "value": 0.7778,
+      "unit": "ratio",
+      "threshold": "≤0.85 pass / ≤0.95 warn / 否则 fail",
+      "gate": true,
+      "status": "pass",
+      "method": "实例 108 / 唯一资产 24；重复实例为模块化外壳的合法复用，阈值按基线最大复用率标定。"
+    },
+    {
+      "id": "asset-category-variety",
+      "label": "资产类别丰富度",
+      "value": 0.1667,
+      "unit": "ratio",
+      "threshold": "≥0.15 pass / ≥0.08 warn / 否则 fail",
+      "gate": false,
+      "status": "pass",
+      "method": "索引类别 4 种 / 唯一资产 24 件。"
+    },
+    {
+      "id": "npc-distribution",
+      "label": "NPC 区域覆盖率",
+      "value": 0.8333,
+      "unit": "ratio",
+      "threshold": "覆盖率 ≥0.40 pass / ≥0.20 warn / 否则 fail",
+      "gate": false,
+      "status": "pass",
+      "method": "口径（2026-12-06 标定）：覆盖率 = 至少 1 名 NPC 的室外区域数 / 室外区域总数。原 1−stddev/mean 均衡度口径在 5 NPC/7 区域结构下天然趋零、无区分度，故弃用；室内 NPC 不计入室外覆盖率。每区域计数：[9,2,2,6,4,3,3,1,1,0,1,0]。"
+    },
+    {
+      "id": "missing-collision",
+      "label": "缺失碰撞资产数",
+      "value": 0,
+      "unit": "assets",
+      "threshold": "0 pass / ≤2 warn / 否则 fail",
+      "gate": true,
+      "status": "pass",
+      "method": "检查 24 件资产的 collisionStatus / runtime.collision；有效状态含 embedded、proxy-valid、not-required。"
+    },
+    {
+      "id": "model-face-count",
+      "label": "模型三角面总数",
+      "value": 253770,
+      "unit": "triangles",
+      "threshold": "≤visibleMax pass / ≤totalSceneMax warn / 否则 fail",
+      "gate": false,
+      "status": "pass",
+      "method": "按实例数×单件三角面汇总；已联表 24 件资产。"
+    },
+    {
+      "id": "draw-calls",
+      "label": "估算 DrawCall 总数",
+      "value": 325,
+      "unit": "draw-calls",
+      "threshold": "≤visibleMax pass / ≤1.5×visibleMax warn / 否则 fail",
+      "gate": false,
+      "status": "pass",
+      "method": "按实例数×单件 DrawCall 估算（合并 MultiMesh 前的原始值）；已联表 24 件资产。"
+    },
+    {
+      "id": "lod-status",
+      "label": "LOD 覆盖率",
+      "value": 0,
+      "unit": "ratio",
+      "threshold": "无 required 缺 LOD 即 pass，否则 warn",
+      "gate": false,
+      "status": "warn",
+      "method": "LOD0 轻量模型可不含多级 LOD；3 件被标记 recommendedLod=required 但尚无后续 LOD。"
+    },
+    {
+      "id": "region-reachability",
+      "label": "区域可达率",
+      "value": 1,
+      "unit": "ratio",
+      "threshold": "1.0 pass / ≥0.8 warn / 否则 fail",
+      "gate": true,
+      "status": "pass",
+      "method": "从出生场景 island.central 沿 connections/paths BFS；可达 12/12 个室外区域。"
+    },
+    {
+      "id": "structural-integrity",
+      "label": "结构完整性",
+      "value": 1,
+      "unit": "ratio",
+      "threshold": "1.0 pass / ≥0.95 warn / 否则 fail",
+      "gate": true,
+      "status": "pass",
+      "method": "引用检查 173/173 通过；schema 校验器交叉核对：errors=0 warnings=0；备注：路径 path.central.avenue 起点 0,100.8 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.avenue 终点 0,-64.8 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.west 起点 0,21.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.west 终点 -64.8,72 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.east 起点 0,21.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.east 终点 50.4,7.2 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.north 起点 0,21.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.north 终点 -36,-14.4 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.south 起点 0,21.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.south 终点 43.2,93.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.west-bridge 起点 0,21.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.west-bridge 终点 -79.2,-18 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.east-bridge 起点 0,21.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.east-bridge 终点 86.4,57.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.sw-bridge 起点 0,21.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.sw-bridge 终点 -79.2,79.2 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.se-bridge 起点 0,21.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.se-bridge 终点 72,79.2 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.north-bridge 起点 0,21.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.north-bridge 终点 0,-64.8 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.snow-portal 起点 0,21.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.snow-portal 终点 72,14.4 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.airship 起点 43.2,93.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.central.airship 终点 36,97.2 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.volcano.ring 起点 -151.2,-86.4 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.volcano.ring 终点 -151.2,-86.4 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.science.loop 起点 144,-28.8 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.science.loop 终点 144,-28.8 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.science.library 起点 144,-28.8 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.science.library 终点 165.6,-7.2 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.workshop.entry 起点 136.8,54 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.workshop.entry 终点 273.6,72 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.workshop.street-main 起点 216,108 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.workshop.street-main 终点 388.8,108 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.workshop.street-connector 起点 273.6,72 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.workshop.street-connector 终点 273.6,108 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.workshop.street-west 起点 165.6,43.2 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.workshop.street-west 终点 158.4,151.2 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.workshop.street-east 起点 388.8,108 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.workshop.street-east 终点 360,165.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.nature.loop 起点 -108,115.2 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.nature.loop 终点 -108,115.2 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.history.loop 起点 93.6,172.8 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.history.loop 终点 93.6,172.8 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.snow.loop 起点 28.8,-172.8 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.snow.loop 终点 28.8,-172.8 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.knowledge.root 起点 -7.2,-108 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.knowledge.root 终点 -21.6,-136.8 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.airship.deck 起点 36,140.4 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.airship.deck 终点 36,158.4 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.rest.deck 起点 -14.4,201.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.rest.deck 终点 14.4,201.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.crystal.deck 起点 -280.8,237.6 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.crystal.deck 终点 -280.8,248.4 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.cave.walk 起点 -198,-79.2 未解析为区域/室内（旧数据引用，未计入硬失败）; 路径 path.cave.walk 终点 -223.2,-93.6 未解析为区域/室内（旧数据引用，未计入硬失败）"
+    },
+    {
+      "id": "knowledge-coverage",
+      "label": "知识点承载覆盖率",
+      "value": 1,
+      "unit": "ratio",
+      "threshold": "complete=true 且 bound+pending>0 pass；否则 fail（列出未承载知识点）",
+      "gate": true,
+      "status": "pass",
+      "method": "bound=3/3，pending=0；必学知识点已绑定或已有可执行扩容计划。"
+    }
+  ],
+  "summary": {
+    "pass": 11,
+    "warn": 1,
+    "fail": 1,
+    "score": 0.8846,
+    "gateFail": 0,
+    "advisoryFail": 1
+  },
+  "calibration": {
+    "bundleSet": [
+      "world.rank-basin",
+      "world.physics.mechanics",
+      "world.template.academy",
+      "world.template.laboratory",
+      "world.template.workshop",
+      "world.template.historic",
+      "world.template.nature",
+      "world.template.nexus"
+    ],
+    "perMetric": {
+      "blank-area-ratio": {
+        "min": 0.7145,
+        "p50": 0.9288,
+        "max": 0.9433,
+        "threshold": "≤0.80 pass / ≤0.95 warn / 否则 fail",
+        "gate": false
+      },
+      "building-density": {
+        "min": 0.0231,
+        "p50": 0.044,
+        "max": 0.051,
+        "threshold": "0<d≤1.5 pass / ≤3 warn / 否则 fail",
+        "gate": false
+      },
+      "road-connectivity": {
+        "min": 1,
+        "p50": 1,
+        "max": 1,
+        "threshold": "1.0 pass / ≥0.8 warn / 否则 fail",
+        "gate": true
+      },
+      "asset-duplication": {
+        "min": 0.4524,
+        "p50": 0.6695,
+        "max": 0.7404,
+        "threshold": "≤0.85 pass / ≤0.95 warn / 否则 fail",
+        "gate": true
+      },
+      "asset-category-variety": {
+        "min": 0.0926,
+        "p50": 0.2051,
+        "max": 0.2609,
+        "threshold": "≥0.15 pass / ≥0.08 warn / 否则 fail",
+        "gate": false
+      },
+      "npc-distribution": {
+        "min": 0.3333,
+        "p50": 0.4286,
+        "max": 0.7143,
+        "threshold": "覆盖率 ≥0.40 pass / ≥0.20 warn / 否则 fail",
+        "gate": false
+      },
+      "missing-collision": {
+        "min": 0,
+        "p50": 0,
+        "max": 0,
+        "threshold": "0 pass / ≤2 warn / 否则 fail",
+        "gate": true
+      },
+      "model-face-count": {
+        "min": 8983,
+        "p50": 88476,
+        "max": 113158,
+        "threshold": "≤visibleMax pass / ≤totalSceneMax warn / 否则 fail",
+        "gate": false
+      },
+      "draw-calls": {
+        "min": 89,
+        "p50": 262,
+        "max": 358,
+        "threshold": "≤visibleMax pass / ≤1.5×visibleMax warn / 否则 fail",
+        "gate": false
+      },
+      "lod-status": {
+        "min": 0,
+        "p50": 0,
+        "max": 0,
+        "threshold": "无 required 缺 LOD 即 pass，否则 warn",
+        "gate": false
+      },
+      "region-reachability": {
+        "min": 1,
+        "p50": 1,
+        "max": 1,
+        "threshold": "1.0 pass / ≥0.8 warn / 否则 fail",
+        "gate": true
+      },
+      "structural-integrity": {
+        "min": 1,
+        "p50": 1,
+        "max": 1,
+        "threshold": "1.0 pass / ≥0.95 warn / 否则 fail",
+        "gate": true
+      },
+      "knowledge-coverage": {
+        "min": null,
+        "p50": null,
+        "max": null,
+        "threshold": "complete=true 且 bound+pending>0 pass；否则 fail（列出未承载知识点）",
+        "gate": true
+      }
+    }
+  },
+  "programmatic": true,
+  "visualAuditRequired": true
+}

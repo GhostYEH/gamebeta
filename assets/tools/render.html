@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>Asset Preview Renderer</title>
+<style>
+  html, body { margin: 0; overflow: hidden; background: #f3eee4; }
+  canvas { display: block; }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "/world-design-app/game-vite/node_modules/three/build/three.module.js",
+    "three/addons/": "/world-design-app/game-vite/node_modules/three/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const params = new URLSearchParams(location.search);
+const modelPath = params.get('model') || '';
+const size = parseInt(params.get('size') || '512', 10);
+const yaw = parseFloat(params.get('yaw') || '0');
+const bgParam = params.get('bg') || 'ivory';
+
+const scene = new THREE.Scene();
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: bgParam === 'none' });
+renderer.setSize(size, size);
+renderer.setPixelRatio(1);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 0.94;
+document.body.appendChild(renderer.domElement);
+
+if (bgParam === 'ivory') {
+  const c = document.createElement('canvas');
+  c.width = c.height = 64;
+  const ctx = c.getContext('2d');
+  const g = ctx.createRadialGradient(32, 26, 4, 32, 34, 52);
+  g.addColorStop(0, '#faf6ec');
+  g.addColorStop(1, '#e7dfd0');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, 64, 64);
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  scene.background = tex;
+}
+
+scene.add(new THREE.HemisphereLight(0xfff6e6, 0x8d9a94, 0.85));
+const key = new THREE.DirectionalLight(0xfff0d6, 2.9);
+key.position.set(-6, 10, 8);
+key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048);
+key.shadow.camera.left = -8; key.shadow.camera.right = 8;
+key.shadow.camera.top = 8; key.shadow.camera.bottom = -8;
+key.shadow.bias = -0.0005;
+scene.add(key);
+const fill = new THREE.DirectionalLight(0xbfe4dd, 0.55);
+fill.position.set(7, 4, 5);
+scene.add(fill);
+const rim = new THREE.DirectionalLight(0xffc98a, 0.5);
+rim.position.set(2, 5, -9);
+scene.add(rim);
+
+const ground = new THREE.Mesh(
+  new THREE.PlaneGeometry(40, 40),
+  new THREE.MeshStandardMaterial({ color: 0xe6ddcc, roughness: 0.96, metalness: 0.0 }),
+);
+ground.rotation.x = -Math.PI / 2;
+ground.position.y = -0.002;
+ground.receiveShadow = true;
+scene.add(ground);
+
+const grid = new THREE.GridHelper(20, 40, 0xb9ae9b, 0xcfc6b6);
+grid.material.opacity = 0.55;
+grid.material.transparent = true;
+grid.position.y = 0.001;
+scene.add(grid);
+
+const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 200);
+
+let object = null;
+try {
+  const gltf = await new GLTFLoader().loadAsync('/' + modelPath);
+  object = gltf.scene;
+  object.rotation.y = yaw;
+  object.traverse((child) => {
+    if (child.isMesh) {
+      child.castShadow = true;
+      child.receiveShadow = true;
+      if (child.material) {
+        const mats = Array.isArray(child.material) ? child.material : [child.material];
+        for (const m of mats) {
+          if (m.map) m.map.colorSpace = THREE.SRGBColorSpace;
+          m.side = THREE.FrontSide;
+        }
+      }
+    }
+  });
+  scene.add(object);
+  object.updateMatrixWorld(true);
+
+  const box = new THREE.Box3().setFromObject(object);
+  const center = box.getCenter(new THREE.Vector3());
+  const sphere = box.getBoundingSphere(new THREE.Sphere());
+  const r = Math.max(sphere.radius, 0.05);
+  const pad = 1.32;
+  const dir = new THREE.Vector3(1, 0.707, 1).normalize();
+  camera.position.copy(center).addScaledVector(dir, 30);
+  camera.lookAt(center);
+  camera.left = -r * pad; camera.right = r * pad;
+  camera.top = r * pad; camera.bottom = -r * pad;
+  camera.near = 0.1; camera.far = 100;
+  camera.updateProjectionMatrix();
+
+  // move ground under the object
+  ground.position.y = box.min.y - 0.002;
+  grid.position.y = box.min.y;
+  grid.scale.setScalar(Math.max(1, r / 1.5));
+} catch (error) {
+  console.error('load failed', modelPath, error);
+  document.body.dataset.error = String(error && error.message || error);
+}
+
+renderer.render(scene, camera);
+await new Promise((resolve) => requestAnimationFrame(resolve));
+renderer.render(scene, camera);
+document.body.dataset.ready = '1';
+window.__ready = true;
+</script>
+</body>
+</html>

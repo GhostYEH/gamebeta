@@ -1,0 +1,64 @@
+[
+  {
+    "id": "director",
+    "label": "课程导演",
+    "status": "done",
+    "attempts": 1,
+    "ms": 2596
+  },
+  {
+    "id": "visual",
+    "label": "演示与实验计算",
+    "status": "computed",
+    "attempts": 0
+  },
+  {
+    "id": "teacher",
+    "label": "主讲教师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 2645
+  },
+  {
+    "id": "check",
+    "label": "随堂测验员",
+    "status": "done",
+    "attempts": 1,
+    "ms": 2285
+  },
+  {
+    "id": "game",
+    "label": "游戏设计师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 2380
+  },
+  {
+    "id": "stations",
+    "label": "地图任务设计师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 2766
+  },
+  {
+    "id": "narrator",
+    "label": "课堂讲解员",
+    "status": "done",
+    "attempts": 1,
+    "ms": 2516
+  },
+  {
+    "id": "coach",
+    "label": "迁移教练",
+    "status": "done",
+    "attempts": 1,
+    "ms": 5508
+  },
+  {
+    "id": "review",
+    "label": "课堂审校员",
+    "status": "done",
+    "attempts": 1,
+    "ms": 2267
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "source": "map-agent",
+  "version": "course-map/1.0",
+  "roadKit": "campus",
+  "rationale": "入口亭位于西侧并朝东迎接来访，实验室居中且西门承接导览人流，研讨室位于东侧并以西门衔接实验",
+  "fallbackReason": null,
+  "sites": [
+    {
+      "role": "entry",
+      "kit": "pavilion",
+      "entrance": "east",
+      "grid": [
+        -2,
+        -1
+      ],
+      "name": "单摆实验导览亭"
+    },
+    {
+      "role": "practice",
+      "kit": "lab",
+      "entrance": "west",
+      "grid": [
+        0,
+        0
+      ],
+      "name": "摆长对照实验室"
+    },
+    {
+      "role": "review",
+      "kit": "studio",
+      "entrance": "west",
+      "grid": [
+        2,
+        1
+      ],
+      "name": "周期关系研讨室"
+    }
+  ],
+  "links": [
+    [
+      "entry",
+      "practice"
+    ],
+    [
+      "practice",
+      "review"
+    ]
+  ],
+  "buildings": 3,
+  "paths": 2,
+  "roadTiles": 32
+}

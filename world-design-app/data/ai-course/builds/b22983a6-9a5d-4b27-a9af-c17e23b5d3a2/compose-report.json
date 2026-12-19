@@ -1,0 +1,330 @@
+{
+  "ok": true,
+  "worldId": "world.topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2",
+  "courseId": "course.topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2",
+  "chapterId": "chap.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.1",
+  "templateId": "tpl.academy",
+  "mode": "new",
+  "geometry": {
+    "geometryInvariant": true,
+    "comparedFieldCount": 3143,
+    "differences": []
+  },
+  "teaching": {
+    "agents": [
+      {
+        "id": "director",
+        "label": "课程导演",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1582
+      },
+      {
+        "id": "teacher",
+        "label": "主讲教师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 7370
+      },
+      {
+        "id": "visual",
+        "label": "演示设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3083
+      },
+      {
+        "id": "check",
+        "label": "随堂测验员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1687
+      },
+      {
+        "id": "game",
+        "label": "游戏设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 5715
+      },
+      {
+        "id": "stations",
+        "label": "地图任务设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3704
+      },
+      {
+        "id": "lab",
+        "label": "探究设计师",
+        "status": "done",
+        "attempts": 2,
+        "ms": 3892
+      },
+      {
+        "id": "coach",
+        "label": "迁移教练",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3202
+      },
+      {
+        "id": "review",
+        "label": "课堂审校员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1780
+      }
+    ],
+    "studio": {
+      "frames": 5,
+      "quizzes": 4,
+      "lab": "有无另一事物作比",
+      "cards": 4
+    },
+    "lessonCount": 3,
+    "source": "model",
+    "mainLesson": {
+      "title": "比喻与拟人辨析",
+      "practice": "classification",
+      "model": null
+    },
+    "experiments": []
+  },
+  "mapDesign": {
+    "source": "world-shell",
+    "fixed": true,
+    "shellId": "shell.hewang",
+    "shellHash": "189e10739726649c36f1e1ed169be805ef8715a407de74c16d6ca2b0c48f4dd7",
+    "roadKit": "islands",
+    "paths": 37,
+    "roadTiles": 0,
+    "route": "先在世界之门旁与「引导员·阿禾」按 E 对话。按 M 查找「历史人文岛 · 文化展馆」，到设施前按 E 操作。完成后回到引导员·阿禾处总结。",
+    "sites": [
+      {
+        "role": "entry",
+        "name": "引导员·阿禾"
+      },
+      {
+        "role": "practice",
+        "name": "历史人文岛 · 文化展馆"
+      },
+      {
+        "role": "review",
+        "name": "知识之树岛 · 知识之树"
+      },
+      {
+        "role": "review",
+        "name": "工坊制造岛 · 交互工坊"
+      }
+    ],
+    "itinerary": [
+      {
+        "lessonId": "lesson.generated",
+        "questId": "quest.academy.arrival",
+        "title": "主课 · 比喻与拟人辨析",
+        "teacher": "引导员·阿禾",
+        "start": "世界之门旁",
+        "location": "历史人文岛 · 文化展馆",
+        "activityId": "act.academy.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "knowledgePointIds": [
+          "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t1",
+          "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t2"
+        ]
+      },
+      {
+        "lessonId": "lesson.study.001",
+        "questId": "quest.discovery.1",
+        "title": "研习任务 · 含“像”字未必是比喻",
+        "teacher": "守树人·卷",
+        "start": "知识之树岛 · 知识之树",
+        "location": "知识之树岛 · 知识之树",
+        "activityId": "act.discovery.1",
+        "evidenceId": "ev.discovery.1",
+        "knowledgePointIds": [
+          "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t4",
+          "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t5"
+        ]
+      },
+      {
+        "lessonId": "lesson.study.002",
+        "questId": "quest.discovery.2",
+        "title": "研习任务 · 比喻与拟人的核心区别",
+        "teacher": "创客·巧",
+        "start": "工坊制造岛 · 交互工坊",
+        "location": "工坊制造岛 · 交互工坊",
+        "activityId": "act.discovery.2",
+        "evidenceId": "ev.discovery.2",
+        "knowledgePointIds": [
+          "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t3"
+        ]
+      }
+    ]
+  },
+  "templateSourceSha256": {
+    "before": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "after": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "unchanged": true
+  },
+  "manifestStep": "exporter",
+  "coverage": {
+    "total": 5,
+    "bound": 5,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t1",
+        "title": "比喻的判定标准",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.academy.a",
+        "activityId": "act.academy.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.1",
+        "regionId": "island.history",
+        "interactableId": "int.facility.24.museum"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t2",
+        "title": "拟人的判定标准",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.academy.a",
+        "activityId": "act.academy.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.1",
+        "regionId": "island.history",
+        "interactableId": "int.facility.24.museum"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t3",
+        "title": "比喻与拟人的核心区别",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.academy.climax",
+        "activityId": "act.discovery.2",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-climax",
+        "evidenceId": "ev.discovery.2",
+        "chapterId": "chap.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.1",
+        "regionId": "island.workshop",
+        "interactableId": "int.facility.30.interactive-workshop"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t4",
+        "title": "含“像”字未必是比喻",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.academy.b",
+        "activityId": "act.discovery.1",
+        "objectiveId": "goal.2",
+        "assessmentId": "assess.goal-2.slot-b",
+        "evidenceId": "ev.discovery.1",
+        "chapterId": "chap.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.1",
+        "regionId": "island.knowledge",
+        "interactableId": "int.facility.35.knowledge-tree"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.t5",
+        "title": "拟人与比喻的混合辨析",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.academy.b",
+        "activityId": "act.discovery.1",
+        "objectiveId": "goal.2",
+        "assessmentId": "assess.goal-2.slot-b",
+        "evidenceId": "ev.discovery.1",
+        "chapterId": "chap.course-topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2.1",
+        "regionId": "island.knowledge",
+        "interactableId": "int.facility.35.knowledge-tree"
+      }
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "errorsList": []
+  },
+  "stages": [
+    {
+      "name": "template-select",
+      "status": "done",
+      "ms": 11,
+      "cached": false
+    },
+    {
+      "name": "game-design",
+      "status": "done",
+      "ms": 5,
+      "cached": false
+    },
+    {
+      "name": "specialize",
+      "status": "done",
+      "ms": 4,
+      "cached": false
+    },
+    {
+      "name": "bind-knowledge",
+      "status": "done",
+      "ms": 1,
+      "cached": false
+    },
+    {
+      "name": "map-design",
+      "status": "done",
+      "ms": 17,
+      "cached": false
+    },
+    {
+      "name": "asset-manifest",
+      "status": "done",
+      "ms": 574,
+      "cached": false
+    },
+    {
+      "name": "compile-bundle",
+      "status": "done",
+      "ms": 111,
+      "cached": false
+    },
+    {
+      "name": "validate",
+      "status": "done",
+      "ms": 84,
+      "cached": false
+    }
+  ],
+  "llmUsed": false,
+  "tokenEntries": [
+    {
+      "generationStage": "map-design",
+      "status": "deterministic",
+      "inputTokens": "unavailable",
+      "outputTokens": "unavailable"
+    }
+  ]
+}

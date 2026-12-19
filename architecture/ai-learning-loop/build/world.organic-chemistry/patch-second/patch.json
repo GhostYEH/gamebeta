@@ -1,0 +1,476 @@
+{
+  "$schema": "https://world-contract.local/schema/world-state-schema.json#/$defs/WorldPatch",
+  "patchId": "patch.001.organic-chemistry",
+  "worldId": "world.organic-chemistry",
+  "chapterId": "chap.organic.second",
+  "baseRevision": 0,
+  "targetRevision": 1,
+  "schemaVersion": "world-spec/1.0",
+  "description": "新增章节 chap.organic.second：只追加区域/路径/任务/活动/交互物/评估/映射/检查点；不删除、不弃用、不重置既有区域、任务与玩家进度。",
+  "operations": [
+    {
+      "op": "add",
+      "entityType": "chapter",
+      "entityId": "chap.organic.second",
+      "value": {
+        "chapterId": "chap.organic.second",
+        "title": "化学键与官能团反应",
+        "status": "released",
+        "isBase": false,
+        "order": 2,
+        "addedInRevision": 1,
+        "summary": "从杂化轨道出发认识官能团结构，通过实验与反应方程式理解亲核取代与同分异构。",
+        "learningDesignRef": "ld-83ef354ded75",
+        "gameDesignRef": "gd-1d410e1d2674",
+        "unlocks": [
+          "region.patch.organic-chemistry.1",
+          "quest.patch.organic-chemistry.1"
+        ]
+      },
+      "reason": "新增章节，只追加不重置既有章节。"
+    },
+    {
+      "op": "add",
+      "entityType": "region",
+      "entityId": "region.patch.organic-chemistry.1",
+      "value": {
+        "regionId": "region.patch.organic-chemistry.1",
+        "name": "有机化学·扩展展区",
+        "type": "teaching",
+        "chapterId": "chap.organic.second",
+        "bounds": {
+          "x": [
+            -12,
+            12
+          ],
+          "z": [
+            36,
+            50
+          ],
+          "y": [
+            0.2,
+            12
+          ]
+        },
+        "polygon": [
+          [
+            -12,
+            36
+          ],
+          [
+            12,
+            36
+          ],
+          [
+            12,
+            50
+          ],
+          [
+            -12,
+            50
+          ]
+        ],
+        "mapColor": "#CBD4C8",
+        "teachingPurpose": "承载新章节「化学键与官能团反应」的学习活动。",
+        "gamePurpose": "新章节入口；本期只开放增量交互，不改动既有展区。",
+        "buildings": [],
+        "npcs": [],
+        "interactables": [],
+        "quests": [
+          "quest.patch.organic-chemistry.1"
+        ],
+        "entryCondition": "完成既有章节基础循环后开放。",
+        "exitCondition": "完成新章节入门对话与探针。",
+        "connections": [],
+        "unlockCondition": {
+          "type": "quest-completed",
+          "questId": "quest.lab.calibration"
+        }
+      },
+      "reason": "新章节承载区域，保留原有世界。"
+    },
+    {
+      "op": "add",
+      "entityType": "path",
+      "entityId": "path.patch.organic-chemistry.1",
+      "value": {
+        "pathId": "path.patch.organic-chemistry.1",
+        "name": "章节支路",
+        "kind": "secondary",
+        "width": 4,
+        "surface": "stone",
+        "points": [
+          [
+            14,
+            -6
+          ],
+          [
+            16,
+            -6
+          ],
+          [
+            20,
+            -6
+          ],
+          [
+            24,
+            -6
+          ]
+        ],
+        "from": "region.lab.meter-gate",
+        "to": "region.patch.organic-chemistry.1",
+        "bidirectional": true,
+        "traversal": "walk",
+        "maxSlopeDeg": 8
+      },
+      "reason": "连接新增区域与既有区域。"
+    },
+    {
+      "op": "add",
+      "entityType": "quest",
+      "entityId": "quest.patch.organic-chemistry.1",
+      "value": {
+        "questId": "quest.patch.organic-chemistry.1",
+        "title": "新章节：化学键与官能团反应",
+        "type": "main",
+        "giver": "npc.gatekeeper",
+        "regionId": "region.patch.organic-chemistry.1",
+        "prerequisites": [
+          "quest.lab.calibration"
+        ],
+        "objectiveIds": [
+          "goal.organic.1",
+          "goal.organic.2",
+          "goal.organic.3"
+        ],
+        "activityIds": [
+          "act.patch.organic-chemistry.1.1",
+          "act.patch.organic-chemistry.1.2",
+          "act.patch.organic-chemistry.1.3"
+        ],
+        "evidenceIds": [],
+        "completion": "从杂化轨道出发认识官能团结构，通过实验与反应方程式理解亲核取代与同分异构。",
+        "rewards": {
+          "unlockRegions": [
+            "region.patch.organic-chemistry.1"
+          ],
+          "unlockQuests": [],
+          "items": []
+        }
+      },
+      "reason": "新章节主线任务。"
+    },
+    {
+      "op": "add",
+      "entityType": "activity",
+      "entityId": "act.patch.organic-chemistry.1.1",
+      "value": {
+        "activityId": "act.patch.organic-chemistry.1.1",
+        "title": "能区分 sp3/sp2/sp 杂化并预测分子构型·新章节活动",
+        "type": "dialogue",
+        "mode": "exploration",
+        "regionId": "region.patch.organic-chemistry.1",
+        "objectiveIds": [
+          "goal.organic.1"
+        ],
+        "knowledgePointIds": [
+          "kp.organic.hybrid"
+        ],
+        "gameDesignTaskIds": [
+          "task.1"
+        ],
+        "required": true,
+        "interaction": {
+          "type": "dialogue",
+          "actions": [
+            "talk",
+            "inspect-map"
+          ],
+          "validator": "template.slot-probe"
+        },
+        "assessmentId": "assess.patch.organic-chemistry.1.1",
+        "chapterId": "chap.organic.second",
+        "note": "对应目标：能区分 sp3/sp2/sp 杂化并预测分子构型"
+      },
+      "reason": "新章节活动。"
+    },
+    {
+      "op": "add",
+      "entityType": "assessment",
+      "entityId": "assess.patch.organic-chemistry.1.1",
+      "value": {
+        "assessmentId": "assess.patch.organic-chemistry.1.1",
+        "objectiveId": "goal.organic.1",
+        "evidenceId": "ev.assess.patch.organic-chemistry.1.1",
+        "validator": "template.slot-probe",
+        "required": true,
+        "passCriteria": [
+          "提交与「能区分 sp3/sp2/sp 杂化并预测分子构型」对应的可观察证据并通过探针判定。"
+        ],
+        "chapterId": "chap.organic.second",
+        "revision": {
+          "introducedIn": 1,
+          "stability": "stable"
+        }
+      },
+      "reason": "新章节评估绑定。"
+    },
+    {
+      "op": "add",
+      "entityType": "learningMapping",
+      "entityId": "map.patch.organic-chemistry.1.1",
+      "value": {
+        "objectiveId": "goal.organic.1",
+        "objectiveSummary": "能区分 sp3/sp2/sp 杂化并预测分子构型",
+        "knowledgePointIds": [
+          "kp.organic.hybrid"
+        ],
+        "questIds": [
+          "quest.patch.organic-chemistry.1"
+        ],
+        "activityIds": [
+          "act.patch.organic-chemistry.1.1"
+        ],
+        "regionIds": [
+          "region.patch.organic-chemistry.1"
+        ],
+        "assessmentId": "assess.patch.organic-chemistry.1.1",
+        "evidenceId": "ev.assess.patch.organic-chemistry.1.1",
+        "chapterId": "chap.organic.second",
+        "revision": {
+          "introducedIn": 1,
+          "stability": "stable"
+        }
+      },
+      "reason": "新章节学习映射。"
+    },
+    {
+      "op": "add",
+      "entityType": "activity",
+      "entityId": "act.patch.organic-chemistry.1.2",
+      "value": {
+        "activityId": "act.patch.organic-chemistry.1.2",
+        "title": "能根据官能团判断可能的反应类型并写出反应方程式·新章节活动",
+        "type": "dialogue",
+        "mode": "exploration",
+        "regionId": "region.patch.organic-chemistry.1",
+        "objectiveIds": [
+          "goal.organic.2"
+        ],
+        "knowledgePointIds": [
+          "kp.organic.group",
+          "kp.organic.sn"
+        ],
+        "gameDesignTaskIds": [
+          "task.2"
+        ],
+        "required": true,
+        "interaction": {
+          "type": "dialogue",
+          "actions": [
+            "talk",
+            "inspect-map"
+          ],
+          "validator": "template.slot-probe"
+        },
+        "assessmentId": "assess.patch.organic-chemistry.1.2",
+        "chapterId": "chap.organic.second",
+        "note": "对应目标：能根据官能团判断可能的反应类型并写出反应方程式"
+      },
+      "reason": "新章节活动。"
+    },
+    {
+      "op": "add",
+      "entityType": "assessment",
+      "entityId": "assess.patch.organic-chemistry.1.2",
+      "value": {
+        "assessmentId": "assess.patch.organic-chemistry.1.2",
+        "objectiveId": "goal.organic.2",
+        "evidenceId": "ev.assess.patch.organic-chemistry.1.2",
+        "validator": "template.slot-probe",
+        "required": true,
+        "passCriteria": [
+          "提交与「能根据官能团判断可能的反应类型并写出反应方程式」对应的可观察证据并通过探针判定。"
+        ],
+        "chapterId": "chap.organic.second",
+        "revision": {
+          "introducedIn": 1,
+          "stability": "stable"
+        }
+      },
+      "reason": "新章节评估绑定。"
+    },
+    {
+      "op": "add",
+      "entityType": "learningMapping",
+      "entityId": "map.patch.organic-chemistry.1.2",
+      "value": {
+        "objectiveId": "goal.organic.2",
+        "objectiveSummary": "能根据官能团判断可能的反应类型并写出反应方程式",
+        "knowledgePointIds": [
+          "kp.organic.group",
+          "kp.organic.sn"
+        ],
+        "questIds": [
+          "quest.patch.organic-chemistry.1"
+        ],
+        "activityIds": [
+          "act.patch.organic-chemistry.1.2"
+        ],
+        "regionIds": [
+          "region.patch.organic-chemistry.1"
+        ],
+        "assessmentId": "assess.patch.organic-chemistry.1.2",
+        "evidenceId": "ev.assess.patch.organic-chemistry.1.2",
+        "chapterId": "chap.organic.second",
+        "revision": {
+          "introducedIn": 1,
+          "stability": "stable"
+        }
+      },
+      "reason": "新章节学习映射。"
+    },
+    {
+      "op": "add",
+      "entityType": "activity",
+      "entityId": "act.patch.organic-chemistry.1.3",
+      "value": {
+        "activityId": "act.patch.organic-chemistry.1.3",
+        "title": "能辨认构造异构与立体异构并说明差异·新章节活动",
+        "type": "dialogue",
+        "mode": "exploration",
+        "regionId": "region.patch.organic-chemistry.1",
+        "objectiveIds": [
+          "goal.organic.3"
+        ],
+        "knowledgePointIds": [
+          "kp.organic.isomer"
+        ],
+        "gameDesignTaskIds": [
+          "task.3"
+        ],
+        "required": true,
+        "interaction": {
+          "type": "dialogue",
+          "actions": [
+            "talk",
+            "inspect-map"
+          ],
+          "validator": "template.slot-probe"
+        },
+        "assessmentId": "assess.patch.organic-chemistry.1.3",
+        "chapterId": "chap.organic.second",
+        "note": "对应目标：能辨认构造异构与立体异构并说明差异"
+      },
+      "reason": "新章节活动。"
+    },
+    {
+      "op": "add",
+      "entityType": "assessment",
+      "entityId": "assess.patch.organic-chemistry.1.3",
+      "value": {
+        "assessmentId": "assess.patch.organic-chemistry.1.3",
+        "objectiveId": "goal.organic.3",
+        "evidenceId": "ev.assess.patch.organic-chemistry.1.3",
+        "validator": "template.slot-probe",
+        "required": true,
+        "passCriteria": [
+          "提交与「能辨认构造异构与立体异构并说明差异」对应的可观察证据并通过探针判定。"
+        ],
+        "chapterId": "chap.organic.second",
+        "revision": {
+          "introducedIn": 1,
+          "stability": "stable"
+        }
+      },
+      "reason": "新章节评估绑定。"
+    },
+    {
+      "op": "add",
+      "entityType": "learningMapping",
+      "entityId": "map.patch.organic-chemistry.1.3",
+      "value": {
+        "objectiveId": "goal.organic.3",
+        "objectiveSummary": "能辨认构造异构与立体异构并说明差异",
+        "knowledgePointIds": [
+          "kp.organic.isomer"
+        ],
+        "questIds": [
+          "quest.patch.organic-chemistry.1"
+        ],
+        "activityIds": [
+          "act.patch.organic-chemistry.1.3"
+        ],
+        "regionIds": [
+          "region.patch.organic-chemistry.1"
+        ],
+        "assessmentId": "assess.patch.organic-chemistry.1.3",
+        "evidenceId": "ev.assess.patch.organic-chemistry.1.3",
+        "chapterId": "chap.organic.second",
+        "revision": {
+          "introducedIn": 1,
+          "stability": "stable"
+        }
+      },
+      "reason": "新章节学习映射。"
+    },
+    {
+      "op": "add",
+      "entityType": "spawnPoint",
+      "entityId": "spawn.patch.organic-chemistry.1.entry",
+      "value": {
+        "scene": "region.patch.organic-chemistry.1",
+        "position": [
+          0,
+          0.2,
+          43
+        ],
+        "facing": "south",
+        "spawnType": "checkpoint",
+        "description": "新章节入口检查点。",
+        "chapterId": "chap.organic.second"
+      },
+      "reason": "新章节检查点。"
+    },
+    {
+      "op": "update",
+      "entityType": "region",
+      "entityId": "region.lab.meter-gate",
+      "value": {
+        "connections": [
+          {
+            "to": "region.lab.vector-plaza",
+            "via": "path.main",
+            "type": "walk"
+          },
+          {
+            "to": "region.patch.organic-chemistry.1",
+            "via": "path.patch.organic-chemistry.1",
+            "type": "walk",
+            "direction": "bidirectional"
+          }
+        ]
+      },
+      "reason": "追加支路连接到既有区域，不改动其既有连接以外的字段。"
+    }
+  ],
+  "provenance": {
+    "generatedBy": "agent.world-composer",
+    "generatorVersion": "ai-learning-loop/0.1.0",
+    "generatedAt": "2026-12-06T05:25:28.989Z",
+    "sourceInputs": [
+      "ld-83ef354ded75",
+      "gd-1d410e1d2674"
+    ],
+    "model": "deterministic",
+    "confidence": 0.9,
+    "notes": "确定性生成；只追加增量实体，不重置既有地图与玩家进度。"
+  },
+  "quality": {
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checkedAt": "2026-12-06T05:25:28.989Z",
+    "rulesVersion": "1.0.0"
+  }
+}

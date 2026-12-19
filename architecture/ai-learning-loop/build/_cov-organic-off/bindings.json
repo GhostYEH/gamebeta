@@ -1,0 +1,195 @@
+{
+  "templateId": "tpl.laboratory",
+  "worldId": "world.organic-chemistry",
+  "chapterId": "chap.course-organic-chemistry.1",
+  "courseId": "course.organic-chemistry",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 5,
+    "requiredPoints": 10,
+    "boundPoints": 7,
+    "overflowPoints": 3
+  },
+  "overflow": true,
+  "overflowedKps": [
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t6",
+      "title": "炔烃与芳香烃",
+      "type": "relation",
+      "reason": "既有槽位容量已满"
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t8",
+      "title": "手性与对映异构",
+      "type": "structure",
+      "reason": "既有槽位容量已满"
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t10",
+      "title": "取代反应",
+      "type": "process",
+      "reason": "既有槽位容量已满"
+    }
+  ],
+  "expansionSuggestions": [
+    {
+      "kind": "add-region",
+      "targetRegionId": "region.lab.spare-pad",
+      "reason": "有 3 个知识点无法纳入既有知识槽；建议在扩建区新增承载区域，不改动现有区域几何。"
+    },
+    {
+      "kind": "add-knowledge-slot",
+      "suggestedKind": "relation",
+      "accepts": [
+        "relation"
+      ],
+      "capacity": 2,
+      "regionId": "region.lab.spare-pad",
+      "reason": "类型「relation」的 1 个知识点（炔烃与芳香烃）无兼容空槽；建议在扩建区新增同类型知识槽，每槽容量 2。"
+    },
+    {
+      "kind": "add-knowledge-slot",
+      "suggestedKind": "structure",
+      "accepts": [
+        "structure"
+      ],
+      "capacity": 2,
+      "regionId": "region.lab.spare-pad",
+      "reason": "类型「structure」的 1 个知识点（手性与对映异构）无兼容空槽；建议在扩建区新增同类型知识槽，每槽容量 2。"
+    },
+    {
+      "kind": "add-knowledge-slot",
+      "suggestedKind": "process",
+      "accepts": [
+        "process"
+      ],
+      "capacity": 2,
+      "regionId": "region.lab.spare-pad",
+      "reason": "类型「process」的 1 个知识点（取代反应）无兼容空槽；建议在扩建区新增同类型知识槽，每槽容量 2。"
+    }
+  ],
+  "expansionPlan": {
+    "enabled": false,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.lab.spare-pad",
+    "placed": 0
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.lab.a",
+      "regionId": "region.lab.mechanics-yard",
+      "interactableId": "int.lab.slot.slot-a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t1",
+        "kp.course-organic-chemistry.t2"
+      ],
+      "sourceKpIds": [
+        "kp.course-organic-chemistry.t1",
+        "kp.course-organic-chemistry.t2"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "parameter",
+        "relation",
+        "process"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.lab.b",
+      "regionId": "region.lab.analysis-yard",
+      "interactableId": "int.lab.slot.slot-b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "goal.2",
+      "objectiveIds": [
+        "goal.2",
+        "goal.3"
+      ],
+      "assessmentId": "assess.goal-2.slot-b",
+      "evidenceId": "ev.goal-2.slot-b",
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t4",
+        "kp.course-organic-chemistry.t7"
+      ],
+      "sourceKpIds": [
+        "kp.course-organic-chemistry.t4",
+        "kp.course-organic-chemistry.t7"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "procedure",
+        "parameter",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.lab.c",
+      "regionId": "region.lab.test-track",
+      "interactableId": "int.lab.slot.slot-c",
+      "activityId": "act.lab.slot-c",
+      "objectiveId": "goal.2",
+      "objectiveIds": [
+        "goal.2"
+      ],
+      "assessmentId": "assess.goal-2.slot-c",
+      "evidenceId": "ev.goal-2.slot-c",
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t5",
+        "kp.course-organic-chemistry.t9"
+      ],
+      "sourceKpIds": [
+        "kp.course-organic-chemistry.t5",
+        "kp.course-organic-chemistry.t9"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "procedure",
+        "process",
+        "metacognition"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.lab.climax",
+      "regionId": "region.lab.force-core",
+      "interactableId": "int.lab.slot.slot-climax",
+      "activityId": "act.lab.slot-climax",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.goal-1.slot-climax",
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t3"
+      ],
+      "sourceKpIds": [
+        "kp.course-organic-chemistry.t3"
+      ],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 5,
+    "assessments": 5,
+    "coverage": 7
+  }
+}

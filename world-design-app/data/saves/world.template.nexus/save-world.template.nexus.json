@@ -1,0 +1,129 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.template.nexus",
+    "worldId": "world.template.nexus",
+    "createdAt": "2026-12-06T12:49:15+08:00",
+    "updatedAt": "2026-12-06T04:49:15.895Z",
+    "runtime": "node/v22.23.2",
+    "storeVersion": "1.0",
+    "checksum": "sha256:84b925dc4e0cf044e2eb8a598fe6d10d4ea73934824d198103f55bc2698ef974"
+  },
+  "state": {
+    "activities": {},
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-06T12:49:15+08:00",
+    "evidence": {},
+    "flags": {
+      "flag.talked": true
+    },
+    "learning": {
+      "knowledgePoints": {},
+      "objectives": [],
+      "summary": {}
+    },
+    "player": {
+      "facing": [],
+      "inventory": [],
+      "position": [
+        -14.7317552566528,
+        -0.0791607797145844,
+        31.1568946838379
+      ],
+      "scene": "region.nexus.interface-gate"
+    },
+    "quests": {
+      "quest.nexus.arrival": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.nexus.calibration": {
+        "objectiveStates": {},
+        "status": "available"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.template.nexus",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-06T04:49:15.895Z",
+    "worldId": "world.template.nexus",
+    "worldRevision": 0,
+    "worldVersion": "1.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.template.nexus",
+      "saveId": "save-world.template.nexus",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.template.nexus",
+      "worldVersion": "1.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-06T12:49:15+08:00",
+    "updatedAt": "2026-12-06T04:49:15.895Z",
+    "player": {
+      "sceneId": "region.nexus.interface-gate",
+      "spawnPointId": null,
+      "position": [
+        -14.7317552566528,
+        -0.0791607797145844,
+        31.1568946838379
+      ],
+      "facing": [],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.nexus.arrival",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.nexus.calibration",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {},
+    "assessments": {},
+    "evidenceRefs": [],
+    "flags": {
+      "flag.talked": true
+    },
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-06T04:49:15.895Z"
+    }
+  }
+}

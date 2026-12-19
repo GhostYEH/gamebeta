@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "worldId": "world.template.nexus",
+  "courseId": "course.nexus",
+  "chapterId": "chap.nexus.base",
+  "revision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "mode": "generic",
+  "specHash": "38c2992e43ceec64e41200be3f2e08fed7f7434b95c01399bbb8e641c5b27d7a",
+  "addedFields": [
+    "revision",
+    "courseId",
+    "chapterId",
+    "chapters",
+    "expansion",
+    "compatibility",
+    "dialogues"
+  ],
+  "counts": {
+    "regions": 7,
+    "buildings": 4,
+    "interiors": 2,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "interactables": 7,
+    "portals": 4,
+    "assetReferences": 30,
+    "manifestAssets": 30
+  },
+  "unreferencedAssets": 108,
+  "warnings": [],
+  "errors": []
+}

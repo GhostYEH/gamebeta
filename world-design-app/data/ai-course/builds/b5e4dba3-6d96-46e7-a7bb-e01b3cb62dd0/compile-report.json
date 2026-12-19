@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "worldId": "world.linear-algebra",
+  "courseId": "course.linear-algebra",
+  "chapterId": "chap.course-linear-algebra.1",
+  "revision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "mode": "generic",
+  "specHash": "6c08f8c699f3f7391d203a58a395bbd568b875a79be00ab7b5015cb85c608fff",
+  "addedFields": [
+    "revision",
+    "chapters",
+    "expansion",
+    "compatibility",
+    "dialogues"
+  ],
+  "counts": {
+    "regions": 7,
+    "buildings": 4,
+    "interiors": 2,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "interactables": 7,
+    "portals": 4,
+    "assetReferences": 44,
+    "manifestAssets": 44
+  },
+  "unreferencedAssets": 0,
+  "warnings": [],
+  "errors": []
+}

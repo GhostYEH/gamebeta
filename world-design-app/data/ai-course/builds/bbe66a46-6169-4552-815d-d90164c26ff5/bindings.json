@@ -1,0 +1,139 @@
+{
+  "templateId": "tpl.laboratory",
+  "worldId": "world.topic-bbe66a46-6169-4552-815d-d90164c26ff5",
+  "chapterId": "chap.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.1",
+  "courseId": "course.topic-bbe66a46-6169-4552-815d-d90164c26ff5",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 3,
+    "boundPoints": 3,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.lab.spare-pad",
+    "placed": 0
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1",
+        "title": "单摆周期公式中摆长的位置",
+        "kind": "parameter",
+        "status": "bound",
+        "slotId": "slot.lab.a",
+        "activityId": "act.lab.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.1",
+        "regionId": "island.science",
+        "interactableId": "int.facility.10.physics-bench"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t2",
+        "title": "摆长影响周期的实验探究方法",
+        "kind": "procedure",
+        "status": "bound",
+        "slotId": "slot.lab.b",
+        "activityId": "act.discovery.1",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-b",
+        "evidenceId": "ev.discovery.1",
+        "chapterId": "chap.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.1",
+        "regionId": "island.knowledge",
+        "interactableId": "int.facility.35.knowledge-tree"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t3",
+        "title": "摆长与周期关系的适用条件",
+        "kind": "relation",
+        "status": "bound",
+        "slotId": "slot.lab.a",
+        "activityId": "act.lab.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.1",
+        "regionId": "island.science",
+        "interactableId": "int.facility.10.physics-bench"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.lab.a",
+      "regionId": "island.science",
+      "interactableId": "int.facility.10.physics-bench",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "knowledgePointIds": [
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1",
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t3"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1",
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t3"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "parameter",
+        "relation",
+        "process"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.lab.b",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.discovery.1",
+      "knowledgePointIds": [
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t2"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t2"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "procedure",
+        "parameter",
+        "structure"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 2,
+    "mappings": 2,
+    "assessments": 2,
+    "coverage": 3
+  }
+}

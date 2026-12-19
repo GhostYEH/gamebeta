@@ -1,0 +1,52 @@
+{
+  "total": 3,
+  "bound": 3,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-de808f06-130f-42c5-99bc-f12eaf733ccd.t1",
+      "title": "比喻的构成与判断标准",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-de808f06-130f-42c5-99bc-f12eaf733ccd.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-de808f06-130f-42c5-99bc-f12eaf733ccd.t2",
+      "title": "拟人的构成与判断标准",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-de808f06-130f-42c5-99bc-f12eaf733ccd.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-de808f06-130f-42c5-99bc-f12eaf733ccd.t3",
+      "title": "比喻与拟人的核心区别",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.climax",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.discovery.1",
+      "chapterId": "chap.course-topic-de808f06-130f-42c5-99bc-f12eaf733ccd.1",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree"
+    }
+  ]
+}

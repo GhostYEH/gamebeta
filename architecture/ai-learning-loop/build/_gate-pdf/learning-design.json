@@ -1,0 +1,209 @@
+{
+  "designVersion": "1.0",
+  "contract": "learning-design",
+  "designId": "ld-6af1ef2b35c0",
+  "basicInformation": {
+    "subject": "综合",
+    "subjectArea": "other",
+    "topic": "未命名课程",
+    "targetAudience": "终身学习者",
+    "audienceCode": "lifelong",
+    "difficulty": 3,
+    "estimatedDuration": 60,
+    "learningScope": {
+      "includes": [
+        "课程内容"
+      ],
+      "excludes": []
+    },
+    "language": "en-US"
+  },
+  "prerequisiteGaps": [],
+  "learningObjectives": [],
+  "knowledgeStructure": [],
+  "misconceptions": [],
+  "teachingContent": {
+    "conceptExplanations": [],
+    "formulasAndRules": [],
+    "workedExamples": [],
+    "connections": [],
+    "keyTips": []
+  },
+  "assessmentDesign": [],
+  "quality": {
+    "status": "fail",
+    "errors": [
+      {
+        "code": "knowledge-count",
+        "message": "60 分钟课程应有 6–7 个知识点，当前 0 个",
+        "ref": ""
+      },
+      {
+        "code": "connections-missing",
+        "message": "知识点之间没有联系",
+        "ref": ""
+      },
+      {
+        "code": "source-coverage-low",
+        "message": "只有 0% 的知识点能追溯到材料原文",
+        "ref": "knowledgeStructure"
+      }
+    ],
+    "warnings": [
+      {
+        "code": "relationships-empty",
+        "message": "知识点之间没有声明语义关系，仅有先修链",
+        "ref": ""
+      },
+      {
+        "code": "scope-narrow",
+        "message": "学习范围只有 1 项，建议拆成“覆盖内容/不覆盖内容”",
+        "ref": ""
+      }
+    ],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "designId=ld-6af1ef2b35c0"
+      },
+      {
+        "id": "ids.unique",
+        "status": "pass",
+        "detail": "0 个知识点、0 个目标"
+      },
+      {
+        "id": "refs.integrity",
+        "status": "pass",
+        "detail": "引用完整"
+      },
+      {
+        "id": "prerequisites.dag",
+        "status": "pass",
+        "detail": "先修关系无环且顺序合理"
+      },
+      {
+        "id": "objectives.prerequisites",
+        "status": "pass",
+        "detail": "目标先修顺序合理"
+      },
+      {
+        "id": "objectives.verifiable",
+        "status": "pass",
+        "detail": "0 个目标均含可观察动作与证据要求"
+      },
+      {
+        "id": "knowledge.fields",
+        "status": "pass",
+        "detail": "关键概念与掌握证据已检查"
+      },
+      {
+        "id": "knowledge.connected",
+        "status": "warn",
+        "detail": "0 个节点、0 条边、0 个连通分量"
+      },
+      {
+        "id": "knowledge.duplicates",
+        "status": "pass",
+        "detail": "重复对：0"
+      },
+      {
+        "id": "knowledge.count",
+        "status": "pass",
+        "detail": "0 个知识点，平均 60 分钟/个"
+      },
+      {
+        "id": "knowledge.depth-fit",
+        "status": "pass",
+        "detail": "平均 0 / 最高 -Infinity，上限 5"
+      },
+      {
+        "id": "misconceptions.quality",
+        "status": "pass",
+        "detail": "0 条误解"
+      },
+      {
+        "id": "assessment.aligned",
+        "status": "pass",
+        "detail": "0 个考核与 0 个目标一一对应"
+      },
+      {
+        "id": "teaching.complete",
+        "status": "pass",
+        "detail": "0 条概念解释、0 组示例、0 条联系"
+      },
+      {
+        "id": "subject.consistency",
+        "status": "pass",
+        "detail": "本学科方法命中 0 个知识点；最强外部学科 null 主题词命中 0 个"
+      },
+      {
+        "id": "formulas.fit",
+        "status": "pass",
+        "detail": "0 条公式通过结构检查"
+      },
+      {
+        "id": "source.grounding",
+        "status": "pass",
+        "detail": "0/0 个知识点可追溯到原文"
+      },
+      {
+        "id": "scope.present",
+        "status": "pass",
+        "detail": "包含 1 项，排除 0 项"
+      },
+      {
+        "id": "prerequisite.gaps",
+        "status": "pass",
+        "detail": "未发现外部先修缺口"
+      },
+      {
+        "id": "audience.fit",
+        "status": "pass",
+        "detail": "终身学习者 / 60 分钟"
+      },
+      {
+        "id": "compatibility.plan-v2",
+        "status": "pass",
+        "detail": "0 个知识点、0 个目标与 V2 完全一致"
+      }
+    ],
+    "stats": {
+      "subjectFamily": "other",
+      "knowledgePoints": 0,
+      "objectives": 0,
+      "misconceptions": 0,
+      "assessments": 0,
+      "formulas": 0,
+      "rules": 0,
+      "relationships": 0,
+      "prerequisiteEdges": 0,
+      "connections": 0,
+      "sourceRefs": 0,
+      "sourceCoverage": 0,
+      "graphComponents": 0,
+      "duplicatePairs": 0,
+      "difficultyMean": 0,
+      "difficultyMax": 0
+    }
+  },
+  "provenance": {
+    "sourceMode": "material",
+    "sourceChars": 280,
+    "generatedAt": "2026-12-06T05:29:44.242Z",
+    "model": "plan-projection",
+    "planVersion": 2,
+    "projection": "native",
+    "derivedFields": []
+  },
+  "compatibility": {
+    "planVersion": 2,
+    "planSchema": "learning-plan-v2",
+    "idSchemes": {
+      "knowledgePoint": "kp.*",
+      "objective": "goal.N",
+      "assessment": "ab.goal.N",
+      "misconception": "goal.N.mK"
+    }
+  }
+}

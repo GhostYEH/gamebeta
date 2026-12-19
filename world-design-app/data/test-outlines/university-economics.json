@@ -1,0 +1,342 @@
+{
+  "title": "供需、弹性与市场均衡：价格管制岛屿实验室",
+  "subtitle": "用供需曲线与弹性工具解释均衡如何形成，以及价格管制为何制造短缺或过剩。",
+  "subjectArea": "business-economics",
+  "audience": "undergraduate",
+  "estimatedMinutes": 90,
+  "bigIdea": "价格是供需协调的信号，弹性决定数量对价格的反应强度，而价格管制会切断这个信号，把缺口转化为短缺或过剩。",
+  "essentialQuestions": [
+    "为什么同一个价格变化会让不同市场的总收入朝相反方向变化？",
+    "当价格被人为压低或抬高时，市场缺口为什么会从价格信号变成排队、库存或其他非价格形式？",
+    "供需曲线的移动和沿曲线的移动，怎样改变我们对政策后果的判断？"
+  ],
+  "knowledgePoints": [
+    {
+      "id": "kp.market.demand",
+      "title": "需求定律与需求曲线",
+      "type": "relation",
+      "difficulty": 1,
+      "why": "把价格变化与消费者愿意且能够购买的数量联系起来，是所有需求侧推理的起点。",
+      "prerequisites": [],
+      "evidence": "能画出需求曲线，区分需求量变化与需求变化，并用文字解释价格与需求量通常反向变化。"
+    },
+    {
+      "id": "kp.market.supply",
+      "title": "供给定律与供给曲线",
+      "type": "relation",
+      "difficulty": 1,
+      "why": "把价格变化与生产者愿意且能够提供的数量联系起来，与需求共同决定均衡。",
+      "prerequisites": [],
+      "evidence": "能画出供给曲线，区分供给量变化与供给变化，并解释价格与供给量通常同向变化。"
+    },
+    {
+      "id": "kp.market.equilibrium",
+      "title": "市场均衡与价格调整",
+      "type": "process",
+      "difficulty": 2,
+      "why": "把需求与供给合并为一个可观察的价格和数量结果，是分析政策冲击的中心节点。",
+      "prerequisites": [
+        "kp.market.demand",
+        "kp.market.supply"
+      ],
+      "evidence": "能用表格或图形找到供需相等点，并解释超额需求与超额供给如何推动价格调整。"
+    },
+    {
+      "id": "kp.market.shifts",
+      "title": "曲线移动与比较静态",
+      "type": "process",
+      "difficulty": 3,
+      "why": "区分沿曲线移动与曲线整体平移，避免把政策冲击误读成简单的价格变化。",
+      "prerequisites": [
+        "kp.market.demand",
+        "kp.market.supply",
+        "kp.market.equilibrium"
+      ],
+      "evidence": "能判断收入、成本、技术或偏好变化使哪条曲线移动，并预测均衡价格和数量的方向变化。"
+    },
+    {
+      "id": "kp.elasticity.price",
+      "title": "价格弹性的定义与计算",
+      "type": "parameter",
+      "difficulty": 3,
+      "why": "把反应有多强量化，决定同样涨价或降价在不同市场中的不同后果。",
+      "prerequisites": [
+        "kp.market.demand"
+      ],
+      "evidence": "能计算价格弹性，解释弹性符号和绝对值大小，并区分富有弹性与缺乏弹性。"
+    },
+    {
+      "id": "kp.elasticity.factors",
+      "title": "影响价格弹性的因素",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "把弹性大小与替代品、必要性、时间跨度、支出占比等因素连接，让参数不再神秘。",
+      "prerequisites": [
+        "kp.elasticity.price"
+      ],
+      "evidence": "能根据市场特征判断弹性相对大小，并清楚说明判断依据。"
+    },
+    {
+      "id": "kp.elasticity.revenue",
+      "title": "价格弹性与总收益",
+      "type": "relation",
+      "difficulty": 3,
+      "why": "把弹性与总收益变化连接，解释为什么降价有时增收、有时减收。",
+      "prerequisites": [
+        "kp.market.demand",
+        "kp.elasticity.price"
+      ],
+      "evidence": "能用弹性区间判断价格变化对总收益的方向，并用简单数值例子验证。"
+    },
+    {
+      "id": "kp.control.ceiling",
+      "title": "价格上限与短缺",
+      "type": "process",
+      "difficulty": 4,
+      "why": "揭示低于均衡价的价格上限如何造成超额需求、排队和配给，是理解短缺的核心。",
+      "prerequisites": [
+        "kp.market.equilibrium",
+        "kp.market.shifts",
+        "kp.elasticity.price"
+      ],
+      "evidence": "能在供需图上标出上限价格、描述短缺数量，并解释非价格配给出现的原因。"
+    },
+    {
+      "id": "kp.control.floor",
+      "title": "价格下限与过剩",
+      "type": "process",
+      "difficulty": 4,
+      "why": "揭示高于均衡价的价格下限如何造成超额供给、库存和积压，是理解过剩的核心。",
+      "prerequisites": [
+        "kp.market.equilibrium",
+        "kp.market.shifts",
+        "kp.elasticity.price"
+      ],
+      "evidence": "能标出下限价格、描述过剩数量，并比较产品库存与劳动力过剩的不同表现。"
+    },
+    {
+      "id": "kp.policy.triage",
+      "title": "价格政策诊断流程",
+      "type": "metacognition",
+      "difficulty": 4,
+      "why": "把曲线移动、弹性判断、均衡缺口和管制后果整合成可迁移的政策诊断流程。",
+      "prerequisites": [
+        "kp.market.equilibrium",
+        "kp.market.shifts",
+        "kp.elasticity.revenue",
+        "kp.control.ceiling",
+        "kp.control.floor"
+      ],
+      "evidence": "面对陌生市场情境，能按顺序判断冲击、曲线、弹性、缺口和后果，并说明不确定性。"
+    }
+  ],
+  "islands": [
+    {
+      "id": "island.market",
+      "title": "交点港",
+      "grammar": "laboratory",
+      "knowledgePointIds": [
+        "kp.market.demand",
+        "kp.market.supply",
+        "kp.market.equilibrium"
+      ],
+      "position": {
+        "x": 25,
+        "y": 38
+      },
+      "radius": 14,
+      "biome": "industrial",
+      "oneLine": "用可拖拽供需曲线找到市场自己形成的交点。",
+      "storyBeat": "玩家进入交点港时，看见两条可拖拽曲线和一根实时结算的均衡光柱；调高需求或供给后，光柱跳到新交点，离岛时玩家获得一张写着价格会寻找交点的地图。"
+    },
+    {
+      "id": "island.elasticity",
+      "title": "弹性旋钮岛",
+      "grammar": "laboratory",
+      "knowledgePointIds": [
+        "kp.elasticity.price",
+        "kp.elasticity.factors",
+        "kp.elasticity.revenue"
+      ],
+      "position": {
+        "x": 68,
+        "y": 30
+      },
+      "radius": 13,
+      "biome": "abstract",
+      "oneLine": "转动弹性旋钮，预测购买量和总收益会怎样反应。",
+      "storyBeat": "玩家进入弹性旋钮岛后，转动弹性旋钮并观察同样价格变化下购买量指针和收益指针的转动；离岛时玩家发现弹性不是数字游戏，而是预测反应强度的工具。"
+    },
+    {
+      "id": "island.controls",
+      "title": "价格闸阀城",
+      "grammar": "workshop",
+      "knowledgePointIds": [
+        "kp.market.shifts",
+        "kp.control.ceiling",
+        "kp.control.floor"
+      ],
+      "position": {
+        "x": 30,
+        "y": 73
+      },
+      "radius": 14,
+      "biome": "urban",
+      "oneLine": "拉动价格闸阀，让 shortage 与 surplus 变成可见的城市现象。",
+      "storyBeat": "玩家进入价格闸阀城时，城市价格闸门被卡在均衡线以下或以上；拉动上限或下限闸阀后，排队人群或库存箱开始增长，离岛时玩家揭示管制并没有消灭缺口，只是改变缺口的表现形式。"
+    },
+    {
+      "id": "island.triage",
+      "title": "诊断塔",
+      "grammar": "training-ground",
+      "knowledgePointIds": [
+        "kp.policy.triage"
+      ],
+      "position": {
+        "x": 73,
+        "y": 70
+      },
+      "radius": 12,
+      "biome": "abstract",
+      "oneLine": "把陌生市场警报转成一套可辩护的政策诊断。",
+      "storyBeat": "玩家进入诊断塔时，接到一个陌生市场的价格警报；按冲击、曲线、弹性、缺口、后果五步踩过训练格，离岛时玩家能把混乱信息整理成清晰判断。"
+    }
+  ],
+  "paths": [
+    {
+      "from": "island.market",
+      "to": "island.elasticity",
+      "type": "bridge",
+      "label": "把供需曲线的交点带到弹性旋钮上",
+      "travelSeconds": 18
+    },
+    {
+      "from": "island.elasticity",
+      "to": "island.controls",
+      "type": "cable",
+      "label": "用弹性预测政策缺口的大小",
+      "travelSeconds": 22
+    },
+    {
+      "from": "island.controls",
+      "to": "island.triage",
+      "type": "portal",
+      "label": "把管制后果带回诊断塔复盘",
+      "travelSeconds": 20
+    }
+  ],
+  "acts": [
+    {
+      "id": "act.1",
+      "title": "看见市场的交点",
+      "goal": "建立供需、均衡与弹性的共同语言。",
+      "islandIds": [
+        "island.market",
+        "island.elasticity"
+      ]
+    },
+    {
+      "id": "act.2",
+      "title": "让缺口现形",
+      "goal": "用曲线移动和价格闸阀解释短缺与过剩。",
+      "islandIds": [
+        "island.controls"
+      ]
+    },
+    {
+      "id": "act.3",
+      "title": "带着模型去诊断",
+      "goal": "把四个岛的工具迁移到陌生市场情境。",
+      "islandIds": [
+        "island.triage"
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ab.market.basics",
+      "type": "formative-inline",
+      "knowledgePointIds": [
+        "kp.market.demand",
+        "kp.market.supply"
+      ],
+      "description": "在交点港调整价格与曲线，说明哪条曲线发生变化、均衡价格和数量如何改变；能正确区分需求量变化与需求变化、供给量变化与供给变化即通过。",
+      "gate": false
+    },
+    {
+      "id": "ab.market.equilibrium",
+      "type": "gate-check",
+      "knowledgePointIds": [
+        "kp.market.equilibrium"
+      ],
+      "description": "给出需求表和供给表，找到超额需求与超额供给为零的价格和数量，并解释价格如何调整；定位准确且解释完整才通过。",
+      "gate": true
+    },
+    {
+      "id": "ab.elasticity.calc",
+      "type": "formative-inline",
+      "knowledgePointIds": [
+        "kp.elasticity.price",
+        "kp.elasticity.factors"
+      ],
+      "description": "用百分比或中点法计算价格弹性，判断弹性绝对值大于1或小于1，并根据替代品、必要性和时间跨度解释大小即通过。",
+      "gate": false
+    },
+    {
+      "id": "ab.elasticity.revenue",
+      "type": "quiz",
+      "knowledgePointIds": [
+        "kp.elasticity.revenue"
+      ],
+      "description": "给定富有弹性或缺乏弹性的市场，预测降价或涨价对总收益的影响，并用一个数值例子验证判断。",
+      "gate": false
+    },
+    {
+      "id": "ab.market.shifts",
+      "type": "formative-inline",
+      "knowledgePointIds": [
+        "kp.market.shifts"
+      ],
+      "description": "看到收入上升、投入成本下降、技术改进等情境卡，判断哪条曲线移动以及均衡价格和数量的方向；能区分沿曲线移动与曲线平移即通过。",
+      "gate": false
+    },
+    {
+      "id": "ab.controls.gate",
+      "type": "gate-check",
+      "knowledgePointIds": [
+        "kp.control.ceiling",
+        "kp.control.floor"
+      ],
+      "description": "设置价格上限低于均衡价、价格下限高于均衡价，分别标出短缺或过剩数量并解释排队、配给或库存；两类判断都正确才通过。",
+      "gate": true
+    },
+    {
+      "id": "ab.triage.check",
+      "type": "formative-inline",
+      "knowledgePointIds": [
+        "kp.policy.triage"
+      ],
+      "description": "在新情境中按五步诊断法说出下一步该找哪条曲线、哪个弹性和哪种缺口；能指出一个需要补充的信息或假设即通过。",
+      "gate": false
+    },
+    {
+      "id": "ab.final.transfer",
+      "type": "transfer-task",
+      "knowledgePointIds": [
+        "kp.market.demand",
+        "kp.market.supply",
+        "kp.market.equilibrium",
+        "kp.market.shifts",
+        "kp.elasticity.price",
+        "kp.elasticity.factors",
+        "kp.elasticity.revenue",
+        "kp.control.ceiling",
+        "kp.control.floor",
+        "kp.policy.triage"
+      ],
+      "description": "最后一幕的贯通任务：给一个陌生市场情境，先识别冲击与曲线移动，再估计弹性、求原均衡，判断价格上限或下限造成的短缺或过剩，并用图形和文字解释结果；能同时给出至少一条不确定性来源才算通过。",
+      "gate": false
+    }
+  ],
+  "warnings": []
+}

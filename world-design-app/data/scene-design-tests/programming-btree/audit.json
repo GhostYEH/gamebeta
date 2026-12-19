@@ -1,0 +1,103 @@
+{
+  "ok": true,
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    {
+      "id": "identity",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "learning-design-ref",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "game-design-ref",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "grammar",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "focal-renderer",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "focal-data",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "focal-binding",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "entity-coverage",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "entity-refs",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "task-bindings",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "composition",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "props",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "assets",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "kit",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "layout",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "blockout",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "no-renderer-leak",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "no-game-internals",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "id": "execution-honesty",
+      "status": "pass",
+      "detail": ""
+    }
+  ]
+}

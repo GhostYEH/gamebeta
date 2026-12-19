@@ -1,0 +1,363 @@
+{
+  "contract": "learning-evaluation",
+  "evaluationVersion": "1.0",
+  "recordId": "eval-19b9f71a-4691-408e-928f-547a3e0a204a",
+  "courseVersion": "course-35632a5535986371",
+  "activityId": "act.matrix-row-echelon",
+  "recordedAt": "2026-12-05T19:33:38.249Z",
+  "verified": true,
+  "verification": "server-replay",
+  "summary": {
+    "correctOperations": 5,
+    "incorrectOperations": 0,
+    "repeatedErrors": 0,
+    "repeatedErrorKeys": [],
+    "hintsUsed": 0,
+    "undoCount": 0,
+    "resetCount": 0,
+    "answerSubmitted": true,
+    "submitCount": 1,
+    "lastSubmitCorrect": true,
+    "finalMatrix": [
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "finalRank": 2,
+    "reportedRank": 2,
+    "targetRank": 2,
+    "targetCompleted": true,
+    "objectiveCompletion": {
+      "goal.1": true,
+      "goal.2": true,
+      "goal.3": true
+    },
+    "finalResult": "completed"
+  },
+  "events": [
+    {
+      "kind": "level-start",
+      "at": "2026-12-05T19:32:56.273Z",
+      "levelId": "level.1",
+      "phase": "exploration",
+      "correct": false
+    },
+    {
+      "kind": "answer",
+      "at": "2026-12-05T19:33:00.295Z",
+      "levelId": "level.1",
+      "phase": "",
+      "correct": true,
+      "answerId": "",
+      "answerIds": [
+        "add",
+        "swap"
+      ]
+    },
+    {
+      "kind": "level-complete",
+      "at": "2026-12-05T19:33:00.295Z",
+      "levelId": "level.1",
+      "phase": "",
+      "correct": true
+    },
+    {
+      "kind": "level-start",
+      "at": "2026-12-05T19:33:01.680Z",
+      "levelId": "level.2",
+      "phase": "simulation",
+      "correct": false
+    },
+    {
+      "kind": "operation",
+      "at": "2026-12-05T19:33:07.620Z",
+      "levelId": "level.2",
+      "phase": "simulation",
+      "correct": true,
+      "operation": {
+        "type": "add",
+        "target": 2,
+        "source": 1,
+        "factor": -4
+      },
+      "before": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          7,
+          8,
+          9
+        ]
+      ],
+      "after": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          -3,
+          -6
+        ],
+        [
+          7,
+          8,
+          9
+        ]
+      ],
+      "code": "legal",
+      "message": "合法的初等行变换。"
+    },
+    {
+      "kind": "operation",
+      "at": "2026-12-05T19:33:14.188Z",
+      "levelId": "level.2",
+      "phase": "simulation",
+      "correct": true,
+      "operation": {
+        "type": "add",
+        "target": 3,
+        "source": 1,
+        "factor": -7
+      },
+      "before": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          -3,
+          -6
+        ],
+        [
+          7,
+          8,
+          9
+        ]
+      ],
+      "after": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          -3,
+          -6
+        ],
+        [
+          0,
+          -6,
+          -12
+        ]
+      ],
+      "code": "legal",
+      "message": "合法的初等行变换。"
+    },
+    {
+      "kind": "operation",
+      "at": "2026-12-05T19:33:20.470Z",
+      "levelId": "level.2",
+      "phase": "simulation",
+      "correct": true,
+      "operation": {
+        "type": "add",
+        "target": 3,
+        "source": 2,
+        "factor": -2
+      },
+      "before": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          -3,
+          -6
+        ],
+        [
+          0,
+          -6,
+          -12
+        ]
+      ],
+      "after": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          -3,
+          -6
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "code": "legal",
+      "message": "合法的初等行变换。"
+    },
+    {
+      "kind": "level-complete",
+      "at": "2026-12-05T19:33:20.475Z",
+      "levelId": "level.2",
+      "phase": "",
+      "correct": true
+    },
+    {
+      "kind": "level-start",
+      "at": "2026-12-05T19:33:23.118Z",
+      "levelId": "level.3",
+      "phase": "challenge",
+      "correct": false
+    },
+    {
+      "kind": "operation",
+      "at": "2026-12-05T19:33:28.806Z",
+      "levelId": "level.3",
+      "phase": "challenge",
+      "correct": true,
+      "operation": {
+        "type": "scale",
+        "target": 2,
+        "factor": -0.3333333333
+      },
+      "before": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          -3,
+          -6
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "after": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "code": "legal",
+      "message": "合法的初等行变换。"
+    },
+    {
+      "kind": "operation",
+      "at": "2026-12-05T19:33:35.752Z",
+      "levelId": "level.3",
+      "phase": "challenge",
+      "correct": true,
+      "operation": {
+        "type": "add",
+        "target": 1,
+        "source": 2,
+        "factor": -2
+      },
+      "before": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "after": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "code": "legal",
+      "message": "合法的初等行变换。"
+    },
+    {
+      "kind": "submit",
+      "at": "2026-12-05T19:33:38.144Z",
+      "levelId": "level.3",
+      "phase": "challenge",
+      "correct": true,
+      "reportedRank": 2
+    },
+    {
+      "kind": "level-complete",
+      "at": "2026-12-05T19:33:38.144Z",
+      "levelId": "level.3",
+      "phase": "",
+      "correct": true
+    }
+  ],
+  "clientSummary": {
+    "correctOperations": 6,
+    "incorrectOperations": 0,
+    "hintsUsed": 0,
+    "completedLevels": 3
+  }
+}

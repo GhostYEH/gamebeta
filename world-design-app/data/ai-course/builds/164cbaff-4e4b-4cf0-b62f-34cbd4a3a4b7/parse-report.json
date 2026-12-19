@@ -1,0 +1,43 @@
+{
+  "courseId": "course.pendulum-period-trial",
+  "courseName": "初中物理：摆长如何影响单摆周期",
+  "chapters": 4,
+  "topics": 3,
+  "objectives": 6,
+  "structureReady": true,
+  "usableForWorldGeneration": false,
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    },
+    {
+      "field": "assessmentRequirements",
+      "reason": "资料中未出现练习/考核/评价要求条目。"
+    }
+  ],
+  "warnings": [],
+  "deterministic": true,
+  "llmUsed": false,
+  "llmStatus": "deterministic",
+  "validation": {
+    "courseSpecOk": true,
+    "courseSpecErrors": [],
+    "planSchemaOk": true,
+    "planSchemaErrors": [],
+    "designPlanOk": false,
+    "designPlanErrors": [
+      "知识点只有 3 个，60 分钟课程至少需要 6 个"
+    ]
+  },
+  "audit": {
+    "status": "fail",
+    "errors": 8,
+    "warnings": 0,
+    "checks": 21
+  }
+}

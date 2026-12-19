@@ -1,0 +1,52 @@
+{
+  "total": 3,
+  "bound": 3,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.t1",
+      "title": "动作细节与心情的对应",
+      "kind": "relation",
+      "status": "bound",
+      "slotId": "slot.academy.b",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.discovery.1",
+      "chapterId": "chap.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.1",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.t2",
+      "title": "语言内容与语气推断心情",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.t3",
+      "title": "动作与语言结合综合分析",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-38dcef8f-b586-4982-87d1-7190de3d3b15.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum"
+    }
+  ]
+}

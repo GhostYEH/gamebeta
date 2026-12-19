@@ -1,0 +1,352 @@
+{
+  "title": "《红楼梦》前五回：关系、视角与府第地图",
+  "subtitle": "把开篇读成一座可探索的 3D 岛屿世界，沿着人物、叙述与空间三条线找到进入全书的路。",
+  "subjectArea": "language-literature",
+  "audience": "k12-senior",
+  "estimatedMinutes": 45,
+  "bigIdea": "前五回不是普通序幕，而是用石头记事、人物登场和府第游线搭出一张预告全书的关系图与空间图。",
+  "essentialQuestions": [
+    "前五回为什么要先写石头、梦境和冷子兴闲谈，而不直接讲宝黛故事？",
+    "我们是从谁的眼睛看见贾府的？叙述者的声音如何让我们既相信又保持怀疑？",
+    "人物的亲缘位置、出场方式和所处空间，怎样共同预示他们后面的命运？"
+  ],
+  "knowledgePoints": [
+    {
+      "id": "kp.frame.stonecontract",
+      "title": "石头记事与开篇契约",
+      "type": "argument",
+      "difficulty": 2,
+      "why": "女娲补天遗石、僧道携石入世与石头所记建立全书叙事来源；理解它能解释前五回为何把神话、现实和家族故事并置。",
+      "prerequisites": [],
+      "evidence": "能用一句话说明石头在开篇中的叙事功能，并指出至少一处文本线索支持故事来自石头记录的读法。"
+    },
+    {
+      "id": "kp.view.layerednarrator",
+      "title": "叙述层的叠合",
+      "type": "argument",
+      "difficulty": 4,
+      "why": "从甄士隐、贾雨村到石头、作者题诗，叙述层不断转换；掌握它能避免把所有声音都当成作者本人。",
+      "prerequisites": [
+        "kp.frame.stonecontract"
+      ],
+      "evidence": "能标记一个段落属于神话层、现实见证层、石头记事层或作者题诗层，并解释一处层叠带来的阅读效果。"
+    },
+    {
+      "id": "kp.view.dreamprophecy",
+      "title": "太虚幻境与判词预告",
+      "type": "argument",
+      "difficulty": 4,
+      "why": "第五回太虚幻境把判词、曲子和人物命运提前摆出来，它是理解全书预叙与谜题结构的关键。",
+      "prerequisites": [
+        "kp.view.layerednarrator",
+        "kp.affect.baoyufirstmeet"
+      ],
+      "evidence": "能区分梦中预告与已发生情节，并用一条判词或曲子提出带文本依据的命运推测，同时说明不确定性。"
+    },
+    {
+      "id": "kp.kin.sixfamilynetwork",
+      "title": "宁荣谱系与贾王史薛关系网",
+      "type": "relation",
+      "difficulty": 3,
+      "why": "第二回冷子兴演说荣国府、第四回护官符把家谱和权力网络展开；它是判断人物行动背景的关系底图。",
+      "prerequisites": [],
+      "evidence": "能画出宁国府、荣国府的主支关系，并说明护官符如何把贾、王、史、薛四家连成利益网络。"
+    },
+    {
+      "id": "kp.kin.daiyuposition",
+      "title": "黛玉进府的亲缘位置",
+      "type": "relation",
+      "difficulty": 2,
+      "why": "第三回借黛玉入贾府把读者带入内院：她是贾母外孙女、贾敏之女，寄居身份决定她观察与行动的边界。",
+      "prerequisites": [
+        "kp.kin.sixfamilynetwork"
+      ],
+      "evidence": "能说明黛玉与贾母、贾政、王夫人、宝玉、凤姐的基本关系，并解释她为何需要处处观察和礼让。"
+    },
+    {
+      "id": "kp.affect.baoyufirstmeet",
+      "title": "宝黛初会的似曾相识",
+      "type": "affect",
+      "difficulty": 3,
+      "why": "宝黛第一次见面把亲缘、容貌、语言和心理反应叠在一起，是理解二人情感张力与前世意味的入口。",
+      "prerequisites": [
+        "kp.kin.daiyuposition",
+        "kp.craft.entrysequence"
+      ],
+      "evidence": "能指出初会中至少两种反应描写，并解释似曾相识如何制造亲近感与不安感。"
+    },
+    {
+      "id": "kp.space.ningronglayout",
+      "title": "宁荣二府与荣国府内外院",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "前五回只给出府第格局的一部分：宁荣二府并列，荣国府内有外院、内院和不同居所；先建立局部地图才不会把后文大观园误搬到这里。",
+      "prerequisites": [
+        "kp.kin.sixfamilynetwork"
+      ],
+      "evidence": "能在简化平面图上标出宁国府、荣国府、贾母居所、贾政院落与黛玉入府经过的主要区域，并说明大观园尚未成为此处空间主体。"
+    },
+    {
+      "id": "kp.space.daiyuroute",
+      "title": "黛玉入府路线与礼制秩序",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "第三回的游线不是单纯路线说明：进门、拜见、座次和见面先后让读者感到尊卑、亲疏与内外的界限。",
+      "prerequisites": [
+        "kp.space.ningronglayout",
+        "kp.kin.daiyuposition"
+      ],
+      "evidence": "能按黛玉的入府顺序复述关键站点，并解释一个空间细节如何表现礼法规矩或人物地位。"
+    },
+    {
+      "id": "kp.space.thresholdpower",
+      "title": "门阈、座次与权力边界",
+      "type": "structure",
+      "difficulty": 4,
+      "why": "门、屏、炕、座次和通报方式把人物能走到哪里、能先看见谁写成了空间规则；掌握它能把空间描写转化为社会关系分析。",
+      "prerequisites": [
+        "kp.space.daiyuroute"
+      ],
+      "evidence": "能从一处门阈或座次描写推断人物身份与关系亲疏，并用文本证据排除过度推断。"
+    },
+    {
+      "id": "kp.craft.entrysequence",
+      "title": "人物出场的观察流程",
+      "type": "process",
+      "difficulty": 3,
+      "why": "凤姐的先声夺人、宝玉的服饰与言行、黛玉的心理观察，都提示一套可读的人物登场分析法。",
+      "prerequisites": [],
+      "evidence": "能按谁先被看见、谁先说话、旁人如何反应、我据此提出什么判断四步分析一个人物出场片段。"
+    }
+  ],
+  "islands": [
+    {
+      "id": "island.archive",
+      "title": "石头记事档案馆",
+      "grammar": "archive",
+      "knowledgePointIds": [
+        "kp.frame.stonecontract",
+        "kp.view.layerednarrator",
+        "kp.view.dreamprophecy"
+      ],
+      "position": {
+        "x": 22,
+        "y": 24
+      },
+      "radius": 12,
+      "biome": "historical",
+      "oneLine": "操作三层叙事转盘，把神话、现实和梦境分别放回正确的讲述层。",
+      "storyBeat": "玩家进入档案库时先捡到一块会发光的石头；转动叙事转盘后发现判词抽屉，离岛时意识到所谓开篇其实是多层叙述的入口。"
+    },
+    {
+      "id": "island.kinship",
+      "title": "荣宁亲缘星图剧场",
+      "grammar": "studio",
+      "knowledgePointIds": [
+        "kp.kin.sixfamilynetwork",
+        "kp.kin.daiyuposition",
+        "kp.affect.baoyufirstmeet"
+      ],
+      "position": {
+        "x": 66,
+        "y": 22
+      },
+      "radius": 13,
+      "biome": "interior",
+      "oneLine": "拖动人物牌和家族连线，重排黛玉进府后看到的关系网。",
+      "storyBeat": "玩家进岛时被要求把贾母、贾政、王夫人、凤姐、宝玉和薛家放上星图；连线亮起时，护官符的四家名片打开，离岛时明白人物关系也是权力地图。"
+    },
+    {
+      "id": "island.mansion",
+      "title": "贾府礼制空间街区",
+      "grammar": "district",
+      "knowledgePointIds": [
+        "kp.space.ningronglayout",
+        "kp.space.daiyuroute",
+        "kp.space.thresholdpower"
+      ],
+      "position": {
+        "x": 24,
+        "y": 68
+      },
+      "radius": 14,
+      "biome": "historical",
+      "oneLine": "踩下府门与内院的路线踏板，把黛玉的行走变成一张礼制地图。",
+      "storyBeat": "玩家进入街区时拿到黛玉的访客路线卡；通过门槛高度计和座次灯判断哪里能进、谁先见客，离岛时看出贾府空间不是背景而是秩序本身。"
+    },
+    {
+      "id": "island.craft",
+      "title": "人物出场工坊",
+      "grammar": "workshop",
+      "knowledgePointIds": [
+        "kp.craft.entrysequence"
+      ],
+      "position": {
+        "x": 70,
+        "y": 68
+      },
+      "radius": 12,
+      "biome": "abstract",
+      "oneLine": "调试人物出场的镜头轨道，比较先声、服饰、语言和旁人反应。",
+      "storyBeat": "玩家进岛后把凤姐、宝玉、黛玉的出场卡片装上轨道；按下谁先被看见、谁先说话按钮后，离岛时能带着一套人物初读流程。"
+    }
+  ],
+  "paths": [
+    {
+      "from": "island.archive",
+      "to": "island.kinship",
+      "type": "bridge",
+      "label": "把石头的见证换成冷子兴与护官符的关系线索",
+      "travelSeconds": 22
+    },
+    {
+      "from": "island.kinship",
+      "to": "island.craft",
+      "type": "cable",
+      "label": "沿着人物牌上的出场标记进入描写工坊",
+      "travelSeconds": 18
+    },
+    {
+      "from": "island.craft",
+      "to": "island.mansion",
+      "type": "bridge",
+      "label": "用学到的观察流程跟随黛玉走进内院",
+      "travelSeconds": 24
+    },
+    {
+      "from": "island.mansion",
+      "to": "island.archive",
+      "type": "stairs",
+      "label": "带着府第地图回到叙述层，检查谁在讲述这座贾府",
+      "travelSeconds": 26
+    },
+    {
+      "from": "island.kinship",
+      "to": "island.mansion",
+      "type": "walk",
+      "label": "沿着数据与故事继续向前。",
+      "travelSeconds": 20
+    }
+  ],
+  "acts": [
+    {
+      "id": "act.1",
+      "title": "开卷识层",
+      "goal": "先弄清石头记事、叙述层与人物出场的基本读法。",
+      "islandIds": [
+        "island.archive",
+        "island.craft"
+      ]
+    },
+    {
+      "id": "act.2",
+      "title": "入府识人",
+      "goal": "在亲缘星图和府第街区中重建黛玉进入贾府时看到的关系与空间。",
+      "islandIds": [
+        "island.kinship",
+        "island.mansion"
+      ]
+    },
+    {
+      "id": "act.3",
+      "title": "合成导览",
+      "goal": "把叙述视角、人物关系与空间秩序合成为一份面向新读者的前五回导览。",
+      "islandIds": [
+        "island.archive",
+        "island.kinship",
+        "island.mansion",
+        "island.craft"
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ab.frameinline",
+      "type": "formative-inline",
+      "knowledgePointIds": [
+        "kp.frame.stonecontract",
+        "kp.view.layerednarrator",
+        "kp.view.dreamprophecy"
+      ],
+      "description": "在档案馆完成三层叙事分类：任选前五回片段标出叙述层，再选一条判词或曲子说明它预告的是哪种命运，不要求猜中谜底；至少标对一层并给出文本依据即通过。",
+      "gate": false
+    },
+    {
+      "id": "ab.kinshipgate",
+      "type": "gate-check",
+      "knowledgePointIds": [
+        "kp.kin.sixfamilynetwork",
+        "kp.kin.daiyuposition",
+        "kp.affect.baoyufirstmeet"
+      ],
+      "description": "在亲缘星图上连接贾母、黛玉、宝玉、凤姐与薛家，说明黛玉寄居身份和宝黛初会的情感信号；关系线基本正确、能用护官符解释四家网络并通过。",
+      "gate": true
+    },
+    {
+      "id": "ab.spaceinline",
+      "type": "formative-inline",
+      "knowledgePointIds": [
+        "kp.space.ningronglayout",
+        "kp.space.daiyuroute",
+        "kp.space.thresholdpower"
+      ],
+      "description": "在府第街区按黛玉入府顺序放置关键站点，并用一处门阈或座次解释身份边界；路线顺序基本正确且解释有文本依据即通过。",
+      "gate": false
+    },
+    {
+      "id": "ab.craftinline",
+      "type": "formative-inline",
+      "knowledgePointIds": [
+        "kp.craft.entrysequence"
+      ],
+      "description": "用四步流程分析凤姐或宝玉出场，至少指出先声、服饰或语言中的一种，并说明旁人反应如何改变读者判断；四步齐全且证据具体即通过。",
+      "gate": false
+    },
+    {
+      "id": "ab.crossmap",
+      "type": "performance-task",
+      "knowledgePointIds": [
+        "kp.kin.sixfamilynetwork",
+        "kp.space.ningronglayout",
+        "kp.space.daiyuroute",
+        "kp.craft.entrysequence"
+      ],
+      "description": "把一张人物关系图叠到府第路线图上，口头说明为什么黛玉初进贾府会先观察再行动；至少使用三个人物关系和两个空间站点。",
+      "gate": false
+    },
+    {
+      "id": "ab.reflection",
+      "type": "reflection",
+      "knowledgePointIds": [
+        "kp.view.layerednarrator",
+        "kp.view.dreamprophecy",
+        "kp.space.thresholdpower",
+        "kp.craft.entrysequence"
+      ],
+      "description": "写一段阅读反思：自己最初相信了哪个叙述声音、后来被哪条判词或空间细节修正；能指出一处从看见到推断的变化即通过。",
+      "gate": false
+    },
+    {
+      "id": "ab.finaltransfer",
+      "type": "transfer-task",
+      "knowledgePointIds": [
+        "kp.frame.stonecontract",
+        "kp.view.layerednarrator",
+        "kp.view.dreamprophecy",
+        "kp.kin.sixfamilynetwork",
+        "kp.kin.daiyuposition",
+        "kp.affect.baoyufirstmeet",
+        "kp.space.ningronglayout",
+        "kp.space.daiyuroute",
+        "kp.space.thresholdpower",
+        "kp.craft.entrysequence"
+      ],
+      "description": "终幕任务：面向没读过前五回的同学做一段 3 分钟 3D 导览，选择一条叙述层线索、三处人物关系、两段府第空间和一次人物出场分析，解释前五回如何为全书预设关系、视角与空间；每项都要有文本依据，并承认至少一处推断的不确定性。",
+      "gate": false
+    }
+  ],
+  "warnings": [
+    "前五回尚未完整展开大观园空间，地图任务只使用前五回文本明确或可直接推断的宁荣二府与荣国府内院线索。",
+    "判词、曲子和人物名的谐音有多种解读；本课要求提出可证据支持的解释，不把单一猜谜答案当作定论。"
+  ]
+}

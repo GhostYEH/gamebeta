@@ -1,0 +1,84 @@
+{
+  "templateId": "tpl.laboratory",
+  "worldId": "world.template.laboratory",
+  "chapterId": "chap.lab.base",
+  "courseId": "course.lab",
+  "knowledgeSource": "world-design-app/data/learning-design-tests/newton-laws/design.json",
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.lab.a",
+      "regionId": "region.lab.mechanics-yard",
+      "interactableId": "int.lab.slot.slot-a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "obj.act.lab.slot-a",
+      "assessmentId": "assess.obj-act-lab-slot-a",
+      "evidenceId": "ev.obj-act-lab-slot-a",
+      "knowledgePointIds": [
+        "kp.force-motion-relation"
+      ],
+      "sourceKpIds": [
+        "kp.force-motion-relation"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.lab.b",
+      "regionId": "region.lab.analysis-yard",
+      "interactableId": "int.lab.slot.slot-b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "obj.act.lab.slot-b",
+      "assessmentId": "assess.obj-act-lab-slot-b",
+      "evidenceId": "ev.obj-act-lab-slot-b",
+      "knowledgePointIds": [
+        "kp.net-force-fbd"
+      ],
+      "sourceKpIds": [
+        "kp.net-force-fbd"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.lab.c",
+      "regionId": "region.lab.test-track",
+      "interactableId": "int.lab.slot.slot-c",
+      "activityId": "act.lab.slot-c",
+      "objectiveId": "obj.act.lab.slot-c",
+      "assessmentId": "assess.obj-act-lab-slot-c",
+      "evidenceId": "ev.obj-act-lab-slot-c",
+      "knowledgePointIds": [
+        "kp.newton-second-law"
+      ],
+      "sourceKpIds": [
+        "kp.newton-second-law"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.lab.climax",
+      "regionId": "region.lab.force-core",
+      "interactableId": "int.lab.slot.slot-climax",
+      "activityId": "act.lab.slot-climax",
+      "objectiveId": "obj.act.lab.slot-climax",
+      "assessmentId": "assess.obj-act-lab-slot-climax",
+      "evidenceId": "ev.obj-act-lab-slot-climax",
+      "knowledgePointIds": [
+        "kp.interaction-pairs",
+        "kp.third-law",
+        "kp.system-modeling"
+      ],
+      "sourceKpIds": [
+        "kp.interaction-pairs",
+        "kp.third-law",
+        "kp.system-modeling"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 4,
+    "assessments": 4,
+    "coverage": 6,
+    "objectivesGenerated": 6
+  }
+}

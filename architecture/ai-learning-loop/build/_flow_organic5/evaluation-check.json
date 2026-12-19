@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "issues": [],
+  "persistence": {
+    "schemaExists": true,
+    "saveClientExists": true
+  }
+}

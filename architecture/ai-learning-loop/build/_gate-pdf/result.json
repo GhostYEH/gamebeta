@@ -1,0 +1,30 @@
+{
+  "ok": false,
+  "runId": "d3b68d9a-d030-4ef6-8d08-13576692ac4d",
+  "pipelineVersion": "ai-learning-loop/1.1.0",
+  "generatedAt": "2026-12-06T05:29:44.264Z",
+  "startedAt": "2026-12-06T05:29:44.034Z",
+  "elapsedMs": 197,
+  "cached": false,
+  "cacheKey": "7bfe51cbd140a5797a4332756a717930e3b202f3ba7adf6d65b0334cee8d8b1a",
+  "failedStage": "course-parse",
+  "error": {
+    "code": "input_not_usable_for_world_generation",
+    "message": "课程资料未达到生成世界的准入条件（章节/知识点为空，或 Learning Plan V2 未通过校验）",
+    "reasons": [
+      "structureReady=false：未解析出可用章节或知识点"
+    ],
+    "hint": "请补充课程大纲/教材内容后重试；系统不会用编造内容补齐缺失知识点。"
+  },
+  "outDir": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_gate-pdf",
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 197,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\architecture\\ai-learning-loop\\course\\fixtures\\sample.pdf --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\_gate-pdf --json",
+      "cached": false
+    }
+  ]
+}

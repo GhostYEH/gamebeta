@@ -1,0 +1,193 @@
+{
+  "islandId": "island.electron.factory",
+  "title": "电子急流工厂",
+  "grammar": "workshop",
+  "oneLine": "把电子传递链当成一条会发电的瀑布，亲手验证水、氧气、ATP、NADPH 的关系。",
+  "entryState": "玩家已知叶片里有类囊体膜，带着上一站绘制的膜结构地图和空白能量箱，以电子急流工厂值班工程师身份进岛。",
+  "exitState": "玩家离岛时必须能让工厂稳定输出两枚封签，辨认氧气的来源，并带着 ATP、NADPH 与氧气来源证据前往基质车间。",
+  "story": {
+    "premise": "糖仓的灯暗了，传送带空转；工头说只有修好急流工厂，才能给下一站发货。",
+    "beat": "你沿着轰鸣的管道排查故障，把失控的急流调成稳定节拍。",
+    "obstacle": "仪表太多、噪声太吵，阀门和接口的顺序一错，工厂就会把错误货物送出去。",
+    "reveal": "出货口的旧铭牌写着：下一站不收矿石，只收带着能量与还原力的封签。"
+  },
+  "art": {
+    "mood": "湿冷钢铁厂房里，高压水流与琥珀仪表灯共同发光，像一座随时会过载的发电车间。",
+    "palette": [
+      "#2b3339",
+      "#0f4c5c",
+      "#2fb6b1",
+      "#f2a93b",
+      "#d95d39"
+    ],
+    "materials": [
+      "主结构：哑光铁灰钢架、铆接格栅和厚重金属平台，构成冷湿沉重的工业骨架。",
+      "强调：冷青半透明导管与琥珀发光刻度沿着急流路径排布，让可操作位置清楚跳亮。",
+      "危险/边界：橙红警戒漆包住高压阀、热雾喷口和栏杆边缘，用醒目暖色标出误操作区域。"
+    ]
+  },
+  "entities": [
+    {
+      "id": "ent.chl.antennas",
+      "label": "叶绿素天线阵",
+      "role": "landmark",
+      "description": "像散热片一样排布的色素板阵列，是光子进入工厂后首先点亮的区域。",
+      "interactionPrimitive": "observe"
+    },
+    {
+      "id": "ent.photon.slider",
+      "label": "光子滑块",
+      "role": "interactable",
+      "description": "控制台上的光束强度滑杆，用来给天线阵施加不同强度的光照。",
+      "interactionPrimitive": "set-parameter"
+    },
+    {
+      "id": "ent.electron.rail",
+      "label": "电子急流轨道",
+      "role": "terrain",
+      "description": "悬在半空的冷青导轨，被点亮后会出现连续奔流的电子光点。",
+      "interactionPrimitive": "trace"
+    },
+    {
+      "id": "ent.proton.basin",
+      "label": "质子蓄压池",
+      "role": "interactable",
+      "description": "轨道旁的封闭水槽，表盘显示内外质子差，像一座等待推动涡轮的水库。",
+      "interactionPrimitive": "measure"
+    },
+    {
+      "id": "ent.atp.turbine",
+      "label": "ATP 合成涡轮",
+      "role": "hero",
+      "description": "被压差推动的巨大转子，每次转动都会把空白能量封签压成 ATP 封签。",
+      "interactionPrimitive": "run"
+    },
+    {
+      "id": "ent.water.valve",
+      "label": "水裂解阀",
+      "role": "interactable",
+      "description": "橙色主阀连接水槽与天线阵，打开后能让水进入发光裂口并触发排气流程。",
+      "interactionPrimitive": "run"
+    },
+    {
+      "id": "ent.oxygen.vent",
+      "label": "氧气排气塔",
+      "role": "vfx-socket",
+      "description": "顶部气泡塔，用来收集裂口冒出的气体，塔壁刻着待核对的来源铭牌。",
+      "interactionPrimitive": "annotate"
+    },
+    {
+      "id": "ent.nadp.dock",
+      "label": "NADP 接收坞",
+      "role": "interactable",
+      "description": "带两个插口的接收座，等待电子和质子把空载体改造成 NADPH 封签。",
+      "interactionPrimitive": "connect"
+    },
+    {
+      "id": "ent.energy.crate",
+      "label": "双封签出货箱",
+      "role": "reward",
+      "description": "离岛前领取的箱体，只有 ATP 封签与 NADPH 封签同时入箱才会锁定。",
+      "interactionPrimitive": "collect"
+    },
+    {
+      "id": "ent.pressure.gauge",
+      "label": "压差表",
+      "role": "signage",
+      "description": "一块大表盘，用冷青和琥珀刻度显示蓄压池是否达到安全阈值。",
+      "interactionPrimitive": "inspect"
+    },
+    {
+      "id": "ent.safety.rail",
+      "label": "高压警戒栏",
+      "role": "hazard",
+      "description": "橙红栏杆圈住热雾喷口和高压接口，提醒学习者别把警告区当成操作台。",
+      "interactionPrimitive": "observe"
+    },
+    {
+      "id": "ent.exit.gate",
+      "label": "基质车间闸门",
+      "role": "portal",
+      "description": "出口处的厚门，门上只认可能量封签和还原力封签。",
+      "interactionPrimitive": "navigate"
+    }
+  ],
+  "interactions": [
+    {
+      "id": "int.trace.excitation",
+      "primitive": "trace",
+      "target": "ent.chl.antennas",
+      "learnerAction": "拖动探针沿天线阵追踪一束光，观察被点亮的电子从色素板跳上急流轨道。",
+      "feedback": "顺序正确时，电子轨道依次亮起且蓄压池指针上升；顺序颠倒时，探针回弹并显示先从吸光开始。"
+    },
+    {
+      "id": "int.set.photon",
+      "primitive": "set-parameter",
+      "target": "ent.photon.slider",
+      "learnerAction": "把光子强度从弱调到强，记录电子流速度和蓄压池变化。",
+      "feedback": "弱光只让少量轨道闪烁，过强光触发设备保护；合适强度会稳定推动电子流。"
+    },
+    {
+      "id": "int.run.water.split",
+      "primitive": "run",
+      "target": "ent.water.valve",
+      "learnerAction": "打开水裂解阀，把水送进发光的裂口，同时观察气泡、电子补位和质子指针。",
+      "feedback": "阀门接通后，气泡从氧气塔排出，天线阵缺口被电子补上，蓄压池上升；若接收坞未就绪，系统会提示电子无处可去并停机。"
+    },
+    {
+      "id": "int.annotate.oxygen",
+      "primitive": "annotate",
+      "target": "ent.oxygen.vent",
+      "learnerAction": "给排气塔贴上来源标签，在水和二氧化碳之间做选择。",
+      "feedback": "选择水时塔身弹出氧气化学式并亮绿；选择二氧化碳时标签滑落，旁边水槽闪出来源警示。"
+    },
+    {
+      "id": "int.measure.gradient",
+      "primitive": "measure",
+      "target": "ent.proton.basin",
+      "learnerAction": "用压差探头测蓄压池两侧读数，达到阈值后观察 ATP 涡轮。",
+      "feedback": "读数差达标时涡轮转动并把空白封签压成 ATP；未达标时只听到空转声，表盘提示继续稳定电子流。"
+    },
+    {
+      "id": "int.connect.nadp",
+      "primitive": "connect",
+      "target": "ent.nadp.dock",
+      "learnerAction": "把末端电子线接到 NADP 接收坞，并接入质子接口，完成后检查出货箱。",
+      "feedback": "两口都接通时，空载体变为 NADPH 封签并与 ATP 封签并列入箱；只接一线时会显示缺少电子或缺少质子。"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "as.excitation",
+      "type": "formative-inline",
+      "prompt": "完成光子滑块任务后，在流程卡上按顺序标出：吸光、电子离开、沿链传递、质子差形成。",
+      "successCriteria": [
+        "标注顺序正确，且起点是叶绿素吸光",
+        "能口头说明电子传递释放的能量用于建立质子梯度"
+      ],
+      "gate": false
+    },
+    {
+      "id": "as.water.oxygen",
+      "type": "quiz",
+      "prompt": "排气塔弹出一瓶气体，选择它的来源：水、二氧化碳或两者各一半。",
+      "successCriteria": [
+        "选择水",
+        "能指出水裂解同时给出氧气、质子和电子"
+      ],
+      "gate": false
+    },
+    {
+      "id": "as.energy.carriers",
+      "type": "performance-task",
+      "prompt": "在离岛闸门前演示一次稳定出货：让 ATP 涡轮达标、让 NADP 接收坞接通，并用一句话说明两枚封签送给下一站做什么。",
+      "successCriteria": [
+        "能说明 ATP 提供能量，NADPH 提供还原力",
+        "能把 ATP 与 NADPH 都放入双封签出货箱",
+        "能说明下一站是基质车间"
+      ],
+      "gate": true
+    }
+  ],
+  "qaRisks": []
+}

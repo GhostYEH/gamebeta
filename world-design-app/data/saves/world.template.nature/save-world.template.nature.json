@@ -1,0 +1,129 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.template.nature",
+    "worldId": "world.template.nature",
+    "createdAt": "2026-12-06T12:48:40+08:00",
+    "updatedAt": "2026-12-06T04:48:40.223Z",
+    "runtime": "node/v22.23.2",
+    "storeVersion": "1.0",
+    "checksum": "sha256:bcb4275b1b700fc3ad84e5e583e379826c1e385890416ff37387d0550ba8dc71"
+  },
+  "state": {
+    "activities": {},
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-06T12:48:40+08:00",
+    "evidence": {},
+    "flags": {
+      "flag.talked": true
+    },
+    "learning": {
+      "knowledgePoints": {},
+      "objectives": [],
+      "summary": {}
+    },
+    "player": {
+      "facing": [],
+      "inventory": [],
+      "position": [
+        -14.3060522079468,
+        -0.0791607871651649,
+        31.5810489654541
+      ],
+      "scene": "region.nature.river-camp"
+    },
+    "quests": {
+      "quest.nature.arrival": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.nature.calibration": {
+        "objectiveStates": {},
+        "status": "available"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.template.nature",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-06T04:48:40.223Z",
+    "worldId": "world.template.nature",
+    "worldRevision": 0,
+    "worldVersion": "1.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.template.nature",
+      "saveId": "save-world.template.nature",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.template.nature",
+      "worldVersion": "1.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-06T12:48:40+08:00",
+    "updatedAt": "2026-12-06T04:48:40.223Z",
+    "player": {
+      "sceneId": "region.nature.river-camp",
+      "spawnPointId": null,
+      "position": [
+        -14.3060522079468,
+        -0.0791607871651649,
+        31.5810489654541
+      ],
+      "facing": [],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.nature.arrival",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.nature.calibration",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {},
+    "assessments": {},
+    "evidenceRefs": [],
+    "flags": {
+      "flag.talked": true
+    },
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-06T04:48:40.223Z"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "worldId": "world.pendulum-period-trial",
+  "courseId": "course.pendulum-period-trial",
+  "chapterId": "chap.course-pendulum-period-trial.1",
+  "revision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "mode": "generic",
+  "specHash": "6b98603b376c49a47e5505c5e038136d01825bd3bbfb20e1b4e19aaca55cae9c",
+  "addedFields": [
+    "revision",
+    "chapters",
+    "expansion",
+    "compatibility",
+    "dialogues"
+  ],
+  "counts": {
+    "regions": 7,
+    "buildings": 4,
+    "interiors": 2,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 12,
+    "interactables": 8,
+    "portals": 4,
+    "assetReferences": 31,
+    "manifestAssets": 31
+  },
+  "unreferencedAssets": 0,
+  "warnings": [],
+  "errors": []
+}

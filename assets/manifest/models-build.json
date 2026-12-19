@@ -1,0 +1,2054 @@
+[
+ {
+  "id": "env.floor-tile-01",
+  "category": "environment",
+  "group": "A",
+  "slot": "Floor Tiles",
+  "label": "标准地砖 2×2 m",
+  "dst": "assets/approved/environment/env-floor-tile-01.glb",
+  "src": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/floor.glb",
+  "bounds": [
+   [
+    -1.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    0.1,
+    1.0
+   ]
+  ],
+  "extents": [
+   2.0,
+   0.1,
+   2.0
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 12,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 6308,
+  "sha256": "1e1dfd2a63c93a533f73bd0a4ec917dfc22f527e93b824c842b23b886e8be53e",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.floor-tile-02",
+  "category": "environment",
+  "group": "A",
+  "slot": "Floor Tiles",
+  "label": "半宽地砖 1×2 m",
+  "dst": "assets/approved/environment/env-floor-tile-02.glb",
+  "src": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/floor-half.glb",
+  "bounds": [
+   [
+    -0.5,
+    0.0,
+    -1.0
+   ],
+   [
+    0.5,
+    0.1,
+    1.0
+   ]
+  ],
+  "extents": [
+   1.0,
+   0.1,
+   2.0
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 12,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 6316,
+  "sha256": "16c0785f632b257b456bd2ccb67eef1ae60e026430a67ebbe8b818bb01c25b81",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.floor-tile-03",
+  "category": "environment",
+  "group": "A",
+  "slot": "Floor Tiles",
+  "label": "小地砖 1×1 m",
+  "dst": "assets/approved/environment/env-floor-tile-03.glb",
+  "src": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/floor-quarter.glb",
+  "bounds": [
+   [
+    -0.5,
+    0.0,
+    -0.5
+   ],
+   [
+    0.5,
+    0.1,
+    0.5
+   ]
+  ],
+  "extents": [
+   1.0,
+   0.1,
+   1.0
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 12,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 6396,
+  "sha256": "64296a97770bcfffcb31a7c67f5b5b80311dc9c5a7f3eb40b3454c134556b07f",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.platform-01",
+  "category": "environment",
+  "group": "A",
+  "slot": "Platforms",
+  "label": "金属平台 1.2×1.2 m",
+  "dst": "assets/approved/environment/env-platform-01.glb",
+  "src": "assets/incoming/kenney/kenney_space-station-kit/Models/GLB format/floor-panel.glb",
+  "bounds": [
+   [
+    -0.6,
+    0.0,
+    -0.6
+   ],
+   [
+    0.6,
+    0.36,
+    0.6
+   ]
+  ],
+  "extents": [
+   1.2,
+   0.36,
+   1.2
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 92,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 10540,
+  "sha256": "66703696bbcf5f85d038b45d756a7492a1a08b2dc8df016914a3d5824845b29b",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.platform-02",
+  "category": "environment",
+  "group": "A",
+  "slot": "Platforms",
+  "label": "加高平台 1×1 m",
+  "dst": "assets/approved/environment/env-platform-02.glb",
+  "src": "assets/incoming/kenney/kenney_space-station-kit/Models/GLB format/floor.glb",
+  "bounds": [
+   [
+    -0.6,
+    0.0,
+    -0.6
+   ],
+   [
+    0.6,
+    0.36,
+    0.6
+   ]
+  ],
+  "extents": [
+   1.2,
+   0.36,
+   1.2
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 12,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 5716,
+  "sha256": "52b4c58cb8f2c91e518949114dcf580f8b2bd1d015b1903c3a223835fa708c23",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.wall-01",
+  "category": "environment",
+  "group": "A",
+  "slot": "Walls",
+  "label": "标准墙体 2×2.4 m",
+  "dst": "assets/approved/environment/env-wall-01.glb",
+  "src": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/wall.glb",
+  "bounds": [
+   [
+    -1.0,
+    0.0,
+    -0.05
+   ],
+   [
+    1.0,
+    2.4,
+    0.05
+   ]
+  ],
+  "extents": [
+   2.0,
+   2.4,
+   0.1
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 10,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 6296,
+  "sha256": "76fd2aed189088ef9b38c8ec6e98a6eca534a33a8c6bc2f7fe0034c7080188be",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.wall-corner-01",
+  "category": "environment",
+  "group": "A",
+  "slot": "Corner Walls",
+  "label": "转角墙体",
+  "dst": "assets/approved/environment/env-wall-corner-01.glb",
+  "src": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/wall-corner.glb",
+  "bounds": [
+   [
+    -1.0,
+    0.0,
+    -1.0
+   ],
+   [
+    1.0,
+    2.4,
+    1.0
+   ]
+  ],
+  "extents": [
+   2.0,
+   2.4,
+   2.0
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 16,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 6668,
+  "sha256": "c6875d9e07013160d77e58e4eb4d6c40bb30fd62250cd79fa04f60f7a9f256dc",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.wall-low-01",
+  "category": "environment",
+  "group": "A",
+  "slot": "Walls",
+  "label": "半高墙 1.2 m",
+  "dst": "assets/approved/environment/env-wall-low-01.glb",
+  "src": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/wall-low.glb",
+  "bounds": [
+   [
+    -1.0,
+    0.0,
+    -0.05
+   ],
+   [
+    1.0,
+    1.2,
+    0.05
+   ]
+  ],
+  "extents": [
+   2.0,
+   1.2,
+   0.1
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   -0.0
+  ],
+  "triangles": 10,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 6304,
+  "sha256": "65732983db49a5da13bf596ebdc960d7945a8d5dd62b00a73b3211ae0fcd9ae7",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.door-01",
+  "category": "environment",
+  "group": "A",
+  "slot": "Doors",
+  "label": "圆拱门",
+  "dst": "assets/approved/environment/env-door-01.glb",
+  "src": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/door-rotate-round-a.glb",
+  "bounds": [
+   [
+    -0.462,
+    0.0,
+    -0.125
+   ],
+   [
+    0.462,
+    2.1,
+    0.125
+   ]
+  ],
+  "extents": [
+   0.925,
+   2.1,
+   0.25
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 172,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 17828,
+  "sha256": "69a532c39c541383c9fe2c70b955ead7c16dabf41a0058dc1aeb838cd6f139a4",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.door-02",
+  "category": "environment",
+  "group": "A",
+  "slot": "Doors",
+  "label": "方角门",
+  "dst": "assets/approved/environment/env-door-02.glb",
+  "src": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/door-rotate-square-a.glb",
+  "bounds": [
+   [
+    -0.462,
+    0.0,
+    -0.125
+   ],
+   [
+    0.462,
+    2.1,
+    0.125
+   ]
+  ],
+  "extents": [
+   0.925,
+   2.1,
+   0.25
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 188,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 19232,
+  "sha256": "967fda64eafc059be4774707f49ce7c47932ebd47ac21181fb14065ed6e8b315",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.window-01",
+  "category": "environment",
+  "group": "A",
+  "slot": "Windows",
+  "label": "宽窗墙 4 m",
+  "dst": "assets/approved/environment/env-window-01.glb",
+  "src": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/wall-window-wide-square.glb",
+  "bounds": [
+   [
+    -2.0,
+    0.0,
+    -0.1
+   ],
+   [
+    2.0,
+    2.4,
+    0.1
+   ]
+  ],
+  "extents": [
+   4.0,
+   2.4,
+   0.2
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 98,
+  "materials": 2,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 11816,
+  "sha256": "0061ba5b2d619f18979dc150c9b8ca8aee15b8645ac38b4afb98be429e91bdb8",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.window-02",
+  "category": "environment",
+  "group": "A",
+  "slot": "Windows",
+  "label": "圆窗墙",
+  "dst": "assets/approved/environment/env-window-02.glb",
+  "src": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/wall-window-round.glb",
+  "bounds": [
+   [
+    -1.0,
+    0.0,
+    -0.1
+   ],
+   [
+    1.0,
+    2.4,
+    0.1
+   ]
+  ],
+  "extents": [
+   2.0,
+   2.4,
+   0.2
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 216,
+  "materials": 2,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 16888,
+  "sha256": "b55e7273e55f2e24a28dbcb5264b41d60077f179ba7b72556c72cfc74f786768",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.pillar-01",
+  "category": "environment",
+  "group": "A",
+  "slot": "Pillars",
+  "label": "标准圆柱",
+  "dst": "assets/approved/environment/env-pillar-01.glb",
+  "src": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/column.glb",
+  "bounds": [
+   [
+    -0.25,
+    0.0,
+    -0.25
+   ],
+   [
+    0.25,
+    2.4,
+    0.25
+   ]
+  ],
+  "extents": [
+   0.5,
+   2.4,
+   0.5
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 38,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 7524,
+  "sha256": "38bdaa7d9b38211183ca8e4e704fad3cc47c383bb66ffb48ab6cc6ce4ba8f805",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.pillar-02",
+  "category": "environment",
+  "group": "A",
+  "slot": "Pillars",
+  "label": "宽柱",
+  "dst": "assets/approved/environment/env-pillar-02.glb",
+  "src": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/column-wide.glb",
+  "bounds": [
+   [
+    -0.35,
+    0.0,
+    -0.35
+   ],
+   [
+    0.35,
+    2.4,
+    0.35
+   ]
+  ],
+  "extents": [
+   0.7,
+   2.4,
+   0.7
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 38,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 7592,
+  "sha256": "37f790af2e15e968ee916f19eb4c33838e26400cd1da9eabfa5272d500febb73",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.stairs-01",
+  "category": "environment",
+  "group": "A",
+  "slot": "Stairs",
+  "label": "封闭楼梯",
+  "dst": "assets/approved/environment/env-stairs-01.glb",
+  "src": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/stairs-closed.glb",
+  "bounds": [
+   [
+    -0.65,
+    0.0,
+    -2.0
+   ],
+   [
+    0.65,
+    2.5,
+    2.0
+   ]
+  ],
+  "extents": [
+   1.3,
+   2.5,
+   4.0
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 148,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 15812,
+  "sha256": "f74a1dc09d35df6aab816f5b768ec0843786ed70890309cb14533ad7b78dbc07",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.railing-01",
+  "category": "environment",
+  "group": "A",
+  "slot": "Railings",
+  "label": "平台护栏",
+  "dst": "assets/approved/environment/env-railing-01.glb",
+  "src": "assets/incoming/kenney/kenney_space-station-kit/Models/GLB format/balcony-rail.glb",
+  "bounds": [
+   [
+    -0.9,
+    0.0,
+    -0.63
+   ],
+   [
+    0.9,
+    0.72,
+    0.63
+   ]
+  ],
+  "extents": [
+   1.8,
+   0.72,
+   1.26
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 214,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 19832,
+  "sha256": "4394398ff5b3ee122f674966f603a928f37f0e3e71dafec436975688a591e702",
+  "magic": "glTF"
+ },
+ {
+  "id": "env.arch-01",
+  "category": "environment",
+  "group": "A",
+  "slot": "Arches",
+  "label": "圆拱门洞",
+  "dst": "assets/approved/environment/env-arch-01.glb",
+  "src": "assets/incoming/kenney/kenney_building-kit/Models/GLB format/wall-doorway-round.glb",
+  "bounds": [
+   [
+    -1.0,
+    0.0,
+    -0.1
+   ],
+   [
+    1.0,
+    2.4,
+    0.1
+   ]
+  ],
+  "extents": [
+   2.0,
+   2.4,
+   0.2
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 164,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 13432,
+  "sha256": "c0767f3115faa93657863fc82ecd269856d80e7f36e7397a130c7a9cf4f05ac2",
+  "magic": "glTF"
+ },
+ {
+  "id": "furn.workbench-01",
+  "category": "furniture",
+  "group": "B",
+  "slot": "Workbench",
+  "label": "工坊工作台",
+  "dst": "assets/approved/furniture/furn-workbench-01.glb",
+  "src": "assets/incoming/polypizza/workbench-kenney/model.glb",
+  "bounds": [
+   [
+    -0.606,
+    0.0,
+    -0.564
+   ],
+   [
+    0.606,
+    1.072,
+    0.564
+   ]
+  ],
+  "extents": [
+   1.213,
+   1.072,
+   1.129
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 226,
+  "materials": 4,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 21508,
+  "sha256": "e18b847781c0c894c1e5a9cb5c67aa42110d4e68f6395493b6990441b3d3be51",
+  "magic": "glTF"
+ },
+ {
+  "id": "furn.desk-01",
+  "category": "furniture",
+  "group": "B",
+  "slot": "Desk",
+  "label": "办公桌",
+  "dst": "assets/approved/furniture/furn-desk-01.glb",
+  "src": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/desk.glb",
+  "bounds": [
+   [
+    -0.753,
+    0.0,
+    -0.402
+   ],
+   [
+    0.753,
+    0.788,
+    0.402
+   ]
+  ],
+  "extents": [
+   1.506,
+   0.788,
+   0.804
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 198,
+  "materials": 2,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 15540,
+  "sha256": "1191527f1d8116c52d993b81497fc1275f8ca7e4b4e4185ea745128420a42cb1",
+  "magic": "glTF"
+ },
+ {
+  "id": "furn.chair-01",
+  "category": "furniture",
+  "group": "B",
+  "slot": "Chair",
+  "label": "办公椅",
+  "dst": "assets/approved/furniture/furn-chair-01.glb",
+  "src": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/chairDesk.glb",
+  "bounds": [
+   [
+    -0.28,
+    0.0,
+    -0.262
+   ],
+   [
+    0.28,
+    1.015,
+    0.262
+   ]
+  ],
+  "extents": [
+   0.559,
+   1.015,
+   0.525
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   -0.0
+  ],
+  "triangles": 588,
+  "materials": 2,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 39504,
+  "sha256": "3290e3d52011d5503e77a39a10e64d926d5c110b7c824395f2a8f5a10d53288f",
+  "magic": "glTF"
+ },
+ {
+  "id": "furn.chair-02",
+  "category": "furniture",
+  "group": "B",
+  "slot": "Chair",
+  "label": "木椅",
+  "dst": "assets/approved/furniture/furn-chair-02.glb",
+  "src": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/chair.glb",
+  "bounds": [
+   [
+    -0.19,
+    0.0,
+    -0.19
+   ],
+   [
+    0.19,
+    0.893,
+    0.19
+   ]
+  ],
+  "extents": [
+   0.38,
+   0.893,
+   0.38
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 170,
+  "materials": 1,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 10928,
+  "sha256": "c4353134f41933d94b06a3318c4e4389c50c310c94837201960a3130331c088b",
+  "magic": "glTF"
+ },
+ {
+  "id": "furn.stool-01",
+  "category": "furniture",
+  "group": "B",
+  "slot": "Stool",
+  "label": "高脚凳",
+  "dst": "assets/approved/furniture/furn-stool-01.glb",
+  "src": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/stoolBarSquare.glb",
+  "bounds": [
+   [
+    -0.146,
+    0.0,
+    -0.14
+   ],
+   [
+    0.146,
+    0.769,
+    0.14
+   ]
+  ],
+  "extents": [
+   0.292,
+   0.769,
+   0.28
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   -0.0
+  ],
+  "triangles": 142,
+  "materials": 2,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 10164,
+  "sha256": "a19f2074964df4f2d011568591aec66be4a73a23af14d6f9bbbcfda893773255",
+  "magic": "glTF"
+ },
+ {
+  "id": "furn.cabinet-01",
+  "category": "furniture",
+  "group": "B",
+  "slot": "Cabinet",
+  "label": "低柜",
+  "dst": "assets/approved/furniture/furn-cabinet-01.glb",
+  "src": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/kitchenCabinet.glb",
+  "bounds": [
+   [
+    -0.43,
+    0.0,
+    -0.45
+   ],
+   [
+    0.43,
+    0.9,
+    0.45
+   ]
+  ],
+  "extents": [
+   0.86,
+   0.9,
+   0.9
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 114,
+  "materials": 3,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 11200,
+  "sha256": "50d7a3a23cf7ea80d6be212eb079927fa50f3e05a79e7f6f597d5ae4cd14d2bf",
+  "magic": "glTF"
+ },
+ {
+  "id": "furn.cabinet-02",
+  "category": "furniture",
+  "group": "B",
+  "slot": "Cabinet",
+  "label": "抽屉柜",
+  "dst": "assets/approved/furniture/furn-cabinet-02.glb",
+  "src": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/cabinetBedDrawer.glb",
+  "bounds": [
+   [
+    -0.426,
+    0.0,
+    -0.348
+   ],
+   [
+    0.426,
+    0.842,
+    0.348
+   ]
+  ],
+  "extents": [
+   0.851,
+   0.842,
+   0.695
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 182,
+  "materials": 3,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 17056,
+  "sha256": "ac34f013803c8468232a5f0d501fc04e02448fe97dcd6d7def75b0cf6fe3e5ba",
+  "magic": "glTF"
+ },
+ {
+  "id": "furn.bookshelf-01",
+  "category": "furniture",
+  "group": "B",
+  "slot": "Bookshelf",
+  "label": "开架书柜",
+  "dst": "assets/approved/furniture/furn-bookshelf-01.glb",
+  "src": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/bookcaseOpen.glb",
+  "bounds": [
+   [
+    -0.41,
+    0.0,
+    -0.256
+   ],
+   [
+    0.41,
+    1.804,
+    0.256
+   ]
+  ],
+  "extents": [
+   0.82,
+   1.804,
+   0.512
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 320,
+  "materials": 1,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 18160,
+  "sha256": "e816d7710ae30f34438c5139046ace151b48eda5c61a600258c8ed6fe2e08fa9",
+  "magic": "glTF"
+ },
+ {
+  "id": "furn.bookshelf-02",
+  "category": "furniture",
+  "group": "B",
+  "slot": "Bookshelf",
+  "label": "闭架书柜",
+  "dst": "assets/approved/furniture/furn-bookshelf-02.glb",
+  "src": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/bookcaseClosed.glb",
+  "bounds": [
+   [
+    -0.42,
+    0.0,
+    -0.262
+   ],
+   [
+    0.42,
+    1.785,
+    0.262
+   ]
+  ],
+  "extents": [
+   0.84,
+   1.785,
+   0.525
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 372,
+  "materials": 1,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 23264,
+  "sha256": "7244c3d51d8c6b9c3b6129d3f7189501f14282dfe2b1404e50005b634fd2920a",
+  "magic": "glTF"
+ },
+ {
+  "id": "furn.display-case-01",
+  "category": "furniture",
+  "group": "B",
+  "slot": "Display Case",
+  "label": "玻璃展示台",
+  "dst": "assets/approved/furniture/furn-display-case-01.glb",
+  "src": "assets/incoming/kenney/kenney_space-station-kit/Models/GLB format/table-display.glb",
+  "bounds": [
+   [
+    -0.838,
+    0.0,
+    -0.551
+   ],
+   [
+    0.838,
+    0.81,
+    0.551
+   ]
+  ],
+  "extents": [
+   1.676,
+   0.81,
+   1.101
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 240,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 22380,
+  "sha256": "43f193dcf777e1989a00fcefbb1ea1fb5ed103bd518c83b3c563178048d3e717",
+  "magic": "glTF"
+ },
+ {
+  "id": "furn.storage-cart-01",
+  "category": "furniture",
+  "group": "B",
+  "slot": "Storage Cart",
+  "label": "储物手推车",
+  "dst": "assets/approved/furniture/furn-storage-cart-01.glb",
+  "src": "assets/incoming/kenney/kenney_mini-shop/Models/GLB format/hand-truck.glb",
+  "bounds": [
+   [
+    -0.392,
+    0.0,
+    -0.386
+   ],
+   [
+    0.392,
+    1.148,
+    0.386
+   ]
+  ],
+  "extents": [
+   0.784,
+   1.148,
+   0.773
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 334,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 28956,
+  "sha256": "0eb64998c9b174d013ebe72828f0d87febbcfed3429f92f07bb2f3298b1f3a9a",
+  "magic": "glTF"
+ },
+ {
+  "id": "eq.industrial-machine-01",
+  "category": "equipment",
+  "group": "C",
+  "slot": "Industrial Machine",
+  "label": "观察窗工业机",
+  "dst": "assets/approved/equipment/eq-industrial-machine-01.glb",
+  "src": "assets/incoming/kenney/kenney_factory-kit/Models/GLB format/machine-window.glb",
+  "bounds": [
+   [
+    -0.75,
+    -0.0,
+    -0.6
+   ],
+   [
+    0.75,
+    1.29,
+    0.6
+   ]
+  ],
+  "extents": [
+   1.5,
+   1.29,
+   1.2
+  ],
+  "minY": -0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 428,
+  "materials": 2,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 32876,
+  "sha256": "3f5a194e7795c5b32ae44aa1a0a38fc343db306e2784bde7fcde471b86f7aa16",
+  "magic": "glTF"
+ },
+ {
+  "id": "eq.industrial-machine-02",
+  "category": "equipment",
+  "group": "C",
+  "slot": "Industrial Machine",
+  "label": "管线接口机",
+  "dst": "assets/approved/equipment/eq-industrial-machine-02.glb",
+  "src": "assets/incoming/kenney/kenney_factory-kit/Models/GLB format/machine-connection-hole.glb",
+  "bounds": [
+   [
+    -0.75,
+    -0.0,
+    -0.6
+   ],
+   [
+    0.75,
+    1.293,
+    0.6
+   ]
+  ],
+  "extents": [
+   1.5,
+   1.293,
+   1.2
+  ],
+  "minY": -0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 294,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 24192,
+  "sha256": "40bbad44da57c7f9b5c2f1176261fe2deb5a2d204860f6741350aa174e3259b2",
+  "magic": "glTF"
+ },
+ {
+  "id": "eq.industrial-machine-03",
+  "category": "equipment",
+  "group": "C",
+  "slot": "Industrial Machine",
+  "label": "方形料斗",
+  "dst": "assets/approved/equipment/eq-industrial-machine-03.glb",
+  "src": "assets/incoming/kenney/kenney_factory-kit/Models/GLB format/hopper-square.glb",
+  "bounds": [
+   [
+    -0.559,
+    0.0,
+    -0.559
+   ],
+   [
+    0.559,
+    1.0,
+    0.559
+   ]
+  ],
+  "extents": [
+   1.117,
+   1.0,
+   1.117
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 104,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 11004,
+  "sha256": "937f10fe94927546e45eb1ae5a47b95aa289b358fdecbcf49ef0d3a34704ea94",
+  "magic": "glTF"
+ },
+ {
+  "id": "eq.lab-equipment-01",
+  "category": "equipment",
+  "group": "C",
+  "slot": "Laboratory Equipment",
+  "label": "实验扫描门",
+  "dst": "assets/approved/equipment/eq-lab-equipment-01.glb",
+  "src": "assets/incoming/kenney/kenney_factory-kit/Models/GLB format/scanner-high.glb",
+  "bounds": [
+   [
+    -0.887,
+    0.0,
+    -0.242
+   ],
+   [
+    0.887,
+    1.27,
+    0.242
+   ]
+  ],
+  "extents": [
+   1.774,
+   1.27,
+   0.484
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 240,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 19624,
+  "sha256": "a4b344c6e7ead8ab4121233039d839a998786d008b849f27d0859b4b6f7a0d5d",
+  "magic": "glTF"
+ },
+ {
+  "id": "eq.lab-equipment-02",
+  "category": "equipment",
+  "group": "C",
+  "slot": "Laboratory Equipment",
+  "label": "实验分析台",
+  "dst": "assets/approved/equipment/eq-lab-equipment-02.glb",
+  "src": "assets/incoming/kenney/kenney_space-station-kit/Models/GLB format/table-inset.glb",
+  "bounds": [
+   [
+    -0.683,
+    0.0,
+    -0.408
+   ],
+   [
+    0.683,
+    0.44,
+    0.408
+   ]
+  ],
+  "extents": [
+   1.366,
+   0.44,
+   0.816
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 122,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 13204,
+  "sha256": "8007c418a96289ba5db0d45c90f133229938d1cd3635b0d86639e6154e0dc932",
+  "magic": "glTF"
+ },
+ {
+  "id": "eq.control-console-01",
+  "category": "equipment",
+  "group": "C",
+  "slot": "Control Console",
+  "label": "控制台",
+  "dst": "assets/approved/equipment/eq-control-console-01.glb",
+  "src": "assets/incoming/kenney/kenney_space-station-kit/Models/GLB format/computer-system.glb",
+  "bounds": [
+   [
+    -0.447,
+    0.0,
+    -0.503
+   ],
+   [
+    0.447,
+    0.6,
+    0.503
+   ]
+  ],
+  "extents": [
+   0.895,
+   0.6,
+   1.006
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 176,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 17016,
+  "sha256": "45288b575f5851a706202cee2c69e6e80cd1482f2bec449402c25ecac8ad1db8",
+  "magic": "glTF"
+ },
+ {
+  "id": "eq.computer-terminal-01",
+  "category": "equipment",
+  "group": "C",
+  "slot": "Computer Terminal",
+  "label": "计算机终端",
+  "dst": "assets/approved/equipment/eq-computer-terminal-01.glb",
+  "src": "assets/incoming/kenney/kenney_space-station-kit/Models/GLB format/computer.glb",
+  "bounds": [
+   [
+    -0.247,
+    0.0,
+    -0.228
+   ],
+   [
+    0.247,
+    0.661,
+    0.228
+   ]
+  ],
+  "extents": [
+   0.494,
+   0.661,
+   0.455
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 140,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 14508,
+  "sha256": "818927d9755d6cd5c45e70e89cb6a8c00bd47a8a8efc8912fd1c942d43bde9f0",
+  "magic": "glTF"
+ },
+ {
+  "id": "eq.display-screen-01",
+  "category": "equipment",
+  "group": "C",
+  "slot": "Display Screen",
+  "label": "壁挂显示屏",
+  "dst": "assets/approved/equipment/eq-display-screen-01.glb",
+  "src": "assets/incoming/kenney/kenney_factory-kit/Models/GLB format/screen-panel-wide.glb",
+  "bounds": [
+   [
+    -0.6,
+    0.0,
+    -0.329
+   ],
+   [
+    0.6,
+    0.991,
+    0.329
+   ]
+  ],
+  "extents": [
+   1.2,
+   0.991,
+   0.657
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 162,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 15204,
+  "sha256": "b4ce074ff9d4a3325a26f9d3493e64ae85a12f6226aef234611297813ee2dbde",
+  "magic": "glTF"
+ },
+ {
+  "id": "eq.storage-equipment-01",
+  "category": "equipment",
+  "group": "C",
+  "slot": "Storage Equipment",
+  "label": "高储物罐",
+  "dst": "assets/approved/equipment/eq-storage-equipment-01.glb",
+  "src": "assets/incoming/kenney/kenney_space-station-kit/Models/GLB format/container-tall.glb",
+  "bounds": [
+   [
+    -0.3,
+    0.0,
+    -0.3
+   ],
+   [
+    0.3,
+    0.9,
+    0.3
+   ]
+  ],
+  "extents": [
+   0.6,
+   0.9,
+   0.6
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 116,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 13840,
+  "sha256": "4a8e9541908590e90aa2fdfcb4dd4919e63aefd1666a2b8610abba56fab07a6a",
+  "magic": "glTF"
+ },
+ {
+  "id": "eq.storage-equipment-02",
+  "category": "equipment",
+  "group": "C",
+  "slot": "Storage Equipment",
+  "label": "周转箱",
+  "dst": "assets/approved/equipment/eq-storage-equipment-02.glb",
+  "src": "assets/incoming/kenney/kenney_factory-kit/Models/GLB format/box-wide.glb",
+  "bounds": [
+   [
+    -0.297,
+    0.0,
+    -0.5
+   ],
+   [
+    0.297,
+    0.55,
+    0.5
+   ]
+  ],
+  "extents": [
+   0.595,
+   0.55,
+   1.0
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 70,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 8888,
+  "sha256": "eabedfb2b84dc0069833f977dea75c07441c5da54d8ef471e7875bdbd45285e5",
+  "magic": "glTF"
+ },
+ {
+  "id": "deco.ceiling-lamp-01",
+  "category": "decoration",
+  "group": "D",
+  "slot": "Ceiling Lamp",
+  "label": "方形吊灯",
+  "dst": "assets/approved/decoration/deco-ceiling-lamp-01.glb",
+  "src": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/lampSquareCeiling.glb",
+  "bounds": [
+   [
+    -0.156,
+    0.0,
+    -0.156
+   ],
+   [
+    0.156,
+    0.598,
+    0.156
+   ]
+  ],
+  "extents": [
+   0.312,
+   0.598,
+   0.312
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 60,
+  "materials": 2,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 6016,
+  "sha256": "5384ca936a30a771d731ae608fbe42c815ee1b8ec9726f273c170ac129572c99",
+  "magic": "glTF"
+ },
+ {
+  "id": "deco.desk-lamp-01",
+  "category": "decoration",
+  "group": "D",
+  "slot": "Desk Lamp",
+  "label": "圆罩台灯",
+  "dst": "assets/approved/decoration/deco-desk-lamp-01.glb",
+  "src": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/lampRoundTable.glb",
+  "bounds": [
+   [
+    -0.152,
+    0.0,
+    -0.176
+   ],
+   [
+    0.152,
+    0.628,
+    0.176
+   ]
+  ],
+  "extents": [
+   0.304,
+   0.628,
+   0.351
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 76,
+  "materials": 2,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 7044,
+  "sha256": "bc3d8dbac9f139d2277730cd2e12470def8e2716823502dd61029a61b8577d64",
+  "magic": "glTF"
+ },
+ {
+  "id": "deco.wall-lamp-01",
+  "category": "decoration",
+  "group": "D",
+  "slot": "Wall Lamp",
+  "label": "壁灯",
+  "dst": "assets/approved/decoration/deco-wall-lamp-01.glb",
+  "src": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/lampWall.glb",
+  "bounds": [
+   [
+    -0.227,
+    0.0,
+    -0.15
+   ],
+   [
+    0.227,
+    0.186,
+    0.15
+   ]
+  ],
+  "extents": [
+   0.453,
+   0.186,
+   0.301
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 42,
+  "materials": 2,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 5192,
+  "sha256": "4fc6aae90ef61ba7b8c20746a6622103fb8bfeca12f4839ea4fe7516b91be94a",
+  "magic": "glTF"
+ },
+ {
+  "id": "deco.plant-01",
+  "category": "decoration",
+  "group": "D",
+  "slot": "Plants",
+  "label": "盆栽",
+  "dst": "assets/approved/decoration/deco-plant-01.glb",
+  "src": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/pottedPlant.glb",
+  "bounds": [
+   [
+    -0.191,
+    0.0,
+    -0.217
+   ],
+   [
+    0.191,
+    1.177,
+    0.217
+   ]
+  ],
+  "extents": [
+   0.382,
+   1.177,
+   0.435
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   -0.0,
+   0.0
+  ],
+  "triangles": 60,
+  "materials": 3,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 8172,
+  "sha256": "e4bff78687d5057904e8df786cfb5fa23749af2c569db3506c864be5620c5a61",
+  "magic": "glTF"
+ },
+ {
+  "id": "deco.books-01",
+  "category": "decoration",
+  "group": "D",
+  "slot": "Books",
+  "label": "书堆",
+  "dst": "assets/approved/decoration/deco-books-01.glb",
+  "src": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/books.glb",
+  "bounds": [
+   [
+    -0.15,
+    0.0,
+    -0.094
+   ],
+   [
+    0.15,
+    0.208,
+    0.094
+   ]
+  ],
+  "extents": [
+   0.301,
+   0.208,
+   0.189
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 62,
+  "materials": 4,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 7536,
+  "sha256": "769b207fcb0a5215f5b7613f249c7516cb535ffc90852d6872556cbe9fb7f11c",
+  "magic": "glTF"
+ },
+ {
+  "id": "deco.container-01",
+  "category": "decoration",
+  "group": "D",
+  "slot": "Containers",
+  "label": "圆桶容器",
+  "dst": "assets/approved/decoration/deco-container-01.glb",
+  "src": "assets/incoming/kenney/kenney_space-station-kit/Models/GLB format/container-wide.glb",
+  "bounds": [
+   [
+    -0.3,
+    0.0,
+    -0.3
+   ],
+   [
+    0.3,
+    0.7,
+    0.3
+   ]
+  ],
+  "extents": [
+   0.6,
+   0.7,
+   0.6
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 116,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 13028,
+  "sha256": "eee3e7ac8f004db8d1e3da3606961273f6694c9288b471778f201a4e8411e0e2",
+  "magic": "glTF"
+ },
+ {
+  "id": "deco.container-02",
+  "category": "decoration",
+  "group": "D",
+  "slot": "Containers",
+  "label": "垃圾桶",
+  "dst": "assets/approved/decoration/deco-container-02.glb",
+  "src": "assets/incoming/kenney/kenney_furniture-kit/Models/GLTF format/trashcan.glb",
+  "bounds": [
+   [
+    -0.166,
+    0.0,
+    -0.187
+   ],
+   [
+    0.166,
+    0.685,
+    0.187
+   ]
+  ],
+  "extents": [
+   0.332,
+   0.685,
+   0.375
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 68,
+  "materials": 2,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 6896,
+  "sha256": "e3f9962f44fbedbf9eee42fee4a36e9fa524bfe27598bfd11fd6884455b93bec",
+  "magic": "glTF"
+ },
+ {
+  "id": "deco.prop-01",
+  "category": "decoration",
+  "group": "D",
+  "slot": "Decorative Props",
+  "label": "方尖碑摆件",
+  "dst": "assets/approved/decoration/deco-prop-01.glb",
+  "src": "assets/incoming/kenney/kenney_nature-kit/Models/GLTF format/statue_obelisk.glb",
+  "bounds": [
+   [
+    -0.184,
+    0.0,
+    -0.184
+   ],
+   [
+    0.184,
+    1.05,
+    0.184
+   ]
+  ],
+  "extents": [
+   0.368,
+   1.05,
+   0.368
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 38,
+  "materials": 2,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 4700,
+  "sha256": "dc0ad3e2ece312b0d367932318b8c22d7b9f63d71fd2b42a0d9f0c8644eb006d",
+  "magic": "glTF"
+ },
+ {
+  "id": "deco.prop-02",
+  "category": "decoration",
+  "group": "D",
+  "slot": "Decorative Props",
+  "label": "齿轮摆件",
+  "dst": "assets/approved/decoration/deco-prop-02.glb",
+  "src": "assets/incoming/kenney/kenney_factory-kit/Models/GLB format/cog-a.glb",
+  "bounds": [
+   [
+    -0.4,
+    0.0,
+    -0.4
+   ],
+   [
+    0.4,
+    0.18,
+    0.4
+   ]
+  ],
+  "extents": [
+   0.8,
+   0.18,
+   0.8
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 160,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 13916,
+  "sha256": "e7487e8e55079e2586188fd0af47ba9c4959a4eb3d3b12e72abb2f9f466789f6",
+  "magic": "glTF"
+ },
+ {
+  "id": "int.button-01",
+  "category": "interactive",
+  "group": "E",
+  "slot": "Buttons",
+  "label": "圆形地钮",
+  "dst": "assets/approved/interactive/int-button-01.glb",
+  "src": "assets/incoming/kenney/kenney_factory-kit/Models/GLB format/button-floor-round.glb",
+  "bounds": [
+   [
+    -0.35,
+    0.0,
+    -0.35
+   ],
+   [
+    0.35,
+    0.21,
+    0.35
+   ]
+  ],
+  "extents": [
+   0.7,
+   0.21,
+   0.7
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 92,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 11064,
+  "sha256": "b6911564d2a6d88002fedb5c2592ad9f3439e883e02e1e378d1ca8e0338a2ced",
+  "magic": "glTF"
+ },
+ {
+  "id": "int.button-02",
+  "category": "interactive",
+  "group": "E",
+  "slot": "Buttons",
+  "label": "方形地钮",
+  "dst": "assets/approved/interactive/int-button-02.glb",
+  "src": "assets/incoming/kenney/kenney_factory-kit/Models/GLB format/button-floor-square.glb",
+  "bounds": [
+   [
+    -0.6,
+    0.0,
+    -0.6
+   ],
+   [
+    0.6,
+    0.21,
+    0.6
+   ]
+  ],
+  "extents": [
+   1.2,
+   0.21,
+   1.2
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 102,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 12032,
+  "sha256": "0c932afa4ca81c47064d7ad33167b6c051236c6d9a9c78342e984b70023747dd",
+  "magic": "glTF"
+ },
+ {
+  "id": "int.switch-01",
+  "category": "interactive",
+  "group": "E",
+  "slot": "Switches",
+  "label": "墙面开关",
+  "dst": "assets/approved/interactive/int-switch-01.glb",
+  "src": "assets/incoming/kenney/kenney_space-station-kit/Models/GLB format/wall-switch.glb",
+  "bounds": [
+   [
+    -0.07,
+    0.0,
+    -0.018
+   ],
+   [
+    0.07,
+    0.28,
+    0.018
+   ]
+  ],
+  "extents": [
+   0.14,
+   0.28,
+   0.035
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 18,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 6124,
+  "sha256": "adafd788960ee7f8307b87aa24b481099a1b25efb633cd5abf4ea73737170e7c",
+  "magic": "glTF"
+ },
+ {
+  "id": "int.lever-01",
+  "category": "interactive",
+  "group": "E",
+  "slot": "Levers",
+  "label": "单杆操纵杆",
+  "dst": "assets/approved/interactive/int-lever-01.glb",
+  "src": "assets/incoming/kenney/kenney_factory-kit/Models/GLB format/lever-single.glb",
+  "bounds": [
+   [
+    -0.3,
+    0.0,
+    -0.204
+   ],
+   [
+    0.3,
+    0.57,
+    0.204
+   ]
+  ],
+  "extents": [
+   0.6,
+   0.57,
+   0.408
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 102,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 12464,
+  "sha256": "ea272dd33eb0de53343343e0b7df8e37675c17ede1115c576c1b166920046374",
+  "magic": "glTF"
+ },
+ {
+  "id": "int.holographic-projector-01",
+  "category": "interactive",
+  "group": "E",
+  "slot": "Holographic Projector",
+  "label": "全息投影台",
+  "dst": "assets/approved/interactive/int-holographic-projector-01.glb",
+  "src": "assets/incoming/kenney/kenney_space-station-kit/Models/GLB format/table-display-planet.glb",
+  "bounds": [
+   [
+    -0.4,
+    0.0,
+    -0.4
+   ],
+   [
+    0.4,
+    0.64,
+    0.4
+   ]
+  ],
+  "extents": [
+   0.8,
+   0.64,
+   0.8
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 140,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 16848,
+  "sha256": "7e81790af9f18ab982274fb9d492d7c6321d17ed142f7b8ad6d978ec0a637ea1",
+  "magic": "glTF"
+ },
+ {
+  "id": "int.interactive-pedestal-01",
+  "category": "interactive",
+  "group": "E",
+  "slot": "Interactive Pedestal",
+  "label": "交互基座",
+  "dst": "assets/approved/interactive/int-interactive-pedestal-01.glb",
+  "src": "assets/incoming/polypizza/pedestal-quaternius/model.glb",
+  "bounds": [
+   [
+    -0.349,
+    0.0,
+    -0.349
+   ],
+   [
+    0.349,
+    0.926,
+    0.349
+   ]
+  ],
+  "extents": [
+   0.697,
+   0.926,
+   0.697
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 1182,
+  "materials": 1,
+  "textures": 0,
+  "externalImageURIs": 0,
+  "glbBytes": 65292,
+  "sha256": "8ad11cc12852ead7bfa9c17239ef599cf79d6d599012ccf604ce0f9840c82e10",
+  "magic": "glTF"
+ },
+ {
+  "id": "int.task-marker-01",
+  "category": "interactive",
+  "group": "E",
+  "slot": "Task Marker",
+  "label": "任务标记箭头",
+  "dst": "assets/approved/interactive/int-task-marker-01.glb",
+  "src": "assets/incoming/kenney/kenney_factory-kit/Models/GLB format/indicator-special-arrow.glb",
+  "bounds": [
+   [
+    -0.6,
+    0.0,
+    -0.6
+   ],
+   [
+    0.6,
+    0.0,
+    0.6
+   ]
+  ],
+  "extents": [
+   1.2,
+   0.0,
+   1.2
+  ],
+  "minY": 0.0,
+  "centerXZ": [
+   0.0,
+   0.0
+  ],
+  "triangles": 15,
+  "materials": 1,
+  "textures": 1,
+  "externalImageURIs": 0,
+  "glbBytes": 4988,
+  "sha256": "9df6bcfcc53bfef94cf801ba3da5451d4de35635d65794ea6038d34e46e72f3f",
+  "magic": "glTF"
+ }
+]

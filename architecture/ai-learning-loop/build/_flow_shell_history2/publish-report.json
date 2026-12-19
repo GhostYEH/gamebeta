@@ -1,0 +1,8 @@
+{
+  "lesson": "G:\\组件测试\\godot-client\\data\\lessons\\lesson.shell.world-modern-history.json",
+  "binding": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history2\\shell-course-binding.json",
+  "internalOk": true,
+  "internalIssues": [],
+  "externalOk": true,
+  "externalOutput": "BINDING OK G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_shell_history2\\shell-course-binding.json\n  course=course.world-modern-history lesson=lesson.shell.world-modern-history anchors=1 stations=1"
+}

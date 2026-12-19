@@ -1,0 +1,2901 @@
+{
+  "sceneDesignVersion": "1.0",
+  "contract": "scene-design",
+  "sceneDesignId": "sd-311c5d46446a",
+  "learningDesignRef": {
+    "designId": "ld-e59123f63840",
+    "designVersion": "1.0",
+    "contract": "learning-design"
+  },
+  "gameDesignRef": {
+    "gameDesignId": "gd-d4e12c3b878d",
+    "gameDesignVersion": "1.0",
+    "contract": "game-design"
+  },
+  "basicInformation": {
+    "subject": "历史学",
+    "subjectArea": "humanities-history",
+    "topic": "工业革命为什么首先发生在英国",
+    "targetAudience": "初中学习者",
+    "language": "zh-CN",
+    "grammar": "archive",
+    "biome": "historical"
+  },
+  "grammar": "archive",
+  "biome": "historical",
+  "kit": {
+    "kitId": "kit.archive",
+    "grammar": "archive",
+    "biome": "historical",
+    "palette": [
+      "#160f0a",
+      "#3f2d20",
+      "#c59b5b",
+      "#8fb7c7",
+      "#f4e4c1"
+    ],
+    "materials": [
+      "brushed metal",
+      "matte board",
+      "emissive trim",
+      "frosted glass"
+    ],
+    "assetIds": [
+      "image.archive-hall-backdrop",
+      "model.archive-bookcase",
+      "model.archive-bookcase-open",
+      "model.archive-books",
+      "model.archive-chair",
+      "model.archive-desk"
+    ]
+  },
+  "focal": {
+    "focalId": "focal.1",
+    "kind": "diagram-board",
+    "title": "多因素机制链板：工业革命先发解释",
+    "subtitle": "把条件、机制、结果、证据与边界放在同一张可核查图上，修正“蒸汽机一发明就发生工业革命”的单因解释。",
+    "placement": "back",
+    "data": {
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "条件：浅层煤与铁矿靠近",
+          "group": "条件"
+        },
+        {
+          "id": "n2",
+          "label": "机制：矿井排水需求",
+          "group": "机制"
+        },
+        {
+          "id": "n3",
+          "label": "结果：蒸汽机先在矿井采用",
+          "group": "结果"
+        },
+        {
+          "id": "n4",
+          "label": "机制：更稳定动力吸引工厂靠近煤田",
+          "group": "机制"
+        },
+        {
+          "id": "n5",
+          "label": "条件：运输与资本",
+          "group": "条件"
+        },
+        {
+          "id": "n6",
+          "label": "条件：农业商业化",
+          "group": "条件"
+        },
+        {
+          "id": "n7",
+          "label": "机制：农业剩余与劳动力释放",
+          "group": "机制"
+        },
+        {
+          "id": "n8",
+          "label": "结果：城市与工厂获得食物和工人",
+          "group": "结果"
+        },
+        {
+          "id": "n9",
+          "label": "条件：帝国贸易扩大需求并带来资本",
+          "group": "条件"
+        },
+        {
+          "id": "n10",
+          "label": "机制：金融网络与产权安排使资本进入生产",
+          "group": "机制"
+        },
+        {
+          "id": "n11",
+          "label": "结果：需求—资本—技术采用相互加强",
+          "group": "结果"
+        },
+        {
+          "id": "n12",
+          "label": "证据与边界：法令、账册、目击、统计；战争、资源限制、社会冲突、制度阻力可能中断链条",
+          "group": "证据边界"
+        }
+      ],
+      "edges": [
+        {
+          "from": "n1",
+          "to": "n2",
+          "label": "煤铁近 + 排水需求"
+        },
+        {
+          "from": "n2",
+          "to": "n3",
+          "label": "先在矿井采用"
+        },
+        {
+          "from": "n3",
+          "to": "n4",
+          "label": "改良后提供更稳定动力"
+        },
+        {
+          "from": "n4",
+          "to": "n5",
+          "label": "扩散仍需运输与资本"
+        },
+        {
+          "from": "n6",
+          "to": "n7",
+          "label": "农业商业化提高剩余并释放劳动力"
+        },
+        {
+          "from": "n7",
+          "to": "n8",
+          "label": "食物与工人进入城市和工厂"
+        },
+        {
+          "from": "n9",
+          "to": "n10",
+          "label": "需求与资本需金融和产权安排"
+        },
+        {
+          "from": "n10",
+          "to": "n11",
+          "label": "资本进入生产"
+        },
+        {
+          "from": "n4",
+          "to": "n11",
+          "label": "技术采用与需求、资本相互加强"
+        },
+        {
+          "from": "n8",
+          "to": "n11",
+          "label": "市场需吸收产品"
+        },
+        {
+          "from": "n12",
+          "to": "n3",
+          "label": "须有史料证据"
+        },
+        {
+          "from": "n12",
+          "to": "n11",
+          "label": "须写反例或中断条件"
+        }
+      ]
+    },
+    "renderer": "canvas-board",
+    "conceptId": "kp.actors-institutions",
+    "objectiveId": "goal.1",
+    "gameObjectId": "obj.kp.actors-institutions",
+    "interactionId": "task.1",
+    "semanticRole": "focal",
+    "assetCategory": "board",
+    "visualPriority": 1,
+    "requiredState": "visible",
+    "unlockCondition": "进入任务空间即可开始",
+    "sceneEntityId": "scene.obj.kp.actors-institutions",
+    "position": [
+      0,
+      1.55,
+      -5.1
+    ],
+    "rotationY": 0.04,
+    "width": 7,
+    "height": 3.4,
+    "depth": 0.14,
+    "rationale": "承载 scene.obj.kp.factor-mechanism 与 task.3 的核心操作：学生不能只写“蒸汽机促进工业革命”，而要在图上补出采用者、成本变化、维修网络、运输、资本与市场需求等中间机制，并为链条标注证据和边界。"
+  },
+  "entities": [
+    {
+      "entityId": "scene.obj.kp.context-timeline",
+      "label": "18世纪英国工业化的时间与处境",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.context-timeline",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.kp.context-timeline",
+      "interactionId": "task.1",
+      "assetId": "model.alu-module",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        -6.15,
+        0.22,
+        -4.15
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.kp.actors-institutions",
+      "label": "行动者、产权与金融制度",
+      "category": "educational",
+      "sceneRole": "focal",
+      "conceptId": "kp.actors-institutions",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.kp.actors-institutions",
+      "interactionId": "task.1",
+      "assetId": "",
+      "assetSource": "procedural",
+      "assetType": "board",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        0,
+        0.22,
+        -5.1
+      ],
+      "scale": 1,
+      "visualPriority": 1,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": true
+    },
+    {
+      "entityId": "scene.obj.kp.evidence-types",
+      "label": "史料类型与证据强度",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.evidence-types",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.kp.evidence-types",
+      "interactionId": "task.1",
+      "assetId": "model.register-bank",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        -4.25,
+        0.22,
+        -4.15
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.kp.proximate-deep",
+      "label": "直接原因与深层原因",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.proximate-deep",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.kp.proximate-deep",
+      "interactionId": "task.3",
+      "assetId": "model.archive-bookcase",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        -2.25,
+        0.22,
+        -4.15
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.kp.factor-mechanism",
+      "label": "多因素机制链",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.factor-mechanism",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.kp.factor-mechanism",
+      "interactionId": "task.3",
+      "assetId": "model.archive-bookcase-open",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        2.25,
+        0.22,
+        -4.15
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.kp.comparison-boundary",
+      "label": "比较证据与解释边界",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.comparison-boundary",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.kp.comparison-boundary",
+      "interactionId": "task.3",
+      "assetId": "model.archive-books",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        4.25,
+        0.22,
+        -4.15
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-1.target.1",
+      "label": "目标对象：18世纪英国工业化的时间与处境",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.context-timeline",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-1.target.1",
+      "interactionId": "task.1",
+      "assetId": "model.archive-desk",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -4.5,
+        0.22,
+        1.55
+      ],
+      "scale": 0.9,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-1.evidence.2",
+      "label": "证据材料：行动者、产权与金融制度",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.actors-institutions",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-1.evidence.2",
+      "interactionId": "task.1",
+      "assetId": "model.archive-chair",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        6.15,
+        0.22,
+        -4.15
+      ],
+      "scale": 0.9,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-2.target.1",
+      "label": "目标对象：18世纪英国工业化的时间与处境",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.context-timeline",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-2.target.1",
+      "interactionId": "task.2",
+      "assetId": "model.alu-module",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -2.7,
+        0.22,
+        1.55
+      ],
+      "scale": 1,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-2.target.2",
+      "label": "目标对象：行动者、产权与金融制度",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.actors-institutions",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-2.target.2",
+      "interactionId": "task.2",
+      "assetId": "model.register-bank",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -0.9,
+        0.22,
+        1.55
+      ],
+      "scale": 1,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-2.evidence.3",
+      "label": "证据材料：史料类型与证据强度",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.evidence-types",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-2.evidence.3",
+      "interactionId": "task.2",
+      "assetId": "model.archive-lamp",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -6.35,
+        0.22,
+        -2.8
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-3.target.1",
+      "label": "目标对象：直接原因与深层原因",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.proximate-deep",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.task-3.target.1",
+      "interactionId": "task.3",
+      "assetId": "image.checkmark",
+      "assetSource": "kit",
+      "assetType": "image",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        0.9,
+        0.22,
+        -1.55
+      ],
+      "scale": 1,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-3.tool.2",
+      "label": "操作工具：多因素机制链",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.factor-mechanism",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.task-3.tool.2",
+      "interactionId": "task.3",
+      "assetId": "image.index-pages",
+      "assetSource": "kit",
+      "assetType": "image",
+      "semanticRole": "tool",
+      "supportedInteractions": [
+        "diagnose",
+        "select",
+        "submit"
+      ],
+      "position": [
+        2.7,
+        0.22,
+        -1.55
+      ],
+      "scale": 1.8,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-3.evidence.3",
+      "label": "证据材料：比较证据与解释边界",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.comparison-boundary",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.task-3.evidence.3",
+      "interactionId": "task.3",
+      "assetId": "image.retry",
+      "assetSource": "kit",
+      "assetType": "image",
+      "semanticRole": "evidence",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -6.35,
+        0.22,
+        -1
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-4.target.1",
+      "label": "目标对象：直接原因与深层原因",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.proximate-deep",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.task-4.target.1",
+      "interactionId": "task.4",
+      "assetId": "image.spinning-jenny",
+      "assetSource": "kit",
+      "assetType": "image",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        4.5,
+        0.22,
+        -1.55
+      ],
+      "scale": 1,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-4.evidence.2",
+      "label": "证据材料：多因素机制链",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.factor-mechanism",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.task-4.evidence.2",
+      "interactionId": "task.4",
+      "assetId": "model.archive-bookcase",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -6.35,
+        0.22,
+        1
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    }
+  ],
+  "ambientEntities": [
+    {
+      "id": "ambient.1",
+      "label": "档案大厅概念图",
+      "role": "landmark",
+      "assetId": "image.archive-hall-backdrop",
+      "category": "environment",
+      "position": [
+        -7.25,
+        0.12,
+        -5
+      ],
+      "semanticRole": "environment",
+      "visualPriority": 4,
+      "assetType": "image",
+      "scale": 1.8
+    }
+  ],
+  "props": [
+    {
+      "propId": "prop.rules",
+      "kind": "board",
+      "title": "规则与边界",
+      "body": "先标事件时段，再判断因果，不能用后出现的结果倒推原因。",
+      "placement": "left",
+      "semanticRole": "rule",
+      "position": [
+        -6.2,
+        1.7,
+        -3.2
+      ],
+      "visualPriority": 3,
+      "boundTaskIds": [],
+      "boundMisconceptionIds": []
+    },
+    {
+      "propId": "prop.task",
+      "kind": "board",
+      "title": "当前任务",
+      "body": "玩家检查三则18世纪英国史料卡，标出记录者、时间、覆盖范围，判断能支持与不能说明的条件；再把制度条件落到具体行动者和可观察行动上，形成初步证据表。",
+      "placement": "right",
+      "semanticRole": "current-task",
+      "position": [
+        6.2,
+        1.7,
+        -3.2
+      ],
+      "visualPriority": 3,
+      "boundTaskIds": [
+        "task.1"
+      ],
+      "boundMisconceptionIds": []
+    },
+    {
+      "propId": "prop.error",
+      "kind": "label",
+      "title": "常见错误",
+      "body": "史料是当时留下的，所以一定可信，可以直接证明结论。",
+      "placement": "front",
+      "semanticRole": "error",
+      "position": [
+        0,
+        1.1,
+        4.2
+      ],
+      "visualPriority": 3,
+      "boundTaskIds": [
+        "task.1"
+      ],
+      "boundMisconceptionIds": [
+        "goal.1.m1"
+      ]
+    }
+  ],
+  "composition": {
+    "focal": {
+      "kind": "diagram-board",
+      "title": "多因素机制链板：工业革命先发解释",
+      "subtitle": "把条件、机制、结果、证据与边界放在同一张可核查图上，修正“蒸汽机一发明就发生工业革命”的单因解释。",
+      "placement": "back",
+      "data": {
+        "nodes": [
+          {
+            "id": "n1",
+            "label": "条件：浅层煤与铁矿靠近",
+            "group": "条件"
+          },
+          {
+            "id": "n2",
+            "label": "机制：矿井排水需求",
+            "group": "机制"
+          },
+          {
+            "id": "n3",
+            "label": "结果：蒸汽机先在矿井采用",
+            "group": "结果"
+          },
+          {
+            "id": "n4",
+            "label": "机制：更稳定动力吸引工厂靠近煤田",
+            "group": "机制"
+          },
+          {
+            "id": "n5",
+            "label": "条件：运输与资本",
+            "group": "条件"
+          },
+          {
+            "id": "n6",
+            "label": "条件：农业商业化",
+            "group": "条件"
+          },
+          {
+            "id": "n7",
+            "label": "机制：农业剩余与劳动力释放",
+            "group": "机制"
+          },
+          {
+            "id": "n8",
+            "label": "结果：城市与工厂获得食物和工人",
+            "group": "结果"
+          },
+          {
+            "id": "n9",
+            "label": "条件：帝国贸易扩大需求并带来资本",
+            "group": "条件"
+          },
+          {
+            "id": "n10",
+            "label": "机制：金融网络与产权安排使资本进入生产",
+            "group": "机制"
+          },
+          {
+            "id": "n11",
+            "label": "结果：需求—资本—技术采用相互加强",
+            "group": "结果"
+          },
+          {
+            "id": "n12",
+            "label": "证据与边界：法令、账册、目击、统计；战争、资源限制、社会冲突、制度阻力可能中断链条",
+            "group": "证据边界"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": "煤铁近 + 排水需求"
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": "先在矿井采用"
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": "改良后提供更稳定动力"
+          },
+          {
+            "from": "n4",
+            "to": "n5",
+            "label": "扩散仍需运输与资本"
+          },
+          {
+            "from": "n6",
+            "to": "n7",
+            "label": "农业商业化提高剩余并释放劳动力"
+          },
+          {
+            "from": "n7",
+            "to": "n8",
+            "label": "食物与工人进入城市和工厂"
+          },
+          {
+            "from": "n9",
+            "to": "n10",
+            "label": "需求与资本需金融和产权安排"
+          },
+          {
+            "from": "n10",
+            "to": "n11",
+            "label": "资本进入生产"
+          },
+          {
+            "from": "n4",
+            "to": "n11",
+            "label": "技术采用与需求、资本相互加强"
+          },
+          {
+            "from": "n8",
+            "to": "n11",
+            "label": "市场需吸收产品"
+          },
+          {
+            "from": "n12",
+            "to": "n3",
+            "label": "须有史料证据"
+          },
+          {
+            "from": "n12",
+            "to": "n11",
+            "label": "须写反例或中断条件"
+          }
+        ]
+      },
+      "width": 7,
+      "height": 3.4,
+      "depth": 0.14
+    },
+    "props": [
+      {
+        "kind": "board",
+        "title": "规则与边界",
+        "body": "先标事件时段，再判断因果，不能用后出现的结果倒推原因。",
+        "placement": "left"
+      },
+      {
+        "kind": "board",
+        "title": "当前任务",
+        "body": "玩家检查三则18世纪英国史料卡，标出记录者、时间、覆盖范围，判断能支持与不能说明的条件；再把制度条件落到具体行动者和可观察行动上，形成初步证据表。",
+        "placement": "right"
+      },
+      {
+        "kind": "label",
+        "title": "常见错误",
+        "body": "史料是当时留下的，所以一定可信，可以直接证明结论。",
+        "placement": "front"
+      }
+    ],
+    "entities": [
+      {
+        "entityId": "scene.obj.kp.context-timeline",
+        "label": "18世纪英国工业化的时间与处境",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.context-timeline",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.kp.context-timeline",
+        "interactionId": "task.1",
+        "assetId": "model.alu-module",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          -6.15,
+          0.22,
+          -4.15
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.kp.actors-institutions",
+        "label": "行动者、产权与金融制度",
+        "category": "educational",
+        "sceneRole": "focal",
+        "conceptId": "kp.actors-institutions",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.kp.actors-institutions",
+        "interactionId": "task.1",
+        "assetId": "",
+        "assetSource": "procedural",
+        "assetType": "board",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          0,
+          0.22,
+          -5.1
+        ],
+        "scale": 1,
+        "visualPriority": 1,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": true
+      },
+      {
+        "entityId": "scene.obj.kp.evidence-types",
+        "label": "史料类型与证据强度",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.evidence-types",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.kp.evidence-types",
+        "interactionId": "task.1",
+        "assetId": "model.register-bank",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          -4.25,
+          0.22,
+          -4.15
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.kp.proximate-deep",
+        "label": "直接原因与深层原因",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.proximate-deep",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.kp.proximate-deep",
+        "interactionId": "task.3",
+        "assetId": "model.archive-bookcase",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          -2.25,
+          0.22,
+          -4.15
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.kp.factor-mechanism",
+        "label": "多因素机制链",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.factor-mechanism",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.kp.factor-mechanism",
+        "interactionId": "task.3",
+        "assetId": "model.archive-bookcase-open",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          2.25,
+          0.22,
+          -4.15
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.kp.comparison-boundary",
+        "label": "比较证据与解释边界",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.comparison-boundary",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.kp.comparison-boundary",
+        "interactionId": "task.3",
+        "assetId": "model.archive-books",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          4.25,
+          0.22,
+          -4.15
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-1.target.1",
+        "label": "目标对象：18世纪英国工业化的时间与处境",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.context-timeline",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-1.target.1",
+        "interactionId": "task.1",
+        "assetId": "model.archive-desk",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -4.5,
+          0.22,
+          1.55
+        ],
+        "scale": 0.9,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-1.evidence.2",
+        "label": "证据材料：行动者、产权与金融制度",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.actors-institutions",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-1.evidence.2",
+        "interactionId": "task.1",
+        "assetId": "model.archive-chair",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "evidence",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          6.15,
+          0.22,
+          -4.15
+        ],
+        "scale": 0.9,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-2.target.1",
+        "label": "目标对象：18世纪英国工业化的时间与处境",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.context-timeline",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-2.target.1",
+        "interactionId": "task.2",
+        "assetId": "model.alu-module",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -2.7,
+          0.22,
+          1.55
+        ],
+        "scale": 1,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-2.target.2",
+        "label": "目标对象：行动者、产权与金融制度",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.actors-institutions",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-2.target.2",
+        "interactionId": "task.2",
+        "assetId": "model.register-bank",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -0.9,
+          0.22,
+          1.55
+        ],
+        "scale": 1,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-2.evidence.3",
+        "label": "证据材料：史料类型与证据强度",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.evidence-types",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-2.evidence.3",
+        "interactionId": "task.2",
+        "assetId": "model.archive-lamp",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "evidence",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -6.35,
+          0.22,
+          -2.8
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-3.target.1",
+        "label": "目标对象：直接原因与深层原因",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.proximate-deep",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.task-3.target.1",
+        "interactionId": "task.3",
+        "assetId": "image.checkmark",
+        "assetSource": "kit",
+        "assetType": "image",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          0.9,
+          0.22,
+          -1.55
+        ],
+        "scale": 1,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-3.tool.2",
+        "label": "操作工具：多因素机制链",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.factor-mechanism",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.task-3.tool.2",
+        "interactionId": "task.3",
+        "assetId": "image.index-pages",
+        "assetSource": "kit",
+        "assetType": "image",
+        "semanticRole": "tool",
+        "supportedInteractions": [
+          "diagnose",
+          "select",
+          "submit"
+        ],
+        "position": [
+          2.7,
+          0.22,
+          -1.55
+        ],
+        "scale": 1.8,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-3.evidence.3",
+        "label": "证据材料：比较证据与解释边界",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.comparison-boundary",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.task-3.evidence.3",
+        "interactionId": "task.3",
+        "assetId": "image.retry",
+        "assetSource": "kit",
+        "assetType": "image",
+        "semanticRole": "evidence",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -6.35,
+          0.22,
+          -1
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-4.target.1",
+        "label": "目标对象：直接原因与深层原因",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.proximate-deep",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.task-4.target.1",
+        "interactionId": "task.4",
+        "assetId": "image.spinning-jenny",
+        "assetSource": "kit",
+        "assetType": "image",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          4.5,
+          0.22,
+          -1.55
+        ],
+        "scale": 1,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-4.evidence.2",
+        "label": "证据材料：多因素机制链",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.factor-mechanism",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.task-4.evidence.2",
+        "interactionId": "task.4",
+        "assetId": "model.archive-bookcase",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "evidence",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -6.35,
+          0.22,
+          1
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      }
+    ],
+    "ambientEntities": [
+      {
+        "id": "ambient.1",
+        "label": "档案大厅概念图",
+        "role": "landmark",
+        "assetId": "image.archive-hall-backdrop",
+        "category": "environment",
+        "position": [
+          -7.25,
+          0.12,
+          -5
+        ],
+        "semanticRole": "environment",
+        "visualPriority": 4,
+        "assetType": "image",
+        "scale": 1.8
+      }
+    ],
+    "layout": {
+      "grammar": "archive",
+      "coordinateSystem": "threejs-y-up",
+      "bounds": {
+        "x": [
+          -7.6,
+          7.6
+        ],
+        "z": [
+          -6.4,
+          6.4
+        ]
+      },
+      "focal": {
+        "position": [
+          0,
+          1.55,
+          -5.1
+        ],
+        "rotationY": 0.04,
+        "size": [
+          7,
+          3.4,
+          0.14
+        ]
+      },
+      "nodes": [
+        {
+          "entityId": "scene.obj.task-1.target.1",
+          "position": [
+            -4.5,
+            0.22,
+            1.55
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-2.target.1",
+          "position": [
+            -2.7,
+            0.22,
+            1.55
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-2.target.2",
+          "position": [
+            -0.9,
+            0.22,
+            1.55
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-3.target.1",
+          "position": [
+            0.9,
+            0.22,
+            -1.55
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-3.tool.2",
+          "position": [
+            2.7,
+            0.22,
+            -1.55
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-4.target.1",
+          "position": [
+            4.5,
+            0.22,
+            -1.55
+          ],
+          "category": "interactive"
+        }
+      ],
+      "route": {
+        "nodeIds": [
+          "scene.obj.task-1.target.1",
+          "scene.obj.task-2.target.1",
+          "scene.obj.task-2.target.2",
+          "scene.obj.task-3.target.1",
+          "scene.obj.task-3.tool.2",
+          "scene.obj.task-4.target.1"
+        ],
+        "playerStart": [
+          0,
+          0,
+          5.4
+        ],
+        "width": 0.9,
+        "minNodeDistance": 1.8
+      },
+      "cameraFrame": {
+        "mode": "isometric-orthographic-2.5d",
+        "minX": -7.6,
+        "maxX": 7.6,
+        "minZ": -6.4,
+        "maxZ": 6.4,
+        "lookAt": [
+          0,
+          0.35,
+          -1.9
+        ],
+        "aspect": "16:9",
+        "portraitAspect": "9:16",
+        "note": "保留现有 CameraRig；此处只声明可见框与投影安全区。"
+      },
+      "uiSafeArea": {
+        "top": 0.16,
+        "bottom": 0.13,
+        "left": 0.07,
+        "right": 0.07
+      },
+      "projection": {
+        "focalCenterRatio": 0,
+        "focalClearance": 1.92,
+        "note": "投影可读性以 16:9 桌面与 9:16 竖屏的同一相机框检查；不修改 CameraRig。"
+      },
+      "checks": [
+        {
+          "code": "focal-inside-camera-frame",
+          "status": "pass",
+          "detail": "focal 0,1.55,-5.1 必须落在 2.5D 可见区域"
+        },
+        {
+          "code": "focal-visual-center",
+          "status": "pass",
+          "detail": "focal 横向偏移比例 0.00，需 <= 0.34"
+        },
+        {
+          "code": "focal-clearance",
+          "status": "pass",
+          "detail": "教学/交互对象与 focal 的最小间距 1.92，需 >= 0.55"
+        },
+        {
+          "code": "focal-occlusion",
+          "status": "pass",
+          "detail": "focal 前方中央通道无遮挡"
+        },
+        {
+          "code": "entity-bounds",
+          "status": "pass",
+          "detail": "全部实体在可见边界内"
+        },
+        {
+          "code": "entity-overlap",
+          "status": "pass",
+          "detail": "重要实体无投影重叠"
+        },
+        {
+          "code": "route-spacing",
+          "status": "pass",
+          "detail": "路线节点最小间距 1.80，需 >= 1.15"
+        },
+        {
+          "code": "route-clearance",
+          "status": "pass",
+          "detail": "路线节点必须留在中央可走区域，避开侧牌与 UI 安全区"
+        },
+        {
+          "code": "ui-safe-area",
+          "status": "pass",
+          "detail": "HUD 顶部 16%、底部 13%、左右 7% 不放置 focal 与主交互对象"
+        }
+      ]
+    }
+  },
+  "layout": {
+    "grammar": "archive",
+    "coordinateSystem": "threejs-y-up",
+    "bounds": {
+      "x": [
+        -7.6,
+        7.6
+      ],
+      "z": [
+        -6.4,
+        6.4
+      ]
+    },
+    "focal": {
+      "position": [
+        0,
+        1.55,
+        -5.1
+      ],
+      "rotationY": 0.04,
+      "size": [
+        7,
+        3.4,
+        0.14
+      ]
+    },
+    "nodes": [
+      {
+        "entityId": "scene.obj.task-1.target.1",
+        "position": [
+          -4.5,
+          0.22,
+          1.55
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-2.target.1",
+        "position": [
+          -2.7,
+          0.22,
+          1.55
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-2.target.2",
+        "position": [
+          -0.9,
+          0.22,
+          1.55
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-3.target.1",
+        "position": [
+          0.9,
+          0.22,
+          -1.55
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-3.tool.2",
+        "position": [
+          2.7,
+          0.22,
+          -1.55
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-4.target.1",
+        "position": [
+          4.5,
+          0.22,
+          -1.55
+        ],
+        "category": "interactive"
+      }
+    ],
+    "route": {
+      "nodeIds": [
+        "scene.obj.task-1.target.1",
+        "scene.obj.task-2.target.1",
+        "scene.obj.task-2.target.2",
+        "scene.obj.task-3.target.1",
+        "scene.obj.task-3.tool.2",
+        "scene.obj.task-4.target.1"
+      ],
+      "playerStart": [
+        0,
+        0,
+        5.4
+      ],
+      "width": 0.9,
+      "minNodeDistance": 1.8
+    },
+    "cameraFrame": {
+      "mode": "isometric-orthographic-2.5d",
+      "minX": -7.6,
+      "maxX": 7.6,
+      "minZ": -6.4,
+      "maxZ": 6.4,
+      "lookAt": [
+        0,
+        0.35,
+        -1.9
+      ],
+      "aspect": "16:9",
+      "portraitAspect": "9:16",
+      "note": "保留现有 CameraRig；此处只声明可见框与投影安全区。"
+    },
+    "uiSafeArea": {
+      "top": 0.16,
+      "bottom": 0.13,
+      "left": 0.07,
+      "right": 0.07
+    },
+    "projection": {
+      "focalCenterRatio": 0,
+      "focalClearance": 1.92,
+      "note": "投影可读性以 16:9 桌面与 9:16 竖屏的同一相机框检查；不修改 CameraRig。"
+    },
+    "checks": [
+      {
+        "code": "focal-inside-camera-frame",
+        "status": "pass",
+        "detail": "focal 0,1.55,-5.1 必须落在 2.5D 可见区域"
+      },
+      {
+        "code": "focal-visual-center",
+        "status": "pass",
+        "detail": "focal 横向偏移比例 0.00，需 <= 0.34"
+      },
+      {
+        "code": "focal-clearance",
+        "status": "pass",
+        "detail": "教学/交互对象与 focal 的最小间距 1.92，需 >= 0.55"
+      },
+      {
+        "code": "focal-occlusion",
+        "status": "pass",
+        "detail": "focal 前方中央通道无遮挡"
+      },
+      {
+        "code": "entity-bounds",
+        "status": "pass",
+        "detail": "全部实体在可见边界内"
+      },
+      {
+        "code": "entity-overlap",
+        "status": "pass",
+        "detail": "重要实体无投影重叠"
+      },
+      {
+        "code": "route-spacing",
+        "status": "pass",
+        "detail": "路线节点最小间距 1.80，需 >= 1.15"
+      },
+      {
+        "code": "route-clearance",
+        "status": "pass",
+        "detail": "路线节点必须留在中央可走区域，避开侧牌与 UI 安全区"
+      },
+      {
+        "code": "ui-safe-area",
+        "status": "pass",
+        "detail": "HUD 顶部 16%、底部 13%、左右 7% 不放置 focal 与主交互对象"
+      }
+    ]
+  },
+  "blockout": {
+    "stage": "validated",
+    "unit": "meter",
+    "coordinateSystem": "threejs-y-up",
+    "focalBox": {
+      "width": 7,
+      "height": 3.4,
+      "depth": 0.14,
+      "position": [
+        0,
+        1.55,
+        -5.1
+      ],
+      "rotationY": 0.04
+    },
+    "entities": [
+      {
+        "entityId": "scene.obj.kp.context-timeline",
+        "category": "educational",
+        "center": [
+          -6.15,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.kp.evidence-types",
+        "category": "educational",
+        "center": [
+          -4.25,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.kp.proximate-deep",
+        "category": "educational",
+        "center": [
+          -2.25,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.kp.factor-mechanism",
+        "category": "educational",
+        "center": [
+          2.25,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.kp.comparison-boundary",
+        "category": "educational",
+        "center": [
+          4.25,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.task-1.target.1",
+        "category": "interactive",
+        "center": [
+          -4.5,
+          0.57,
+          1.55
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-1.evidence.2",
+        "category": "educational",
+        "center": [
+          6.15,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.task-2.target.1",
+        "category": "interactive",
+        "center": [
+          -2.7,
+          0.57,
+          1.55
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-2.target.2",
+        "category": "interactive",
+        "center": [
+          -0.9,
+          0.57,
+          1.55
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-2.evidence.3",
+        "category": "educational",
+        "center": [
+          -6.35,
+          0.57,
+          -2.8
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.task-3.target.1",
+        "category": "interactive",
+        "center": [
+          0.9,
+          0.57,
+          -1.55
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-3.tool.2",
+        "category": "interactive",
+        "center": [
+          2.7,
+          0.57,
+          -1.55
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-3.evidence.3",
+        "category": "educational",
+        "center": [
+          -6.35,
+          0.57,
+          -1
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.task-4.target.1",
+        "category": "interactive",
+        "center": [
+          4.5,
+          0.57,
+          -1.55
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-4.evidence.2",
+        "category": "educational",
+        "center": [
+          -6.35,
+          0.57,
+          1
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      }
+    ],
+    "route": {
+      "nodeIds": [
+        "scene.obj.task-1.target.1",
+        "scene.obj.task-2.target.1",
+        "scene.obj.task-2.target.2",
+        "scene.obj.task-3.target.1",
+        "scene.obj.task-3.tool.2",
+        "scene.obj.task-4.target.1"
+      ],
+      "width": 0.9,
+      "clearance": 0.55,
+      "playerStart": [
+        0,
+        0,
+        5.4
+      ],
+      "minNodeDistance": 1.8
+    },
+    "camera": {
+      "mode": "isometric-orthographic-2.5d",
+      "minX": -7.6,
+      "maxX": 7.6,
+      "minZ": -6.4,
+      "maxZ": 6.4,
+      "lookAt": [
+        0,
+        0.35,
+        -1.9
+      ],
+      "aspect": "16:9",
+      "portraitAspect": "9:16",
+      "note": "保留现有 CameraRig；此处只声明可见框与投影安全区。"
+    },
+    "uiSafeArea": {
+      "top": 0.16,
+      "bottom": 0.13,
+      "left": 0.07,
+      "right": 0.07
+    },
+    "metrics": {
+      "focalCenterRatio": 0,
+      "focalClearance": 1.92,
+      "entityCount": 15
+    },
+    "checks": [
+      {
+        "code": "focal-inside-camera-frame",
+        "status": "pass",
+        "detail": "focal 0,1.55,-5.1 必须落在 2.5D 可见区域"
+      },
+      {
+        "code": "focal-visual-center",
+        "status": "pass",
+        "detail": "focal 横向偏移比例 0.00，需 <= 0.34"
+      },
+      {
+        "code": "focal-clearance",
+        "status": "pass",
+        "detail": "教学/交互对象与 focal 的最小间距 1.92，需 >= 0.55"
+      },
+      {
+        "code": "focal-occlusion",
+        "status": "pass",
+        "detail": "focal 前方中央通道无遮挡"
+      },
+      {
+        "code": "entity-bounds",
+        "status": "pass",
+        "detail": "全部实体在可见边界内"
+      },
+      {
+        "code": "entity-overlap",
+        "status": "pass",
+        "detail": "重要实体无投影重叠"
+      },
+      {
+        "code": "route-spacing",
+        "status": "pass",
+        "detail": "路线节点最小间距 1.80，需 >= 1.15"
+      },
+      {
+        "code": "route-clearance",
+        "status": "pass",
+        "detail": "路线节点必须留在中央可走区域，避开侧牌与 UI 安全区"
+      },
+      {
+        "code": "ui-safe-area",
+        "status": "pass",
+        "detail": "HUD 顶部 16%、底部 13%、左右 7% 不放置 focal 与主交互对象"
+      }
+    ],
+    "assetAssembly": "allowed-after-blockout"
+  },
+  "taskBindings": [
+    {
+      "taskId": "task.1",
+      "levelId": "level.1",
+      "interactionType": "classification",
+      "mode": "exploration",
+      "focalObjectId": "obj.kp.actors-institutions",
+      "primaryObjectIds": [
+        "obj.kp.context-timeline",
+        "obj.kp.actors-institutions",
+        "obj.kp.evidence-types",
+        "obj.task-1.target.1",
+        "obj.task-1.evidence.2"
+      ],
+      "feedbackObjectIds": [],
+      "sceneObjectIds": [
+        "scene.obj.kp.actors-institutions",
+        "scene.obj.kp.context-timeline",
+        "scene.obj.kp.evidence-types",
+        "scene.obj.task-1.target.1",
+        "scene.obj.task-1.evidence.2"
+      ],
+      "propIds": [
+        "prop.task",
+        "prop.error"
+      ],
+      "executionStatus": "planned",
+      "bindingStatus": "bound",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "labels",
+          "summary"
+        ],
+        "properties": {
+          "labels": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 8,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "itemId",
+                "label",
+                "reason"
+              ],
+              "properties": {
+                "itemId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 8,
+                  "maxLength": 300
+                }
+              }
+            }
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 400
+          }
+        }
+      },
+      "action": "classify",
+      "actions": [
+        "classify",
+        "multi-select"
+      ],
+      "submitAction": "submit",
+      "validationRef": "classify.labels",
+      "stateTransition": {
+        "initial": "ready",
+        "onSuccess": "completed",
+        "onFailure": "retry"
+      },
+      "feedbackRef": "feedback.task.1",
+      "evidenceFields": [
+        "labels",
+        "summary"
+      ]
+    },
+    {
+      "taskId": "task.2",
+      "levelId": "level.1",
+      "interactionType": "matching",
+      "mode": "exploration",
+      "focalObjectId": "obj.kp.actors-institutions",
+      "primaryObjectIds": [
+        "obj.task-2.target.1",
+        "obj.task-2.target.2",
+        "obj.task-2.evidence.3"
+      ],
+      "feedbackObjectIds": [],
+      "sceneObjectIds": [
+        "scene.obj.task-2.target.1",
+        "scene.obj.task-2.target.2",
+        "scene.obj.task-2.evidence.3"
+      ],
+      "propIds": [],
+      "executionStatus": "planned",
+      "bindingStatus": "bound",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "pairs",
+          "rationale"
+        ],
+        "properties": {
+          "pairs": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 8,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "leftId",
+                "rightId"
+              ],
+              "properties": {
+                "leftId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                },
+                "rightId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                }
+              }
+            }
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 400
+          }
+        }
+      },
+      "action": "compare",
+      "actions": [
+        "compare",
+        "select"
+      ],
+      "submitAction": "submit",
+      "validationRef": "submit.payload",
+      "stateTransition": {
+        "initial": "ready",
+        "onSuccess": "completed",
+        "onFailure": "retry"
+      },
+      "feedbackRef": "feedback.task.2",
+      "evidenceFields": [
+        "pairs",
+        "rationale"
+      ]
+    },
+    {
+      "taskId": "task.3",
+      "levelId": "level.2",
+      "interactionType": "diagnosis",
+      "mode": "challenge",
+      "focalObjectId": "obj.kp.actors-institutions",
+      "primaryObjectIds": [
+        "obj.kp.proximate-deep",
+        "obj.kp.factor-mechanism",
+        "obj.kp.comparison-boundary",
+        "obj.task-3.target.1",
+        "obj.task-3.tool.2",
+        "obj.task-3.evidence.3"
+      ],
+      "feedbackObjectIds": [],
+      "sceneObjectIds": [
+        "scene.obj.kp.proximate-deep",
+        "scene.obj.kp.factor-mechanism",
+        "scene.obj.kp.comparison-boundary",
+        "scene.obj.task-3.target.1",
+        "scene.obj.task-3.tool.2",
+        "scene.obj.task-3.evidence.3"
+      ],
+      "propIds": [],
+      "executionStatus": "planned",
+      "bindingStatus": "bound",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "hypothesisId",
+          "checks",
+          "fix",
+          "retest"
+        ],
+        "properties": {
+          "hypothesisId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "checks": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 300
+            },
+            "minItems": 1,
+            "maxItems": 5
+          },
+          "fix": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 300
+          },
+          "retest": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 300
+          }
+        }
+      },
+      "action": "diagnose",
+      "actions": [
+        "diagnose",
+        "select",
+        "submit"
+      ],
+      "submitAction": "submit",
+      "validationRef": "submit.payload",
+      "stateTransition": {
+        "initial": "ready",
+        "onSuccess": "completed",
+        "onFailure": "retry"
+      },
+      "feedbackRef": "feedback.task.3",
+      "evidenceFields": [
+        "hypothesisId",
+        "checks",
+        "fix",
+        "retest"
+      ]
+    },
+    {
+      "taskId": "task.4",
+      "levelId": "level.2",
+      "interactionType": "challenge",
+      "mode": "challenge",
+      "focalObjectId": "obj.kp.actors-institutions",
+      "primaryObjectIds": [
+        "obj.task-4.target.1",
+        "obj.task-4.evidence.2"
+      ],
+      "feedbackObjectIds": [],
+      "sceneObjectIds": [
+        "scene.obj.task-4.target.1",
+        "scene.obj.task-4.evidence.2"
+      ],
+      "propIds": [],
+      "executionStatus": "planned",
+      "bindingStatus": "bound",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "answer",
+          "work",
+          "explanation"
+        ],
+        "properties": {
+          "answer": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "work": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 800
+          },
+          "explanation": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          }
+        }
+      },
+      "action": "submit",
+      "actions": [
+        "submit",
+        "explain"
+      ],
+      "submitAction": "submit",
+      "validationRef": "submit.payload",
+      "stateTransition": {
+        "initial": "ready",
+        "onSuccess": "completed",
+        "onFailure": "retry"
+      },
+      "feedbackRef": "feedback.task.4",
+      "evidenceFields": [
+        "answer",
+        "work",
+        "explanation"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "model.alu-module",
+      "assetType": "model",
+      "semanticRole": "prop",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "",
+      "label": "算术逻辑单元模组",
+      "purpose": "CPU 运算工位。学生核对 ADD 或 SUB 操作，从寄存器组接收操作数并验证运算输出。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.register-bank",
+      "assetType": "model",
+      "semanticRole": "prop",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "",
+      "label": "四槽寄存器组",
+      "purpose": "CPU 译码读数工位。学生根据指令识别两个源寄存器，依次读数，将读取记录送往运算单元。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.archive-bookcase",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "compatibleGrammar": [
+        "archive"
+      ],
+      "compatibleBiome": [
+        "historical",
+        "interior"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "compare",
+        "annotate"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "kit.archive",
+      "label": "闭架书柜",
+      "purpose": "档案馆靠墙陈列卷宗的封闭书柜。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.archive-bookcase-open",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "compatibleGrammar": [
+        "archive"
+      ],
+      "compatibleBiome": [
+        "historical",
+        "interior"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "compare",
+        "annotate"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "kit.archive",
+      "label": "开架书柜",
+      "purpose": "可展示书脊与卷宗的开架书柜。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.archive-books",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "compatibleGrammar": [
+        "archive"
+      ],
+      "compatibleBiome": [
+        "historical",
+        "interior"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "compare",
+        "annotate"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "kit.archive",
+      "label": "卷宗书堆",
+      "purpose": "桌面或地面上的成摞书籍与卷宗。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.archive-desk",
+      "assetType": "model",
+      "semanticRole": "tool",
+      "compatibleGrammar": [
+        "archive"
+      ],
+      "compatibleBiome": [
+        "historical",
+        "interior"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "set-parameter",
+        "run",
+        "adjust",
+        "compare",
+        "annotate"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 0.9,
+      "kit": "kit.archive",
+      "label": "阅览长桌",
+      "purpose": "档案馆里供阅读、摘录和对照材料的阅览桌。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.archive-chair",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "compatibleGrammar": [
+        "archive"
+      ],
+      "compatibleBiome": [
+        "historical",
+        "interior"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "compare",
+        "annotate"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 0.9,
+      "kit": "kit.archive",
+      "label": "阅览椅",
+      "purpose": "与阅览桌配套的木椅。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.archive-lamp",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "compatibleGrammar": [
+        "archive"
+      ],
+      "compatibleBiome": [
+        "historical",
+        "interior"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "compare",
+        "annotate",
+        "observe",
+        "highlight"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "kit.archive",
+      "label": "阅览台灯",
+      "purpose": "阅览桌上的暖光台灯。",
+      "kind": "model"
+    },
+    {
+      "assetId": "image.checkmark",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "observe",
+        "inspect"
+      ],
+      "visualStyle": "concept backdrop",
+      "scale": 1,
+      "kit": "",
+      "label": "完成勾选图标",
+      "purpose": "标记学习证据已收集或任务已完成。适合与简短的证据说明并排。",
+      "kind": "image"
+    },
+    {
+      "assetId": "image.index-pages",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "observe",
+        "inspect"
+      ],
+      "visualStyle": "concept backdrop",
+      "scale": 1.8,
+      "kit": "",
+      "label": "索引页工作台插画",
+      "purpose": "表现分层索引页的空间关系，用作数据库关卡的封面或背景。真实键值和路径由关卡实时绘制。",
+      "kind": "image"
+    },
+    {
+      "assetId": "image.retry",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "observe",
+        "inspect"
+      ],
+      "visualStyle": "concept backdrop",
+      "scale": 1,
+      "kit": "",
+      "label": "待修正叉号图标",
+      "purpose": "标记当前选择需要检查。与下一步修正提示并排。",
+      "kind": "image"
+    },
+    {
+      "assetId": "image.spinning-jenny",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "observe",
+        "inspect"
+      ],
+      "visualStyle": "concept backdrop",
+      "scale": 1,
+      "kit": "",
+      "label": "1836 年珍妮纺纱机版画",
+      "purpose": "工业革命观察卡，可请学生从图中找出多锭纺纱的线索。版画表现珍妮纺纱机的改进机型。",
+      "kind": "image"
+    },
+    {
+      "assetId": "image.archive-hall-backdrop",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "archive"
+      ],
+      "compatibleBiome": [
+        "historical",
+        "interior"
+      ],
+      "supportedInteractions": [
+        "observe",
+        "inspect",
+        "compare",
+        "annotate"
+      ],
+      "visualStyle": "concept",
+      "scale": 1.8,
+      "kit": "kit.archive",
+      "label": "档案大厅概念图",
+      "purpose": "档案馆场景的整体基调参考：书架、阅览桌、暖光。",
+      "kind": "image"
+    }
+  ],
+  "quality": {
+    "ok": true,
+    "status": "review",
+    "errors": [],
+    "warnings": [
+      {
+        "code": "all-nonplayable",
+        "message": "当前所有任务仍为 planned/unsupported；场景可展示但不可冒充可玩",
+        "detail": ""
+      }
+    ],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "learning-design-ref",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "game-design-ref",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "grammar",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "focal-renderer",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "focal-data",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "focal-binding",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "entity-coverage",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "entity-refs",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "task-bindings",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "composition",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "props",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "assets",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "kit",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "layout",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "blockout",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "no-renderer-leak",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "no-game-internals",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "execution-honesty",
+        "status": "pass",
+        "detail": ""
+      }
+    ],
+    "stats": {
+      "entities": 16,
+      "educational": 10,
+      "interactive": 6,
+      "feedback": 0,
+      "environment": 0,
+      "decoration": 0,
+      "props": 3,
+      "assets": 13
+    }
+  },
+  "provenance": {
+    "generator": "scene-design-compiler",
+    "generationMode": "llm",
+    "model": "deepseek-v4.1-flash",
+    "generatedAt": "2026-12-05T18:45:07.754Z",
+    "blockoutBeforeAssets": true,
+    "note": "先校验 blockout，再按 Grammar 兼容性装配 Kit；缺资产时保留程序化几何体。"
+  },
+  "compatibility": {
+    "renderer": "game-vite/KnowledgeGame",
+    "gameSpecCompiler": "lib/game-spec.js",
+    "cameraRig": "unchanged",
+    "interactionEngine": "unchanged"
+  }
+}

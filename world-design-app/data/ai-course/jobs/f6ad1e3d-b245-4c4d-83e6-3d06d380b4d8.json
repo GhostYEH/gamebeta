@@ -1,0 +1,519 @@
+{
+  "id": "f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+  "status": "done",
+  "stage": null,
+  "progress": {
+    "done": 7,
+    "total": 7
+  },
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 23036
+    },
+    {
+      "name": "world-compose",
+      "status": "done",
+      "ms": 23326
+    },
+    {
+      "name": "schema-validation",
+      "status": "done",
+      "ms": 94
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "done",
+      "ms": 99
+    },
+    {
+      "name": "quality-control",
+      "status": "done",
+      "ms": 204
+    },
+    {
+      "name": "publish",
+      "status": "done",
+      "ms": 139
+    },
+    {
+      "name": "token-summary",
+      "status": "done",
+      "ms": 86
+    }
+  ],
+  "result": {
+    "ok": true,
+    "runId": "e51ea95a-8056-4a16-ba15-fb624c61d66a",
+    "pipelineVersion": "ai-learning-loop/1.4.0",
+    "generatedAt": "2026-12-06T09:45:00.514Z",
+    "startedAt": "2026-12-06T09:44:13.466Z",
+    "elapsedMs": 46984,
+    "cached": false,
+    "cacheKey": "1aef9b7939363e941ae566a3e2e44d5c30ae14c5621a701cae6a40eb12b24a14",
+    "courseId": "course.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+    "courseName": "历史课：怎样比较私人日记与官方档案，并核实同一个历史事件？",
+    "subject": "历史",
+    "subjectArea": "history",
+    "educationLevel": "general",
+    "worldId": "world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+    "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+    "worldRevision": 0,
+    "generationMode": "ai",
+    "aiUsed": true,
+    "llm": {
+      "status": "done",
+      "used": true,
+      "model": "deepseek-v4.1-flash",
+      "provider": "gateway",
+      "latencyMs": null,
+      "httpStatus": null,
+      "usage": {
+        "inputTokens": 77,
+        "outputTokens": 875
+      },
+      "errorCode": null
+    },
+    "coverage": {
+      "total": 3,
+      "bound": 3,
+      "pendingExpansion": 0,
+      "optionalSkipped": 0,
+      "excluded": 0,
+      "complete": true
+    },
+    "teaching": {
+      "lessonCount": 5,
+      "source": "model",
+      "mainLesson": {
+        "title": "日记与档案互证",
+        "practice": "classification",
+        "model": null
+      },
+      "experiments": []
+    },
+    "mapDesign": {
+      "source": "map-agent",
+      "version": "course-map/1.0",
+      "roadKit": "campus",
+      "rationale": "采用由北向南的单向递进动线：报到亭入口朝南，正对分类馆北入口；分类馆完成私人日记与官方档案",
+      "fallbackReason": null,
+      "sites": [
+        {
+          "role": "entry",
+          "kit": "pavilion",
+          "entrance": "south",
+          "grid": [
+            0,
+            -1
+          ],
+          "name": "互证任务报到亭"
+        },
+        {
+          "role": "practice",
+          "kit": "archive",
+          "entrance": "north",
+          "grid": [
+            0,
+            0
+          ],
+          "name": "日记与档案分类馆"
+        },
+        {
+          "role": "review",
+          "kit": "studio",
+          "entrance": "north",
+          "grid": [
+            0,
+            2
+          ],
+          "name": "证据可信度研判室"
+        }
+      ],
+      "links": [
+        [
+          "entry",
+          "practice"
+        ],
+        [
+          "practice",
+          "review"
+        ]
+      ],
+      "buildings": 3,
+      "paths": 2,
+      "roadTiles": 20
+    },
+    "template": "tpl.historic",
+    "templateConfidence": 0.7707,
+    "capacity": {
+      "knowledgeSlots": 4,
+      "slotCapacity": 2,
+      "totalCapacity": 7,
+      "requiredSlots": 2,
+      "requiredPoints": 3,
+      "overflowPoints": 0
+    },
+    "overflow": false,
+    "expansionSuggestions": [],
+    "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+    "bundlePath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\bundle.json",
+    "artifactPaths": {
+      "courseSpec": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\course-spec.json",
+      "learningDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\learning-design.json",
+      "templateSelection": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\template-selection.json",
+      "gameDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\game-design.json",
+      "mapPlan": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\map-plan.json",
+      "bindings": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\bindings.json",
+      "bundle": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\bundle.json",
+      "assetReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\asset-report.json",
+      "qualityReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\quality-report.json",
+      "gateReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\gate-report.json",
+      "coverage": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\coverage.json",
+      "tokenReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\token-report.json",
+      "tokenLedger": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\token-ledger.jsonl"
+    },
+    "counts": {
+      "chapters": 1,
+      "knowledgePoints": 3,
+      "learningObjectives": 2,
+      "regions": 3,
+      "npcs": 5,
+      "quests": 1,
+      "activities": 11,
+      "assets": 21
+    },
+    "validation": {
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "errorsList": []
+    },
+    "assets": {
+      "ok": true,
+      "resolvedRate": 1,
+      "missing": 0,
+      "totalRefs": 69
+    },
+    "quality": {
+      "ok": true,
+      "gateFail": 0,
+      "advisoryFail": 0,
+      "pass": 11,
+      "warn": 2,
+      "fail": 0,
+      "unavailable": null,
+      "score": 0.9231,
+      "visualAuditRequired": true,
+      "programmaticOnly": true,
+      "coverage": {
+        "total": 3,
+        "bound": 3,
+        "pendingExpansion": 0,
+        "optionalSkipped": 0,
+        "excluded": 0,
+        "complete": true
+      },
+      "dualGate": {
+        "programmatic": {
+          "ok": true,
+          "gateFail": 0,
+          "advisoryFail": 0,
+          "pass": 11,
+          "warn": 2,
+          "fail": 0
+        },
+        "visual": {
+          "ok": null,
+          "status": "available",
+          "level": null,
+          "source": {
+            "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+            "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+            "bytes": 50311,
+            "mtime": "2026-12-06T05:09:48.000Z",
+            "machineReadableLevel": false
+          },
+          "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+        },
+        "overall": "programmatic-pass/visual-pending",
+        "statement": "程序化检查与视觉审查是两道独立门禁；programmatic 通过不等于美术通过"
+      },
+      "programmatic": {
+        "ok": true,
+        "gateFail": 0,
+        "advisoryFail": 0,
+        "pass": 11,
+        "warn": 2,
+        "fail": 0
+      },
+      "visualAudit": {
+        "ok": null,
+        "status": "available",
+        "level": null,
+        "source": {
+          "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+          "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+          "bytes": 50311,
+          "mtime": "2026-12-06T05:09:48.000Z",
+          "machineReadableLevel": false
+        },
+        "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+      }
+    },
+    "tokenSummary": {
+      "calls": 9,
+      "inputTokens": 976,
+      "outputTokens": 6208,
+      "cachedTokens": 0,
+      "retryTokens": 0,
+      "estimatedCost": null,
+      "totalLatencyMs": null,
+      "status": "ok",
+      "currency": "CNY",
+      "pricing": "unavailable",
+      "stages": 7,
+      "byStage": {
+        "first-world-generation": {
+          "calls": 9,
+          "inputTokens": 976,
+          "outputTokens": 6208,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-chapter": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-region": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "existing-region-edit": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "re-entry": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "course-switch": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "unmapped": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        }
+      },
+      "byCategory": {
+        "first-world-generation": {
+          "calls": 9,
+          "inputTokens": 976,
+          "outputTokens": 6208,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-chapter": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-region": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "existing-region-edit": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "re-entry": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "course-switch": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "unmapped": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        }
+      },
+      "byStatus": {
+        "ok": 2,
+        "blocked": 0,
+        "unavailable": 0,
+        "deterministic": 6
+      },
+      "byMode": {
+        "deterministic": 0,
+        "ai": 9,
+        "hybrid": 0
+      },
+      "costEstimate": {
+        "available": false,
+        "currency": "CNY",
+        "amount": null,
+        "reason": "no-pricing-table"
+      },
+      "blockedCount": 0,
+      "unavailableCount": 0,
+      "deterministicCount": 6
+    },
+    "progressPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\progress.json",
+    "published": true,
+    "publishRecord": {
+      "worldId": "world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+      "title": "日记与档案互证 · 学习世界",
+      "courseId": "course.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.course.entry",
+        "spawnId": "spawn.player.start",
+        "position": [
+          -3.9,
+          0.08,
+          -9
+        ],
+        "facing": [
+          1,
+          0,
+          0
+        ]
+      },
+      "manifestCount": 21,
+      "bundlePath": "data/bundle.world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.json",
+      "publishedAt": "2026-12-06T09:45:00.393Z"
+    },
+    "warnings": [
+      "CourseSpec 标记缺失信息 3 条（未编造补齐）"
+    ],
+    "stages": [
+      {
+        "name": "course-parse",
+        "status": "done",
+        "ms": 23036,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\topic.txt --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8 --json --use-llm --course-name 历史课：怎样比较私人日记与官方档案，并核实同一个历史事件？ --course-id course.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8 --duration 20 --topic-only --make-playable",
+        "cached": false
+      },
+      {
+        "name": "world-compose",
+        "status": "done",
+        "ms": 23326,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\course-spec.json --learning-design G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\learning-design.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8 --json --world-id world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8 --playable-lesson G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\playable-lesson.json --map-agent --chapter-id chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+        "cached": false
+      },
+      {
+        "name": "schema-validation",
+        "status": "done",
+        "ms": 94,
+        "exitCode": 0,
+        "command": "node architecture/schema/validate-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\bundle.json --json",
+        "cached": false,
+        "detail": {
+          "ok": true,
+          "errors": 0,
+          "warnings": 0
+        }
+      },
+      {
+        "name": "asset-retrieval",
+        "status": "done",
+        "ms": 99,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/asset/asset-retriever.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\asset-report.json --json",
+        "cached": false
+      },
+      {
+        "name": "quality-control",
+        "status": "done",
+        "ms": 204,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/quality/quality-control.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\quality-report.json --json",
+        "cached": false
+      },
+      {
+        "name": "publish",
+        "status": "done",
+        "ms": 139,
+        "exitCode": 0,
+        "command": "node godot-client/tools/publish-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\bundle.json",
+        "cached": false
+      },
+      {
+        "name": "token-summary",
+        "status": "done",
+        "ms": 86,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/token/token-cost.mjs --ledger G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\token-ledger.jsonl --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\token-report.json --json",
+        "cached": false
+      }
+    ]
+  },
+  "error": null,
+  "failedStage": null,
+  "createdAt": "2026-12-06T09:44:13.215Z",
+  "updatedAt": "2026-12-06T09:45:00.535Z",
+  "mode": "ai",
+  "kind": "generate",
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+  "uploadPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8\\topic.txt",
+  "worldId": "world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+  "courseName": "历史课：怎样比较私人日记与官方档案，并核实同一个历史事件？",
+  "godotUrl": "/play/index.html?world=world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8"
+}

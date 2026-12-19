@@ -1,0 +1,54 @@
+{
+  "courseId": "course.sample",
+  "courseName": "未命名课程",
+  "chapters": 1,
+  "topics": 0,
+  "objectives": 0,
+  "structureReady": false,
+  "usableForWorldGeneration": false,
+  "missingInformation": [
+    {
+      "field": "chapters[0].learningObjectives",
+      "reason": "本章资料未给出可回指原文的学习目标，需人工补充。",
+      "chapterId": "chap.course-sample.1"
+    },
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    },
+    {
+      "field": "assessmentRequirements",
+      "reason": "资料中未出现练习/考核/评价要求条目。"
+    },
+    {
+      "field": "topics",
+      "reason": "仅识别到 0 个有资料支撑的知识点，低于知识槽最低建议数量。"
+    }
+  ],
+  "warnings": [],
+  "deterministic": true,
+  "llmUsed": false,
+  "llmStatus": "deterministic",
+  "validation": {
+    "courseSpecOk": true,
+    "courseSpecErrors": [],
+    "planSchemaOk": false,
+    "planSchemaErrors": [
+      "learningPlanV2.knowledgePoints 数量超出范围"
+    ],
+    "designPlanOk": false,
+    "designPlanErrors": [
+      "learningPlan.knowledgePoints 数量超出范围"
+    ]
+  },
+  "audit": {
+    "status": "fail",
+    "errors": 3,
+    "warnings": 2,
+    "checks": 21
+  }
+}

@@ -1,0 +1,423 @@
+{
+  "designVersion": "1.0",
+  "contract": "learning-design",
+  "designId": "ld-ed9bcc9b6bd6",
+  "basicInformation": {
+    "subject": "物理学",
+    "subjectArea": "natural-science",
+    "topic": "物理课：为什么改变摆长会改变单摆周期？",
+    "targetAudience": "终身学习者",
+    "audienceCode": "lifelong",
+    "difficulty": 3,
+    "estimatedDuration": 20,
+    "learningScope": {
+      "includes": [
+        "第1章 主题讲解与应用",
+        "周期公式：摆长在根号内",
+        "动力学原因：回复力随摆长变化",
+        "成立条件与实验验证"
+      ],
+      "excludes": []
+    },
+    "language": "zh-CN"
+  },
+  "prerequisiteGaps": [],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.1",
+      "description": "对照教材原文，识别「周期公式：摆长在根号内」、「动力学原因：回复力随摆长变化」、「成立条件与实验验证」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "understand",
+      "expectedEvidence": "提交能说明「周期公式：摆长在根号内」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [],
+      "knowledgePointIds": [
+        "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t1",
+        "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t2",
+        "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t3"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ]
+    }
+  ],
+  "knowledgeStructure": [
+    {
+      "knowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t1",
+      "title": "周期公式：摆长在根号内",
+      "explanation": "单摆周期 \\(T=2\\pi\\sqrt{L/g}\\)。摆长 \\(L\\) 在根号内，所以 \\(L\\) 增大时 \\(T\\) 按 \\(\\sqrt{L}\\) 的比例增大；\\(L\\) 减小则周期缩短。改变摆长必然改变周期。",
+      "keyConcepts": [
+        "周期公式：摆长在根号内",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t2",
+          "type": "part-of",
+          "description": "动力学原因：回复力随摆长变化 与 周期公式：摆长在根号内 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "parameter",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「周期公式：摆长在根号内」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "单摆周期 \\(T=2\\pi\\sqrt{L/g}\\)。摆长 \\(L\\) 在根号内，所以 \\(L\\) 增大时 \\(T\\) 按 \\(\\sqrt{L}\\) 的比例增大；\\(L\\) 减小则周期缩短。改变摆长必然改变周期。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t2",
+      "title": "动力学原因：回复力随摆长变化",
+      "explanation": "小角度下，重力切向分力提供回复力，近似 \\(F\\approx -mg\\theta\\)，而 \\(\\theta\\approx x/L\\)，故 \\(a\\approx -(g/L)x\\)。摆长改变会改变回复加速度与位移的比例，从而改变周期。",
+      "keyConcepts": [
+        "动力学原因：回复力随摆长变化",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t1"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t3",
+          "type": "part-of",
+          "description": "成立条件与实验验证 与 动力学原因：回复力随摆长变化 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「动力学原因：回复力随摆长变化」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "小角度下，重力切向分力提供回复力，近似 \\(F\\approx -mg\\theta\\)，而 \\(\\theta\\approx x/L\\)，故 \\(a\\approx -(g/L)x\\)。摆长改变会改变回复加速度与位移的比例，从而改变周期。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t3",
+      "title": "成立条件与实验验证",
+      "explanation": "该结论要求摆角很小（如小于 \\(5^\\circ\\)），且摆长取悬点到摆球质心的距离；周期与摆球质量无关。课堂可用不同摆长测多次全振动求周期，验证 \\(T\\propto\\sqrt{L}\\)。",
+      "keyConcepts": [
+        "成立条件与实验验证",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t2"
+      ],
+      "relationships": [],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "procedure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「成立条件与实验验证」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "该结论要求摆角很小（如小于 \\(5^\\circ\\)），且摆长取悬点到摆球质心的距离；周期与摆球质量无关。课堂可用不同摆长测多次全振动求周期，验证 \\(T\\propto\\sqrt{L}\\)。"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconceptionId": "goal.1.m1",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t1",
+      "description": "把「周期公式：摆长在根号内」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「周期公式：摆长在根号内」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.1.m2",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t1",
+      "description": "混淆「周期公式：摆长在根号内」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「周期公式：摆长在根号内」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    }
+  ],
+  "teachingContent": {
+    "conceptExplanations": [
+      {
+        "knowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t1",
+        "text": "单摆周期 \\(T=2\\pi\\sqrt{L/g}\\)。摆长 \\(L\\) 在根号内，所以 \\(L\\) 增大时 \\(T\\) 按 \\(\\sqrt{L}\\) 的比例增大；\\(L\\) 减小则周期缩短。改变摆长必然改变周期。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t2",
+        "text": "小角度下，重力切向分力提供回复力，近似 \\(F\\approx -mg\\theta\\)，而 \\(\\theta\\approx x/L\\)，故 \\(a\\approx -(g/L)x\\)。摆长改变会改变回复加速度与位移的比例，从而改变周期。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t3",
+        "text": "该结论要求摆角很小（如小于 \\(5^\\circ\\)），且摆长取悬点到摆球质心的距离；周期与摆球质量无关。课堂可用不同摆长测多次全振动求周期，验证 \\(T\\propto\\sqrt{L}\\)。"
+      }
+    ],
+    "formulasAndRules": [],
+    "workedExamples": [
+      {
+        "knowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t1",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t2",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t3",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      }
+    ],
+    "connections": [
+      {
+        "fromKnowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t1",
+        "toKnowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t2",
+        "type": "part-of",
+        "description": "动力学原因：回复力随摆长变化 与 周期公式：摆长在根号内 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t1",
+        "toKnowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t2",
+        "type": "prerequisite",
+        "description": "先修知识：周期公式：摆长在根号内"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t2",
+        "toKnowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t3",
+        "type": "part-of",
+        "description": "成立条件与实验验证 与 动力学原因：回复力随摆长变化 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t2",
+        "toKnowledgePointId": "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t3",
+        "type": "prerequisite",
+        "description": "先修知识：动力学原因：回复力随摆长变化"
+      }
+    ],
+    "keyTips": [
+      {
+        "objectiveId": "goal.1",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.1",
+        "text": "对照定义句中的关键词逐项核对。"
+      }
+    ]
+  },
+  "assessmentDesign": [
+    {
+      "assessmentId": "ab.goal.1",
+      "objectiveId": "goal.1",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「周期公式：摆长在根号内」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 周期公式：摆长在根号内 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t1",
+        "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t2",
+        "kp.course-topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1.t3"
+      ],
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    }
+  ],
+  "quality": {
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "designId=ld-ed9bcc9b6bd6"
+      },
+      {
+        "id": "ids.unique",
+        "status": "pass",
+        "detail": "3 个知识点、1 个目标"
+      },
+      {
+        "id": "refs.integrity",
+        "status": "pass",
+        "detail": "引用完整"
+      },
+      {
+        "id": "prerequisites.dag",
+        "status": "pass",
+        "detail": "先修关系无环且顺序合理"
+      },
+      {
+        "id": "objectives.prerequisites",
+        "status": "pass",
+        "detail": "目标先修顺序合理"
+      },
+      {
+        "id": "objectives.verifiable",
+        "status": "pass",
+        "detail": "1 个目标均含可观察动作与证据要求"
+      },
+      {
+        "id": "knowledge.fields",
+        "status": "pass",
+        "detail": "关键概念与掌握证据已检查"
+      },
+      {
+        "id": "knowledge.connected",
+        "status": "pass",
+        "detail": "3 个节点、6 条边、1 个连通分量"
+      },
+      {
+        "id": "knowledge.duplicates",
+        "status": "pass",
+        "detail": "重复对：0"
+      },
+      {
+        "id": "knowledge.count",
+        "status": "pass",
+        "detail": "3 个知识点，平均 6.7 分钟/个"
+      },
+      {
+        "id": "knowledge.depth-fit",
+        "status": "pass",
+        "detail": "平均 3 / 最高 3，上限 5"
+      },
+      {
+        "id": "misconceptions.quality",
+        "status": "pass",
+        "detail": "2 条误解"
+      },
+      {
+        "id": "assessment.aligned",
+        "status": "pass",
+        "detail": "1 个考核与 1 个目标一一对应"
+      },
+      {
+        "id": "teaching.complete",
+        "status": "pass",
+        "detail": "3 条概念解释、3 组示例、4 条联系"
+      },
+      {
+        "id": "subject.consistency",
+        "status": "pass",
+        "detail": "本学科方法命中 1 个知识点；最强外部学科 education 主题词命中 1 个"
+      },
+      {
+        "id": "formulas.fit",
+        "status": "pass",
+        "detail": "0 条公式通过结构检查"
+      },
+      {
+        "id": "source.grounding",
+        "status": "pass",
+        "detail": "3/3 个知识点可追溯到原文"
+      },
+      {
+        "id": "scope.present",
+        "status": "pass",
+        "detail": "包含 4 项，排除 0 项"
+      },
+      {
+        "id": "prerequisite.gaps",
+        "status": "pass",
+        "detail": "未发现外部先修缺口"
+      },
+      {
+        "id": "audience.fit",
+        "status": "pass",
+        "detail": "终身学习者 / 20 分钟"
+      },
+      {
+        "id": "compatibility.plan-v2",
+        "status": "pass",
+        "detail": "3 个知识点、1 个目标与 V2 完全一致"
+      }
+    ],
+    "stats": {
+      "subjectFamily": "physics",
+      "knowledgePoints": 3,
+      "objectives": 1,
+      "misconceptions": 2,
+      "assessments": 1,
+      "formulas": 0,
+      "rules": 0,
+      "relationships": 2,
+      "prerequisiteEdges": 2,
+      "connections": 4,
+      "sourceRefs": 3,
+      "sourceCoverage": 1,
+      "graphComponents": 1,
+      "duplicatePairs": 0,
+      "difficultyMean": 3,
+      "difficultyMax": 3
+    }
+  },
+  "provenance": {
+    "sourceMode": "material",
+    "sourceChars": 444,
+    "generatedAt": "2026-12-06T09:44:18.619Z",
+    "model": "plan-projection",
+    "planVersion": 2,
+    "projection": "native",
+    "derivedFields": []
+  },
+  "compatibility": {
+    "planVersion": 2,
+    "planSchema": "learning-plan-v2",
+    "idSchemes": {
+      "knowledgePoint": "kp.*",
+      "objective": "goal.N",
+      "assessment": "ab.goal.N",
+      "misconception": "goal.N.mK"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "total": 3,
+  "bound": 3,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t1",
+      "title": "定量关系",
+      "kind": "relation",
+      "status": "bound",
+      "slotId": "slot.lab.a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "chapterId": "chap.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.1"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t2",
+      "title": "对照实验控制",
+      "kind": "procedure",
+      "status": "bound",
+      "slotId": "slot.lab.b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "chapterId": "chap.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.1"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.t3",
+      "title": "误差与图像分析",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.lab.b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "chapterId": "chap.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.1"
+    }
+  ]
+}

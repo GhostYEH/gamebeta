@@ -1,0 +1,617 @@
+{
+  "designVersion": "1.0",
+  "contract": "learning-design",
+  "designId": "ld-b1767f8fe1f4",
+  "basicInformation": {
+    "subject": "计算机科学",
+    "subjectArea": "computer-science",
+    "topic": "二分查找的适用条件与区间更新",
+    "targetAudience": "终身学习者",
+    "audienceCode": "lifelong",
+    "difficulty": 3,
+    "estimatedDuration": 45,
+    "learningScope": {
+      "includes": [
+        "第1章 主题讲解与应用",
+        "二分查找的有序性前提",
+        "单调性与二段性判定条件",
+        "闭区间与半开区间的写法",
+        "中点计算与溢出防范",
+        "边界收缩的正确性维护"
+      ],
+      "excludes": []
+    },
+    "language": "zh-CN"
+  },
+  "prerequisiteGaps": [],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.1",
+      "description": "对照教材原文，识别「二分查找的有序性前提」、「单调性与二段性判定条件」、「闭区间与半开区间的写法」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "understand",
+      "expectedEvidence": "提交能说明「二分查找的有序性前提」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [],
+      "knowledgePointIds": [
+        "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t1",
+        "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t2",
+        "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t3"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ]
+    },
+    {
+      "objectiveId": "goal.2",
+      "description": "对照教材原文，识别「中点计算与溢出防范」、「边界收缩的正确性维护」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "understand",
+      "expectedEvidence": "提交能说明「中点计算与溢出防范」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t4",
+        "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t5"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.2.m1",
+        "goal.2.m2"
+      ]
+    }
+  ],
+  "knowledgeStructure": [
+    {
+      "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t1",
+      "title": "二分查找的有序性前提",
+      "explanation": "二分查找要求数据按关键字单调有序排列，才能通过中点比较排除一半区间。若序列无序，比较结果无法指示目标所在方向，算法失效。对无序数据需先排序，代价O(nlogn)。",
+      "keyConcepts": [
+        "二分查找的有序性前提",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t2",
+          "type": "part-of",
+          "description": "单调性与二段性判定条件 与 二分查找的有序性前提 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「二分查找的有序性前提」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "二分查找要求数据按关键字单调有序排列，才能通过中点比较排除一半区间。若序列无序，比较结果无法指示目标所在方向，算法失效。对无序数据需先排序，代价O(nlogn)。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t2",
+      "title": "单调性与二段性判定条件",
+      "explanation": "广义二分依赖判定函数的二段性：区间内存在分界点，一侧全为真、另一侧全为假。只要满足该单调性质，即使数据未显式排序，也可对答案空间二分，如求最小值最大化问题。",
+      "keyConcepts": [
+        "单调性与二段性判定条件",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t1"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t3",
+          "type": "part-of",
+          "description": "闭区间与半开区间的写法 与 单调性与二段性判定条件 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「单调性与二段性判定条件」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "广义二分依赖判定函数的二段性：区间内存在分界点，一侧全为真、另一侧全为假。只要满足该单调性质，即使数据未显式排序，也可对答案空间二分，如求最小值最大化问题。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t3",
+      "title": "闭区间与半开区间的写法",
+      "explanation": "闭区间[left,right]在更新时用mid±1收缩，循环条件为left<=right；半开区间[left,right)用right=mid、left=mid+1，条件为left<right。两种写法边界处理不同，混用易造成死循环或漏查。",
+      "keyConcepts": [
+        "闭区间与半开区间的写法",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t2"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t4",
+          "type": "part-of",
+          "description": "中点计算与溢出防范 与 闭区间与半开区间的写法 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「闭区间与半开区间的写法」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "闭区间[left,right]在更新时用mid±1收缩，循环条件为left<=right；半开区间[left,right)用right=mid、left=mid+1，条件为left<right。两种写法边界处理不同，混用易造成死循环或漏查。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t4",
+      "title": "中点计算与溢出防范",
+      "explanation": "中点应写为mid=left+(right-left)/2，避免left+right在整数类型下溢出。对于向下取整导致的相邻死循环，可在求右边界时改用向上取整mid=left+(right-left+1)/2。",
+      "keyConcepts": [
+        "中点计算与溢出防范",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t3"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t5",
+          "type": "part-of",
+          "description": "边界收缩的正确性维护 与 中点计算与溢出防范 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「中点计算与溢出防范」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "中点应写为mid=left+(right-left)/2，避免left+right在整数类型下溢出。对于向下取整导致的相邻死循环，可在求右边界时改用向上取整mid=left+(right-left+1)/2。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t5",
+      "title": "边界收缩的正确性维护",
+      "explanation": "每次更新须保证目标仍在新区间内：若mid处值小于目标，则left=mid+1；大于则right=mid-1。收缩后区间必须严格变小，且不丢弃可能解，否则会漏解或陷入无限循环。",
+      "keyConcepts": [
+        "边界收缩的正确性维护",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t4"
+      ],
+      "relationships": [],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「边界收缩的正确性维护」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "每次更新须保证目标仍在新区间内：若mid处值小于目标，则left=mid+1；大于则right=mid-1。收缩后区间必须严格变小，且不丢弃可能解，否则会漏解或陷入无限循环。"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconceptionId": "goal.1.m1",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t1",
+      "description": "把「二分查找的有序性前提」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「二分查找的有序性前提」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.1.m2",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t1",
+      "description": "混淆「二分查找的有序性前提」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「二分查找的有序性前提」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    },
+    {
+      "misconceptionId": "goal.2.m1",
+      "objectiveId": "goal.2",
+      "relatedKnowledgePoint": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t4",
+      "description": "把「中点计算与溢出防范」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「中点计算与溢出防范」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.2.m2",
+      "objectiveId": "goal.2",
+      "relatedKnowledgePoint": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t4",
+      "description": "混淆「中点计算与溢出防范」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「中点计算与溢出防范」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    }
+  ],
+  "teachingContent": {
+    "conceptExplanations": [
+      {
+        "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t1",
+        "text": "二分查找要求数据按关键字单调有序排列，才能通过中点比较排除一半区间。若序列无序，比较结果无法指示目标所在方向，算法失效。对无序数据需先排序，代价O(nlogn)。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t2",
+        "text": "广义二分依赖判定函数的二段性：区间内存在分界点，一侧全为真、另一侧全为假。只要满足该单调性质，即使数据未显式排序，也可对答案空间二分，如求最小值最大化问题。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t3",
+        "text": "闭区间[left,right]在更新时用mid±1收缩，循环条件为left<=right；半开区间[left,right)用right=mid、left=mid+1，条件为left<right。两种写法边界处理不同，混用易造成死循环或漏查。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t4",
+        "text": "中点应写为mid=left+(right-left)/2，避免left+right在整数类型下溢出。对于向下取整导致的相邻死循环，可在求右边界时改用向上取整mid=left+(right-left+1)/2。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t5",
+        "text": "每次更新须保证目标仍在新区间内：若mid处值小于目标，则left=mid+1；大于则right=mid-1。收缩后区间必须严格变小，且不丢弃可能解，否则会漏解或陷入无限循环。"
+      }
+    ],
+    "formulasAndRules": [],
+    "workedExamples": [
+      {
+        "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t1",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t2",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t3",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t4",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t5",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      }
+    ],
+    "connections": [
+      {
+        "fromKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t1",
+        "toKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t2",
+        "type": "part-of",
+        "description": "单调性与二段性判定条件 与 二分查找的有序性前提 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t1",
+        "toKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t2",
+        "type": "prerequisite",
+        "description": "先修知识：二分查找的有序性前提"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t2",
+        "toKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t3",
+        "type": "part-of",
+        "description": "闭区间与半开区间的写法 与 单调性与二段性判定条件 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t2",
+        "toKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t3",
+        "type": "prerequisite",
+        "description": "先修知识：单调性与二段性判定条件"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t3",
+        "toKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t4",
+        "type": "part-of",
+        "description": "中点计算与溢出防范 与 闭区间与半开区间的写法 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t3",
+        "toKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t4",
+        "type": "prerequisite",
+        "description": "先修知识：闭区间与半开区间的写法"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t4",
+        "toKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t5",
+        "type": "part-of",
+        "description": "边界收缩的正确性维护 与 中点计算与溢出防范 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t4",
+        "toKnowledgePointId": "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t5",
+        "type": "prerequisite",
+        "description": "先修知识：中点计算与溢出防范"
+      }
+    ],
+    "keyTips": [
+      {
+        "objectiveId": "goal.1",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.1",
+        "text": "对照定义句中的关键词逐项核对。"
+      },
+      {
+        "objectiveId": "goal.2",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.2",
+        "text": "对照定义句中的关键词逐项核对。"
+      }
+    ]
+  },
+  "assessmentDesign": [
+    {
+      "assessmentId": "ab.goal.1",
+      "objectiveId": "goal.1",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「二分查找的有序性前提」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 二分查找的有序性前提 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t1",
+        "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t2",
+        "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t3"
+      ],
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    },
+    {
+      "assessmentId": "ab.goal.2",
+      "objectiveId": "goal.2",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「中点计算与溢出防范」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 中点计算与溢出防范 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t4",
+        "kp.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.t5"
+      ],
+      "misconceptionIds": [
+        "goal.2.m1",
+        "goal.2.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    }
+  ],
+  "quality": {
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "designId=ld-b1767f8fe1f4"
+      },
+      {
+        "id": "ids.unique",
+        "status": "pass",
+        "detail": "5 个知识点、2 个目标"
+      },
+      {
+        "id": "refs.integrity",
+        "status": "pass",
+        "detail": "引用完整"
+      },
+      {
+        "id": "prerequisites.dag",
+        "status": "pass",
+        "detail": "先修关系无环且顺序合理"
+      },
+      {
+        "id": "objectives.prerequisites",
+        "status": "pass",
+        "detail": "目标先修顺序合理"
+      },
+      {
+        "id": "objectives.verifiable",
+        "status": "pass",
+        "detail": "2 个目标均含可观察动作与证据要求"
+      },
+      {
+        "id": "knowledge.fields",
+        "status": "pass",
+        "detail": "关键概念与掌握证据已检查"
+      },
+      {
+        "id": "knowledge.connected",
+        "status": "pass",
+        "detail": "5 个节点、12 条边、1 个连通分量"
+      },
+      {
+        "id": "knowledge.duplicates",
+        "status": "pass",
+        "detail": "重复对：0"
+      },
+      {
+        "id": "knowledge.count",
+        "status": "pass",
+        "detail": "5 个知识点，平均 9 分钟/个"
+      },
+      {
+        "id": "knowledge.depth-fit",
+        "status": "pass",
+        "detail": "平均 3 / 最高 3，上限 5"
+      },
+      {
+        "id": "misconceptions.quality",
+        "status": "pass",
+        "detail": "4 条误解"
+      },
+      {
+        "id": "assessment.aligned",
+        "status": "pass",
+        "detail": "2 个考核与 2 个目标一一对应"
+      },
+      {
+        "id": "teaching.complete",
+        "status": "pass",
+        "detail": "5 条概念解释、5 组示例、8 条联系"
+      },
+      {
+        "id": "subject.consistency",
+        "status": "pass",
+        "detail": "本学科方法命中 1 个知识点；最强外部学科 mathematics 主题词命中 1 个"
+      },
+      {
+        "id": "formulas.fit",
+        "status": "pass",
+        "detail": "0 条公式通过结构检查"
+      },
+      {
+        "id": "source.grounding",
+        "status": "pass",
+        "detail": "5/5 个知识点可追溯到原文"
+      },
+      {
+        "id": "scope.present",
+        "status": "pass",
+        "detail": "包含 6 项，排除 0 项"
+      },
+      {
+        "id": "prerequisite.gaps",
+        "status": "pass",
+        "detail": "未发现外部先修缺口"
+      },
+      {
+        "id": "audience.fit",
+        "status": "pass",
+        "detail": "终身学习者 / 45 分钟"
+      },
+      {
+        "id": "compatibility.plan-v2",
+        "status": "pass",
+        "detail": "5 个知识点、2 个目标与 V2 完全一致"
+      }
+    ],
+    "stats": {
+      "subjectFamily": "computer-science",
+      "knowledgePoints": 5,
+      "objectives": 2,
+      "misconceptions": 4,
+      "assessments": 2,
+      "formulas": 0,
+      "rules": 0,
+      "relationships": 4,
+      "prerequisiteEdges": 4,
+      "connections": 8,
+      "sourceRefs": 5,
+      "sourceCoverage": 1,
+      "graphComponents": 1,
+      "duplicatePairs": 0,
+      "difficultyMean": 3,
+      "difficultyMax": 3
+    }
+  },
+  "provenance": {
+    "sourceMode": "material",
+    "sourceChars": 642,
+    "generatedAt": "2026-12-13T08:45:32.907Z",
+    "model": "plan-projection",
+    "planVersion": 2,
+    "projection": "native",
+    "derivedFields": []
+  },
+  "compatibility": {
+    "planVersion": 2,
+    "planSchema": "learning-plan-v2",
+    "idSchemes": {
+      "knowledgePoint": "kp.*",
+      "objective": "goal.N",
+      "assessment": "ab.goal.N",
+      "misconception": "goal.N.mK"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "courseId": "course.organic-chemistry",
+  "courseName": "有机化学导论·力场实验场",
+  "chapters": 1,
+  "topics": 3,
+  "objectives": 2,
+  "structureReady": true,
+  "usableForWorldGeneration": false,
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    }
+  ],
+  "warnings": [],
+  "deterministic": true,
+  "llmUsed": false,
+  "llmStatus": "deterministic",
+  "validation": {
+    "courseSpecOk": true,
+    "courseSpecErrors": [],
+    "planSchemaOk": true,
+    "planSchemaErrors": [],
+    "designPlanOk": false,
+    "designPlanErrors": [
+      "60 分钟课程至少需要 2 个场景，当前只有 1 个"
+    ]
+  },
+  "audit": {
+    "status": "fail",
+    "errors": 1,
+    "warnings": 1,
+    "checks": 21
+  }
+}

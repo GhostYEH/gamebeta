@@ -1,0 +1,1860 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://world-design.local/schemas/world-spec.schema.json",
+  "title": "WorldSpec",
+  "description": "单个岛屿的输出契约。每个并行 worker 只填写自己这座岛，不得修改其他岛，也不得修改 chapter-spec。整合器按本 schema 校验后再编译进总场景。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "islandId",
+    "chapterId",
+    "specVersion",
+    "status",
+    "meta",
+    "learning",
+    "narrative",
+    "space",
+    "entities",
+    "interactions",
+    "assessments",
+    "assets",
+    "telemetry",
+    "accessibility",
+    "performance",
+    "qa",
+    "provenance"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "islandId": {
+      "$ref": "#/$defs/id"
+    },
+    "chapterId": {
+      "$ref": "#/$defs/id"
+    },
+    "specVersion": {
+      "$ref": "#/$defs/version"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "self-checked",
+        "submitted",
+        "validated",
+        "rejected",
+        "superseded"
+      ]
+    },
+    "meta": {
+      "$ref": "#/$defs/meta"
+    },
+    "learning": {
+      "$ref": "#/$defs/learning"
+    },
+    "narrative": {
+      "$ref": "#/$defs/narrative"
+    },
+    "space": {
+      "$ref": "#/$defs/space"
+    },
+    "entities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/entity"
+      }
+    },
+    "interactions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/interaction"
+      }
+    },
+    "assessments": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/assessment"
+      }
+    },
+    "assets": {
+      "$ref": "#/$defs/assets"
+    },
+    "telemetry": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/telemetryEvent"
+      }
+    },
+    "accessibility": {
+      "$ref": "#/$defs/accessibility"
+    },
+    "performance": {
+      "$ref": "#/$defs/performance"
+    },
+    "qa": {
+      "$ref": "#/$defs/qa"
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*(\\.[a-z0-9][a-z0-9-]*)+$",
+      "maxLength": 120
+    },
+    "shortText": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "mediumText": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "longText": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "timestamp": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?Z$"
+    },
+    "vector3": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "x",
+        "y",
+        "z"
+      ],
+      "properties": {
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "z": {
+          "type": "number"
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "grammar",
+        "estimatedMinutes",
+        "contentHash",
+        "generatedBy",
+        "model",
+        "promptVersion",
+        "createdAt"
+      ],
+      "properties": {
+        "title": {
+          "$ref": "#/$defs/shortText"
+        },
+        "subtitle": {
+          "$ref": "#/$defs/shortText"
+        },
+        "grammar": {
+          "type": "string",
+          "enum": [
+            "archipelago",
+            "district",
+            "museum",
+            "workshop",
+            "laboratory",
+            "training-ground",
+            "job-site",
+            "archive",
+            "debate-hall",
+            "studio",
+            "observatory",
+            "memory-palace",
+            "spiral-tower",
+            "bazaar",
+            "theater"
+          ]
+        },
+        "estimatedMinutes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 180
+        },
+        "contentHash": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "generatedBy": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "model": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "promptVersion": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "createdAt": {
+          "$ref": "#/$defs/timestamp"
+        }
+      }
+    },
+    "learning": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "knowledgePointIds",
+        "objectiveIds",
+        "coverage",
+        "misconceptionsAddressed"
+      ],
+      "properties": {
+        "knowledgePointIds": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "objectiveIds": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "coverage": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/coverage"
+          }
+        },
+        "misconceptionsAddressed": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "handledBy"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "handledBy": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/id"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "knowledgePointId",
+        "entityIds",
+        "interactionIds",
+        "assessmentIds"
+      ],
+      "properties": {
+        "knowledgePointId": {
+          "$ref": "#/$defs/id"
+        },
+        "entityIds": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "interactionIds": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "assessmentIds": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        }
+      }
+    },
+    "narrative": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entryState",
+        "exitState",
+        "beat",
+        "beats",
+        "dialogue"
+      ],
+      "properties": {
+        "entryState": {
+          "$ref": "#/$defs/mediumText"
+        },
+        "exitState": {
+          "$ref": "#/$defs/mediumText"
+        },
+        "beat": {
+          "type": "string",
+          "enum": [
+            "setup",
+            "inciting-incident",
+            "first-threshold",
+            "rising-action",
+            "midpoint",
+            "crisis",
+            "climax",
+            "resolution",
+            "denouement"
+          ]
+        },
+        "beats": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "type",
+              "trigger",
+              "description"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "setup",
+                  "inciting-incident",
+                  "first-threshold",
+                  "rising-action",
+                  "midpoint",
+                  "crisis",
+                  "climax",
+                  "resolution",
+                  "denouement"
+                ]
+              },
+              "trigger": {
+                "type": "string",
+                "maxLength": 300
+              },
+              "description": {
+                "$ref": "#/$defs/mediumText"
+              }
+            }
+          }
+        },
+        "dialogue": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "speaker",
+              "line",
+              "trigger"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "speaker": {
+                "type": "string",
+                "maxLength": 80
+              },
+              "line": {
+                "$ref": "#/$defs/mediumText"
+              },
+              "trigger": {
+                "type": "string",
+                "maxLength": 300
+              }
+            }
+          }
+        }
+      }
+    },
+    "space": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "coordinateSystem",
+        "origin",
+        "bounds",
+        "ground",
+        "ambience",
+        "lightingRig",
+        "navigation",
+        "layers"
+      ],
+      "properties": {
+        "coordinateSystem": {
+          "const": "three-y-up-right-handed"
+        },
+        "origin": {
+          "$ref": "#/$defs/vector3"
+        },
+        "bounds": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "min",
+            "max"
+          ],
+          "properties": {
+            "min": {
+              "$ref": "#/$defs/vector3"
+            },
+            "max": {
+              "$ref": "#/$defs/vector3"
+            }
+          }
+        },
+        "ground": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "height",
+            "materialRole"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "terrain",
+                "grid",
+                "platform",
+                "water",
+                "abstract",
+                "none"
+              ]
+            },
+            "height": {
+              "type": "number"
+            },
+            "materialRole": {
+              "type": "string",
+              "maxLength": 40
+            }
+          }
+        },
+        "ambience": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sky",
+            "fog",
+            "audioRef"
+          ],
+          "properties": {
+            "sky": {
+              "type": "string",
+              "enum": [
+                "gradient",
+                "hdri",
+                "solid",
+                "none"
+              ]
+            },
+            "fog": {
+              "type": "string",
+              "enum": [
+                "none",
+                "linear",
+                "exponential"
+              ]
+            },
+            "audioRef": {
+              "type": "string",
+              "maxLength": 120
+            },
+            "fogColor": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "fogDensity": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "lightingRig": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "key",
+            "fill",
+            "rim",
+            "ambient",
+            "practicals",
+            "shadows"
+          ],
+          "properties": {
+            "key": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "fill": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "rim": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "ambient": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "practicals": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 200
+              }
+            },
+            "shadows": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "enabled",
+                "castingLights",
+                "mapSize"
+              ],
+              "properties": {
+                "enabled": {
+                  "type": "boolean"
+                },
+                "castingLights": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 2
+                },
+                "mapSize": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "navigation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "navMeshRef",
+            "walkableAreas",
+            "blockedAreas",
+            "maxSlope",
+            "agentRadius",
+            "stepHeight"
+          ],
+          "properties": {
+            "navMeshRef": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "walkableAreas": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 200
+              }
+            },
+            "blockedAreas": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 200
+              }
+            },
+            "maxSlope": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 90
+            },
+            "agentRadius": {
+              "type": "number",
+              "minimum": 0.1
+            },
+            "stepHeight": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "layers": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "near",
+            "mid",
+            "far"
+          ],
+          "properties": {
+            "near": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              }
+            },
+            "mid": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              }
+            },
+            "far": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              }
+            }
+          }
+        }
+      }
+    },
+    "entity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "role",
+        "label",
+        "transform",
+        "visual",
+        "collision",
+        "accessibility"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "hero",
+            "landmark",
+            "interactable",
+            "hazard",
+            "reward",
+            "prop",
+            "terrain",
+            "boundary",
+            "portal",
+            "gate",
+            "npc",
+            "signage",
+            "spawn-point",
+            "collision-proxy",
+            "light",
+            "vfx-socket",
+            "ui-anchor",
+            "ambient-audio"
+          ]
+        },
+        "label": {
+          "$ref": "#/$defs/shortText"
+        },
+        "conceptRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "transform": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "position",
+            "rotation",
+            "scale"
+          ],
+          "properties": {
+            "position": {
+              "$ref": "#/$defs/vector3"
+            },
+            "rotation": {
+              "$ref": "#/$defs/vector3"
+            },
+            "scale": {
+              "$ref": "#/$defs/vector3"
+            }
+          }
+        },
+        "visual": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "assetRef",
+            "primitive",
+            "materialRole",
+            "lod",
+            "stateVariants"
+          ],
+          "properties": {
+            "assetRef": {
+              "type": "string",
+              "maxLength": 120
+            },
+            "primitive": {
+              "type": "string",
+              "enum": [
+                "none",
+                "box",
+                "sphere",
+                "capsule",
+                "cylinder",
+                "cone",
+                "torus",
+                "plane",
+                "extruded",
+                "lathe",
+                "tube",
+                "custom-buffer",
+                "instanced",
+                "imported"
+              ]
+            },
+            "materialRole": {
+              "type": "string",
+              "maxLength": 40
+            },
+            "lod": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "level",
+                  "distance",
+                  "assetRef"
+                ],
+                "properties": {
+                  "level": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 5
+                  },
+                  "distance": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "assetRef": {
+                    "type": "string",
+                    "maxLength": 120
+                  }
+                }
+              }
+            },
+            "stateVariants": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 80
+              }
+            }
+          }
+        },
+        "collision": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "size"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "none",
+                "box",
+                "sphere",
+                "capsule",
+                "mesh"
+              ]
+            },
+            "size": {
+              "$ref": "#/$defs/vector3"
+            }
+          }
+        },
+        "states": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "initial",
+              "transitions"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "initial": {
+                "type": "boolean"
+              },
+              "transitions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "to",
+                    "trigger",
+                    "animation"
+                  ],
+                  "properties": {
+                    "to": {
+                      "$ref": "#/$defs/id"
+                    },
+                    "trigger": {
+                      "type": "string",
+                      "maxLength": 200
+                    },
+                    "animation": {
+                      "type": "string",
+                      "maxLength": 80
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "interactions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "accessibility": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "altText",
+            "highContrastVariant"
+          ],
+          "properties": {
+            "altText": {
+              "$ref": "#/$defs/mediumText"
+            },
+            "highContrastVariant": {
+              "type": "boolean"
+            }
+          }
+        },
+        "budget": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "triangles",
+            "drawCalls"
+          ],
+          "properties": {
+            "triangles": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "drawCalls": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 60
+          }
+        }
+      }
+    },
+    "interaction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "primitive",
+        "targetEntityIds",
+        "conceptRefs",
+        "learnerAction",
+        "systemResponse",
+        "stateChanges",
+        "difficulty",
+        "hints",
+        "reducedMotionFallback",
+        "telemetryEvents"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "primitive": {
+          "type": "string",
+          "enum": [
+            "observe",
+            "orbit",
+            "zoom",
+            "inspect",
+            "highlight",
+            "annotate",
+            "compare",
+            "sort",
+            "classify",
+            "assemble",
+            "disassemble",
+            "connect",
+            "route",
+            "trace",
+            "set-parameter",
+            "predict",
+            "run",
+            "step-through",
+            "code-edit-run",
+            "quiz-gate",
+            "dialogue-choice",
+            "collect",
+            "build",
+            "repair",
+            "match",
+            "order",
+            "measure",
+            "teach-back",
+            "reflect",
+            "navigate"
+          ]
+        },
+        "targetEntityIds": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "conceptRefs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "learnerAction": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "verb",
+            "input",
+            "constraints"
+          ],
+          "properties": {
+            "verb": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "input": {
+              "type": "string",
+              "enum": [
+                "click",
+                "hover",
+                "drag",
+                "slider",
+                "toggle",
+                "text",
+                "voice",
+                "key",
+                "touch",
+                "walk",
+                "look",
+                "place",
+                "multi"
+              ]
+            },
+            "constraints": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 200
+              }
+            }
+          }
+        },
+        "systemResponse": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "immediate",
+            "onSuccess",
+            "onFailure",
+            "onIdle"
+          ],
+          "properties": {
+            "immediate": {
+              "$ref": "#/$defs/mediumText"
+            },
+            "onSuccess": {
+              "$ref": "#/$defs/mediumText"
+            },
+            "onFailure": {
+              "$ref": "#/$defs/mediumText"
+            },
+            "onIdle": {
+              "$ref": "#/$defs/mediumText"
+            }
+          }
+        },
+        "stateChanges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "target",
+              "from",
+              "to"
+            ],
+            "properties": {
+              "target": {
+                "$ref": "#/$defs/id"
+              },
+              "from": {
+                "type": "string",
+                "maxLength": 80
+              },
+              "to": {
+                "type": "string",
+                "maxLength": 80
+              }
+            }
+          }
+        },
+        "assessmentRef": {
+          "$ref": "#/$defs/id"
+        },
+        "narrativeCue": {
+          "$ref": "#/$defs/mediumText"
+        },
+        "difficulty": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "hints": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "level",
+              "text",
+              "afterSeconds"
+            ],
+            "properties": {
+              "level": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "text": {
+                "$ref": "#/$defs/mediumText"
+              },
+              "afterSeconds": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "reducedMotionFallback": {
+          "$ref": "#/$defs/mediumText"
+        },
+        "telemetryEvents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        }
+      }
+    },
+    "assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "blueprintId",
+        "type",
+        "conceptRefs",
+        "gate",
+        "prompt",
+        "successCriteria",
+        "feedback",
+        "attempts",
+        "evidenceType"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "blueprintId": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "diagnostic",
+            "formative-inline",
+            "gate-check",
+            "quiz",
+            "performance-task",
+            "transfer-task",
+            "teach-back",
+            "project",
+            "reflection",
+            "self-assessment"
+          ]
+        },
+        "conceptRefs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "gate": {
+          "type": "boolean"
+        },
+        "prompt": {
+          "$ref": "#/$defs/longText"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/quizItem"
+          }
+        },
+        "successCriteria": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "maxLength": 400
+          }
+        },
+        "rubric": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "level",
+              "descriptor"
+            ],
+            "properties": {
+              "level": {
+                "type": "string",
+                "enum": [
+                  "novice",
+                  "developing",
+                  "proficient",
+                  "exemplary"
+                ]
+              },
+              "descriptor": {
+                "$ref": "#/$defs/mediumText"
+              }
+            }
+          }
+        },
+        "passThreshold": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "feedback": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "correct",
+            "incorrect",
+            "hint"
+          ],
+          "properties": {
+            "correct": {
+              "$ref": "#/$defs/mediumText"
+            },
+            "incorrect": {
+              "$ref": "#/$defs/mediumText"
+            },
+            "hint": {
+              "$ref": "#/$defs/mediumText"
+            }
+          }
+        },
+        "attempts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "max",
+            "scoring"
+          ],
+          "properties": {
+            "max": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 20
+            },
+            "scoring": {
+              "type": "string",
+              "enum": [
+                "best",
+                "last",
+                "average"
+              ]
+            }
+          }
+        },
+        "evidenceType": {
+          "type": "string",
+          "enum": [
+            "explain",
+            "predict",
+            "solve",
+            "build",
+            "transfer",
+            "teach-back"
+          ]
+        }
+      }
+    },
+    "quizItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "stem",
+        "options",
+        "answer",
+        "explanation"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "single-choice",
+            "multi-choice",
+            "true-false",
+            "short-answer",
+            "numeric",
+            "ordering",
+            "matching"
+          ]
+        },
+        "stem": {
+          "$ref": "#/$defs/longText"
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "text",
+              "correct",
+              "rationale"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 20
+              },
+              "text": {
+                "$ref": "#/$defs/mediumText"
+              },
+              "correct": {
+                "type": "boolean"
+              },
+              "rationale": {
+                "$ref": "#/$defs/mediumText"
+              }
+            }
+          }
+        },
+        "answer": {
+          "oneOf": [
+            {
+              "type": "string",
+              "maxLength": 400
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 120
+              }
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "tolerance": {
+          "type": "number",
+          "minimum": 0
+        },
+        "explanation": {
+          "$ref": "#/$defs/longText"
+        }
+      }
+    },
+    "assets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "local",
+        "requests"
+      ],
+      "properties": {
+        "local": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "type",
+              "path"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "model-3d",
+                  "procedural-geometry",
+                  "texture",
+                  "skybox",
+                  "decal",
+                  "icon",
+                  "ui-panel",
+                  "audio-sfx",
+                  "audio-music",
+                  "audio-ambience",
+                  "audio-voice",
+                  "video",
+                  "font-atlas",
+                  "data-file"
+                ]
+              },
+              "path": {
+                "type": "string",
+                "maxLength": 300
+              }
+            }
+          }
+        },
+        "requests": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "type",
+              "description",
+              "priority",
+              "reuseKey",
+              "budgetKB"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "model-3d",
+                  "procedural-geometry",
+                  "texture",
+                  "skybox",
+                  "decal",
+                  "icon",
+                  "ui-panel",
+                  "audio-sfx",
+                  "audio-music",
+                  "audio-ambience",
+                  "audio-voice",
+                  "video",
+                  "font-atlas",
+                  "data-file"
+                ]
+              },
+              "description": {
+                "$ref": "#/$defs/mediumText"
+              },
+              "priority": {
+                "type": "string",
+                "enum": [
+                  "critical",
+                  "high",
+                  "normal",
+                  "low"
+                ]
+              },
+              "reuseKey": {
+                "type": "string",
+                "maxLength": 120
+              },
+              "budgetKB": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "variants": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "maxLength": 80
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "telemetryEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "event",
+        "payloadSchema",
+        "learningSignal",
+        "sampling"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "event": {
+          "type": "string",
+          "enum": [
+            "enter-island",
+            "exit-island",
+            "approach-entity",
+            "inspect",
+            "interact-start",
+            "interact-success",
+            "interact-failure",
+            "hint-request",
+            "gate-pass",
+            "gate-fail",
+            "quiz-answer",
+            "quiz-retry",
+            "idle-timeout",
+            "teach-back",
+            "reflection-submit",
+            "collect",
+            "path-deviation",
+            "session-end"
+          ]
+        },
+        "entityRef": {
+          "$ref": "#/$defs/id"
+        },
+        "interactionRef": {
+          "$ref": "#/$defs/id"
+        },
+        "assessmentRef": {
+          "$ref": "#/$defs/id"
+        },
+        "payloadSchema": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "maxLength": 60
+          }
+        },
+        "learningSignal": {
+          "type": "string",
+          "enum": [
+            "engagement",
+            "confusion",
+            "mastery",
+            "misconception",
+            "pacing",
+            "dropout-risk",
+            "transfer-readiness"
+          ]
+        },
+        "sampling": {
+          "type": "string",
+          "enum": [
+            "every",
+            "session",
+            "sampled"
+          ]
+        }
+      }
+    },
+    "accessibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reducedMotion",
+        "colorBlindSafe",
+        "keyboardNav",
+        "screenReader",
+        "textAlternatives",
+        "contrastRatio",
+        "captions",
+        "touchTargetMinPx"
+      ],
+      "properties": {
+        "reducedMotion": {
+          "type": "boolean"
+        },
+        "colorBlindSafe": {
+          "type": "boolean"
+        },
+        "keyboardNav": {
+          "type": "boolean"
+        },
+        "screenReader": {
+          "type": "boolean"
+        },
+        "textAlternatives": {
+          "type": "boolean"
+        },
+        "contrastRatio": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 21
+        },
+        "captions": {
+          "type": "boolean"
+        },
+        "touchTargetMinPx": {
+          "type": "integer",
+          "minimum": 24
+        }
+      }
+    },
+    "performance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "estimated",
+        "optimizations",
+        "budgetStatus"
+      ],
+      "properties": {
+        "estimated": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "drawCalls",
+            "triangles",
+            "textures",
+            "materials"
+          ],
+          "properties": {
+            "drawCalls": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "triangles": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "textures": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "materials": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "measured": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fps",
+            "drawCalls",
+            "triangles",
+            "textureMemoryMB"
+          ],
+          "properties": {
+            "fps": {
+              "type": "number",
+              "minimum": 0
+            },
+            "drawCalls": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "triangles": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "textureMemoryMB": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "optimizations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 300
+          }
+        },
+        "budgetStatus": {
+          "type": "string",
+          "enum": [
+            "within",
+            "over-with-waiver",
+            "over-blocking"
+          ]
+        }
+      }
+    },
+    "qa": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "captures",
+        "checks",
+        "knownRisks"
+      ],
+      "properties": {
+        "captures": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "viewportId",
+              "state",
+              "path",
+              "description"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "viewportId": {
+                "type": "string",
+                "maxLength": 40
+              },
+              "state": {
+                "type": "string",
+                "enum": [
+                  "entry",
+                  "idle",
+                  "inspect",
+                  "interaction-start",
+                  "interaction-success",
+                  "interaction-failure",
+                  "gate-open",
+                  "gate-closed",
+                  "exit",
+                  "reduced-motion"
+                ]
+              },
+              "path": {
+                "type": "string",
+                "maxLength": 300
+              },
+              "description": {
+                "$ref": "#/$defs/mediumText"
+              }
+            }
+          }
+        },
+        "checks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "type",
+              "status",
+              "message",
+              "evidence"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "schema",
+                  "id-uniqueness",
+                  "reference-integrity",
+                  "knowledge-coverage",
+                  "objective-alignment",
+                  "assessment-alignment",
+                  "connectivity",
+                  "narrative-continuity",
+                  "style-consistency",
+                  "budget",
+                  "performance",
+                  "accessibility",
+                  "runtime-smoke",
+                  "visual-regression",
+                  "pedagogical-review"
+                ]
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "pass",
+                  "warn",
+                  "fail",
+                  "skipped"
+                ]
+              },
+              "message": {
+                "$ref": "#/$defs/mediumText"
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "maxLength": 300
+                }
+              }
+            }
+          }
+        },
+        "knownRisks": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 400
+          }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sources",
+        "assumptions",
+        "unresolved",
+        "confidence"
+      ],
+      "properties": {
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "title",
+              "url",
+              "accessedAt"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "title": {
+                "$ref": "#/$defs/shortText"
+              },
+              "url": {
+                "type": "string",
+                "maxLength": 500
+              },
+              "accessedAt": {
+                "$ref": "#/$defs/timestamp"
+              }
+            }
+          }
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 400
+          }
+        },
+        "unresolved": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 400
+          }
+        },
+        "confidence": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      }
+    }
+  }
+}

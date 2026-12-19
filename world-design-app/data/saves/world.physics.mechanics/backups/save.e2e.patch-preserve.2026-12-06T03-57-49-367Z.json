@@ -1,0 +1,183 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save.e2e.patch-preserve",
+    "worldId": "world.physics.mechanics",
+    "createdAt": "2026-12-06T03:57:49.191Z",
+    "updatedAt": "2026-12-06T03:57:49.214Z",
+    "runtime": "node/v22.23.2",
+    "storeVersion": "1.0",
+    "checksum": "sha256:499ac62c63791c2361f99bc1923394023a7a1bfb1837f9b4855d25d61cdb1df5"
+  },
+  "state": {
+    "schemaVersion": "world-state/1.0",
+    "worldId": "world.physics.mechanics",
+    "worldVersion": "2.0.0",
+    "worldRevision": 0,
+    "stateVersion": "1.0.0",
+    "saveId": "save.e2e.patch-preserve",
+    "createdAt": "2026-12-06T03:57:49.191Z",
+    "updatedAt": "2026-12-06T03:57:49.214Z",
+    "player": {
+      "scene": "region.mechanics-plaza",
+      "position": [
+        5,
+        0.08,
+        12
+      ],
+      "inventory": [
+        "item.probe"
+      ],
+      "badges": [],
+      "playtimeSeconds": 321
+    },
+    "quests": {
+      "quest.q1.force-motion": {
+        "status": "active",
+        "objectiveStates": {
+          "obj.act.01.force-card-sort": {
+            "status": "completed",
+            "progress": 1
+          }
+        },
+        "attempts": 2
+      }
+    },
+    "regions": {
+      "region.mechanics-plaza": {
+        "unlocked": true,
+        "visited": true,
+        "visitCount": 3
+      }
+    },
+    "activities": {
+      "act.01.force-card-sort": {
+        "status": "completed",
+        "attempts": 2,
+        "bestScore": 100,
+        "evidenceIds": [
+          "ev.force-card"
+        ]
+      }
+    },
+    "assessments": {},
+    "evidence": {
+      "ev.force-card": {
+        "collected": true,
+        "payload": {
+          "ok": true
+        }
+      }
+    },
+    "flags": {
+      "flag.talked.guide": true
+    },
+    "learning": {
+      "objectives": [
+        {
+          "objectiveId": "goal.1",
+          "status": "learning",
+          "mastery": 0.5,
+          "attempts": 1
+        }
+      ],
+      "summary": {
+        "objectivesTotal": 1,
+        "objectivesPassed": 0
+      }
+    },
+    "appliedPatches": []
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.physics.mechanics",
+      "saveId": "save.e2e.patch-preserve",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.physics.mechanics",
+      "worldVersion": "2.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-06T03:57:49.191Z",
+    "updatedAt": "2026-12-06T03:57:49.214Z",
+    "player": {
+      "sceneId": "region.mechanics-plaza",
+      "spawnPointId": null,
+      "position": [
+        5,
+        0.08,
+        12
+      ],
+      "facing": null,
+      "inventory": [
+        "item.probe"
+      ],
+      "badges": [],
+      "playtimeSeconds": 321,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.q1.force-motion",
+        "status": "active",
+        "objectives": {
+          "obj.act.01.force-card-sort": true
+        },
+        "progress": 1,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 2
+      }
+    ],
+    "regions": {
+      "region.mechanics-plaza": {
+        "unlocked": true,
+        "visited": true,
+        "visitCount": 3
+      }
+    },
+    "activities": {
+      "act.01.force-card-sort": {
+        "status": "completed",
+        "attempts": 2,
+        "bestScore": 100,
+        "evidenceIds": [
+          "ev.force-card"
+        ]
+      }
+    },
+    "assessments": {},
+    "evidenceRefs": [
+      {
+        "evidenceId": "ev.force-card",
+        "collectedAt": null,
+        "valid": null
+      }
+    ],
+    "flags": {
+      "flag.talked.guide": true
+    },
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 321,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-06T03:57:49.214Z"
+    }
+  }
+}

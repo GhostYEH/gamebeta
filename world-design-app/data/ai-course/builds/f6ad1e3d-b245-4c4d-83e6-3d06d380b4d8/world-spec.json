@@ -1,0 +1,3511 @@
+{
+  "schemaVersion": "world-spec/1.0",
+  "worldId": "world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+  "worldVersion": "1.0.0",
+  "title": "日记与档案互证 · 学习世界",
+  "englishTitle": "Old Quarter Archive · 历史课：怎样比较私人日记与官方档案，并核实同一个历史事件？",
+  "language": "zh-CN",
+  "worldTheme": "历史课：怎样比较私人日记与官方档案，并核实同一个历史事件？（历史）：先辨来源生成机制、拆分要素做交叉互证、评估证据并谨慎表述",
+  "worldPremise": "如果你看到两篇关于同一校园事件的记录：一篇是同学当天写的日记，一篇是学校事后发布的通报，你会直接相信哪一篇？",
+  "worldIdentity": "承接「历史课：怎样比较私人日记与官方档案，并核实同一个历史事件？」课程的研习世界，把核心知识点推进为可观察证据。",
+  "mainStory": "向课程导师报到，进入「日记与档案分类馆」完成实践，回到导师处说明结果。",
+  "playerRole": "通用学习者",
+  "mainConflict": "能列出比较私人日记与官方档案的五个生成问题，并用要素表对同一事件作出“较可信/存疑/待证”的判断。",
+  "learningMotivation": "掌握 先辨来源生成机制、拆分要素做交叉互证、评估证据并谨慎表述。",
+  "tone": "温暖、旧石、略带叙事感。",
+  "targetAudience": "历史、法律、文学、商科与人文课程；适合案例、证据、立场与时间线型知识点。",
+  "coordinateSystem": {
+    "engine": "Godot 4",
+    "renderer": "gl_compatibility",
+    "units": "meter",
+    "upAxis": "Y",
+    "forwardAxis": "+Z",
+    "handedness": "right-handed (Godot)",
+    "origin": "地图设计网格中心",
+    "axes": {
+      "x": "+X 东，-X 西",
+      "z": "+Z 南，-Z 北",
+      "y": "+Y 上"
+    },
+    "assetConvention": "asset forward +Z, origin center-bottom, minY=0"
+  },
+  "worldScale": {
+    "bounds": {
+      "x": [
+        -10,
+        12
+      ],
+      "z": [
+        -25,
+        40
+      ],
+      "y": [
+        0,
+        12
+      ]
+    },
+    "size": {
+      "x": 22,
+      "z": 65,
+      "y": 12
+    },
+    "playableAreaSqM": 1430,
+    "outdoorRegionCount": 3,
+    "interiorCount": 1,
+    "buildingCount": 3,
+    "targetPlaytimeMinutes": 20,
+    "walkSpeed": 4.5,
+    "runSpeed": 6.2,
+    "fastTravel": false,
+    "rationale": "采用由北向南的单向递进动线：报到亭入口朝南，正对分类馆北入口；分类馆完成私人日记与官方档案"
+  },
+  "mapTopology": {
+    "type": "linked-sites",
+    "description": "采用由北向南的单向递进动线：报到亭入口朝南，正对分类馆北入口；分类馆完成私人日记与官方档案",
+    "mainAxis": "互证任务报到亭 → 日记与档案分类馆 → 证据可信度研判室",
+    "branches": [
+      "互证任务报到亭 · 日记与档案分类馆",
+      "日记与档案分类馆 · 证据可信度研判室"
+    ],
+    "loops": [],
+    "gates": [
+      "portal.course.practice.entry"
+    ],
+    "whyNotBigger": "把步行距离集中在本节所用的学习场所之间。"
+  },
+  "regions": [
+    {
+      "regionId": "region.course.entry",
+      "name": "互证任务报到亭",
+      "type": "story",
+      "bounds": {
+        "x": [
+          -9,
+          9
+        ],
+        "z": [
+          -24,
+          -6
+        ],
+        "y": [
+          0,
+          12
+        ]
+      },
+      "polygon": [
+        [
+          -9,
+          -24
+        ],
+        [
+          -9,
+          -6
+        ],
+        [
+          9,
+          -6
+        ],
+        [
+          9,
+          -24
+        ]
+      ],
+      "elevation": 0,
+      "mapColor": "#c4c9ae",
+      "mapLabel": [
+        0,
+        -15
+      ],
+      "teachingPurpose": "课程导入与结果讲评",
+      "buildings": [
+        "building.course.entry"
+      ],
+      "npcs": [
+        "npc.gatekeeper"
+      ],
+      "interactables": [
+        "int.historic.quest-board",
+        "int.historic.map-stele"
+      ],
+      "quests": [
+        "quest.historic.arrival"
+      ],
+      "landmarks": [],
+      "connections": [
+        {
+          "to": "region.course.practice",
+          "via": "path.course.entry-practice",
+          "type": "walk"
+        }
+      ]
+    },
+    {
+      "regionId": "region.course.practice",
+      "name": "日记与档案分类馆",
+      "type": "laboratory",
+      "bounds": {
+        "x": [
+          -9,
+          9
+        ],
+        "z": [
+          -9,
+          9
+        ],
+        "y": [
+          0,
+          12
+        ]
+      },
+      "polygon": [
+        [
+          -9,
+          -9
+        ],
+        [
+          -9,
+          9
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          -9
+        ]
+      ],
+      "elevation": 0,
+      "mapColor": "#9cbcb1",
+      "mapLabel": [
+        0,
+        0
+      ],
+      "teachingPurpose": "完成课程实践",
+      "buildings": [
+        "building.course.practice"
+      ],
+      "npcs": [
+        "npc.archivist",
+        "npc.merchant"
+      ],
+      "interactables": [],
+      "quests": [],
+      "landmarks": [],
+      "connections": [
+        {
+          "to": "region.course.entry",
+          "via": "path.course.entry-practice",
+          "type": "walk"
+        },
+        {
+          "to": "region.course.review",
+          "via": "path.course.practice-review",
+          "type": "walk"
+        },
+        {
+          "type": "portal",
+          "via": "portal.course.practice.entry",
+          "to": "interior.course.practice"
+        }
+      ]
+    },
+    {
+      "regionId": "region.course.review",
+      "name": "证据可信度研判室",
+      "type": "teaching",
+      "bounds": {
+        "x": [
+          -9,
+          9
+        ],
+        "z": [
+          21,
+          39
+        ],
+        "y": [
+          0,
+          12
+        ]
+      },
+      "polygon": [
+        [
+          -9,
+          21
+        ],
+        [
+          -9,
+          39
+        ],
+        [
+          9,
+          39
+        ],
+        [
+          9,
+          21
+        ]
+      ],
+      "elevation": 0,
+      "mapColor": "#c4c9ae",
+      "mapLabel": [
+        0,
+        30
+      ],
+      "teachingPurpose": "查阅补充材料与讨论",
+      "buildings": [
+        "building.course.review"
+      ],
+      "npcs": [
+        "npc.storyteller",
+        "npc.councilor"
+      ],
+      "interactables": [
+        "int.historic.extension-marker",
+        "int.historic.slot.slot-b",
+        "int.historic.slot.slot-c",
+        "int.historic.slot.slot-climax"
+      ],
+      "quests": [],
+      "landmarks": [],
+      "connections": [
+        {
+          "to": "region.course.practice",
+          "via": "path.course.practice-review",
+          "type": "walk"
+        }
+      ]
+    }
+  ],
+  "terrain": {
+    "base": {
+      "id": "terrain.base",
+      "name": "学习园区",
+      "y": 0,
+      "material": "grass",
+      "color": "#92a58a"
+    },
+    "layers": []
+  },
+  "paths": [
+    {
+      "pathId": "path.course.entry-practice",
+      "name": "互证任务报到亭 · 日记与档案分类馆",
+      "kind": "main",
+      "width": 2.5,
+      "points": [
+        [
+          0,
+          -10
+        ],
+        [
+          0,
+          -7.5
+        ]
+      ],
+      "from": "region.course.entry",
+      "to": "region.course.practice",
+      "surface": "stone-paved"
+    },
+    {
+      "pathId": "path.course.practice-review",
+      "name": "日记与档案分类馆 · 证据可信度研判室",
+      "kind": "secondary",
+      "width": 2.5,
+      "points": [
+        [
+          0,
+          -7.5
+        ],
+        [
+          2.5,
+          -7.5
+        ],
+        [
+          5,
+          -7.5
+        ],
+        [
+          7.5,
+          -7.5
+        ],
+        [
+          7.5,
+          -5
+        ],
+        [
+          7.5,
+          -2.5
+        ],
+        [
+          7.5,
+          0
+        ],
+        [
+          7.5,
+          2.5
+        ],
+        [
+          7.5,
+          5
+        ],
+        [
+          7.5,
+          7.5
+        ],
+        [
+          7.5,
+          10
+        ],
+        [
+          7.5,
+          12.5
+        ],
+        [
+          7.5,
+          15
+        ],
+        [
+          7.5,
+          17.5
+        ],
+        [
+          7.5,
+          20
+        ],
+        [
+          7.5,
+          22.5
+        ],
+        [
+          5,
+          22.5
+        ],
+        [
+          2.5,
+          22.5
+        ],
+        [
+          0,
+          22.5
+        ]
+      ],
+      "from": "region.course.practice",
+      "to": "region.course.review",
+      "surface": "stone-paved"
+    }
+  ],
+  "buildings": [
+    {
+      "buildingId": "building.course.entry",
+      "name": "互证任务报到亭",
+      "type": "service",
+      "height": 4.5,
+      "footprint": {
+        "x": [
+          -3.5,
+          3.5
+        ],
+        "z": [
+          -18,
+          -12
+        ],
+        "y": [
+          0,
+          4.5
+        ]
+      },
+      "floors": 1,
+      "entrances": [
+        {
+          "id": "building.course.entry.door",
+          "position": [
+            0,
+            0.05,
+            -12
+          ],
+          "facing": "south",
+          "width": 2.2
+        }
+      ],
+      "interiorId": null,
+      "assetRefs": [
+        "arch.house-01"
+      ],
+      "extensions": {
+        "prefabAssetId": "arch.house-01",
+        "orientationDeg": 0
+      }
+    },
+    {
+      "buildingId": "building.course.practice",
+      "name": "日记与档案分类馆",
+      "type": "enterable",
+      "height": 6.5,
+      "footprint": {
+        "x": [
+          -5.5,
+          5.5
+        ],
+        "z": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          0,
+          6.5
+        ]
+      },
+      "floors": 1,
+      "entrances": [
+        {
+          "id": "building.course.practice.door",
+          "position": [
+            0,
+            0.05,
+            -3.5
+          ],
+          "facing": "north",
+          "width": 2.2
+        }
+      ],
+      "interiorId": "interior.course.practice",
+      "assetRefs": [
+        "arch.library-01"
+      ],
+      "extensions": {
+        "prefabAssetId": "arch.library-01",
+        "orientationDeg": 180
+      }
+    },
+    {
+      "buildingId": "building.course.review",
+      "name": "证据可信度研判室",
+      "type": "service",
+      "height": 5.5,
+      "footprint": {
+        "x": [
+          -4.5,
+          4.5
+        ],
+        "z": [
+          26,
+          34
+        ],
+        "y": [
+          0,
+          5.5
+        ]
+      },
+      "floors": 1,
+      "entrances": [
+        {
+          "id": "building.course.review.door",
+          "position": [
+            0,
+            0.05,
+            26
+          ],
+          "facing": "north",
+          "width": 2.2
+        }
+      ],
+      "interiorId": null,
+      "assetRefs": [
+        "arch.research-center-01"
+      ],
+      "extensions": {
+        "prefabAssetId": "arch.research-center-01",
+        "orientationDeg": 180
+      }
+    }
+  ],
+  "interiors": [
+    {
+      "interiorId": "interior.course.practice",
+      "name": "日记与档案分类馆",
+      "parentBuilding": "building.course.practice",
+      "bounds": {
+        "x": [
+          -7.699999999999999,
+          7.699999999999999
+        ],
+        "z": [
+          -6.5,
+          6.5
+        ],
+        "y": [
+          0,
+          4.2
+        ]
+      },
+      "spawn": [
+        0,
+        0.08,
+        4.1
+      ],
+      "exitPortal": "portal.course.practice.exit",
+      "npcs": [],
+      "interactables": [
+        "int.historic.slot.slot-a"
+      ],
+      "quests": [],
+      "layoutObjects": [
+        {
+          "id": "obj.course.practice.1",
+          "kind": "furniture",
+          "assetId": "furn.bookshelf-01",
+          "position": [
+            -3.9,
+            -2.7
+          ]
+        },
+        {
+          "id": "obj.course.practice.2",
+          "kind": "furniture",
+          "assetId": "furn.display-case-01",
+          "position": [
+            3.8,
+            -2.65
+          ]
+        },
+        {
+          "id": "obj.course.practice.3",
+          "kind": "furniture",
+          "assetId": "furn.desk-01",
+          "position": [
+            0,
+            -4.75
+          ]
+        }
+      ]
+    }
+  ],
+  "landmarks": [],
+  "npcs": [
+    {
+      "npcId": "npc.gatekeeper",
+      "name": "课程导师",
+      "title": "日记与档案互证",
+      "role": "引导员",
+      "sceneId": "region.course.entry",
+      "position": [
+        -2.65,
+        0.08,
+        -10
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "appearance": {
+        "bodyColor": "#6E5A3E",
+        "accentColor": "#C6923A",
+        "silhouette": "worker"
+      },
+      "dialogueTopics": [
+        "能列出比较私人日记与官方档案的五个生成问题，并用要素表对同一事件作出“较可信/存疑/待证”的判断。"
+      ],
+      "barks": [
+        "如果你看到两篇关于同一校园事件的记录：一篇是同学当天写的日记，一篇是学校事后发布的通报，你会直接相信哪一篇？"
+      ],
+      "questIds": [
+        "quest.historic.arrival"
+      ],
+      "extensions": {
+        "characterAssetId": "char.npc-01",
+        "intro": "欢迎进入「历史课：怎样比较私人日记与官方档案，并核实同一个历史事件？」课程世界。本章主题：先辨来源生成机制。"
+      },
+      "location": {
+        "scene": "region.course.entry",
+        "position": [
+          -2.65,
+          0.08,
+          -10
+        ]
+      }
+    },
+    {
+      "npcId": "npc.storyteller",
+      "name": "学科顾问·历史课：",
+      "title": "学科顾问",
+      "role": "学科顾问",
+      "sceneId": "region.course.review",
+      "position": [
+        -2.8,
+        0.08,
+        23.8
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "appearance": {
+        "bodyColor": "#7A5A3A",
+        "accentColor": "#DEA552",
+        "silhouette": "guide"
+      },
+      "dialogueTopics": [
+        "先辨来源生成机制",
+        "拆分要素做交叉互证",
+        "第1章 主题讲解与应用"
+      ],
+      "barks": [
+        "先理清「先辨来源生成机制」，再去对应展区完成探针。",
+        "本章围绕 先辨来源生成机制、拆分要素做交叉互证、评估证据并谨慎表述 展开。"
+      ],
+      "questIds": [],
+      "extensions": {
+        "characterAssetId": "char.teacher-01",
+        "intro": "欢迎进入「历史课：怎样比较私人日记与官方档案，并核实同一个历史事件？」课程世界。本章主题：先辨来源生成机制。"
+      },
+      "location": {
+        "scene": "region.course.review",
+        "position": [
+          -2.8,
+          0.08,
+          23.8
+        ]
+      }
+    },
+    {
+      "npcId": "npc.archivist",
+      "name": "实践助手·历史课：",
+      "title": "实践助手",
+      "role": "实践助手",
+      "sceneId": "region.course.practice",
+      "position": [
+        3.5,
+        0.08,
+        -6.2
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "appearance": {
+        "bodyColor": "#4B6E8A",
+        "accentColor": "#C6923A",
+        "silhouette": "scholar"
+      },
+      "dialogueTopics": [
+        "先辨来源生成机制",
+        "拆分要素做交叉互证",
+        "第1章 主题讲解与应用"
+      ],
+      "barks": [
+        "先理清「先辨来源生成机制」，再去对应展区完成探针。",
+        "本章围绕 先辨来源生成机制、拆分要素做交叉互证、评估证据并谨慎表述 展开。"
+      ],
+      "questIds": [],
+      "extensions": {
+        "characterAssetId": "char.researcher-01",
+        "intro": "欢迎进入「历史课：怎样比较私人日记与官方档案，并核实同一个历史事件？」课程世界。本章主题：先辨来源生成机制。"
+      },
+      "location": {
+        "scene": "region.course.practice",
+        "position": [
+          3.5,
+          0.08,
+          -6.2
+        ]
+      }
+    },
+    {
+      "npcId": "npc.councilor",
+      "name": "讨论对手·历史课：",
+      "title": "讨论对手",
+      "role": "讨论对手",
+      "sceneId": "region.course.review",
+      "position": [
+        -4.699999999999999,
+        0.08,
+        23.8
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "appearance": {
+        "bodyColor": "#6E5A4E",
+        "accentColor": "#DEA552",
+        "silhouette": "scholar"
+      },
+      "dialogueTopics": [
+        "先辨来源生成机制",
+        "拆分要素做交叉互证",
+        "第1章 主题讲解与应用"
+      ],
+      "barks": [
+        "先理清「先辨来源生成机制」，再去对应展区完成探针。",
+        "本章围绕 先辨来源生成机制、拆分要素做交叉互证、评估证据并谨慎表述 展开。"
+      ],
+      "questIds": [],
+      "extensions": {
+        "characterAssetId": "char.teacher-01",
+        "intro": "欢迎进入「历史课：怎样比较私人日记与官方档案，并核实同一个历史事件？」课程世界。本章主题：先辨来源生成机制。"
+      },
+      "location": {
+        "scene": "region.course.review",
+        "position": [
+          -4.699999999999999,
+          0.08,
+          23.8
+        ]
+      }
+    },
+    {
+      "npcId": "npc.merchant",
+      "name": "终审员·历史课：",
+      "title": "终审员",
+      "role": "终审员",
+      "sceneId": "region.course.practice",
+      "position": [
+        4.8999999999999995,
+        0.08,
+        -6.2
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "appearance": {
+        "bodyColor": "#7A5A3A",
+        "accentColor": "#C6923A",
+        "silhouette": "guide"
+      },
+      "dialogueTopics": [
+        "先辨来源生成机制",
+        "拆分要素做交叉互证",
+        "第1章 主题讲解与应用"
+      ],
+      "barks": [
+        "先理清「先辨来源生成机制」，再去对应展区完成探针。",
+        "本章围绕 先辨来源生成机制、拆分要素做交叉互证、评估证据并谨慎表述 展开。"
+      ],
+      "questIds": [],
+      "extensions": {
+        "characterAssetId": "char.shopkeeper-01",
+        "intro": "欢迎进入「历史课：怎样比较私人日记与官方档案，并核实同一个历史事件？」课程世界。本章主题：先辨来源生成机制。"
+      },
+      "location": {
+        "scene": "region.course.practice",
+        "position": [
+          4.8999999999999995,
+          0.08,
+          -6.2
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "questId": "quest.historic.arrival",
+      "title": "日记与档案互证",
+      "type": "main",
+      "giver": "npc.gatekeeper",
+      "regionId": "region.course.entry",
+      "prerequisites": [],
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "activityIds": [
+        "act.historic.slot-a"
+      ],
+      "evidenceIds": [],
+      "completion": "完成现场实践并提交学习记录。",
+      "rewards": {
+        "unlockRegions": [],
+        "unlockQuests": [],
+        "items": [
+          "item.template-badge"
+        ]
+      },
+      "mapBadge": [
+        -2.65,
+        -10
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "activityId": "act.historic.map",
+      "title": "先辨来源生成机制·学习活动",
+      "type": "dialogue",
+      "mode": "exploration",
+      "regionId": "region.course.entry",
+      "npcId": "npc.gatekeeper",
+      "interactableId": "int.historic.map-stele",
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "dialogue",
+        "actions": [
+          "talk",
+          "inspect-map",
+          "enter-building"
+        ],
+        "validator": "template.orientation"
+      },
+      "assessmentId": null,
+      "note": "对应目标：能识别「先辨来源生成机制」、「拆分要素做交叉互证」的定义与关键特征；结合原文定位说明判定依据；知识点：先辨来源生成机制。",
+      "purpose": "围绕「先辨来源生成机制」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「先辨来源生成机制」的课堂答题记录。",
+      "learningEvidence": "提交能说明「先辨来源生成机制」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.extension",
+      "title": "拆分要素做交叉互证·学习活动",
+      "type": "inspection",
+      "mode": "exploration",
+      "regionId": "region.course.review",
+      "interactableId": "int.historic.extension-marker",
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "inspection",
+        "actions": [
+          "inspect"
+        ],
+        "validator": "template.extension-marker"
+      },
+      "assessmentId": null,
+      "note": "对应目标：能识别「评估证据并谨慎表述」的定义与关键特征；结合原文定位说明判定依据；知识点：拆分要素做交叉互证。",
+      "purpose": "围绕「拆分要素做交叉互证」展开：在本环节中观察核验与证据登记，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「先辨来源生成机制」的课堂答题记录。",
+      "learningEvidence": "提交能说明「先辨来源生成机制」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.npc.greeter",
+      "title": "评估证据并谨慎表述·学习活动",
+      "type": "dialogue",
+      "mode": "exploration",
+      "regionId": "region.course.entry",
+      "npcId": "npc.gatekeeper",
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "dialogue",
+        "actions": [
+          "talk",
+          "ask-topic"
+        ],
+        "validator": "dialogue.flags"
+      },
+      "assessmentId": null,
+      "note": "对应目标：能识别「先辨来源生成机制」、「拆分要素做交叉互证」的定义与关键特征；结合原文定位说明判定依据；知识点：评估证据并谨慎表述。",
+      "purpose": "围绕「评估证据并谨慎表述」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「先辨来源生成机制」的课堂答题记录。",
+      "learningEvidence": "提交能说明「先辨来源生成机制」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.npc.guide",
+      "title": "先辨来源生成机制·学习活动",
+      "type": "dialogue",
+      "mode": "exploration",
+      "regionId": "region.course.review",
+      "npcId": "npc.storyteller",
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "dialogue",
+        "actions": [
+          "talk",
+          "ask-topic"
+        ],
+        "validator": "dialogue.flags"
+      },
+      "assessmentId": null,
+      "note": "对应目标：能识别「评估证据并谨慎表述」的定义与关键特征；结合原文定位说明判定依据；知识点：先辨来源生成机制。",
+      "purpose": "围绕「先辨来源生成机制」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「先辨来源生成机制」的课堂答题记录。",
+      "learningEvidence": "提交能说明「先辨来源生成机制」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.npc.archivist",
+      "title": "拆分要素做交叉互证·学习活动",
+      "type": "dialogue",
+      "mode": "exploration",
+      "regionId": "region.course.practice",
+      "npcId": "npc.archivist",
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "dialogue",
+        "actions": [
+          "talk",
+          "ask-topic"
+        ],
+        "validator": "dialogue.flags"
+      },
+      "assessmentId": null,
+      "note": "对应目标：能识别「先辨来源生成机制」、「拆分要素做交叉互证」的定义与关键特征；结合原文定位说明判定依据；知识点：拆分要素做交叉互证。",
+      "purpose": "围绕「拆分要素做交叉互证」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「先辨来源生成机制」的课堂答题记录。",
+      "learningEvidence": "提交能说明「先辨来源生成机制」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.npc.councilor",
+      "title": "评估证据并谨慎表述·学习活动",
+      "type": "dialogue",
+      "mode": "exploration",
+      "regionId": "region.course.review",
+      "npcId": "npc.councilor",
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "dialogue",
+        "actions": [
+          "talk",
+          "ask-topic"
+        ],
+        "validator": "dialogue.flags"
+      },
+      "assessmentId": null,
+      "note": "对应目标：能识别「评估证据并谨慎表述」的定义与关键特征；结合原文定位说明判定依据；知识点：评估证据并谨慎表述。",
+      "purpose": "围绕「评估证据并谨慎表述」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「先辨来源生成机制」的课堂答题记录。",
+      "learningEvidence": "提交能说明「先辨来源生成机制」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.npc.merchant",
+      "title": "先辨来源生成机制·学习活动",
+      "type": "dialogue",
+      "mode": "exploration",
+      "regionId": "region.course.practice",
+      "npcId": "npc.merchant",
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "dialogue",
+        "actions": [
+          "talk",
+          "ask-topic"
+        ],
+        "validator": "dialogue.flags"
+      },
+      "assessmentId": null,
+      "note": "对应目标：能识别「先辨来源生成机制」、「拆分要素做交叉互证」的定义与关键特征；结合原文定位说明判定依据；知识点：先辨来源生成机制。",
+      "purpose": "围绕「先辨来源生成机制」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「先辨来源生成机制」的课堂答题记录。",
+      "learningEvidence": "提交能说明「先辨来源生成机制」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.slot-a",
+      "title": "证据要素比较表",
+      "type": "classification",
+      "mode": "exploration",
+      "regionId": "interior.course.practice",
+      "interactableId": "int.historic.slot.slot-a",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t2",
+        "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t3"
+      ],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": true,
+      "interaction": {
+        "type": "classification",
+        "validator": "sort",
+        "params": {
+          "prompt": "现场任务：把下列案例按主要来源类型归入“私人日记”或“官方档案”，并说明分类依据。",
+          "categories": [
+            {
+              "id": "category-1",
+              "label": "私人日记"
+            },
+            {
+              "id": "category-2",
+              "label": "官方档案"
+            }
+          ],
+          "cards": [
+            {
+              "id": "card-1",
+              "label": "某学生当天在个人本子上记录课堂停电经过与自己的紧张情绪。"
+            },
+            {
+              "id": "card-2",
+              "label": "学校办公室按流程填写的突发事件报告，附值班人员签名与处理记录。"
+            },
+            {
+              "id": "card-3",
+              "label": "家长在当天日记中写下孩子转述的停电情况。"
+            }
+          ],
+          "answer": {
+            "card-1": "category-1",
+            "card-2": "category-2",
+            "card-3": "category-1"
+          },
+          "feedback": "纠错提示：判断来源类型要看生成机制与作者角色，不只看内容真假；学生个人本子、家长日记属于私人记录，学校按流程形成的报告属于官方档案。分类后还要问写作目的、读者、时间与保存流传。"
+        }
+      },
+      "assessmentId": "assess.goal-1.slot-a",
+      "note": "对应目标：能识别「评估证据并谨慎表述」的定义与关键特征；结合原文定位说明判定依据；知识点：拆分要素做交叉互证。",
+      "purpose": "现场任务：把下列案例按主要来源类型归入“私人日记”或“官方档案”，并说明分类依据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "能够说清「拆分要素做交叉互证、评估证据并谨慎表述」的关键特征与判别依据，并提交达到理解层级的可核对记录。",
+      "learningEvidence": "形成「拆分要素做交叉互证、评估证据并谨慎表述」对应的观察记录、判断理由与证据条目。"
+    },
+    {
+      "activityId": "act.historic.slot-b",
+      "title": "评估证据并谨慎表述·学习活动",
+      "type": "inspection",
+      "mode": "exploration",
+      "regionId": "region.course.review",
+      "interactableId": "int.historic.slot.slot-b",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "inspection",
+        "actions": [
+          "inspect",
+          "activate-slot"
+        ],
+        "validator": "template.slot-probe"
+      },
+      "assessmentId": "assess.goal-1.slot-b",
+      "note": "对应目标：能识别「先辨来源生成机制」、「拆分要素做交叉互证」的定义与关键特征；结合原文定位说明判定依据；知识点：评估证据并谨慎表述。",
+      "purpose": "围绕「评估证据并谨慎表述」展开：在本环节中观察核验与证据登记，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「先辨来源生成机制」的课堂答题记录。",
+      "learningEvidence": "提交能说明「先辨来源生成机制」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.slot-c",
+      "title": "先辨来源生成机制·学习活动",
+      "type": "inspection",
+      "mode": "exploration",
+      "regionId": "region.course.review",
+      "interactableId": "int.historic.slot.slot-c",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t1"
+      ],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "inspection",
+        "actions": [
+          "inspect",
+          "activate-slot"
+        ],
+        "validator": "template.slot-probe"
+      },
+      "assessmentId": "assess.goal-1.slot-c",
+      "note": "对应目标：能识别「评估证据并谨慎表述」的定义与关键特征；结合原文定位说明判定依据；知识点：先辨来源生成机制。",
+      "purpose": "围绕「先辨来源生成机制」展开探究：按理解层级要求，在对应展区完成观察、判别与证据记录。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "能够说清「先辨来源生成机制」的关键特征与判别依据，并提交达到理解层级的可核对记录。",
+      "learningEvidence": "形成「先辨来源生成机制」对应的观察记录、判断理由与证据条目。"
+    },
+    {
+      "activityId": "act.historic.slot-climax",
+      "title": "拆分要素做交叉互证·学习活动",
+      "type": "inspection",
+      "mode": "exploration",
+      "regionId": "region.course.review",
+      "interactableId": "int.historic.slot.slot-climax",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "inspection",
+        "actions": [
+          "inspect",
+          "activate-slot"
+        ],
+        "validator": "template.slot-probe"
+      },
+      "assessmentId": "assess.goal-1.slot-climax",
+      "note": "对应目标：能识别「先辨来源生成机制」、「拆分要素做交叉互证」的定义与关键特征；结合原文定位说明判定依据；知识点：拆分要素做交叉互证。",
+      "purpose": "围绕「拆分要素做交叉互证」展开：在本环节中观察核验与证据登记，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「先辨来源生成机制」的课堂答题记录。",
+      "learningEvidence": "提交能说明「先辨来源生成机制」的课堂答题记录。"
+    }
+  ],
+  "interactables": [
+    {
+      "interactableId": "int.historic.quest-board",
+      "name": "先辨来源生成机制quest-board",
+      "kind": "quest-board",
+      "location": {
+        "scene": "region.course.entry",
+        "position": [
+          2.4,
+          0.08,
+          -10.6
+        ]
+      },
+      "assetRefs": [
+        "eq.display-screen-01",
+        "env.pillar-01"
+      ],
+      "interaction": "inspect",
+      "activityId": "act.historic.map",
+      "state": "available",
+      "extensions": {
+        "purpose": "接入「先辨来源生成机制」的知识探针与证据提交。"
+      }
+    },
+    {
+      "interactableId": "int.historic.map-stele",
+      "name": "拆分要素做交叉互证map-stele",
+      "kind": "map-stele",
+      "location": {
+        "scene": "region.course.entry",
+        "position": [
+          4.15,
+          0.08,
+          -10.6
+        ]
+      },
+      "assetRefs": [
+        "int.holographic-projector-01",
+        "env.pillar-01"
+      ],
+      "interaction": "inspect",
+      "activityId": "act.historic.map",
+      "state": "available",
+      "extensions": {
+        "purpose": "接入「拆分要素做交叉互证」的知识探针与证据提交。"
+      }
+    },
+    {
+      "interactableId": "int.historic.extension-marker",
+      "name": "评估证据并谨慎表述extension-marker",
+      "kind": "extension-marker",
+      "location": {
+        "scene": "region.course.review",
+        "position": [
+          2.9,
+          0.08,
+          23.6
+        ]
+      },
+      "assetRefs": [
+        "env.pillar-01",
+        "deco.prop-01"
+      ],
+      "interaction": "inspect",
+      "activityId": "act.historic.extension",
+      "state": "available",
+      "extensions": {
+        "purpose": "接入「评估证据并谨慎表述」的知识探针与证据提交。"
+      }
+    },
+    {
+      "interactableId": "int.historic.slot.slot-a",
+      "name": "证据要素比较表",
+      "kind": "knowledge-slot-console",
+      "location": {
+        "scene": "interior.course.practice",
+        "position": [
+          0,
+          0.08,
+          -0.9
+        ]
+      },
+      "assetRefs": [
+        "int.interactive-pedestal-01",
+        "eq.display-screen-01"
+      ],
+      "interaction": "inspect",
+      "activityId": "act.historic.slot-a",
+      "state": "available",
+      "extensions": {
+        "slotId": "slot.historic.a",
+        "unlockRule": "always",
+        "purpose": "接入「先辨来源生成机制」的知识探针与证据提交。"
+      }
+    },
+    {
+      "interactableId": "int.historic.slot.slot-b",
+      "name": "拆分要素做交叉互证knowledge-slot-console",
+      "kind": "knowledge-slot-console",
+      "location": {
+        "scene": "region.course.review",
+        "position": [
+          4.45,
+          0.08,
+          23.6
+        ]
+      },
+      "assetRefs": [
+        "int.interactive-pedestal-01",
+        "eq.display-screen-01"
+      ],
+      "interaction": "inspect",
+      "activityId": "act.historic.slot-b",
+      "state": "available",
+      "extensions": {
+        "slotId": "slot.historic.b",
+        "probe": {
+          "prompt": "议事厅街区最适合承载什么？",
+          "options": [
+            "提出主张并接受反驳",
+            "存放散装水泥",
+            "进行跑步训练"
+          ],
+          "answer": 0,
+          "success": "立场论辩槽已点亮：这里接受可被追问的主张。",
+          "failure": "议事厅接受主张、前提与反驳。"
+        },
+        "unlockRule": "always",
+        "purpose": "接入「拆分要素做交叉互证」的知识探针与证据提交。"
+      }
+    },
+    {
+      "interactableId": "int.historic.slot.slot-c",
+      "name": "先辨来源生成机制研习台",
+      "kind": "knowledge-slot-console",
+      "location": {
+        "scene": "region.course.review",
+        "position": [
+          6,
+          0.08,
+          23.6
+        ]
+      },
+      "assetRefs": [
+        "int.interactive-pedestal-01",
+        "eq.display-screen-01"
+      ],
+      "interaction": "inspect",
+      "activityId": "act.historic.slot-c",
+      "state": "available",
+      "extensions": {
+        "slotId": "slot.historic.c",
+        "probe": {
+          "prompt": "以下材料最直接对应哪个概念？\n日记多为私人即时记录，受情绪与自我审查影响；档案按制度流程形成，受权力、保密和归档筛选影响。比较前须问作者、读者、写作目的、时间及保存流传。",
+          "options": [
+            "拆分要素做交叉互证",
+            "评估证据并谨慎表述",
+            "先辨来源生成机制"
+          ],
+          "answer": 2,
+          "success": "这段材料在讲「先辨来源生成机制」。",
+          "failure": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+        },
+        "unlockRule": "always",
+        "purpose": "接入「评估证据并谨慎表述」的知识探针与证据提交。"
+      }
+    },
+    {
+      "interactableId": "int.historic.slot.slot-climax",
+      "name": "先辨来源生成机制knowledge-slot-console",
+      "kind": "knowledge-slot-console",
+      "location": {
+        "scene": "region.course.review",
+        "position": [
+          2.9,
+          0.08,
+          21.5
+        ]
+      },
+      "assetRefs": [
+        "int.interactive-pedestal-01",
+        "eq.display-screen-01"
+      ],
+      "interaction": "inspect",
+      "activityId": "act.historic.slot-climax",
+      "state": "locked",
+      "extensions": {
+        "slotId": "slot.historic.climax",
+        "probe": {
+          "prompt": "旧钟楼在什么条件下开放终审？",
+          "options": [
+            "三处档案槽全部点亮",
+            "与说书人对话一次",
+            "进入档案馆即可"
+          ],
+          "answer": 0,
+          "success": "模板校准完成：旧城档案区已准备好接入第一门人文课程。",
+          "failure": "旧钟楼只认完整的编目链。"
+        },
+        "unlockRule": "all-3-slots-active",
+        "purpose": "接入「先辨来源生成机制」的知识探针与证据提交。"
+      }
+    }
+  ],
+  "spawnPoints": {
+    "spawn.player.start": {
+      "scene": "region.course.entry",
+      "position": [
+        -3.9,
+        0.08,
+        -9
+      ],
+      "facing": [
+        1,
+        0,
+        0
+      ]
+    },
+    "spawn.player.respawn": {
+      "scene": "region.course.entry",
+      "position": [
+        -3.9,
+        0.08,
+        -9
+      ],
+      "facing": [
+        1,
+        0,
+        0
+      ]
+    },
+    "spawn.course.inside": {
+      "scene": "interior.course.practice",
+      "position": [
+        0,
+        0.08,
+        4.1
+      ],
+      "facing": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "spawn.course.return": {
+      "scene": "region.course.practice",
+      "position": [
+        0,
+        0.08,
+        -8.1
+      ],
+      "facing": [
+        0,
+        0,
+        -1
+      ]
+    }
+  },
+  "portals": [
+    {
+      "portalId": "portal.course.practice.entry",
+      "name": "日记与档案分类馆",
+      "from": {
+        "scene": "region.course.practice",
+        "position": [
+          0,
+          0.08,
+          -7.5
+        ],
+        "facing": "north"
+      },
+      "to": {
+        "scene": "interior.course.practice",
+        "spawn": "spawn.course.inside",
+        "position": [
+          0,
+          0.08,
+          4.1
+        ]
+      },
+      "trigger": "interact",
+      "interactionText": "进入日记与档案分类馆",
+      "fadeSeconds": 0.24,
+      "exitPortalId": "portal.course.practice.exit"
+    },
+    {
+      "portalId": "portal.course.practice.exit",
+      "name": "返回室外",
+      "from": {
+        "scene": "interior.course.practice",
+        "position": [
+          0,
+          0.08,
+          5.8
+        ],
+        "facing": "south"
+      },
+      "to": {
+        "scene": "region.course.practice",
+        "spawn": "spawn.course.return",
+        "position": [
+          0,
+          0.08,
+          -8.1
+        ]
+      },
+      "trigger": "interact",
+      "interactionText": "返回室外",
+      "fadeSeconds": 0.24,
+      "exitPortalId": "portal.course.practice.entry"
+    }
+  ],
+  "navigation": {
+    "outdoor": {
+      "navId": "nav.course.outdoor",
+      "scene": "res://scenes/template/TemplateWorld.tscn",
+      "bounds": {
+        "x": [
+          -10,
+          12
+        ],
+        "z": [
+          -25,
+          40
+        ]
+      },
+      "cellSize": 0.25,
+      "cellHeight": 0.2,
+      "agentRadius": 0.45,
+      "agentHeight": 1.8,
+      "stepHeight": 0.35,
+      "maxSlopeDeg": 30,
+      "walkable": [
+        "terrain.base",
+        "path.course.entry-practice",
+        "path.course.practice-review"
+      ],
+      "blocked": [
+        "building.course.entry",
+        "building.course.practice",
+        "building.course.review"
+      ],
+      "bridges": [],
+      "bakeMode": "runtime-grid"
+    },
+    "interiors": [
+      {
+        "navId": "nav.course.practice",
+        "scene": "interior.course.practice",
+        "bounds": {
+          "x": [
+            -7.699999999999999,
+            7.699999999999999
+          ],
+          "z": [
+            -6.5,
+            6.5
+          ],
+          "y": [
+            0,
+            4.2
+          ]
+        },
+        "bakeMode": "runtime-grid"
+      }
+    ]
+  },
+  "assetReferences": [
+    {
+      "assetId": "arch.house-01",
+      "name": "arch.house-01",
+      "category": "environment",
+      "role": "building-prefab",
+      "usedIn": [
+        "building.course.entry"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "arch.library-01",
+      "name": "arch.library-01",
+      "category": "environment",
+      "role": "building-prefab",
+      "usedIn": [
+        "building.course.practice"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "arch.research-center-01",
+      "name": "arch.research-center-01",
+      "category": "environment",
+      "role": "building-prefab",
+      "usedIn": [
+        "building.course.review"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "road-straight",
+      "name": "road-straight",
+      "category": "environment",
+      "role": "road-kit",
+      "usedIn": [
+        "region.course.entry",
+        "region.course.practice",
+        "region.course.review"
+      ],
+      "estimatedCount": 16,
+      "required": true
+    },
+    {
+      "assetId": "road-cross",
+      "name": "road-cross",
+      "category": "environment",
+      "role": "road-kit",
+      "usedIn": [
+        "region.course.entry"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "road-bend",
+      "name": "road-bend",
+      "category": "environment",
+      "role": "road-kit",
+      "usedIn": [
+        "region.course.entry",
+        "region.course.review"
+      ],
+      "estimatedCount": 3,
+      "required": true
+    },
+    {
+      "assetId": "furn.bookshelf-01",
+      "name": "furn.bookshelf-01",
+      "category": "environment",
+      "role": "room-furniture",
+      "usedIn": [
+        "interior.course.practice"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "furn.display-case-01",
+      "name": "furn.display-case-01",
+      "category": "environment",
+      "role": "room-furniture",
+      "usedIn": [
+        "interior.course.practice"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "furn.desk-01",
+      "name": "furn.desk-01",
+      "category": "environment",
+      "role": "room-furniture",
+      "usedIn": [
+        "interior.course.practice"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "eq.display-screen-01",
+      "name": "eq.display-screen-01",
+      "category": "environment",
+      "role": "interactable",
+      "usedIn": [
+        "region.course.entry",
+        "interior.course.practice",
+        "region.course.review"
+      ],
+      "estimatedCount": 5,
+      "required": true
+    },
+    {
+      "assetId": "env.pillar-01",
+      "name": "env.pillar-01",
+      "category": "environment",
+      "role": "interactable",
+      "usedIn": [
+        "region.course.entry",
+        "region.course.review"
+      ],
+      "estimatedCount": 3,
+      "required": true
+    },
+    {
+      "assetId": "int.holographic-projector-01",
+      "name": "int.holographic-projector-01",
+      "category": "environment",
+      "role": "interactable",
+      "usedIn": [
+        "region.course.entry"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "deco.prop-01",
+      "name": "deco.prop-01",
+      "category": "environment",
+      "role": "interactable",
+      "usedIn": [
+        "region.course.review"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "int.interactive-pedestal-01",
+      "name": "int.interactive-pedestal-01",
+      "category": "environment",
+      "role": "interactable",
+      "usedIn": [
+        "interior.course.practice",
+        "region.course.review"
+      ],
+      "estimatedCount": 4,
+      "required": true
+    },
+    {
+      "assetId": "char.npc-01",
+      "name": "char.npc-01",
+      "category": "environment",
+      "role": "character",
+      "usedIn": [
+        "region.course.entry"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "char.teacher-01",
+      "name": "char.teacher-01",
+      "category": "environment",
+      "role": "character",
+      "usedIn": [
+        "region.course.review"
+      ],
+      "estimatedCount": 2,
+      "required": true
+    },
+    {
+      "assetId": "char.researcher-01",
+      "name": "char.researcher-01",
+      "category": "environment",
+      "role": "character",
+      "usedIn": [
+        "region.course.practice"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "char.shopkeeper-01",
+      "name": "char.shopkeeper-01",
+      "category": "environment",
+      "role": "character",
+      "usedIn": [
+        "region.course.practice"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "furn-bench",
+      "name": "furn-bench",
+      "category": "environment",
+      "role": "landscape",
+      "usedIn": [
+        "region.course.entry",
+        "region.course.practice",
+        "region.course.review"
+      ],
+      "estimatedCount": 3,
+      "required": true
+    },
+    {
+      "assetId": "deco.plant-01",
+      "name": "deco.plant-01",
+      "category": "environment",
+      "role": "landscape",
+      "usedIn": [
+        "region.course.entry",
+        "region.course.practice",
+        "region.course.review"
+      ],
+      "estimatedCount": 3,
+      "required": true
+    },
+    {
+      "assetId": "nat-tree-broad",
+      "name": "nat-tree-broad",
+      "category": "environment",
+      "role": "landscape",
+      "usedIn": [
+        "region.course.entry",
+        "region.course.practice",
+        "region.course.review"
+      ],
+      "estimatedCount": 3,
+      "required": true
+    }
+  ],
+  "missingAssets": [],
+  "learningMappings": [
+    {
+      "slotId": "slot.historic.a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "objectiveSummary": "能列出比较私人日记与官方档案的五个生成问题，并用要素表对同一事件作出“较可信/存疑/待证”的判断。",
+      "knowledgePointIds": [
+        "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t2",
+        "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t3"
+      ],
+      "questIds": [
+        "quest.historic.arrival"
+      ],
+      "activityIds": [
+        "act.historic.slot-a"
+      ],
+      "regionIds": [
+        "interior.course.practice"
+      ],
+      "npcIds": [],
+      "interactableIds": [
+        "int.historic.slot.slot-a"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "gameDesignTaskIds": [],
+      "evidenceDescription": "拆分要素做交叉互证·学习活动 的探针记录。",
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "slotId": "slot.historic.b",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "objectiveSummary": "立场论辩槽：承载「拆分要素做交叉互证」相关的debate型知识点。",
+      "knowledgePointIds": [],
+      "questIds": [],
+      "activityIds": [
+        "act.historic.slot-b"
+      ],
+      "regionIds": [
+        "region.course.review"
+      ],
+      "npcIds": [],
+      "interactableIds": [
+        "int.historic.slot.slot-b"
+      ],
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "gameDesignTaskIds": [],
+      "evidenceDescription": "评估证据并谨慎表述·学习活动 的探针记录。",
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "slotId": "slot.historic.c",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "objectiveSummary": "案例叙事槽：承载「评估证据并谨慎表述」相关的narrative型知识点。",
+      "knowledgePointIds": [
+        "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t1"
+      ],
+      "questIds": [],
+      "activityIds": [
+        "act.historic.slot-c"
+      ],
+      "regionIds": [
+        "region.course.review"
+      ],
+      "npcIds": [],
+      "interactableIds": [
+        "int.historic.slot.slot-c"
+      ],
+      "assessmentId": "assess.goal-1.slot-c",
+      "evidenceId": "ev.goal-1.slot-c",
+      "gameDesignTaskIds": [],
+      "evidenceDescription": "先辨来源生成机制·学习活动 的探针记录。",
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "slotId": "slot.historic.climax",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "objectiveSummary": "综合校准槽：承载「先辨来源生成机制」相关的synthesis型知识点。",
+      "knowledgePointIds": [],
+      "questIds": [],
+      "activityIds": [
+        "act.historic.slot-climax"
+      ],
+      "regionIds": [
+        "region.course.review"
+      ],
+      "npcIds": [],
+      "interactableIds": [
+        "int.historic.slot.slot-climax"
+      ],
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.goal-1.slot-climax",
+      "gameDesignTaskIds": [],
+      "evidenceDescription": "拆分要素做交叉互证·学习活动 的探针记录。",
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "knowledgePointCoverage": [
+    {
+      "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t2",
+      "activityIds": [
+        "act.historic.slot-a"
+      ],
+      "regionIds": [
+        "interior.course.practice"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t3",
+      "activityIds": [
+        "act.historic.slot-a"
+      ],
+      "regionIds": [
+        "interior.course.practice"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t1",
+      "activityIds": [
+        "act.historic.slot-c"
+      ],
+      "regionIds": [
+        "region.course.review"
+      ],
+      "assessmentId": "assess.goal-1.slot-c",
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "assessmentPlan": [
+    {
+      "assessmentId": "assess.goal-1.slot-a",
+      "objectiveId": "goal.1",
+      "evidenceId": "ev.goal-1.slot-a",
+      "validator": "template.slot-probe",
+      "required": true,
+      "passCriteria": [
+        "完成「拆分要素做交叉互证·学习活动」探针并达到通过标准。"
+      ],
+      "feedback": {
+        "success": "知识槽已点亮，证据已入库。",
+        "failure": "再对照知识点完成探针判定。",
+        "partial": "部分正确，补全后重新提交。"
+      },
+      "weight": 25,
+      "scoring": {
+        "maxScore": 100,
+        "passingScore": 60,
+        "attempts": 3
+      },
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      },
+      "sourceAssessmentId": "ab.goal.1"
+    },
+    {
+      "assessmentId": "assess.goal-1.slot-b",
+      "objectiveId": "goal.1",
+      "evidenceId": "ev.goal-1.slot-b",
+      "validator": "template.slot-probe",
+      "required": true,
+      "passCriteria": [
+        "完成「评估证据并谨慎表述·学习活动」探针并达到通过标准。"
+      ],
+      "feedback": {
+        "success": "知识槽已点亮，证据已入库。",
+        "failure": "再对照知识点完成探针判定。",
+        "partial": "部分正确，补全后重新提交。"
+      },
+      "weight": 25,
+      "scoring": {
+        "maxScore": 100,
+        "passingScore": 60,
+        "attempts": 3
+      },
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      },
+      "sourceAssessmentId": "ab.goal.1"
+    },
+    {
+      "assessmentId": "assess.goal-1.slot-c",
+      "objectiveId": "goal.1",
+      "evidenceId": "ev.goal-1.slot-c",
+      "validator": "template.slot-probe",
+      "required": true,
+      "passCriteria": [
+        "完成「先辨来源生成机制·学习活动」探针并达到通过标准。"
+      ],
+      "feedback": {
+        "success": "知识槽已点亮，证据已入库。",
+        "failure": "再对照知识点完成探针判定。",
+        "partial": "部分正确，补全后重新提交。"
+      },
+      "weight": 25,
+      "scoring": {
+        "maxScore": 100,
+        "passingScore": 60,
+        "attempts": 3
+      },
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      },
+      "sourceAssessmentId": "ab.goal.1"
+    },
+    {
+      "assessmentId": "assess.goal-1.slot-climax",
+      "objectiveId": "goal.1",
+      "evidenceId": "ev.goal-1.slot-climax",
+      "validator": "template.slot-probe",
+      "required": true,
+      "passCriteria": [
+        "完成「拆分要素做交叉互证·学习活动」探针并达到通过标准。"
+      ],
+      "feedback": {
+        "success": "知识槽已点亮，证据已入库。",
+        "failure": "再对照知识点完成探针判定。",
+        "partial": "部分正确，补全后重新提交。"
+      },
+      "weight": 25,
+      "scoring": {
+        "maxScore": 100,
+        "passingScore": 60,
+        "attempts": 3
+      },
+      "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      },
+      "sourceAssessmentId": "ab.goal.1"
+    }
+  ],
+  "telemetry": [
+    {
+      "event": "world.enter",
+      "payload": [
+        "worldId",
+        "sessionId",
+        "timestamp"
+      ]
+    },
+    {
+      "event": "region.enter",
+      "payload": [
+        "regionId",
+        "fromRegionId",
+        "timestamp"
+      ]
+    },
+    {
+      "event": "npc.talk",
+      "payload": [
+        "npcId",
+        "dialogueNode",
+        "timestamp"
+      ]
+    },
+    {
+      "event": "slot.activate",
+      "payload": [
+        "slotId",
+        "slotKind",
+        "correct",
+        "attempt",
+        "timestamp"
+      ]
+    },
+    {
+      "event": "portal.enter",
+      "payload": [
+        "portalId",
+        "fromScene",
+        "toScene",
+        "timestamp"
+      ]
+    },
+    {
+      "event": "template.calibrated",
+      "payload": [
+        "templateId",
+        "activeSlotCount",
+        "timestamp"
+      ]
+    }
+  ],
+  "performanceBudget": {
+    "renderer": "gl_compatibility",
+    "platform": "web",
+    "targetFps": 60,
+    "minFps": 30,
+    "resolution": {
+      "design": "1280×720",
+      "max": "1920×1080"
+    },
+    "drawCalls": {
+      "outdoorMax": 160,
+      "interiorMax": 100,
+      "visibleMax": 220
+    },
+    "triangles": {
+      "visibleMax": 150000,
+      "totalSceneMax": 350000
+    },
+    "textures": {
+      "maxSize": 1024,
+      "memoryMB": 40
+    },
+    "memory": {
+      "totalMB": 220,
+      "glbMB": 40
+    },
+    "shadows": {
+      "enabled": true,
+      "mapSize": 1024,
+      "maxDistance": 40,
+      "casters": [
+        "directional-key"
+      ],
+      "smallProps": false,
+      "npcBlobShadow": true
+    },
+    "antiAliasing": {
+      "msaa": "disabled",
+      "screenSpace": "fxaa"
+    },
+    "postProcessing": {
+      "ssao": false,
+      "ssr": false,
+      "volumetricFog": false,
+      "bloom": "low",
+      "dof": "fake-depth-only"
+    },
+    "loading": {
+      "preload": [
+        "region.course.entry"
+      ],
+      "threaded": [
+        "interior.course.practice"
+      ],
+      "unloadOnExit": true
+    },
+    "instancing": {
+      "multiMesh": [
+        "nat-tree-oak",
+        "nat-tree-broad",
+        "nat-tree-small",
+        "nat-bush-large",
+        "nat-bush",
+        "nat-rock-a",
+        "nat-rock-b",
+        "nat-flower-red"
+      ],
+      "mergeStatic": true
+    },
+    "ui": {
+      "label3d": "only interactables/NPC names",
+      "maxVisibleLabels": 12
+    }
+  },
+  "artDirection": {
+    "styleName": "Polished Stylized Isometric 2.5D",
+    "qualityTier": "Balanced Quality",
+    "camera": {
+      "projection": "orthogonal",
+      "azimuthDeg": 45,
+      "elevationDeg": 35.264,
+      "orthoSize": 24,
+      "followPlayer": true,
+      "rotate": false,
+      "offset": [
+        16,
+        16.8,
+        16
+      ],
+      "lookAtOffset": [
+        0,
+        0.8,
+        0
+      ],
+      "near": 0.1,
+      "far": 220
+    },
+    "palette": {
+      "skyTop": "#8A7A6A",
+      "skyHorizon": "#F0DFC4",
+      "ground": "#C8B08E",
+      "path": "#DCC6A6",
+      "structure": "#E8D6BA",
+      "accent": "#8C5A2C",
+      "gold": "#C6923A",
+      "regionDefault": "#D6C2A0"
+    },
+    "lighting": {
+      "key": "warm 0xFFF0D6, intensity 2.9, from (5,9,6)",
+      "fill": "cool 0xBFE4DD, intensity 0.55",
+      "rim": "#C6923A intensity 0.5",
+      "background": "#F0DFC4",
+      "ground": "#C8B08E",
+      "shadows": "PCFSoft, opacity 0.26"
+    },
+    "materials": {
+      "defaultMetallic": 0,
+      "defaultRoughness": 0.78,
+      "metalMetallic": 0.35,
+      "metalRoughness": 0.48,
+      "glassAlpha": 0.66,
+      "textureMaxSize": 1024
+    },
+    "iconography": {
+      "archive": "证据档案槽 · memory/argument/structure",
+      "debate": "立场论辩槽 · argument/affect/metacognition",
+      "narrative": "案例叙事槽 · memory/argument/affect/process",
+      "synthesis": "综合校准槽 · any"
+    }
+  },
+  "buildNotes": {
+    "godotVersion": "4.x",
+    "renderer": "gl_compatibility",
+    "webExport": true,
+    "sceneTree": {
+      "res://scenes/template/TemplateWorld.tscn": "数据驱动模板世界根场景",
+      "res://scripts/template/TemplateWorld.gd": "读取 WorldSpec 并构建户外/建筑/室内/NPC/交互",
+      "res://data/templates/index.json": "模板清单",
+      "res://data/templates/tpl.historic.json": "本模板的运行时 WorldSpec"
+    },
+    "implementationOrder": [
+      "1. 读取 WorldSpec 并构建地形、区域台地与道路。",
+      "2. 按 prefab 资产构建建筑与碰撞，入口放置传送门。",
+      "3. 构建室内房间、家具、NPC 与出口传送门。",
+      "4. 放置知识槽控制台、地图碑与终审终端。",
+      "5. 验证基础循环：对话 → 地图 → 进入建筑 → 激活三槽 → 终审。"
+    ],
+    "acceptanceTests": [
+      "从出生点沿主路可走到中央枢纽与终审区域，全程无卡点。",
+      "两座可进入建筑均可进入与返回，返回位置正确。",
+      "至少 5 名 NPC 可对话，至少 4 个知识槽可交互。",
+      "三处教学知识槽全部激活后，终审终端才可激活。",
+      "Web 1280×720 下基础循环可完成。"
+    ]
+  },
+  "provenance": {
+    "designedAt": "2026-12-06",
+    "designer": "Template System — base world builder",
+    "inputs": [
+      {
+        "type": "Template Definition",
+        "path": "architecture/world-templates/tools/historic.mjs",
+        "id": "tpl.historic",
+        "date": "2026-12-06",
+        "note": "模板空间与槽位定义"
+      },
+      {
+        "type": "Asset Index",
+        "path": "architecture/asset-database/asset-index.json",
+        "id": "asset-index",
+        "date": "2026-12-06",
+        "note": "138 个可用 GLB"
+      }
+    ],
+    "missingInputs": [],
+    "warnings": [
+      "基础世界不绑定具体课程；知识槽保持 empty，等待知识绑定器填充。"
+    ]
+  },
+  "reconciliation": [],
+  "extensions": {
+    "template": {
+      "templateId": "tpl.historic",
+      "prefix": "historic",
+      "version": "1.0.0",
+      "subjectAreas": [
+        "humanities-history",
+        "law-politics",
+        "language-literature",
+        "business-economics",
+        "education-psychology"
+      ],
+      "grammar": "grammar.historic-city",
+      "biome": "biome.historic-quarter",
+      "playableLoop": [
+        "与引导员对话",
+        "查看地图碑",
+        "进入至少一座建筑",
+        "点亮三处教学知识槽",
+        "在终审终端完成模板校准"
+      ],
+      "baseWorld": true,
+      "courseContentBound": false
+    },
+    "knowledgeSlots": [
+      {
+        "key": "slot-a",
+        "slotId": "slot.historic.a",
+        "label": "证据要素比较表",
+        "kind": "archive",
+        "accepts": [
+          "memory",
+          "argument",
+          "structure"
+        ],
+        "purpose": "现场任务：把下列案例按主要来源类型归入“私人日记”或“官方档案”，并说明分类依据。",
+        "regionId": "interior.course.practice",
+        "position": [
+          0,
+          0.08,
+          -0.9
+        ],
+        "capacity": 2,
+        "interactionKind": "inspect-activate",
+        "consoleInteractableId": "int.historic.slot.slot-a",
+        "status": "empty",
+        "extensions": {
+          "templateId": "tpl.historic",
+          "bindingSchema": "knowledge-binding/1.0",
+          "acceptsRepresentations": [
+            "text",
+            "diagram",
+            "formula",
+            "timeline",
+            "code",
+            "case"
+          ],
+          "patchPolicy": "expand-region-first"
+        }
+      },
+      {
+        "key": "slot-b",
+        "slotId": "slot.historic.b",
+        "label": "立场论辩槽",
+        "kind": "debate",
+        "accepts": [
+          "argument",
+          "affect",
+          "metacognition"
+        ],
+        "purpose": "承载「拆分要素做交叉互证」相关的debate型知识点。",
+        "regionId": "region.course.review",
+        "position": [
+          4.45,
+          0.08,
+          23.6
+        ],
+        "capacity": 2,
+        "interactionKind": "inspect-activate",
+        "consoleInteractableId": "int.historic.slot.slot-b",
+        "status": "empty",
+        "probe": {
+          "prompt": "议事厅街区最适合承载什么？",
+          "options": [
+            "提出主张并接受反驳",
+            "存放散装水泥",
+            "进行跑步训练"
+          ],
+          "answer": 0,
+          "success": "立场论辩槽已点亮：这里接受可被追问的主张。",
+          "failure": "议事厅接受主张、前提与反驳。"
+        },
+        "extensions": {
+          "templateId": "tpl.historic",
+          "bindingSchema": "knowledge-binding/1.0",
+          "acceptsRepresentations": [
+            "text",
+            "diagram",
+            "formula",
+            "timeline",
+            "code",
+            "case"
+          ],
+          "patchPolicy": "expand-region-first"
+        }
+      },
+      {
+        "key": "slot-c",
+        "slotId": "slot.historic.c",
+        "label": "案例叙事槽",
+        "kind": "narrative",
+        "accepts": [
+          "memory",
+          "argument",
+          "affect",
+          "process"
+        ],
+        "purpose": "承载「评估证据并谨慎表述」相关的narrative型知识点。",
+        "regionId": "region.course.review",
+        "position": [
+          6,
+          0.08,
+          23.6
+        ],
+        "capacity": 2,
+        "interactionKind": "inspect-activate",
+        "consoleInteractableId": "int.historic.slot.slot-c",
+        "status": "empty",
+        "probe": {
+          "prompt": "以下材料最直接对应哪个概念？\n日记多为私人即时记录，受情绪与自我审查影响；档案按制度流程形成，受权力、保密和归档筛选影响。比较前须问作者、读者、写作目的、时间及保存流传。",
+          "options": [
+            "拆分要素做交叉互证",
+            "评估证据并谨慎表述",
+            "先辨来源生成机制"
+          ],
+          "answer": 2,
+          "success": "这段材料在讲「先辨来源生成机制」。",
+          "failure": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+        },
+        "extensions": {
+          "templateId": "tpl.historic",
+          "bindingSchema": "knowledge-binding/1.0",
+          "acceptsRepresentations": [
+            "text",
+            "diagram",
+            "formula",
+            "timeline",
+            "code",
+            "case"
+          ],
+          "patchPolicy": "expand-region-first"
+        }
+      },
+      {
+        "key": "slot-climax",
+        "slotId": "slot.historic.climax",
+        "label": "综合校准槽",
+        "kind": "synthesis",
+        "accepts": [
+          "any"
+        ],
+        "purpose": "承载「先辨来源生成机制」相关的synthesis型知识点。",
+        "regionId": "region.course.review",
+        "position": [
+          2.9,
+          0.08,
+          21.5
+        ],
+        "capacity": 1,
+        "interactionKind": "inspect-activate",
+        "consoleInteractableId": "int.historic.slot.slot-climax",
+        "status": "empty",
+        "probe": {
+          "prompt": "旧钟楼在什么条件下开放终审？",
+          "options": [
+            "三处档案槽全部点亮",
+            "与说书人对话一次",
+            "进入档案馆即可"
+          ],
+          "answer": 0,
+          "success": "模板校准完成：旧城档案区已准备好接入第一门人文课程。",
+          "failure": "旧钟楼只认完整的编目链。"
+        },
+        "extensions": {
+          "templateId": "tpl.historic",
+          "bindingSchema": "knowledge-binding/1.0",
+          "acceptsRepresentations": [
+            "text",
+            "diagram",
+            "formula",
+            "timeline",
+            "code",
+            "case"
+          ],
+          "patchPolicy": "expand-region-first"
+        }
+      }
+    ],
+    "scenery": [
+      {
+        "asset": "furn-bench",
+        "x": 5.2,
+        "z": -10.1,
+        "yaw": 0,
+        "scale": 1.2,
+        "regionId": "region.course.entry",
+        "coursePlaced": true
+      },
+      {
+        "asset": "deco.plant-01",
+        "x": -5.2,
+        "z": -12.3,
+        "yaw": 0,
+        "scale": 1.1,
+        "regionId": "region.course.entry",
+        "coursePlaced": true
+      },
+      {
+        "asset": "nat-tree-broad",
+        "x": 6.7,
+        "z": -16,
+        "yaw": 0,
+        "scale": 1.35,
+        "regionId": "region.course.entry",
+        "coursePlaced": true
+      },
+      {
+        "asset": "furn-bench",
+        "x": -5.2,
+        "z": -7.4,
+        "yaw": 180,
+        "scale": 1.2,
+        "regionId": "region.course.practice",
+        "coursePlaced": true
+      },
+      {
+        "asset": "deco.plant-01",
+        "x": 5.2,
+        "z": -5.2,
+        "yaw": 180,
+        "scale": 1.1,
+        "regionId": "region.course.practice",
+        "coursePlaced": true
+      },
+      {
+        "asset": "nat-tree-broad",
+        "x": -6.7,
+        "z": -1.5,
+        "yaw": 180,
+        "scale": 1.35,
+        "regionId": "region.course.practice",
+        "coursePlaced": true
+      },
+      {
+        "asset": "furn-bench",
+        "x": -5.2,
+        "z": 22.6,
+        "yaw": 180,
+        "scale": 1.2,
+        "regionId": "region.course.review",
+        "coursePlaced": true
+      },
+      {
+        "asset": "deco.plant-01",
+        "x": 5.2,
+        "z": 24.8,
+        "yaw": 180,
+        "scale": 1.1,
+        "regionId": "region.course.review",
+        "coursePlaced": true
+      },
+      {
+        "asset": "nat-tree-broad",
+        "x": -6.7,
+        "z": 28.5,
+        "yaw": 180,
+        "scale": 1.35,
+        "regionId": "region.course.review",
+        "coursePlaced": true
+      }
+    ],
+    "map": {
+      "regions": [
+        {
+          "id": "region.course.entry",
+          "name": "互证任务报到亭",
+          "type": "story"
+        },
+        {
+          "id": "region.course.practice",
+          "name": "日记与档案分类馆",
+          "type": "laboratory"
+        },
+        {
+          "id": "region.course.review",
+          "name": "证据可信度研判室",
+          "type": "teaching"
+        }
+      ],
+      "palette": {
+        "skyTop": "#8A7A6A",
+        "skyHorizon": "#F0DFC4",
+        "ground": "#C8B08E",
+        "path": "#DCC6A6",
+        "structure": "#E8D6BA",
+        "accent": "#8C5A2C",
+        "gold": "#C6923A",
+        "regionDefault": "#D6C2A0"
+      },
+      "hubRegionId": "region.historic.bell-plaza",
+      "extensionRegionId": "region.historic.outer-quarter"
+    },
+    "extensionPolicy": {
+      "padRegionId": "region.historic.outer-quarter",
+      "allowedPatchOps": [
+        "add-region",
+        "add-building",
+        "expand-interior",
+        "add-knowledge-slot",
+        "add-npc"
+      ],
+      "maxNewRegions": 3,
+      "maxNewBuildings": 2,
+      "maxNewSlotsPerRegion": 2,
+      "requireAdjacency": true
+    },
+    "teaching": {
+      "lessons": [
+        {
+          "schemaVersion": "teaching-lesson/1.0",
+          "lessonId": "lesson.generated",
+          "worldId": "world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+          "npcId": "npc.gatekeeper",
+          "title": "日记与档案互证",
+          "questId": "quest.historic.arrival",
+          "estimatedMinutes": 20,
+          "knowledgePoint": {
+            "id": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t1",
+            "title": "先辨来源生成机制"
+          },
+          "steps": [
+            {
+              "stepId": "introduction",
+              "kind": "introduction",
+              "title": "提出问题",
+              "pages": [
+                "如果你看到两篇关于同一校园事件的记录：一篇是同学当天写的日记，一篇是学校事后发布的通报，你会直接相信哪一篇？"
+              ],
+              "objectives": [
+                "能列出比较私人日记与官方档案的五个生成问题，并用要素表对同一事件作出“较可信/存疑/待证”的判断。"
+              ],
+              "speaker": "课程导师"
+            },
+            {
+              "stepId": "concept",
+              "kind": "concept",
+              "title": "理解原理",
+              "pages": [
+                "原理：日记多为私人即时记录，受情绪与自我审查影响；档案按制度流程形成，受权力、保密和归档筛选影响。比较前须问作者、读者、写作目的、时间及保存流传。",
+                "适用条件：适用于同一事件存在多种来源且需交叉核实时。把事件拆成时间、地点、人物、行动、数字等可核对要素，列表比较异同；差异不直接判定谁真，应寻找第三方记录、物证或后续文件互证；按接近性、独立性、一致性评估可信度，区分事实、解释与沉默，结论用“较可信/存疑/待证”表述并注明来源局限与未解问题。"
+              ],
+              "speaker": "课程导师"
+            },
+            {
+              "stepId": "worked-example",
+              "kind": "worked_example",
+              "title": "看一个例子",
+              "pages": [
+                "具体例子：某地发生粮价上涨引发的抢购。私人日记写“某月某日，因粮价一日涨三倍，全城抢购”；官方档案记“同日出现排队购粮，官方调拨储备粮”。第一步问生成机制：日记为个人即时记录，可能夸大“全城”；档案为制度性报告，可能淡化恐慌。第二步拆要素列表：时间相近，地点一致，行动一为抢购一为排队购粮，数字“涨三倍”仅见日记。第三步互证：查同日商会记录与后续粮价表，若粮价确涨但未达三倍、排队范围限于两区，则表述为“当日粮价明显上涨并出现局部排队购粮；日记的‘全城抢购’与‘三倍’存疑，档案的"
+              ],
+              "speaker": "课程导师"
+            },
+            {
+              "stepId": "knowledge-check",
+              "kind": "knowledge_check",
+              "title": "检查理解",
+              "prompt": "新情境：校庆停电事件中，学生当天日记写“全校停电三小时”，校方事后档案写“局部线路故障，停电约四十分钟”。以下哪种处理最符合本课方法？",
+              "activityId": "act.generated.check",
+              "speaker": "课程导师"
+            },
+            {
+              "stepId": "application",
+              "kind": "application",
+              "title": "在现场应用",
+              "activityId": "act.historic.slot-a",
+              "guidance": "沿路到「日记与档案分类馆」，在入口按 E，再操作「证据要素比较表」。",
+              "speaker": "课程导师"
+            },
+            {
+              "stepId": "summary",
+              "kind": "summary",
+              "title": "解释结果",
+              "points": [
+                "比较前先辨来源生成机制：作者、读者、目的、时间、保存流传。",
+                "核实事件要拆时间、地点、人物、行动、数字等要素交叉互证；差异不等于一方造假，结论用“较可信/存疑/待证”并注明局限。"
+              ],
+              "speaker": "课程导师"
+            }
+          ],
+          "activities": [
+            {
+              "activityId": "act.historic.slot-a",
+              "title": "证据要素比较表",
+              "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t1",
+              "interaction": {
+                "type": "classification",
+                "validator": "sort",
+                "params": {
+                  "prompt": "现场任务：把下列案例按主要来源类型归入“私人日记”或“官方档案”，并说明分类依据。",
+                  "categories": [
+                    {
+                      "id": "category-1",
+                      "label": "私人日记"
+                    },
+                    {
+                      "id": "category-2",
+                      "label": "官方档案"
+                    }
+                  ],
+                  "cards": [
+                    {
+                      "id": "card-1",
+                      "label": "某学生当天在个人本子上记录课堂停电经过与自己的紧张情绪。"
+                    },
+                    {
+                      "id": "card-2",
+                      "label": "学校办公室按流程填写的突发事件报告，附值班人员签名与处理记录。"
+                    },
+                    {
+                      "id": "card-3",
+                      "label": "家长在当天日记中写下孩子转述的停电情况。"
+                    }
+                  ],
+                  "answer": {
+                    "card-1": "category-1",
+                    "card-2": "category-2",
+                    "card-3": "category-1"
+                  },
+                  "feedback": "纠错提示：判断来源类型要看生成机制与作者角色，不只看内容真假；学生个人本子、家长日记属于私人记录，学校按流程形成的报告属于官方档案。分类后还要问写作目的、读者、时间与保存流传。"
+                }
+              },
+              "evidence": {
+                "evidenceId": "ev.generated.practice"
+              }
+            },
+            {
+              "activityId": "act.generated.check",
+              "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t1",
+              "interaction": {
+                "type": "choice",
+                "validator": "choice",
+                "params": {
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": "先比较两者生成机制，再把时间、范围等要素列表，寻找第三方记录或物证互证，最后用“较可信/存疑/待证”表述",
+                      "correct": true,
+                      "diagnosis": "正确：先辨来源生成机制，再拆要素交叉互证，并谨慎表述结论。",
+                      "remedy": "正确：先辨来源生成机制，再拆要素交叉互证，并谨慎表述结论。"
+                    },
+                    {
+                      "id": "2",
+                      "text": "日记是当天写的，所以一定比事后档案可信",
+                      "correct": false,
+                      "diagnosis": "不准确：即时性只是评估维度之一，还要看独立性、一致性等。",
+                      "remedy": "不准确：即时性只是评估维度之一，还要看独立性、一致性等。"
+                    },
+                    {
+                      "id": "3",
+                      "text": "档案是官方形成的，所以一定比私人日记可信",
+                      "correct": false,
+                      "diagnosis": "不准确：官方档案也受制度流程与筛选影响，不能因来源官方就直接判定为真。",
+                      "remedy": "不准确：官方档案也受制度流程与筛选影响，不能因来源官方就直接判定为真。"
+                    }
+                  ],
+                  "success": "正确：先辨来源生成机制，再拆要素交叉互证，并谨慎表述结论。"
+                }
+              },
+              "evidence": {
+                "evidenceId": "ev.generated.check"
+              }
+            }
+          ],
+          "stationBinding": {
+            "interactableId": "int.historic.slot.slot-a",
+            "stationName": "证据要素比较表",
+            "lessonActivityId": "act.historic.slot-a",
+            "worldActivityId": "act.historic.slot-a"
+          },
+          "provenance": {
+            "source": "model",
+            "llmGenerated": true
+          }
+        },
+        {
+          "schemaVersion": "teaching-lesson/1.0",
+          "lessonId": "lesson.material.npc.storyteller",
+          "worldId": "world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+          "npcId": "npc.storyteller",
+          "title": "拆分要素做交叉互证",
+          "knowledgePoint": {
+            "id": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t2",
+            "title": "拆分要素做交叉互证"
+          },
+          "steps": [
+            {
+              "stepId": "introduction",
+              "kind": "introduction",
+              "title": "开场",
+              "pages": [
+                "今天讨论「拆分要素做交叉互证」。"
+              ]
+            },
+            {
+              "stepId": "concept",
+              "kind": "concept",
+              "title": "概念",
+              "pages": [
+                "把同一事件拆成时间、地点、人物、行动、数字等可核对要素，列表比较日记与档案的异同；差异不直接判定谁真，应寻找第三方记录、物证或后续文件互证。",
+                "按接近性、独立性、一致性评估可信度；区分事实、解释与沉默，避免把一方材料当唯一真相。结论用“较可信/存疑/待证”表述，并注明来源局限与未解问题。"
+              ]
+            },
+            {
+              "stepId": "knowledge-check",
+              "kind": "knowledge_check",
+              "title": "检查",
+              "prompt": "以下材料最直接对应哪个概念？\n把同一事件拆成时间、地点、人物、行动、数字等可核对要素，列表比较日记与档案的异同；差异不直接判定谁真，应寻找第三方记录、物证或后续文件互证。",
+              "activityId": "act.material.npc.storyteller.check",
+              "hints": [
+                "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+              ]
+            },
+            {
+              "stepId": "summary",
+              "kind": "summary",
+              "title": "总结",
+              "points": [
+                "把同一事件拆成时间、地点、人物、行动、数字等可核对要素，列表比较日记与档案的异同；差异不直接判定谁真，应寻找第三方记录、物证或后续文件互证。",
+                "按接近性、独立性、一致性评估可信度；区分事实、解释与沉默，避免把一方材料当唯一真相。结论用“较可信/存疑/待证”表述，并注明来源局限与未解问题。"
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "activityId": "act.material.npc.storyteller.check",
+              "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t2",
+              "interaction": {
+                "type": "choice",
+                "validator": "choice",
+                "params": {
+                  "options": [
+                    {
+                      "id": "0",
+                      "text": "拆分要素做交叉互证",
+                      "correct": true,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "1",
+                      "text": "评估证据并谨慎表述",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "2",
+                      "text": "先辨来源生成机制",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    }
+                  ],
+                  "success": "这段材料在讲「拆分要素做交叉互证」。"
+                }
+              },
+              "evidence": {
+                "evidenceId": "ev.act.material.npc.storyteller.check"
+              }
+            }
+          ],
+          "provenance": {
+            "source": "course-material",
+            "llmGenerated": true
+          }
+        },
+        {
+          "schemaVersion": "teaching-lesson/1.0",
+          "lessonId": "lesson.material.npc.archivist",
+          "worldId": "world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+          "npcId": "npc.archivist",
+          "title": "评估证据并谨慎表述",
+          "knowledgePoint": {
+            "id": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t3",
+            "title": "评估证据并谨慎表述"
+          },
+          "steps": [
+            {
+              "stepId": "introduction",
+              "kind": "introduction",
+              "title": "开场",
+              "pages": [
+                "今天讨论「评估证据并谨慎表述」。"
+              ]
+            },
+            {
+              "stepId": "concept",
+              "kind": "concept",
+              "title": "概念",
+              "pages": [
+                "按接近性、独立性、一致性评估可信度；区分事实、解释与沉默，避免把一方材料当唯一真相。结论用“较可信/存疑/待证”表述，并注明来源局限与未解问题。"
+              ]
+            },
+            {
+              "stepId": "knowledge-check",
+              "kind": "knowledge_check",
+              "title": "检查",
+              "prompt": "以下材料最直接对应哪个概念？\n按接近性、独立性、一致性评估可信度；区分事实、解释与沉默，避免把一方材料当唯一真相。结论用“较可信/存疑/待证”表述，并注明来源局限与未解问题。",
+              "activityId": "act.material.npc.archivist.check",
+              "hints": [
+                "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+              ]
+            },
+            {
+              "stepId": "summary",
+              "kind": "summary",
+              "title": "总结",
+              "points": [
+                "按接近性、独立性、一致性评估可信度；区分事实、解释与沉默，避免把一方材料当唯一真相。结论用“较可信/存疑/待证”表述，并注明来源局限与未解问题。"
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "activityId": "act.material.npc.archivist.check",
+              "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t3",
+              "interaction": {
+                "type": "choice",
+                "validator": "choice",
+                "params": {
+                  "options": [
+                    {
+                      "id": "0",
+                      "text": "拆分要素做交叉互证",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "1",
+                      "text": "评估证据并谨慎表述",
+                      "correct": true,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "2",
+                      "text": "先辨来源生成机制",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    }
+                  ],
+                  "success": "这段材料在讲「评估证据并谨慎表述」。"
+                }
+              },
+              "evidence": {
+                "evidenceId": "ev.act.material.npc.archivist.check"
+              }
+            }
+          ],
+          "provenance": {
+            "source": "course-material",
+            "llmGenerated": true
+          }
+        },
+        {
+          "schemaVersion": "teaching-lesson/1.0",
+          "lessonId": "lesson.material.npc.councilor",
+          "worldId": "world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+          "npcId": "npc.councilor",
+          "title": "先辨来源生成机制",
+          "knowledgePoint": {
+            "id": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t1",
+            "title": "先辨来源生成机制"
+          },
+          "steps": [
+            {
+              "stepId": "introduction",
+              "kind": "introduction",
+              "title": "开场",
+              "pages": [
+                "今天讨论「先辨来源生成机制」。"
+              ]
+            },
+            {
+              "stepId": "concept",
+              "kind": "concept",
+              "title": "概念",
+              "pages": [
+                "日记多为私人即时记录，受情绪与自我审查影响；档案按制度流程形成，受权力、保密和归档筛选影响。比较前须问作者、读者、写作目的、时间及保存流传。",
+                "把同一事件拆成时间、地点、人物、行动、数字等可核对要素，列表比较日记与档案的异同；差异不直接判定谁真，应寻找第三方记录、物证或后续文件互证。"
+              ]
+            },
+            {
+              "stepId": "knowledge-check",
+              "kind": "knowledge_check",
+              "title": "检查",
+              "prompt": "以下材料最直接对应哪个概念？\n日记多为私人即时记录，受情绪与自我审查影响；档案按制度流程形成，受权力、保密和归档筛选影响。比较前须问作者、读者、写作目的、时间及保存流传。",
+              "activityId": "act.material.npc.councilor.check",
+              "hints": [
+                "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+              ]
+            },
+            {
+              "stepId": "summary",
+              "kind": "summary",
+              "title": "总结",
+              "points": [
+                "日记多为私人即时记录，受情绪与自我审查影响；档案按制度流程形成，受权力、保密和归档筛选影响。比较前须问作者、读者、写作目的、时间及保存流传。",
+                "把同一事件拆成时间、地点、人物、行动、数字等可核对要素，列表比较日记与档案的异同；差异不直接判定谁真，应寻找第三方记录、物证或后续文件互证。"
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "activityId": "act.material.npc.councilor.check",
+              "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t1",
+              "interaction": {
+                "type": "choice",
+                "validator": "choice",
+                "params": {
+                  "options": [
+                    {
+                      "id": "0",
+                      "text": "拆分要素做交叉互证",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "1",
+                      "text": "评估证据并谨慎表述",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "2",
+                      "text": "先辨来源生成机制",
+                      "correct": true,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    }
+                  ],
+                  "success": "这段材料在讲「先辨来源生成机制」。"
+                }
+              },
+              "evidence": {
+                "evidenceId": "ev.act.material.npc.councilor.check"
+              }
+            }
+          ],
+          "provenance": {
+            "source": "course-material",
+            "llmGenerated": true
+          }
+        },
+        {
+          "schemaVersion": "teaching-lesson/1.0",
+          "lessonId": "lesson.material.npc.merchant",
+          "worldId": "world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+          "npcId": "npc.merchant",
+          "title": "拆分要素做交叉互证",
+          "knowledgePoint": {
+            "id": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t2",
+            "title": "拆分要素做交叉互证"
+          },
+          "steps": [
+            {
+              "stepId": "introduction",
+              "kind": "introduction",
+              "title": "开场",
+              "pages": [
+                "今天讨论「拆分要素做交叉互证」。"
+              ]
+            },
+            {
+              "stepId": "concept",
+              "kind": "concept",
+              "title": "概念",
+              "pages": [
+                "把同一事件拆成时间、地点、人物、行动、数字等可核对要素，列表比较日记与档案的异同；差异不直接判定谁真，应寻找第三方记录、物证或后续文件互证。",
+                "按接近性、独立性、一致性评估可信度；区分事实、解释与沉默，避免把一方材料当唯一真相。结论用“较可信/存疑/待证”表述，并注明来源局限与未解问题。"
+              ]
+            },
+            {
+              "stepId": "knowledge-check",
+              "kind": "knowledge_check",
+              "title": "检查",
+              "prompt": "以下材料最直接对应哪个概念？\n把同一事件拆成时间、地点、人物、行动、数字等可核对要素，列表比较日记与档案的异同；差异不直接判定谁真，应寻找第三方记录、物证或后续文件互证。",
+              "activityId": "act.material.npc.merchant.check",
+              "hints": [
+                "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+              ]
+            },
+            {
+              "stepId": "summary",
+              "kind": "summary",
+              "title": "总结",
+              "points": [
+                "把同一事件拆成时间、地点、人物、行动、数字等可核对要素，列表比较日记与档案的异同；差异不直接判定谁真，应寻找第三方记录、物证或后续文件互证。",
+                "按接近性、独立性、一致性评估可信度；区分事实、解释与沉默，避免把一方材料当唯一真相。结论用“较可信/存疑/待证”表述，并注明来源局限与未解问题。"
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "activityId": "act.material.npc.merchant.check",
+              "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t2",
+              "interaction": {
+                "type": "choice",
+                "validator": "choice",
+                "params": {
+                  "options": [
+                    {
+                      "id": "0",
+                      "text": "拆分要素做交叉互证",
+                      "correct": true,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "1",
+                      "text": "评估证据并谨慎表述",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "2",
+                      "text": "先辨来源生成机制",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    }
+                  ],
+                  "success": "这段材料在讲「拆分要素做交叉互证」。"
+                }
+              },
+              "evidence": {
+                "evidenceId": "ev.act.material.npc.merchant.check"
+              }
+            }
+          ],
+          "provenance": {
+            "source": "course-material",
+            "llmGenerated": true
+          }
+        }
+      ]
+    },
+    "layoutRoadTiles": [
+      {
+        "assetId": "road-straight",
+        "position": [
+          0,
+          0.038,
+          -10
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-cross",
+        "position": [
+          0,
+          0.038,
+          -7.5
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          2.5,
+          0.038,
+          -7.5
+        ],
+        "yaw": 90,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          5,
+          0.038,
+          -7.5
+        ],
+        "yaw": 90,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-bend",
+        "position": [
+          7.5,
+          0.038,
+          -7.5
+        ],
+        "yaw": 270,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          7.5,
+          0.038,
+          -5
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          7.5,
+          0.038,
+          -2.5
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          7.5,
+          0.038,
+          0
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          7.5,
+          0.038,
+          2.5
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          7.5,
+          0.038,
+          5
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          7.5,
+          0.038,
+          7.5
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          7.5,
+          0.038,
+          10
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          7.5,
+          0.038,
+          12.5
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          7.5,
+          0.038,
+          15
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          7.5,
+          0.038,
+          17.5
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          7.5,
+          0.038,
+          20
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-bend",
+        "position": [
+          7.5,
+          0.038,
+          22.5
+        ],
+        "yaw": 180,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          5,
+          0.038,
+          22.5
+        ],
+        "yaw": 90,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-straight",
+        "position": [
+          2.5,
+          0.038,
+          22.5
+        ],
+        "yaw": 90,
+        "span": 2.5
+      },
+      {
+        "assetId": "road-bend",
+        "position": [
+          0,
+          0.038,
+          22.5
+        ],
+        "yaw": 0,
+        "span": 2.5
+      }
+    ],
+    "layoutFrontages": [
+      {
+        "door": [
+          0,
+          0.05,
+          -12
+        ],
+        "gate": [
+          0,
+          0.08,
+          -10
+        ],
+        "width": 4.2
+      },
+      {
+        "door": [
+          0,
+          0.05,
+          -3.5
+        ],
+        "gate": [
+          0,
+          0.08,
+          -7.5
+        ],
+        "width": 3.2
+      },
+      {
+        "door": [
+          0,
+          0.05,
+          26
+        ],
+        "gate": [
+          0,
+          0.08,
+          22.5
+        ],
+        "width": 3.2
+      }
+    ],
+    "mapDesign": {
+      "source": "map-agent",
+      "version": "course-map/1.0",
+      "roadKit": "campus",
+      "rationale": "采用由北向南的单向递进动线：报到亭入口朝南，正对分类馆北入口；分类馆完成私人日记与官方档案",
+      "fallbackReason": null,
+      "sites": [
+        {
+          "role": "entry",
+          "kit": "pavilion",
+          "entrance": "south",
+          "grid": [
+            0,
+            -1
+          ],
+          "name": "互证任务报到亭"
+        },
+        {
+          "role": "practice",
+          "kit": "archive",
+          "entrance": "north",
+          "grid": [
+            0,
+            0
+          ],
+          "name": "日记与档案分类馆"
+        },
+        {
+          "role": "review",
+          "kit": "studio",
+          "entrance": "north",
+          "grid": [
+            0,
+            2
+          ],
+          "name": "证据可信度研判室"
+        }
+      ],
+      "links": [
+        [
+          "entry",
+          "practice"
+        ],
+        [
+          "practice",
+          "review"
+        ]
+      ],
+      "buildings": 3,
+      "paths": 2,
+      "roadTiles": 20
+    }
+  },
+  "courseId": "course.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+  "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+  "coverageReport": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t1",
+        "title": "先辨来源生成机制",
+        "kind": "process",
+        "status": "bound",
+        "slotId": "slot.historic.c",
+        "activityId": "act.historic.slot-c",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-c",
+        "evidenceId": "ev.goal-1.slot-c",
+        "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t2",
+        "title": "拆分要素做交叉互证",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t3",
+        "title": "评估证据并谨慎表述",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1"
+      }
+    ]
+  }
+}

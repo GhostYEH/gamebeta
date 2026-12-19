@@ -1,0 +1,3143 @@
+{
+  "sceneDesignVersion": "1.0",
+  "contract": "scene-design",
+  "sceneDesignId": "sd-a063c383ba4a",
+  "learningDesignRef": {
+    "designId": "ld-078c0a170959",
+    "designVersion": "1.0",
+    "contract": "learning-design"
+  },
+  "gameDesignRef": {
+    "gameDesignId": "gd-4dab5f1c7c33",
+    "gameDesignVersion": "1.0",
+    "contract": "game-design"
+  },
+  "basicInformation": {
+    "subject": "计算机科学",
+    "subjectArea": "computer-science",
+    "topic": "B+ 树的索引结构与查找",
+    "targetAudience": "本科学习者",
+    "language": "zh-CN",
+    "grammar": "studio",
+    "biome": "interior"
+  },
+  "grammar": "studio",
+  "biome": "interior",
+  "kit": {
+    "kitId": "kit.studio",
+    "grammar": "studio",
+    "biome": "interior",
+    "palette": [
+      "#0b0b18",
+      "#29304f",
+      "#7f7cff",
+      "#f2a93b",
+      "#e8e6ff"
+    ],
+    "materials": [
+      "brushed metal",
+      "matte board",
+      "emissive trim",
+      "frosted glass"
+    ],
+    "assetIds": [
+      "image.studio-backdrop",
+      "model.control-screen",
+      "model.control-terminal",
+      "model.studio-studio-chair",
+      "model.studio-studio-desk",
+      "model.studio-studio-floor-lamp"
+    ]
+  },
+  "focal": {
+    "focalId": "focal.1",
+    "kind": "diagram-board",
+    "title": "阶4 B+树索引剖面：分隔键、记录指针与叶链表",
+    "subtitle": "根页与内部页只显示索引键和子指针；叶页显示记录指针和 next。示例查40：40等于根分隔键，按本课约定走右子P2；内部页C再按40<50到L4。",
+    "placement": "back",
+    "data": {
+      "nodes": [
+        {
+          "id": "root",
+          "label": "根页（阶4）：索引键[20,40]｜子指针 P0(-∞,20) P1[20,40) P2[40,+∞)",
+          "kind": "internal"
+        },
+        {
+          "id": "A",
+          "label": "内部页A：索引键[10]｜子指针 (-∞,10) [10,20)",
+          "kind": "internal"
+        },
+        {
+          "id": "B",
+          "label": "内部页B：索引键[30]｜子指针 [20,30) [30,40)",
+          "kind": "internal"
+        },
+        {
+          "id": "C",
+          "label": "内部页C：索引键[50]｜子指针 [40,50) [50,+∞)",
+          "kind": "internal"
+        },
+        {
+          "id": "L0",
+          "label": "叶页L0：1→r1,5→r5,8→r8｜next→L1",
+          "kind": "leaf"
+        },
+        {
+          "id": "L1",
+          "label": "叶页L1：10→r10,15→r15,18→r18｜next→L2",
+          "kind": "leaf"
+        },
+        {
+          "id": "L2",
+          "label": "叶页L2：20→r20,25→r25,28→r28｜next→L3｜[22,41]起点：25",
+          "kind": "leaf"
+        },
+        {
+          "id": "L3",
+          "label": "叶页L3：30→r30,35→r35,38→r38｜next→L4",
+          "kind": "leaf"
+        },
+        {
+          "id": "L4",
+          "label": "叶页L4：40→r40,42→r42,48→r48｜next→L5｜查40命中；[22,41]见42停",
+          "kind": "leaf"
+        },
+        {
+          "id": "L5",
+          "label": "叶页L5：50→r50,55→r55,60→r60｜next→END",
+          "kind": "leaf"
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "source": "root",
+          "target": "A",
+          "label": "P0 (-∞,20)",
+          "kind": "child"
+        },
+        {
+          "id": "e2",
+          "source": "root",
+          "target": "B",
+          "label": "P1 [20,40)",
+          "kind": "child"
+        },
+        {
+          "id": "e3",
+          "source": "root",
+          "target": "C",
+          "label": "P2 [40,+∞)；40=40归右子",
+          "kind": "child"
+        },
+        {
+          "id": "e4",
+          "source": "A",
+          "target": "L0",
+          "label": "左子 (-∞,10)",
+          "kind": "child"
+        },
+        {
+          "id": "e5",
+          "source": "A",
+          "target": "L1",
+          "label": "右子 [10,20)",
+          "kind": "child"
+        },
+        {
+          "id": "e6",
+          "source": "B",
+          "target": "L2",
+          "label": "左子 [20,30)",
+          "kind": "child"
+        },
+        {
+          "id": "e7",
+          "source": "B",
+          "target": "L3",
+          "label": "右子 [30,40)",
+          "kind": "child"
+        },
+        {
+          "id": "e8",
+          "source": "C",
+          "target": "L4",
+          "label": "左子 [40,50)；40<50",
+          "kind": "child"
+        },
+        {
+          "id": "e9",
+          "source": "C",
+          "target": "L5",
+          "label": "右子 [50,+∞)",
+          "kind": "child"
+        },
+        {
+          "id": "e10",
+          "source": "L0",
+          "target": "L1",
+          "label": "next",
+          "kind": "next"
+        },
+        {
+          "id": "e11",
+          "source": "L1",
+          "target": "L2",
+          "label": "next",
+          "kind": "next"
+        },
+        {
+          "id": "e12",
+          "source": "L2",
+          "target": "L3",
+          "label": "next",
+          "kind": "next"
+        },
+        {
+          "id": "e13",
+          "source": "L3",
+          "target": "L4",
+          "label": "next",
+          "kind": "next"
+        },
+        {
+          "id": "e14",
+          "source": "L4",
+          "target": "L5",
+          "label": "next",
+          "kind": "next"
+        }
+      ]
+    },
+    "renderer": "canvas-board",
+    "conceptId": "kp.internal-index",
+    "objectiveId": "goal.1",
+    "gameObjectId": "obj.kp.internal-index",
+    "interactionId": "task.1",
+    "semanticRole": "focal",
+    "assetCategory": "board",
+    "visualPriority": 1,
+    "requiredState": "visible",
+    "unlockCondition": "进入任务空间即可开始",
+    "sceneEntityId": "scene.obj.kp.internal-index",
+    "position": [
+      0,
+      1.55,
+      -5.1
+    ],
+    "rotationY": 0.04,
+    "width": 7,
+    "height": 3.4,
+    "depth": 0.14,
+    "rationale": "绑定 obj.kp.internal-index（task.1，goal.1），并用同一板面延伸 task.3 的40边界查找。节点容量、区间划分、叶内记录指针和 next 均可相互核对，学生能先标角色，再沿路径说明“等于分隔键归右子”。"
+  },
+  "entities": [
+    {
+      "entityId": "scene.obj.kp.bplus-balance",
+      "label": "B+ 树的平衡与阶",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.bplus-balance",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.kp.bplus-balance",
+      "interactionId": "task.1",
+      "assetId": "model.alu-module",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        -6.15,
+        0.22,
+        -4.15
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.kp.internal-index",
+      "label": "内部节点索引键与分隔区间",
+      "category": "educational",
+      "sceneRole": "focal",
+      "conceptId": "kp.internal-index",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.kp.internal-index",
+      "interactionId": "task.1",
+      "assetId": "",
+      "assetSource": "procedural",
+      "assetType": "board",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        0,
+        0.22,
+        -5.1
+      ],
+      "scale": 1,
+      "visualPriority": 1,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": true
+    },
+    {
+      "entityId": "scene.obj.kp.leaf-records",
+      "label": "叶节点记录指针与叶链表",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.leaf-records",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.kp.leaf-records",
+      "interactionId": "task.1",
+      "assetId": "model.register-bank",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        -4.25,
+        0.22,
+        -4.15
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.kp.search-path",
+      "label": "从根到叶的查找路径",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.search-path",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.kp.search-path",
+      "interactionId": "task.3",
+      "assetId": "model.studio-studio-chair",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        -2.25,
+        0.22,
+        -4.15
+      ],
+      "scale": 0.9,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.kp.range-scan",
+      "label": "范围查询与叶链表扫描",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.range-scan",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.kp.range-scan",
+      "interactionId": "task.3",
+      "assetId": "model.studio-studio-monitor-flat",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        2.25,
+        0.22,
+        -4.15
+      ],
+      "scale": 1.35,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.kp.cost-boundary",
+      "label": "查找代价与边界失效",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.cost-boundary",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.kp.cost-boundary",
+      "interactionId": "task.3",
+      "assetId": "model.studio-studio-radio",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        4.25,
+        0.22,
+        -4.15
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-1.target.1",
+      "label": "目标对象：B+ 树的平衡与阶",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.bplus-balance",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-1.target.1",
+      "interactionId": "task.1",
+      "assetId": "model.control-screen",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -5.4,
+        0.22,
+        0
+      ],
+      "scale": 1.35,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-1.evidence.2",
+      "label": "证据材料：内部节点索引键与分隔区间",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.internal-index",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-1.evidence.2",
+      "interactionId": "task.1",
+      "assetId": "model.studio-studio-screen-hanging",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        6.15,
+        0.22,
+        -4.15
+      ],
+      "scale": 1.35,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-2.target.1",
+      "label": "目标对象：B+ 树的平衡与阶",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.bplus-balance",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-2.target.1",
+      "interactionId": "task.2",
+      "assetId": "model.control-terminal",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -3.24,
+        0.22,
+        -1.09
+      ],
+      "scale": 1,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-2.target.2",
+      "label": "目标对象：内部节点索引键与分隔区间",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.internal-index",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-2.target.2",
+      "interactionId": "task.2",
+      "assetId": "model.studio-studio-desk",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -1.08,
+        0.22,
+        -1.76
+      ],
+      "scale": 0.9,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-2.evidence.3",
+      "label": "证据材料：叶节点记录指针与叶链表",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.leaf-records",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-2.evidence.3",
+      "interactionId": "task.2",
+      "assetId": "model.studio-studio-screen-panel",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -6.35,
+        0.22,
+        -2.8
+      ],
+      "scale": 1.35,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-3.target.1",
+      "label": "目标对象：从根到叶的查找路径",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.search-path",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.task-3.target.1",
+      "interactionId": "task.3",
+      "assetId": "model.studio-studio-speaker",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        1.08,
+        0.22,
+        -1.76
+      ],
+      "scale": 1,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-3.target.2",
+      "label": "目标对象：范围查询与叶链表扫描",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.range-scan",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.task-3.target.2",
+      "interactionId": "task.3",
+      "assetId": "model.alu-module",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        3.24,
+        0.22,
+        -1.09
+      ],
+      "scale": 1,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-3.evidence.3",
+      "label": "证据材料：查找代价与边界失效",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.cost-boundary",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.task-3.evidence.3",
+      "interactionId": "task.3",
+      "assetId": "model.register-bank",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -6.35,
+        0.22,
+        2.8
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-4.target.1",
+      "label": "目标对象：从根到叶的查找路径",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.search-path",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.task-4.target.1",
+      "interactionId": "task.4",
+      "assetId": "image.checkmark",
+      "assetSource": "kit",
+      "assetType": "image",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        5.4,
+        0.22,
+        0
+      ],
+      "scale": 1,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-4.tool.2",
+      "label": "操作工具：范围查询与叶链表扫描",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.range-scan",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.task-4.tool.2",
+      "interactionId": "task.4",
+      "assetId": "image.index-pages",
+      "assetSource": "kit",
+      "assetType": "image",
+      "semanticRole": "tool",
+      "supportedInteractions": [
+        "select",
+        "submit"
+      ],
+      "position": [
+        -5.55,
+        0.22,
+        -1.55
+      ],
+      "scale": 1.8,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-4.evidence.3",
+      "label": "证据材料：查找代价与边界失效",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.cost-boundary",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.task-4.evidence.3",
+      "interactionId": "task.4",
+      "assetId": "image.retry",
+      "assetSource": "kit",
+      "assetType": "image",
+      "semanticRole": "evidence",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        6.35,
+        0.22,
+        -2.8
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    }
+  ],
+  "ambientEntities": [
+    {
+      "id": "ambient.1",
+      "label": "演播工位素材总览图",
+      "role": "landmark",
+      "assetId": "image.studio-backdrop",
+      "category": "environment",
+      "position": [
+        -7.2,
+        0.12,
+        -5.08
+      ],
+      "semanticRole": "environment",
+      "visualPriority": 4,
+      "assetType": "image",
+      "scale": 1.8
+    },
+    {
+      "id": "ambient.2",
+      "label": "补光落地灯",
+      "role": "terrain",
+      "assetId": "model.studio-studio-floor-lamp",
+      "category": "environment",
+      "position": [
+        7,
+        0.12,
+        -4.9
+      ],
+      "semanticRole": "environment",
+      "visualPriority": 4,
+      "assetType": "model",
+      "scale": 1
+    },
+    {
+      "id": "ambient.3",
+      "label": "1836 年珍妮纺纱机版画",
+      "role": "terrain",
+      "assetId": "image.spinning-jenny",
+      "category": "environment",
+      "position": [
+        -6.72,
+        0.12,
+        5.2
+      ],
+      "semanticRole": "environment",
+      "visualPriority": 4,
+      "assetType": "image",
+      "scale": 1
+    }
+  ],
+  "props": [
+    {
+      "propId": "prop.rules",
+      "kind": "board",
+      "title": "规则与边界",
+      "body": "阶 m 表示一个内部节点最多有 m 个孩子、m−1 个索引键。",
+      "placement": "left",
+      "semanticRole": "rule",
+      "position": [
+        -6.2,
+        1.7,
+        -3.2
+      ],
+      "visualPriority": 3,
+      "boundTaskIds": [],
+      "boundMisconceptionIds": []
+    },
+    {
+      "propId": "prop.task",
+      "kind": "board",
+      "title": "当前任务",
+      "body": "玩家检查B+树档案节点，区分内部索引与叶记录，并纠正关于阶、区间和叶链表的误解。",
+      "placement": "right",
+      "semanticRole": "current-task",
+      "position": [
+        6.2,
+        1.7,
+        -3.2
+      ],
+      "visualPriority": 3,
+      "boundTaskIds": [
+        "task.1"
+      ],
+      "boundMisconceptionIds": []
+    },
+    {
+      "propId": "prop.error",
+      "kind": "label",
+      "title": "常见错误",
+      "body": "内部节点也保存记录指针，叶节点只是最后一层缓存。",
+      "placement": "front",
+      "semanticRole": "error",
+      "position": [
+        0,
+        1.1,
+        4.2
+      ],
+      "visualPriority": 3,
+      "boundTaskIds": [
+        "task.1"
+      ],
+      "boundMisconceptionIds": [
+        "goal.1.m1"
+      ]
+    }
+  ],
+  "composition": {
+    "focal": {
+      "kind": "diagram-board",
+      "title": "阶4 B+树索引剖面：分隔键、记录指针与叶链表",
+      "subtitle": "根页与内部页只显示索引键和子指针；叶页显示记录指针和 next。示例查40：40等于根分隔键，按本课约定走右子P2；内部页C再按40<50到L4。",
+      "placement": "back",
+      "data": {
+        "nodes": [
+          {
+            "id": "root",
+            "label": "根页（阶4）：索引键[20,40]｜子指针 P0(-∞,20) P1[20,40) P2[40,+∞)",
+            "kind": "internal"
+          },
+          {
+            "id": "A",
+            "label": "内部页A：索引键[10]｜子指针 (-∞,10) [10,20)",
+            "kind": "internal"
+          },
+          {
+            "id": "B",
+            "label": "内部页B：索引键[30]｜子指针 [20,30) [30,40)",
+            "kind": "internal"
+          },
+          {
+            "id": "C",
+            "label": "内部页C：索引键[50]｜子指针 [40,50) [50,+∞)",
+            "kind": "internal"
+          },
+          {
+            "id": "L0",
+            "label": "叶页L0：1→r1,5→r5,8→r8｜next→L1",
+            "kind": "leaf"
+          },
+          {
+            "id": "L1",
+            "label": "叶页L1：10→r10,15→r15,18→r18｜next→L2",
+            "kind": "leaf"
+          },
+          {
+            "id": "L2",
+            "label": "叶页L2：20→r20,25→r25,28→r28｜next→L3｜[22,41]起点：25",
+            "kind": "leaf"
+          },
+          {
+            "id": "L3",
+            "label": "叶页L3：30→r30,35→r35,38→r38｜next→L4",
+            "kind": "leaf"
+          },
+          {
+            "id": "L4",
+            "label": "叶页L4：40→r40,42→r42,48→r48｜next→L5｜查40命中；[22,41]见42停",
+            "kind": "leaf"
+          },
+          {
+            "id": "L5",
+            "label": "叶页L5：50→r50,55→r55,60→r60｜next→END",
+            "kind": "leaf"
+          }
+        ],
+        "edges": [
+          {
+            "id": "e1",
+            "source": "root",
+            "target": "A",
+            "label": "P0 (-∞,20)",
+            "kind": "child"
+          },
+          {
+            "id": "e2",
+            "source": "root",
+            "target": "B",
+            "label": "P1 [20,40)",
+            "kind": "child"
+          },
+          {
+            "id": "e3",
+            "source": "root",
+            "target": "C",
+            "label": "P2 [40,+∞)；40=40归右子",
+            "kind": "child"
+          },
+          {
+            "id": "e4",
+            "source": "A",
+            "target": "L0",
+            "label": "左子 (-∞,10)",
+            "kind": "child"
+          },
+          {
+            "id": "e5",
+            "source": "A",
+            "target": "L1",
+            "label": "右子 [10,20)",
+            "kind": "child"
+          },
+          {
+            "id": "e6",
+            "source": "B",
+            "target": "L2",
+            "label": "左子 [20,30)",
+            "kind": "child"
+          },
+          {
+            "id": "e7",
+            "source": "B",
+            "target": "L3",
+            "label": "右子 [30,40)",
+            "kind": "child"
+          },
+          {
+            "id": "e8",
+            "source": "C",
+            "target": "L4",
+            "label": "左子 [40,50)；40<50",
+            "kind": "child"
+          },
+          {
+            "id": "e9",
+            "source": "C",
+            "target": "L5",
+            "label": "右子 [50,+∞)",
+            "kind": "child"
+          },
+          {
+            "id": "e10",
+            "source": "L0",
+            "target": "L1",
+            "label": "next",
+            "kind": "next"
+          },
+          {
+            "id": "e11",
+            "source": "L1",
+            "target": "L2",
+            "label": "next",
+            "kind": "next"
+          },
+          {
+            "id": "e12",
+            "source": "L2",
+            "target": "L3",
+            "label": "next",
+            "kind": "next"
+          },
+          {
+            "id": "e13",
+            "source": "L3",
+            "target": "L4",
+            "label": "next",
+            "kind": "next"
+          },
+          {
+            "id": "e14",
+            "source": "L4",
+            "target": "L5",
+            "label": "next",
+            "kind": "next"
+          }
+        ]
+      },
+      "width": 7,
+      "height": 3.4,
+      "depth": 0.14
+    },
+    "props": [
+      {
+        "kind": "board",
+        "title": "规则与边界",
+        "body": "阶 m 表示一个内部节点最多有 m 个孩子、m−1 个索引键。",
+        "placement": "left"
+      },
+      {
+        "kind": "board",
+        "title": "当前任务",
+        "body": "玩家检查B+树档案节点，区分内部索引与叶记录，并纠正关于阶、区间和叶链表的误解。",
+        "placement": "right"
+      },
+      {
+        "kind": "label",
+        "title": "常见错误",
+        "body": "内部节点也保存记录指针，叶节点只是最后一层缓存。",
+        "placement": "front"
+      }
+    ],
+    "entities": [
+      {
+        "entityId": "scene.obj.kp.bplus-balance",
+        "label": "B+ 树的平衡与阶",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.bplus-balance",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.kp.bplus-balance",
+        "interactionId": "task.1",
+        "assetId": "model.alu-module",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          -6.15,
+          0.22,
+          -4.15
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.kp.internal-index",
+        "label": "内部节点索引键与分隔区间",
+        "category": "educational",
+        "sceneRole": "focal",
+        "conceptId": "kp.internal-index",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.kp.internal-index",
+        "interactionId": "task.1",
+        "assetId": "",
+        "assetSource": "procedural",
+        "assetType": "board",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          0,
+          0.22,
+          -5.1
+        ],
+        "scale": 1,
+        "visualPriority": 1,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": true
+      },
+      {
+        "entityId": "scene.obj.kp.leaf-records",
+        "label": "叶节点记录指针与叶链表",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.leaf-records",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.kp.leaf-records",
+        "interactionId": "task.1",
+        "assetId": "model.register-bank",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          -4.25,
+          0.22,
+          -4.15
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.kp.search-path",
+        "label": "从根到叶的查找路径",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.search-path",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.kp.search-path",
+        "interactionId": "task.3",
+        "assetId": "model.studio-studio-chair",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          -2.25,
+          0.22,
+          -4.15
+        ],
+        "scale": 0.9,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.kp.range-scan",
+        "label": "范围查询与叶链表扫描",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.range-scan",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.kp.range-scan",
+        "interactionId": "task.3",
+        "assetId": "model.studio-studio-monitor-flat",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          2.25,
+          0.22,
+          -4.15
+        ],
+        "scale": 1.35,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.kp.cost-boundary",
+        "label": "查找代价与边界失效",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.cost-boundary",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.kp.cost-boundary",
+        "interactionId": "task.3",
+        "assetId": "model.studio-studio-radio",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          4.25,
+          0.22,
+          -4.15
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-1.target.1",
+        "label": "目标对象：B+ 树的平衡与阶",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.bplus-balance",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-1.target.1",
+        "interactionId": "task.1",
+        "assetId": "model.control-screen",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -5.4,
+          0.22,
+          0
+        ],
+        "scale": 1.35,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-1.evidence.2",
+        "label": "证据材料：内部节点索引键与分隔区间",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.internal-index",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-1.evidence.2",
+        "interactionId": "task.1",
+        "assetId": "model.studio-studio-screen-hanging",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "evidence",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          6.15,
+          0.22,
+          -4.15
+        ],
+        "scale": 1.35,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-2.target.1",
+        "label": "目标对象：B+ 树的平衡与阶",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.bplus-balance",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-2.target.1",
+        "interactionId": "task.2",
+        "assetId": "model.control-terminal",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -3.24,
+          0.22,
+          -1.09
+        ],
+        "scale": 1,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-2.target.2",
+        "label": "目标对象：内部节点索引键与分隔区间",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.internal-index",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-2.target.2",
+        "interactionId": "task.2",
+        "assetId": "model.studio-studio-desk",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -1.08,
+          0.22,
+          -1.76
+        ],
+        "scale": 0.9,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-2.evidence.3",
+        "label": "证据材料：叶节点记录指针与叶链表",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.leaf-records",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-2.evidence.3",
+        "interactionId": "task.2",
+        "assetId": "model.studio-studio-screen-panel",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "evidence",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -6.35,
+          0.22,
+          -2.8
+        ],
+        "scale": 1.35,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-3.target.1",
+        "label": "目标对象：从根到叶的查找路径",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.search-path",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.task-3.target.1",
+        "interactionId": "task.3",
+        "assetId": "model.studio-studio-speaker",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          1.08,
+          0.22,
+          -1.76
+        ],
+        "scale": 1,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-3.target.2",
+        "label": "目标对象：范围查询与叶链表扫描",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.range-scan",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.task-3.target.2",
+        "interactionId": "task.3",
+        "assetId": "model.alu-module",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          3.24,
+          0.22,
+          -1.09
+        ],
+        "scale": 1,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-3.evidence.3",
+        "label": "证据材料：查找代价与边界失效",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.cost-boundary",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.task-3.evidence.3",
+        "interactionId": "task.3",
+        "assetId": "model.register-bank",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "evidence",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -6.35,
+          0.22,
+          2.8
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-4.target.1",
+        "label": "目标对象：从根到叶的查找路径",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.search-path",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.task-4.target.1",
+        "interactionId": "task.4",
+        "assetId": "image.checkmark",
+        "assetSource": "kit",
+        "assetType": "image",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          5.4,
+          0.22,
+          0
+        ],
+        "scale": 1,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-4.tool.2",
+        "label": "操作工具：范围查询与叶链表扫描",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.range-scan",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.task-4.tool.2",
+        "interactionId": "task.4",
+        "assetId": "image.index-pages",
+        "assetSource": "kit",
+        "assetType": "image",
+        "semanticRole": "tool",
+        "supportedInteractions": [
+          "select",
+          "submit"
+        ],
+        "position": [
+          -5.55,
+          0.22,
+          -1.55
+        ],
+        "scale": 1.8,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-4.evidence.3",
+        "label": "证据材料：查找代价与边界失效",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.cost-boundary",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.task-4.evidence.3",
+        "interactionId": "task.4",
+        "assetId": "image.retry",
+        "assetSource": "kit",
+        "assetType": "image",
+        "semanticRole": "evidence",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          6.35,
+          0.22,
+          -2.8
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      }
+    ],
+    "ambientEntities": [
+      {
+        "id": "ambient.1",
+        "label": "演播工位素材总览图",
+        "role": "landmark",
+        "assetId": "image.studio-backdrop",
+        "category": "environment",
+        "position": [
+          -7.2,
+          0.12,
+          -5.08
+        ],
+        "semanticRole": "environment",
+        "visualPriority": 4,
+        "assetType": "image",
+        "scale": 1.8
+      },
+      {
+        "id": "ambient.2",
+        "label": "补光落地灯",
+        "role": "terrain",
+        "assetId": "model.studio-studio-floor-lamp",
+        "category": "environment",
+        "position": [
+          7,
+          0.12,
+          -4.9
+        ],
+        "semanticRole": "environment",
+        "visualPriority": 4,
+        "assetType": "model",
+        "scale": 1
+      },
+      {
+        "id": "ambient.3",
+        "label": "1836 年珍妮纺纱机版画",
+        "role": "terrain",
+        "assetId": "image.spinning-jenny",
+        "category": "environment",
+        "position": [
+          -6.72,
+          0.12,
+          5.2
+        ],
+        "semanticRole": "environment",
+        "visualPriority": 4,
+        "assetType": "image",
+        "scale": 1
+      }
+    ],
+    "layout": {
+      "grammar": "studio",
+      "coordinateSystem": "threejs-y-up",
+      "bounds": {
+        "x": [
+          -7.6,
+          7.6
+        ],
+        "z": [
+          -6.4,
+          6.4
+        ]
+      },
+      "focal": {
+        "position": [
+          0,
+          1.55,
+          -5.1
+        ],
+        "rotationY": 0.04,
+        "size": [
+          7,
+          3.4,
+          0.14
+        ]
+      },
+      "nodes": [
+        {
+          "entityId": "scene.obj.task-1.target.1",
+          "position": [
+            -5.4,
+            0.22,
+            0
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-2.target.1",
+          "position": [
+            -3.24,
+            0.22,
+            -1.09
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-2.target.2",
+          "position": [
+            -1.08,
+            0.22,
+            -1.76
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-3.target.1",
+          "position": [
+            1.08,
+            0.22,
+            -1.76
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-3.target.2",
+          "position": [
+            3.24,
+            0.22,
+            -1.09
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-4.target.1",
+          "position": [
+            5.4,
+            0.22,
+            0
+          ],
+          "category": "interactive"
+        }
+      ],
+      "route": {
+        "nodeIds": [
+          "scene.obj.task-1.target.1",
+          "scene.obj.task-2.target.1",
+          "scene.obj.task-2.target.2",
+          "scene.obj.task-3.target.1",
+          "scene.obj.task-3.target.2",
+          "scene.obj.task-4.target.1"
+        ],
+        "playerStart": [
+          0,
+          0,
+          5.4
+        ],
+        "width": 0.9,
+        "minNodeDistance": 2.16
+      },
+      "cameraFrame": {
+        "mode": "isometric-orthographic-2.5d",
+        "minX": -7.6,
+        "maxX": 7.6,
+        "minZ": -6.4,
+        "maxZ": 6.4,
+        "lookAt": [
+          0,
+          0.35,
+          -1.9
+        ],
+        "aspect": "16:9",
+        "portraitAspect": "9:16",
+        "note": "保留现有 CameraRig；此处只声明可见框与投影安全区。"
+      },
+      "uiSafeArea": {
+        "top": 0.16,
+        "bottom": 0.13,
+        "left": 0.07,
+        "right": 0.07
+      },
+      "projection": {
+        "focalCenterRatio": 0,
+        "focalClearance": 1.92,
+        "note": "投影可读性以 16:9 桌面与 9:16 竖屏的同一相机框检查；不修改 CameraRig。"
+      },
+      "checks": [
+        {
+          "code": "focal-inside-camera-frame",
+          "status": "pass",
+          "detail": "focal 0,1.55,-5.1 必须落在 2.5D 可见区域"
+        },
+        {
+          "code": "focal-visual-center",
+          "status": "pass",
+          "detail": "focal 横向偏移比例 0.00，需 <= 0.34"
+        },
+        {
+          "code": "focal-clearance",
+          "status": "pass",
+          "detail": "教学/交互对象与 focal 的最小间距 1.92，需 >= 0.55"
+        },
+        {
+          "code": "focal-occlusion",
+          "status": "pass",
+          "detail": "focal 前方中央通道无遮挡"
+        },
+        {
+          "code": "entity-bounds",
+          "status": "pass",
+          "detail": "全部实体在可见边界内"
+        },
+        {
+          "code": "entity-overlap",
+          "status": "pass",
+          "detail": "重要实体无投影重叠"
+        },
+        {
+          "code": "route-spacing",
+          "status": "pass",
+          "detail": "路线节点最小间距 2.16，需 >= 1.15"
+        },
+        {
+          "code": "route-clearance",
+          "status": "pass",
+          "detail": "路线节点必须留在中央可走区域，避开侧牌与 UI 安全区"
+        },
+        {
+          "code": "ui-safe-area",
+          "status": "pass",
+          "detail": "HUD 顶部 16%、底部 13%、左右 7% 不放置 focal 与主交互对象"
+        }
+      ]
+    }
+  },
+  "layout": {
+    "grammar": "studio",
+    "coordinateSystem": "threejs-y-up",
+    "bounds": {
+      "x": [
+        -7.6,
+        7.6
+      ],
+      "z": [
+        -6.4,
+        6.4
+      ]
+    },
+    "focal": {
+      "position": [
+        0,
+        1.55,
+        -5.1
+      ],
+      "rotationY": 0.04,
+      "size": [
+        7,
+        3.4,
+        0.14
+      ]
+    },
+    "nodes": [
+      {
+        "entityId": "scene.obj.task-1.target.1",
+        "position": [
+          -5.4,
+          0.22,
+          0
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-2.target.1",
+        "position": [
+          -3.24,
+          0.22,
+          -1.09
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-2.target.2",
+        "position": [
+          -1.08,
+          0.22,
+          -1.76
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-3.target.1",
+        "position": [
+          1.08,
+          0.22,
+          -1.76
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-3.target.2",
+        "position": [
+          3.24,
+          0.22,
+          -1.09
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-4.target.1",
+        "position": [
+          5.4,
+          0.22,
+          0
+        ],
+        "category": "interactive"
+      }
+    ],
+    "route": {
+      "nodeIds": [
+        "scene.obj.task-1.target.1",
+        "scene.obj.task-2.target.1",
+        "scene.obj.task-2.target.2",
+        "scene.obj.task-3.target.1",
+        "scene.obj.task-3.target.2",
+        "scene.obj.task-4.target.1"
+      ],
+      "playerStart": [
+        0,
+        0,
+        5.4
+      ],
+      "width": 0.9,
+      "minNodeDistance": 2.16
+    },
+    "cameraFrame": {
+      "mode": "isometric-orthographic-2.5d",
+      "minX": -7.6,
+      "maxX": 7.6,
+      "minZ": -6.4,
+      "maxZ": 6.4,
+      "lookAt": [
+        0,
+        0.35,
+        -1.9
+      ],
+      "aspect": "16:9",
+      "portraitAspect": "9:16",
+      "note": "保留现有 CameraRig；此处只声明可见框与投影安全区。"
+    },
+    "uiSafeArea": {
+      "top": 0.16,
+      "bottom": 0.13,
+      "left": 0.07,
+      "right": 0.07
+    },
+    "projection": {
+      "focalCenterRatio": 0,
+      "focalClearance": 1.92,
+      "note": "投影可读性以 16:9 桌面与 9:16 竖屏的同一相机框检查；不修改 CameraRig。"
+    },
+    "checks": [
+      {
+        "code": "focal-inside-camera-frame",
+        "status": "pass",
+        "detail": "focal 0,1.55,-5.1 必须落在 2.5D 可见区域"
+      },
+      {
+        "code": "focal-visual-center",
+        "status": "pass",
+        "detail": "focal 横向偏移比例 0.00，需 <= 0.34"
+      },
+      {
+        "code": "focal-clearance",
+        "status": "pass",
+        "detail": "教学/交互对象与 focal 的最小间距 1.92，需 >= 0.55"
+      },
+      {
+        "code": "focal-occlusion",
+        "status": "pass",
+        "detail": "focal 前方中央通道无遮挡"
+      },
+      {
+        "code": "entity-bounds",
+        "status": "pass",
+        "detail": "全部实体在可见边界内"
+      },
+      {
+        "code": "entity-overlap",
+        "status": "pass",
+        "detail": "重要实体无投影重叠"
+      },
+      {
+        "code": "route-spacing",
+        "status": "pass",
+        "detail": "路线节点最小间距 2.16，需 >= 1.15"
+      },
+      {
+        "code": "route-clearance",
+        "status": "pass",
+        "detail": "路线节点必须留在中央可走区域，避开侧牌与 UI 安全区"
+      },
+      {
+        "code": "ui-safe-area",
+        "status": "pass",
+        "detail": "HUD 顶部 16%、底部 13%、左右 7% 不放置 focal 与主交互对象"
+      }
+    ]
+  },
+  "blockout": {
+    "stage": "validated",
+    "unit": "meter",
+    "coordinateSystem": "threejs-y-up",
+    "focalBox": {
+      "width": 7,
+      "height": 3.4,
+      "depth": 0.14,
+      "position": [
+        0,
+        1.55,
+        -5.1
+      ],
+      "rotationY": 0.04
+    },
+    "entities": [
+      {
+        "entityId": "scene.obj.kp.bplus-balance",
+        "category": "educational",
+        "center": [
+          -6.15,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.kp.leaf-records",
+        "category": "educational",
+        "center": [
+          -4.25,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.kp.search-path",
+        "category": "educational",
+        "center": [
+          -2.25,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.kp.range-scan",
+        "category": "educational",
+        "center": [
+          2.25,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.kp.cost-boundary",
+        "category": "educational",
+        "center": [
+          4.25,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.task-1.target.1",
+        "category": "interactive",
+        "center": [
+          -5.4,
+          0.57,
+          0
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-1.evidence.2",
+        "category": "educational",
+        "center": [
+          6.15,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.task-2.target.1",
+        "category": "interactive",
+        "center": [
+          -3.24,
+          0.57,
+          -1.09
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-2.target.2",
+        "category": "interactive",
+        "center": [
+          -1.08,
+          0.57,
+          -1.76
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-2.evidence.3",
+        "category": "educational",
+        "center": [
+          -6.35,
+          0.57,
+          -2.8
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.task-3.target.1",
+        "category": "interactive",
+        "center": [
+          1.08,
+          0.57,
+          -1.76
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-3.target.2",
+        "category": "interactive",
+        "center": [
+          3.24,
+          0.57,
+          -1.09
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-3.evidence.3",
+        "category": "educational",
+        "center": [
+          -6.35,
+          0.57,
+          2.8
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.task-4.target.1",
+        "category": "interactive",
+        "center": [
+          5.4,
+          0.57,
+          0
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-4.tool.2",
+        "category": "interactive",
+        "center": [
+          -5.55,
+          0.57,
+          -1.55
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-4.evidence.3",
+        "category": "educational",
+        "center": [
+          6.35,
+          0.57,
+          -2.8
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      }
+    ],
+    "route": {
+      "nodeIds": [
+        "scene.obj.task-1.target.1",
+        "scene.obj.task-2.target.1",
+        "scene.obj.task-2.target.2",
+        "scene.obj.task-3.target.1",
+        "scene.obj.task-3.target.2",
+        "scene.obj.task-4.target.1"
+      ],
+      "width": 0.9,
+      "clearance": 0.55,
+      "playerStart": [
+        0,
+        0,
+        5.4
+      ],
+      "minNodeDistance": 2.16
+    },
+    "camera": {
+      "mode": "isometric-orthographic-2.5d",
+      "minX": -7.6,
+      "maxX": 7.6,
+      "minZ": -6.4,
+      "maxZ": 6.4,
+      "lookAt": [
+        0,
+        0.35,
+        -1.9
+      ],
+      "aspect": "16:9",
+      "portraitAspect": "9:16",
+      "note": "保留现有 CameraRig；此处只声明可见框与投影安全区。"
+    },
+    "uiSafeArea": {
+      "top": 0.16,
+      "bottom": 0.13,
+      "left": 0.07,
+      "right": 0.07
+    },
+    "metrics": {
+      "focalCenterRatio": 0,
+      "focalClearance": 1.92,
+      "entityCount": 16
+    },
+    "checks": [
+      {
+        "code": "focal-inside-camera-frame",
+        "status": "pass",
+        "detail": "focal 0,1.55,-5.1 必须落在 2.5D 可见区域"
+      },
+      {
+        "code": "focal-visual-center",
+        "status": "pass",
+        "detail": "focal 横向偏移比例 0.00，需 <= 0.34"
+      },
+      {
+        "code": "focal-clearance",
+        "status": "pass",
+        "detail": "教学/交互对象与 focal 的最小间距 1.92，需 >= 0.55"
+      },
+      {
+        "code": "focal-occlusion",
+        "status": "pass",
+        "detail": "focal 前方中央通道无遮挡"
+      },
+      {
+        "code": "entity-bounds",
+        "status": "pass",
+        "detail": "全部实体在可见边界内"
+      },
+      {
+        "code": "entity-overlap",
+        "status": "pass",
+        "detail": "重要实体无投影重叠"
+      },
+      {
+        "code": "route-spacing",
+        "status": "pass",
+        "detail": "路线节点最小间距 2.16，需 >= 1.15"
+      },
+      {
+        "code": "route-clearance",
+        "status": "pass",
+        "detail": "路线节点必须留在中央可走区域，避开侧牌与 UI 安全区"
+      },
+      {
+        "code": "ui-safe-area",
+        "status": "pass",
+        "detail": "HUD 顶部 16%、底部 13%、左右 7% 不放置 focal 与主交互对象"
+      }
+    ],
+    "assetAssembly": "allowed-after-blockout"
+  },
+  "taskBindings": [
+    {
+      "taskId": "task.1",
+      "levelId": "level.1",
+      "interactionType": "inspection",
+      "mode": "exploration",
+      "focalObjectId": "obj.kp.internal-index",
+      "primaryObjectIds": [
+        "obj.kp.bplus-balance",
+        "obj.kp.internal-index",
+        "obj.kp.leaf-records",
+        "obj.task-1.target.1",
+        "obj.task-1.evidence.2"
+      ],
+      "feedbackObjectIds": [],
+      "sceneObjectIds": [
+        "scene.obj.kp.internal-index",
+        "scene.obj.kp.bplus-balance",
+        "scene.obj.kp.leaf-records",
+        "scene.obj.task-1.target.1",
+        "scene.obj.task-1.evidence.2"
+      ],
+      "propIds": [
+        "prop.task",
+        "prop.error"
+      ],
+      "executionStatus": "planned",
+      "bindingStatus": "bound",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "inspectedObjectIds",
+          "findings"
+        ],
+        "properties": {
+          "inspectedObjectIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            "minItems": 1,
+            "maxItems": 6
+          },
+          "findings": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          }
+        }
+      },
+      "action": "inspect",
+      "actions": [
+        "inspect",
+        "select"
+      ],
+      "submitAction": "submit",
+      "validationRef": "submit.payload",
+      "stateTransition": {
+        "initial": "ready",
+        "onSuccess": "completed",
+        "onFailure": "retry"
+      },
+      "feedbackRef": "feedback.task.1",
+      "evidenceFields": [
+        "inspectedObjectIds",
+        "findings"
+      ]
+    },
+    {
+      "taskId": "task.2",
+      "levelId": "level.1",
+      "interactionType": "classification",
+      "mode": "exploration",
+      "focalObjectId": "obj.kp.internal-index",
+      "primaryObjectIds": [
+        "obj.task-2.target.1",
+        "obj.task-2.target.2",
+        "obj.task-2.evidence.3"
+      ],
+      "feedbackObjectIds": [],
+      "sceneObjectIds": [
+        "scene.obj.task-2.target.1",
+        "scene.obj.task-2.target.2",
+        "scene.obj.task-2.evidence.3"
+      ],
+      "propIds": [],
+      "executionStatus": "planned",
+      "bindingStatus": "bound",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "labels",
+          "summary"
+        ],
+        "properties": {
+          "labels": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 8,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "itemId",
+                "label",
+                "reason"
+              ],
+              "properties": {
+                "itemId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 8,
+                  "maxLength": 300
+                }
+              }
+            }
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 400
+          }
+        }
+      },
+      "action": "classify",
+      "actions": [
+        "classify",
+        "multi-select"
+      ],
+      "submitAction": "submit",
+      "validationRef": "classify.labels",
+      "stateTransition": {
+        "initial": "ready",
+        "onSuccess": "completed",
+        "onFailure": "retry"
+      },
+      "feedbackRef": "feedback.task.2",
+      "evidenceFields": [
+        "labels",
+        "summary"
+      ]
+    },
+    {
+      "taskId": "task.3",
+      "levelId": "level.2",
+      "interactionType": "sequencing",
+      "mode": "challenge",
+      "focalObjectId": "obj.kp.internal-index",
+      "primaryObjectIds": [
+        "obj.kp.search-path",
+        "obj.kp.range-scan",
+        "obj.kp.cost-boundary",
+        "obj.task-3.target.1",
+        "obj.task-3.target.2",
+        "obj.task-3.evidence.3"
+      ],
+      "feedbackObjectIds": [],
+      "sceneObjectIds": [
+        "scene.obj.kp.search-path",
+        "scene.obj.kp.range-scan",
+        "scene.obj.kp.cost-boundary",
+        "scene.obj.task-3.target.1",
+        "scene.obj.task-3.target.2",
+        "scene.obj.task-3.evidence.3"
+      ],
+      "propIds": [],
+      "executionStatus": "playable",
+      "bindingStatus": "bound",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "orderedIds",
+          "rationale"
+        ],
+        "properties": {
+          "orderedIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            "minItems": 2,
+            "maxItems": 8
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 400
+          }
+        }
+      },
+      "action": "order",
+      "actions": [
+        "order",
+        "compare"
+      ],
+      "submitAction": "submit",
+      "validationRef": "route.order",
+      "stateTransition": {
+        "initial": "ready",
+        "onSuccess": "completed",
+        "onFailure": "retry"
+      },
+      "feedbackRef": "feedback.task.3",
+      "evidenceFields": [
+        "orderedIds",
+        "rationale"
+      ]
+    },
+    {
+      "taskId": "task.4",
+      "levelId": "level.2",
+      "interactionType": "puzzle-solving",
+      "mode": "challenge",
+      "focalObjectId": "obj.kp.internal-index",
+      "primaryObjectIds": [
+        "obj.task-4.target.1",
+        "obj.task-4.tool.2",
+        "obj.task-4.evidence.3"
+      ],
+      "feedbackObjectIds": [],
+      "sceneObjectIds": [
+        "scene.obj.task-4.target.1",
+        "scene.obj.task-4.tool.2",
+        "scene.obj.task-4.evidence.3"
+      ],
+      "propIds": [],
+      "executionStatus": "playable",
+      "bindingStatus": "bound",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "solution",
+          "rationale"
+        ],
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          }
+        }
+      },
+      "action": "select",
+      "actions": [
+        "select",
+        "submit"
+      ],
+      "submitAction": "submit",
+      "validationRef": "branch.lookup",
+      "stateTransition": {
+        "initial": "ready",
+        "onSuccess": "completed",
+        "onFailure": "retry"
+      },
+      "feedbackRef": "feedback.task.4",
+      "evidenceFields": [
+        "solution",
+        "rationale"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "model.alu-module",
+      "assetType": "model",
+      "semanticRole": "prop",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "",
+      "label": "算术逻辑单元模组",
+      "purpose": "CPU 运算工位。学生核对 ADD 或 SUB 操作，从寄存器组接收操作数并验证运算输出。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.register-bank",
+      "assetType": "model",
+      "semanticRole": "prop",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "",
+      "label": "四槽寄存器组",
+      "purpose": "CPU 译码读数工位。学生根据指令识别两个源寄存器，依次读数，将读取记录送往运算单元。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.studio-studio-chair",
+      "assetType": "model",
+      "semanticRole": "prop",
+      "compatibleGrammar": [
+        "studio"
+      ],
+      "compatibleBiome": [
+        "interior",
+        "abstract"
+      ],
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 0.9,
+      "kit": "kit.studio",
+      "label": "工作椅",
+      "purpose": "与工作台配套的椅子，用于标记操作位。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.studio-studio-monitor-flat",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "compatibleGrammar": [
+        "studio"
+      ],
+      "compatibleBiome": [
+        "interior",
+        "abstract"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "observe",
+        "compare"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1.35,
+      "kit": "kit.studio",
+      "label": "平面监视屏",
+      "purpose": "平面监视屏，用于显示参数、录制状态或提示。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.studio-studio-radio",
+      "assetType": "model",
+      "semanticRole": "prop",
+      "compatibleGrammar": [
+        "studio"
+      ],
+      "compatibleBiome": [
+        "interior",
+        "abstract"
+      ],
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "kit.studio",
+      "label": "调音收音机",
+      "purpose": "桌面调音/收音设备，用于声音参数与信号切换。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.control-screen",
+      "assetType": "model",
+      "semanticRole": "tool",
+      "compatibleGrammar": [
+        "studio"
+      ],
+      "compatibleBiome": [
+        "interior",
+        "abstract"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "observe",
+        "compare",
+        "set-parameter",
+        "run",
+        "adjust"
+      ],
+      "visualStyle": "space",
+      "scale": 1.35,
+      "kit": "kit.studio",
+      "label": "横向监测屏",
+      "purpose": "低面数监测屏，标识观察设备输出、运行状态或教学反馈的场景位置。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.studio-studio-screen-hanging",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "compatibleGrammar": [
+        "studio"
+      ],
+      "compatibleBiome": [
+        "interior",
+        "abstract"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "observe",
+        "compare"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1.35,
+      "kit": "kit.studio",
+      "label": "演播大屏",
+      "purpose": "悬挂在演播区上方的大屏，用于展示脚本、画面或反馈。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.control-terminal",
+      "assetType": "model",
+      "semanticRole": "tool",
+      "compatibleGrammar": [
+        "studio"
+      ],
+      "compatibleBiome": [
+        "interior",
+        "abstract"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "set-parameter",
+        "run",
+        "adjust"
+      ],
+      "visualStyle": "space",
+      "scale": 1,
+      "kit": "kit.studio",
+      "label": "独立操作终端",
+      "purpose": "低面数科幻终端，可承载提交指令、运行实验或切换条件的场景操作。功能由关卡规则提供。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.studio-studio-desk",
+      "assetType": "model",
+      "semanticRole": "tool",
+      "compatibleGrammar": [
+        "studio"
+      ],
+      "compatibleBiome": [
+        "interior",
+        "abstract"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "set-parameter",
+        "run",
+        "adjust"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 0.9,
+      "kit": "kit.studio",
+      "label": "导播工作台",
+      "purpose": "导播与剪辑的工作台，承载主要操作。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.studio-studio-screen-panel",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "compatibleGrammar": [
+        "studio"
+      ],
+      "compatibleBiome": [
+        "interior",
+        "abstract"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "observe",
+        "compare"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1.35,
+      "kit": "kit.studio",
+      "label": "拼接侧屏",
+      "purpose": "可拼接的侧屏，适合做多栏信息与分镜对照。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.studio-studio-speaker",
+      "assetType": "model",
+      "semanticRole": "prop",
+      "compatibleGrammar": [
+        "studio"
+      ],
+      "compatibleBiome": [
+        "interior",
+        "abstract"
+      ],
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "kit.studio",
+      "label": "监听音箱",
+      "purpose": "演播工位旁的监听音箱，可承载声音、节奏与信号任务。",
+      "kind": "model"
+    },
+    {
+      "assetId": "image.checkmark",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "observe",
+        "inspect"
+      ],
+      "visualStyle": "concept backdrop",
+      "scale": 1,
+      "kit": "",
+      "label": "完成勾选图标",
+      "purpose": "标记学习证据已收集或任务已完成。适合与简短的证据说明并排。",
+      "kind": "image"
+    },
+    {
+      "assetId": "image.index-pages",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "observe",
+        "inspect"
+      ],
+      "visualStyle": "concept backdrop",
+      "scale": 1.8,
+      "kit": "",
+      "label": "索引页工作台插画",
+      "purpose": "表现分层索引页的空间关系，用作数据库关卡的封面或背景。真实键值和路径由关卡实时绘制。",
+      "kind": "image"
+    },
+    {
+      "assetId": "image.retry",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "observe",
+        "inspect"
+      ],
+      "visualStyle": "concept backdrop",
+      "scale": 1,
+      "kit": "",
+      "label": "待修正叉号图标",
+      "purpose": "标记当前选择需要检查。与下一步修正提示并排。",
+      "kind": "image"
+    },
+    {
+      "assetId": "image.studio-backdrop",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "studio"
+      ],
+      "compatibleBiome": [
+        "interior",
+        "abstract"
+      ],
+      "supportedInteractions": [
+        "observe",
+        "inspect",
+        "compare"
+      ],
+      "visualStyle": "concept backdrop",
+      "scale": 1.8,
+      "kit": "kit.studio",
+      "label": "演播工位素材总览图",
+      "purpose": "演播工位 kit 的模型总览，用于素材库预览与搭景参考。",
+      "kind": "image"
+    },
+    {
+      "assetId": "model.studio-studio-floor-lamp",
+      "assetType": "model",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "studio"
+      ],
+      "compatibleBiome": [
+        "interior",
+        "abstract"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "observe",
+        "highlight"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "kit.studio",
+      "label": "补光落地灯",
+      "purpose": "可移动补光灯，适合做光线、角度与画面效果任务。",
+      "kind": "model"
+    },
+    {
+      "assetId": "image.spinning-jenny",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "observe",
+        "inspect"
+      ],
+      "visualStyle": "concept backdrop",
+      "scale": 1,
+      "kit": "",
+      "label": "1836 年珍妮纺纱机版画",
+      "purpose": "工业革命观察卡，可请学生从图中找出多锭纺纱的线索。版画表现珍妮纺纱机的改进机型。",
+      "kind": "image"
+    }
+  ],
+  "quality": {
+    "ok": true,
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "learning-design-ref",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "game-design-ref",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "grammar",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "focal-renderer",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "focal-data",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "focal-binding",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "entity-coverage",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "entity-refs",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "task-bindings",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "composition",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "props",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "assets",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "kit",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "layout",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "blockout",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "no-renderer-leak",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "no-game-internals",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "execution-honesty",
+        "status": "pass",
+        "detail": ""
+      }
+    ],
+    "stats": {
+      "entities": 17,
+      "educational": 10,
+      "interactive": 7,
+      "feedback": 0,
+      "environment": 0,
+      "decoration": 0,
+      "props": 3,
+      "assets": 17
+    }
+  },
+  "provenance": {
+    "generator": "scene-design-compiler",
+    "generationMode": "llm",
+    "model": "deepseek-v4.1-flash",
+    "generatedAt": "2026-12-05T18:46:35.691Z",
+    "blockoutBeforeAssets": true,
+    "note": "先校验 blockout，再按 Grammar 兼容性装配 Kit；缺资产时保留程序化几何体。"
+  },
+  "compatibility": {
+    "renderer": "game-vite/KnowledgeGame",
+    "gameSpecCompiler": "lib/game-spec.js",
+    "cameraRig": "unchanged",
+    "interactionEngine": "unchanged"
+  }
+}

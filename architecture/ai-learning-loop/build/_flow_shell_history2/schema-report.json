@@ -1,0 +1,387 @@
+{
+  "ok": false,
+  "worldId": "world.shell.hewang",
+  "schemaVersion": "world-spec/2.0",
+  "bundlePath": "G:\\组件测试\\godot-client\\data\\bundle.world.shell.hewang.json",
+  "schemaDir": "G:\\组件测试\\architecture\\schema",
+  "counts": {
+    "regions": 12,
+    "interiors": 0,
+    "buildings": 36,
+    "paths": 28,
+    "npcs": 32,
+    "quests": 1,
+    "activities": 6,
+    "interactables": 42,
+    "portals": 6,
+    "landmarks": 5,
+    "assetReferences": 24,
+    "missingAssets": 0,
+    "learningMappings": 36,
+    "assessmentPlan": 0
+  },
+  "errors": [
+    {
+      "code": "SCHEMA",
+      "path": "$.courseId",
+      "message": "类型应为 string，实际为 null"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.chapterId",
+      "message": "类型应为 string，实际为 null"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.manifestVersion",
+      "message": "缺少必填字段 manifestVersion"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.schemaVersion",
+      "message": "不允许的字段 schemaVersion"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.project",
+      "message": "不允许的字段 project"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.validation",
+      "message": "不允许的字段 validation"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.specHash",
+      "message": "字符串不匹配模式 ^[a-f0-9]{64}$: shell-2.0.0"
+    },
+    {
+      "code": "BUNDLE-016",
+      "path": "$.specHash",
+      "message": "specHash 不匹配：存储 shell-2.0.0，重算 d4a47379d0f071f6fd13cd7bb6b998ba7dbd36108b20ba514a8e77a4828a663b"
+    },
+    {
+      "code": "REACH-001",
+      "path": "$.regions",
+      "message": "区域不可达: island.volcano（起点 island.central）"
+    },
+    {
+      "code": "REACH-001",
+      "path": "$.regions",
+      "message": "区域不可达: island.science（起点 island.central）"
+    },
+    {
+      "code": "REACH-001",
+      "path": "$.regions",
+      "message": "区域不可达: island.workshop（起点 island.central）"
+    },
+    {
+      "code": "REACH-001",
+      "path": "$.regions",
+      "message": "区域不可达: island.nature（起点 island.central）"
+    },
+    {
+      "code": "REACH-001",
+      "path": "$.regions",
+      "message": "区域不可达: island.history（起点 island.central）"
+    },
+    {
+      "code": "REACH-001",
+      "path": "$.regions",
+      "message": "区域不可达: island.knowledge（起点 island.central）"
+    },
+    {
+      "code": "REACH-001",
+      "path": "$.regions",
+      "message": "区域不可达: island.airship（起点 island.central）"
+    },
+    {
+      "code": "REACH-001",
+      "path": "$.regions",
+      "message": "区域不可达: island.rest（起点 island.central）"
+    },
+    {
+      "code": "REACH-001",
+      "path": "$.regions",
+      "message": "区域不可达: island.crystal（起点 island.central）"
+    },
+    {
+      "code": "REACH-001",
+      "path": "$.regions",
+      "message": "区域不可达: island.cave-chamber（起点 island.central）"
+    }
+  ],
+  "warnings": [
+    {
+      "code": "TEACH-004",
+      "path": "$.activities[0].assessmentId",
+      "message": "活动 act.shell.orient.gate 类型为 inspect 但没有评估"
+    },
+    {
+      "code": "TEACH-004",
+      "path": "$.activities[1].assessmentId",
+      "message": "活动 act.shell.orient.map 类型为 inspect 但没有评估"
+    },
+    {
+      "code": "TEACH-004",
+      "path": "$.activities[2].assessmentId",
+      "message": "活动 act.shell.orient.gather 类型为 inspect 但没有评估"
+    },
+    {
+      "code": "TEACH-004",
+      "path": "$.activities[3].assessmentId",
+      "message": "活动 act.shell.orient.science 类型为 inspect 但没有评估"
+    },
+    {
+      "code": "TEACH-004",
+      "path": "$.activities[4].assessmentId",
+      "message": "活动 act.shell.orient.workshop 类型为 inspect 但没有评估"
+    },
+    {
+      "code": "TEACH-004",
+      "path": "$.activities[5].assessmentId",
+      "message": "活动 act.shell.orient.nature 类型为 inspect 但没有评估"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[0].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[1].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[2].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[3].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[4].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[5].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[6].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[7].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[8].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[9].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[10].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[11].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[12].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[13].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[14].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[15].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[16].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[17].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[18].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[19].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[20].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[21].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[22].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[23].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[24].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[25].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[26].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[27].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[28].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[29].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[30].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[31].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[32].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[33].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[34].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-005",
+      "path": "$.learningMappings[35].evidenceId",
+      "message": "映射证据未在评估或任务中定义: undefined"
+    },
+    {
+      "code": "TEACH-008",
+      "path": "$.regions[0]",
+      "message": "区域 island.central 没有任务、活动或建筑"
+    },
+    {
+      "code": "TEACH-008",
+      "path": "$.regions[1]",
+      "message": "区域 island.volcano 没有任务、活动或建筑"
+    },
+    {
+      "code": "TEACH-008",
+      "path": "$.regions[2]",
+      "message": "区域 island.snow 没有任务、活动或建筑"
+    },
+    {
+      "code": "TEACH-008",
+      "path": "$.regions[3]",
+      "message": "区域 island.science 没有任务、活动或建筑"
+    },
+    {
+      "code": "TEACH-008",
+      "path": "$.regions[4]",
+      "message": "区域 island.workshop 没有任务、活动或建筑"
+    },
+    {
+      "code": "TEACH-008",
+      "path": "$.regions[5]",
+      "message": "区域 island.nature 没有任务、活动或建筑"
+    },
+    {
+      "code": "TEACH-008",
+      "path": "$.regions[6]",
+      "message": "区域 island.history 没有任务、活动或建筑"
+    },
+    {
+      "code": "TEACH-008",
+      "path": "$.regions[7]",
+      "message": "区域 island.knowledge 没有任务、活动或建筑"
+    },
+    {
+      "code": "TEACH-008",
+      "path": "$.regions[8]",
+      "message": "区域 island.airship 没有任务、活动或建筑"
+    },
+    {
+      "code": "TEACH-008",
+      "path": "$.regions[9]",
+      "message": "区域 island.rest 没有任务、活动或建筑"
+    },
+    {
+      "code": "TEACH-008",
+      "path": "$.regions[10]",
+      "message": "区域 island.crystal 没有任务、活动或建筑"
+    },
+    {
+      "code": "TEACH-008",
+      "path": "$.regions[11]",
+      "message": "区域 island.cave-chamber 没有任务、活动或建筑"
+    }
+  ]
+}

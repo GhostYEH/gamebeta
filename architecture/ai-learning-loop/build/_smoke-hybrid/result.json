@@ -1,0 +1,340 @@
+{
+  "ok": true,
+  "runId": "93d54814-9875-43d2-88f8-7a653ffb91c9",
+  "pipelineVersion": "ai-learning-loop/1.1.0",
+  "generatedAt": "2026-12-06T06:14:50.331Z",
+  "startedAt": "2026-12-06T06:14:49.095Z",
+  "elapsedMs": 1163,
+  "cached": false,
+  "cacheKey": "af6da1509695110a5aab82ca02938e0e61a6273a267d3da6798547d00a8dcd18",
+  "courseId": "course.linear-algebra",
+  "courseName": "线性代数基础",
+  "subject": "数学",
+  "subjectArea": "mathematics",
+  "educationLevel": "general",
+  "worldId": "world.linear-algebra",
+  "chapterId": "chap.course-linear-algebra.1",
+  "worldRevision": 0,
+  "generationMode": "hybrid",
+  "aiUsed": false,
+  "llm": {
+    "status": "blocked",
+    "used": false,
+    "model": null,
+    "provider": null,
+    "latencyMs": null,
+    "httpStatus": null,
+    "usage": null,
+    "errorCode": null
+  },
+  "coverage": null,
+  "template": "tpl.academy",
+  "templateConfidence": 0.5575,
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 3,
+    "requiredPoints": 6,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "expansionSuggestions": [],
+  "outDir": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid",
+  "bundlePath": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\bundle.json",
+  "artifactPaths": {
+    "courseSpec": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\course-spec.json",
+    "learningDesign": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\learning-design.json",
+    "templateSelection": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\template-selection.json",
+    "gameDesign": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\game-design.json",
+    "bindings": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\bindings.json",
+    "bundle": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\bundle.json",
+    "assetReport": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\asset-report.json",
+    "qualityReport": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\quality-report.json",
+    "gateReport": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\gate-report.json",
+    "coverage": null,
+    "tokenReport": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\token-report.json",
+    "tokenLedger": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\token-ledger.jsonl"
+  },
+  "counts": {
+    "chapters": 3,
+    "knowledgePoints": 6,
+    "learningObjectives": 4,
+    "regions": 7,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "assets": 44
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "errorsList": []
+  },
+  "assets": {
+    "ok": true,
+    "resolvedRate": 1,
+    "missing": 0,
+    "totalRefs": 127
+  },
+  "quality": {
+    "ok": true,
+    "gateFail": 0,
+    "advisoryFail": 0,
+    "pass": 9,
+    "warn": 3,
+    "fail": 0,
+    "unavailable": null,
+    "score": 0.875,
+    "visualAuditRequired": true,
+    "programmaticOnly": true,
+    "coverage": null,
+    "dualGate": {
+      "programmatic": {
+        "ok": true,
+        "gateFail": 0,
+        "advisoryFail": 0,
+        "pass": 9,
+        "warn": 3,
+        "fail": 0
+      },
+      "visual": {
+        "ok": null,
+        "status": "available",
+        "level": null,
+        "source": {
+          "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+          "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+          "bytes": 50311,
+          "mtime": "2026-12-06T05:09:48.000Z",
+          "machineReadableLevel": false
+        },
+        "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+      },
+      "overall": "programmatic-pass/visual-pending",
+      "statement": "程序化检查与视觉审查是两道独立门禁；programmatic 通过不等于美术通过"
+    },
+    "programmatic": {
+      "ok": true,
+      "gateFail": 0,
+      "advisoryFail": 0,
+      "pass": 9,
+      "warn": 3,
+      "fail": 0
+    },
+    "visualAudit": {
+      "ok": null,
+      "status": "available",
+      "level": null,
+      "source": {
+        "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+        "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+        "bytes": 50311,
+        "mtime": "2026-12-06T05:09:48.000Z",
+        "machineReadableLevel": false
+      },
+      "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+    }
+  },
+  "tokenSummary": {
+    "calls": 7,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cachedTokens": 0,
+    "retryTokens": 0,
+    "estimatedCost": null,
+    "status": "deterministic",
+    "currency": "CNY",
+    "pricing": "unavailable",
+    "stages": 7,
+    "byStage": {
+      "first-world-generation": {
+        "calls": 7,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-chapter": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-region": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "existing-region-edit": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "re-entry": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "course-switch": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "unmapped": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      }
+    },
+    "byCategory": {
+      "first-world-generation": {
+        "calls": 7,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-chapter": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-region": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "existing-region-edit": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "re-entry": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "course-switch": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "unmapped": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      }
+    },
+    "byStatus": {},
+    "byMode": {},
+    "totalLatencyMs": null,
+    "costEstimate": {
+      "available": false,
+      "currency": "CNY",
+      "reason": "无单价表"
+    },
+    "blockedCount": 0,
+    "unavailableCount": 0,
+    "deterministicCount": 7
+  },
+  "progressPath": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\progress.json",
+  "published": false,
+  "publishRecord": null,
+  "warnings": [
+    "CourseSpec 标记缺失信息 1 条（未编造补齐）"
+  ],
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 186,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\architecture\\ai-learning-loop\\course\\fixtures\\linear-algebra.md --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid --json --use-llm",
+      "cached": false
+    },
+    {
+      "name": "world-compose",
+      "status": "done",
+      "ms": 462,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\course-spec.json --learning-design G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\learning-design.json --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid --json --world-id world.linear-algebra --chapter-id chap.course-linear-algebra.1",
+      "cached": false
+    },
+    {
+      "name": "schema-validation",
+      "status": "done",
+      "ms": 99,
+      "exitCode": 0,
+      "command": "node architecture/schema/validate-world.mjs --bundle G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\bundle.json --json",
+      "cached": false,
+      "detail": {
+        "ok": true,
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "done",
+      "ms": 105,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/asset/asset-retriever.mjs --bundle G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\bundle.json --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\asset-report.json --json",
+      "cached": false
+    },
+    {
+      "name": "quality-control",
+      "status": "done",
+      "ms": 221,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/quality/quality-control.mjs --bundle G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\bundle.json --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\quality-report.json --json",
+      "cached": false
+    },
+    {
+      "name": "token-summary",
+      "status": "done",
+      "ms": 90,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/token/token-cost.mjs --ledger G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\token-ledger.jsonl --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\_smoke-hybrid\\token-report.json --json",
+      "cached": false
+    }
+  ]
+}

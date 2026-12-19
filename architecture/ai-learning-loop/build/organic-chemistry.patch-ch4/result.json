@@ -1,0 +1,143 @@
+{
+  "ok": true,
+  "runId": "f31ac04d-8535-41e5-ad85-2f9f1775f8ca",
+  "pipelineVersion": "ai-learning-loop/1.1.0",
+  "generatedAt": "2026-12-06T06:00:25.359Z",
+  "startedAt": "2026-12-06T06:00:24.172Z",
+  "elapsedMs": 1177,
+  "cached": false,
+  "cacheKey": "61e58e27a004735347f1c8058d47513241c60c176dec72626a551c79a95f4296",
+  "kind": "patch",
+  "courseId": "course.organic-chemistry",
+  "worldId": "world.organic-chemistry",
+  "chapterId": "chap.organic-chemistry.ch4",
+  "baseRevision": 0,
+  "targetRevision": 1,
+  "baseBundlePath": "G:\\组件测试\\godot-client\\data\\bundle.world.organic-chemistry.json",
+  "outDir": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry.patch-ch4",
+  "patchPath": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry.patch-ch4\\patch.json",
+  "patchSummary": {
+    "patchId": "patch.001.organic-chemistry",
+    "operations": 6,
+    "removedOperations": 0
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "errorsList": []
+  },
+  "published": false,
+  "tokenSummary": {
+    "calls": 8,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cachedTokens": 0,
+    "retryTokens": 0,
+    "estimatedCost": null,
+    "status": "deterministic",
+    "currency": "CNY",
+    "pricing": "unavailable",
+    "stages": 7,
+    "byStage": {
+      "first-world-generation": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-chapter": {
+        "calls": 8,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-region": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "existing-region-edit": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "re-entry": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "course-switch": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "unmapped": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      }
+    },
+    "blockedCount": 0,
+    "unavailableCount": 0,
+    "deterministicCount": 8
+  },
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 146,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\architecture\\ai-learning-loop\\course\\fixtures\\organic-chemistry.chapter4.md --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry.patch-ch4 --json --course-name 有机化学导论·力场实验场 --course-id course.organic-chemistry --document-type new-chapter",
+      "cached": false
+    },
+    {
+      "name": "world-compose",
+      "status": "done",
+      "ms": 830,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry.patch-ch4\\course-spec.json --learning-design G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry.patch-ch4\\learning-design.json --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry.patch-ch4 --json --mode patch --world-id world.organic-chemistry --base-bundle G:\\组件测试\\godot-client\\data\\bundle.world.organic-chemistry.json --chapter-id chap.organic-chemistry.ch4",
+      "cached": false
+    },
+    {
+      "name": "schema-validation",
+      "status": "done",
+      "ms": 100,
+      "exitCode": 0,
+      "command": "node architecture/schema/validate-world.mjs G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry.patch-ch4\\world-spec.base.json --patch G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry.patch-ch4\\patch.json --json",
+      "cached": false,
+      "detail": {
+        "ok": true,
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "name": "token-summary",
+      "status": "done",
+      "ms": 101,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/token/token-cost.mjs --ledger G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry.patch-ch4\\token-ledger.jsonl --out G:\\组件测试\\architecture\\ai-learning-loop\\build\\organic-chemistry.patch-ch4\\token-report.json --json",
+      "cached": false
+    }
+  ]
+}

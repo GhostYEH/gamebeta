@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "course-spec/1.0",
+  "courseId": "course.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+  "courseName": "历史研究中如何用亲历日记、回忆录和原始档案交叉核实事件",
+  "subject": "历史",
+  "subjectArea": "history",
+  "educationLevel": "general",
+  "description": "第1章 主题讲解与应用",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "index": 1,
+      "title": "第1章 主题讲解与应用",
+      "summary": "",
+      "topics": [
+        "来源分级与外部考订",
+        "内容互证与反证",
+        "处理主观性与记忆偏差"
+      ],
+      "learningObjectives": [
+        {
+          "objectiveId": "goal.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.c1.1",
+          "statement": "能识别「来源分级与外部考订」、「内容互证与反证」的定义与关键特征；结合原文定位说明判定依据",
+          "cognitiveLevel": "understand",
+          "sourceReferences": [
+            {
+              "documentId": "doc.1",
+              "locator": "第1章 主题讲解与应用 / 1.1 来源分级与外部考订 · 第10行",
+              "quote": "日记、回忆录属私记，档案属公文书；核作者身份、写作时间、版本、保存链和形成目的，区分当时记录与事后追述。"
+            }
+          ]
+        },
+        {
+          "objectiveId": "goal.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.c1.2",
+          "statement": "能识别「处理主观性与记忆偏差」的定义与关键特征；结合原文定位说明判定依据",
+          "cognitiveLevel": "understand",
+          "sourceReferences": [
+            {
+              "documentId": "doc.1",
+              "locator": "第1章 主题讲解与应用 / 1.3 处理主观性与记忆偏差 · 第18行",
+              "quote": "辨析作者立场、利害、避讳和事后重构，比较不同立场材料，保留异说并说明证据强弱，形成可复核的证据链。"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [],
+      "difficulty": null,
+      "assessmentRequirements": [],
+      "sourceReferences": []
+    }
+  ],
+  "topics": [
+    {
+      "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t1",
+      "title": "来源分级与外部考订",
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "cognitiveLevel": "understand",
+      "kind": "concept",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.1 来源分级与外部考订 · 第10行",
+          "quote": "日记、回忆录属私记，档案属公文书；核作者身份、写作时间、版本、保存链和形成目的，区分当时记录与事后追述。"
+        }
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t2",
+      "title": "内容互证与反证",
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "cognitiveLevel": "understand",
+      "kind": "concept",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.2 内容互证与反证 · 第14行",
+          "quote": "以时间、地点、人物、数字等可核事实建立对照表，让日记、回忆录、档案相互印证；对矛盾处查旁证、找原始件，不单凭孤证定论。"
+        }
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t3",
+      "title": "处理主观性与记忆偏差",
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "cognitiveLevel": "understand",
+      "kind": "concept",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.3 处理主观性与记忆偏差 · 第18行",
+          "quote": "辨析作者立场、利害、避讳和事后重构，比较不同立场材料，保留异说并说明证据强弱，形成可复核的证据链。"
+        }
+      ]
+    }
+  ],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.c1.1",
+      "statement": "能识别「来源分级与外部考订」、「内容互证与反证」的定义与关键特征；结合原文定位说明判定依据",
+      "cognitiveLevel": "understand",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.1 来源分级与外部考订 · 第10行",
+          "quote": "日记、回忆录属私记，档案属公文书；核作者身份、写作时间、版本、保存链和形成目的，区分当时记录与事后追述。"
+        }
+      ]
+    },
+    {
+      "objectiveId": "goal.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.c1.2",
+      "statement": "能识别「处理主观性与记忆偏差」的定义与关键特征；结合原文定位说明判定依据",
+      "cognitiveLevel": "understand",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第1章 主题讲解与应用 / 1.3 处理主观性与记忆偏差 · 第18行",
+          "quote": "辨析作者立场、利害、避讳和事后重构，比较不同立场材料，保留异说并说明证据强弱，形成可复核的证据链。"
+        }
+      ]
+    }
+  ],
+  "prerequisites": [],
+  "difficulty": null,
+  "assessmentRequirements": [],
+  "sourceReferences": [],
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    },
+    {
+      "field": "assessmentRequirements",
+      "reason": "资料中未出现练习/考核/评价要求条目。"
+    }
+  ],
+  "parseMetadata": {
+    "inputMode": "file",
+    "documents": [
+      {
+        "documentId": "doc.1",
+        "path": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\topic-material.md",
+        "format": "md",
+        "chars": 289,
+        "extraction": "native",
+        "qualityWarning": null
+      }
+    ],
+    "deterministic": false,
+    "llmUsed": true,
+    "llmStatus": "done",
+    "warnings": [],
+    "llm": {
+      "provider": "gateway",
+      "model": "deepseek-v4.1-flash",
+      "usage": {
+        "inputTokens": 83,
+        "outputTokens": 1095
+      }
+    }
+  }
+}

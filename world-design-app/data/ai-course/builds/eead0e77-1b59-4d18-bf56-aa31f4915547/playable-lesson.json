@@ -1,0 +1,440 @@
+{
+  "title": "二分查找的边界与不变量",
+  "goal": "学生能根据区间开闭形式写出正确的循环条件与边界更新，并说明循环不变量如何保证不漏不重。",
+  "hook": "在一个升序数组里找目标值，为什么把右边界写成 mid 而不是 mid-1，程序就可能死循环或漏掉答案？",
+  "explanation": [
+    "二分查找靠有序性工作：每轮比较中点元素，就能确定目标只可能落在左半或右半，从而一次排除一半区间；非有序数据必须先排序，成本 O(n log n)。",
+    "更一般地，只要存在单调的布尔判定函数，就能二分定位边界，所以二分也用于答案搜索和最值问题。",
+    "区间的开闭形式决定循环条件和边界更新，选定后全程不能混用。左闭右闭 [left, right] 用 left <= right，mid = left + (right-left)/2，目标在右时 left = mid + 1，在左时 right = mid - 1，因为 mid 已被检查并排除。",
+    "左闭右开 [left, right) 用 left < right，right 是不可达边界，目标在右时 left = mid + 1，在左时 right = mid，因为 mid 已排除，right 直接赋 mid 就保持区间语义。"
+  ],
+  "example": "在升序整数 1 至 15 中查找目标 13，用左闭右闭区间。初始 left=1，right=15，区间 [1,15]。mid=1+(15-1)/2=8，8<13，目标在右侧，left=8+1=9。区间变为 [9,15]，mid=9+(15-9)/2=12，12<13，left=12+1=13。区间变为 [13,15]，mid=13+(15-13)/2=14，14>13，目标在左侧，right=14-1=13。区间变为 [13,13]，mid=13，找到目标。全程 8、12、14 都被排除，13 始终留在区间内，没有遗漏也没有重复检查。",
+  "check": {
+    "prompt": "左闭右开区间 [left,right) 中，当目标在 mid 左侧时，为何将 right 更新为 mid 而非 mid-1？",
+    "options": [
+      "因为 mid 已比较过，可跳过它",
+      "因为 right 是不可达边界，mid 已被排除，赋 mid 保持区间语义",
+      "因为 mid-1 会漏掉右边界元素"
+    ],
+    "answer": 1,
+    "feedback": [
+      "跳过 mid 应体现在 left 一侧，right 更新为 mid-1 反而破坏开区间语义。",
+      "正确。right 为不可达边界，mid 已排除，令 right=mid 使新区间不包含 mid 且语义一致。",
+      "mid-1 的问题不是漏掉右边界，而是把本应排除的 mid 留在区间外的方式与开区间定义不符。"
+    ],
+    "hint": "想清楚 right 在区间中代表什么位置。"
+  },
+  "summary": [
+    "区间开闭形式决定循环条件和边界更新：左闭右闭用 left <= right 且 right = mid - 1，左闭右开用 left < right 且 right = mid，选定后不可混用。",
+    "循环不变量保证不漏不重：目标若存在必在当前区间内，每次更新排除已检查的 mid 并严格收缩边界，因此不会死循环或遗漏答案。"
+  ],
+  "scene": {
+    "entry": "从一次猜数游戏出发：每次猜中间值并排",
+    "building": "算法思维实践馆",
+    "station": "折半查找实验台"
+  },
+  "practice": {
+    "kind": "classification",
+    "prompt": "判断每个案例中二分查找的边界更新写法是否正确。",
+    "categories": [
+      "正确",
+      "错误"
+    ],
+    "cards": [
+      {
+        "text": "在闭区间 [left,right] 中，目标偏大时执行 left=mid+1，偏小时执行 right=mid-1。",
+        "category": 0,
+        "why": "两个边界都跳过了已检查的中点，区间严格收缩且不遗漏。"
+      },
+      {
+        "text": "在左闭右开区间 [left,right) 中，目标偏小时执行 right=mid+1。",
+        "category": 1,
+        "why": "右边界本就不包含，写成 mid+1 会跳过 mid 左侧可能存在的答案。"
+      },
+      {
+        "text": "在闭区间 [left,right] 中，目标偏大时执行 left=mid，循环条件仍为 left<=right。",
+        "category": 1,
+        "why": "left 可能停在 mid 不动，区间无法收缩而陷入死循环。"
+      },
+      {
+        "text": "在左闭右开区间 [left,right) 中，目标偏小时执行 right=mid，循环条件为 left<right。",
+        "category": 0,
+        "why": "mid 已被排除，right 取 mid 保持开区间语义并正确收缩。"
+      }
+    ],
+    "feedback": "先看区间开闭，再检查被排除的 mid 是否真正离开新区间。"
+  },
+  "studio": {
+    "version": 1,
+    "title": "二分查找的边界与不变量",
+    "goal": "学生能根据区间开闭形式写出正确的循环条件与边界更新，并说明循环不变量如何保证不漏不重。",
+    "hook": "在一个升序数组里找目标值，为什么把右边界写成 mid 而不是 mid-1，程序就可能死循环或漏掉答案？",
+    "example": "在升序整数 1 至 15 中查找目标 13，用左闭右闭区间。初始 left=1，right=15，区间 [1,15]。mid=1+(15-1)/2=8，8<13，目标在右侧，left=8+1=9。区间变为 [9,15]，mid=9+(15-9)/2=12，12<13，left=12+1=13。区间变为 [13,15]，mid=13+(15-13)/2=14，14>13，目标在左侧，right=14-1=13。区间变为 [13,13]，mid=13，找到目标。全程 8、12、14 都被排除，13 始终留在区间内，没有遗漏也没有重复检查。",
+    "explanation": [
+      "二分查找靠有序性工作：每轮比较中点元素，就能确定目标只可能落在左半或右半，从而一次排除一半区间；非有序数据必须先排序，成本 O(n log n)。",
+      "更一般地，只要存在单调的布尔判定函数，就能二分定位边界，所以二分也用于答案搜索和最值问题。",
+      "区间的开闭形式决定循环条件和边界更新，选定后全程不能混用。左闭右闭 [left, right] 用 left <= right，mid = left + (right-left)/2，目标在右时 left = mid + 1，在左时 right = mid - 1，因为 mid 已被检查并排除。",
+      "左闭右开 [left, right) 用 left < right，right 是不可达边界，目标在右时 left = mid + 1，在左时 right = mid，因为 mid 已排除，right 直接赋 mid 就保持区间语义。"
+    ],
+    "summary": [
+      "区间开闭形式决定循环条件和边界更新：左闭右闭用 left <= right 且 right = mid - 1，左闭右开用 left < right 且 right = mid，选定后不可混用。",
+      "循环不变量保证不漏不重：目标若存在必在当前区间内，每次更新排除已检查的 mid 并严格收缩边界，因此不会死循环或遗漏答案。"
+    ],
+    "facts": [
+      {
+        "id": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t1",
+        "title": "二分查找的有序性前提",
+        "detail": "二分查找要求数据按关键字单调排列（升序或降序），否则无法通过比较中间元素排除一半区间。对于非有序数据需先排序，排序成本为 O(n log n)，适用于多次查找场景。"
+      },
+      {
+        "id": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t2",
+        "title": "单调判定函数的适用条件",
+        "detail": "二分不限于有序数组，只要存在布尔判定函数 f(x)，在区间上呈单调变化（如先 false 后 true），即可二分定位边界。这使二分可用于答案搜索、最值问题等更广泛的场景。"
+      },
+      {
+        "id": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t3",
+        "title": "左闭右闭区间的更新规则",
+        "detail": "在 [left, right] 区间中，循环条件为 left <= right，中间点取 mid = left + (right-left)/2。当目标在右侧时 left = mid + 1，在左侧时 right = mid - 1，两边界均向内收缩且不遗漏。"
+      },
+      {
+        "id": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t4",
+        "title": "左闭右开区间的更新规则",
+        "detail": "在 [left, right) 区间中，循环条件为 left < right，right 表示不可达边界。目标在右侧时 left = mid + 1，在左侧时 right = mid，因为 mid 已排除，right 直接赋 mid 即可保持区间语义一致。"
+      },
+      {
+        "id": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t5",
+        "title": "循环不变量与边界收缩正确性",
+        "detail": "二分的关键是维护循环不变量：目标若存在必在区间内。每次更新必须保证已排除的 mid 不再进入新区间，且边界严格收缩，否则会造成死循环或遗漏。选定区间开闭形式后全程不可混用。"
+      }
+    ],
+    "stationChecks": {
+      "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t1": {
+        "prompt": "在无序的学号表中直接做二分查找来定位某个学号，这样做合适吗？",
+        "answer": 0,
+        "options": [
+          "先按学号排序，再对有序结果反复执行二分查找。",
+          "不排序就逐次取中间元素比较并排除一半区间。"
+        ],
+        "feedback": [
+          "判断正确。二分查找依赖数据按关键字单调排列，只有有序才能通过比较中间元素排除一半区间；无序数据应先排序，排序成本为 O(n log n)，适合多次查找。",
+          "再看材料中的条件。二分查找依赖数据按关键字单调排列，只有有序才能通过比较中间元素排除一半区间；无序数据应先排序，排序成本为 O(n log n)，适合多次查找。"
+        ],
+        "hint": "二分查找要求数据按关键字单调排列（升序或降序），否则无法通过比较中间元素排除一半区间。对于非有序数据需先排序，排序成本为 O(n log n)，适用于多次查找场景。"
+      },
+      "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t2": {
+        "prompt": "要在答案空间中寻找最小的可行值，判定函数随取值先不可行后可行，能否用二分？",
+        "answer": 1,
+        "options": [
+          "认为二分只能用于已经排好序的数组，因此放弃这种解法。",
+          "把判定函数视为单调变化，用二分定位由不可行变为可行的边界。"
+        ],
+        "feedback": [
+          "再看材料中的条件。二分不限于有序数组，只要布尔判定函数在区间上单调变化，就能二分定位边界，可用于答案搜索和最值问题。",
+          "判断正确。二分不限于有序数组，只要布尔判定函数在区间上单调变化，就能二分定位边界，可用于答案搜索和最值问题。"
+        ],
+        "hint": "二分不限于有序数组，只要存在布尔判定函数 f(x)，在区间上呈单调变化（如先 false 后 true），即可二分定位边界。这使二分可用于答案搜索、最值问题等更广泛的场景。"
+      },
+      "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t3": {
+        "prompt": "采用左闭右闭区间 [left, right] 做二分，目标位于中点右侧时，左边界应如何更新？",
+        "answer": 0,
+        "options": [
+          "令 left = mid + 1，循环条件保持 left <= right。",
+          "令 left = mid，循环条件仍写 left <= right。"
+        ],
+        "feedback": [
+          "判断正确。左闭右闭区间中 mid 已被比较排除，目标在右侧时新区间应从 mid+1 开始，两边界都向内收缩且不遗漏，循环条件为 left <= right。",
+          "再看材料中的条件。左闭右闭区间中 mid 已被比较排除，目标在右侧时新区间应从 mid+1 开始，两边界都向内收缩且不遗漏，循环条件为 left <= right。"
+        ],
+        "hint": "在 [left, right] 区间中，循环条件为 left <= right，中间点取 mid = left + (right-left)/2。当目标在右侧时 left = mid + 1，在左侧时 right = mid - 1，两边界均向内收缩且不遗漏。"
+      },
+      "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t4": {
+        "prompt": "采用左闭右开区间 [left, right) 做二分，目标位于中点左侧时，右边界应如何更新？",
+        "answer": 1,
+        "options": [
+          "令 right = mid - 1，循环条件仍写 left < right。",
+          "令 right = mid，循环条件保持 left < right。"
+        ],
+        "feedback": [
+          "再看材料中的条件。左闭右开区间中 right 是不可达边界，mid 已排除，把 right 直接赋为 mid 即可保持区间语义一致，循环条件为 left < right。",
+          "判断正确。左闭右开区间中 right 是不可达边界，mid 已排除，把 right 直接赋为 mid 即可保持区间语义一致，循环条件为 left < right。"
+        ],
+        "hint": "在 [left, right) 区间中，循环条件为 left < right，right 表示不可达边界。目标在右侧时 left = mid + 1，在左侧时 right = mid，因为 mid 已排除，right 直接赋 mid 即可保持区间语义一致。"
+      },
+      "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t5": {
+        "prompt": "二分查找写完后想检查边界更新是否正确，应抓住什么核心？",
+        "answer": 0,
+        "options": [
+          "确认目标若存在必在区间内，且每次更新都排除 mid 并严格收缩边界。",
+          "只检查程序能运行，不核对已排除的 mid 是否会重新进入区间。"
+        ],
+        "feedback": [
+          "判断正确。二分的关键是维护循环不变量：目标若存在必在区间内；每次更新必须保证已排除的 mid 不再进入新区间且边界严格收缩，否则会死循环或遗漏，选定区间开闭形式后全程不可混用。",
+          "再看材料中的条件。二分的关键是维护循环不变量：目标若存在必在区间内；每次更新必须保证已排除的 mid 不再进入新区间且边界严格收缩，否则会死循环或遗漏，选定区间开闭形式后全程不可混用。"
+        ],
+        "hint": "二分的关键是维护循环不变量：目标若存在必在区间内。每次更新必须保证已排除的 mid 不再进入新区间，且边界严格收缩，否则会造成死循环或遗漏。选定区间开闭形式后全程不可混用。"
+      }
+    },
+    "frames": [
+      {
+        "label": "区间 [1, 15]",
+        "change": "比较 8 和 13",
+        "detail": "中点取 ⌊(1 + 15) / 2⌋ = 8。中点过小，左端点更新为 9。",
+        "value": 13,
+        "step": 0
+      },
+      {
+        "label": "区间 [9, 15]",
+        "change": "比较 12 和 13",
+        "detail": "中点取 ⌊(9 + 15) / 2⌋ = 12。中点过小，左端点更新为 13。",
+        "value": 13,
+        "step": 1
+      },
+      {
+        "label": "区间 [13, 15]",
+        "change": "比较 14 和 13",
+        "detail": "中点取 ⌊(13 + 15) / 2⌋ = 14。中点过大，右端点更新为 13。",
+        "value": 13,
+        "step": 2
+      },
+      {
+        "label": "区间 [13, 13]",
+        "change": "比较 13 和 13",
+        "detail": "中点取 ⌊(13 + 13) / 2⌋ = 13。目标与中点相等，查找结束。",
+        "value": 13,
+        "step": 3
+      }
+    ],
+    "lab": {
+      "kind": "simulation",
+      "model": "binary",
+      "title": "折半查找实验",
+      "variable": "查找目标",
+      "values": [
+        3,
+        8,
+        13
+      ],
+      "controls": "升序整数 1 至 15，闭区间，取中点时向下取整"
+    },
+    "quizzes": [
+      {
+        "prompt": "左闭右开区间 [left,right) 中，当目标在 mid 左侧时，为何将 right 更新为 mid 而非 mid-1？",
+        "options": [
+          "因为 mid 已比较过，可跳过它",
+          "因为 right 是不可达边界，mid 已被排除，赋 mid 保持区间语义",
+          "因为 mid-1 会漏掉右边界元素"
+        ],
+        "answer": 1,
+        "feedback": [
+          "跳过 mid 应体现在 left 一侧，right 更新为 mid-1 反而破坏开区间语义。",
+          "正确。right 为不可达边界，mid 已排除，令 right=mid 使新区间不包含 mid 且语义一致。",
+          "mid-1 的问题不是漏掉右边界，而是把本应排除的 mid 留在区间外的方式与开区间定义不符。"
+        ],
+        "hint": "想清楚 right 在区间中代表什么位置。"
+      },
+      {
+        "prompt": "在升序整数 1 到 15 中查找 11。当前候选是闭区间 [1, 15]，向下取整取中点。比较一次后怎么办？",
+        "options": [
+          "保留 [1, 7]",
+          "在 8 命中",
+          "保留 [9, 15]"
+        ],
+        "answer": 2,
+        "hint": "先求两个端点的平均值，再向下取整。比较目标和中点的大小。",
+        "feedback": [
+          "左侧的数都小于中点。中点值 8 小于目标值 11，因此应保留 [9, 15]。",
+          "只有相等时才算命中。中点值 8 小于目标值 11，因此应保留 [9, 15]。",
+          "中点值 8 小于目标值 11，因此应保留 [9, 15]。"
+        ]
+      },
+      {
+        "prompt": "同一段代码里混用左闭右闭和左闭右开两种区间写法，最可能破坏循环不变量的哪一点？",
+        "options": [
+          "中间点始终向下取整，导致目标被重复检查",
+          "已排除的 mid 可能重新进入区间，造成漏解或死循环",
+          "判定函数单调性被破坏，二分无法继续收缩"
+        ],
+        "answer": 1,
+        "feedback": [
+          "取整方式不是混用开闭区间的主要风险。",
+          "正确：混用会让边界语义不一致，已排除的 mid 可能重回区间。",
+          "单调性是使用二分的前提，不是区间写法混用直接破坏的对象。"
+        ],
+        "hint": "想想每次收缩后，被检查过的 mid 是否还能回到区间内。"
+      },
+      {
+        "prompt": "采用左闭右闭区间 [left, right] 做二分，目标位于中点右侧时，左边界应如何更新？",
+        "answer": 0,
+        "options": [
+          "令 left = mid + 1，循环条件保持 left <= right。",
+          "令 left = mid，循环条件仍写 left <= right。"
+        ],
+        "feedback": [
+          "判断正确。左闭右闭区间中 mid 已被比较排除，目标在右侧时新区间应从 mid+1 开始，两边界都向内收缩且不遗漏，循环条件为 left <= right。",
+          "再看材料中的条件。左闭右闭区间中 mid 已被比较排除，目标在右侧时新区间应从 mid+1 开始，两边界都向内收缩且不遗漏，循环条件为 left <= right。"
+        ],
+        "hint": "在 [left, right] 区间中，循环条件为 left <= right，中间点取 mid = left + (right-left)/2。当目标在右侧时 left = mid + 1，在左侧时 right = mid - 1，两边界均向内收缩且不遗漏。"
+      },
+      {
+        "prompt": "采用左闭右开区间 [left, right) 做二分，目标位于中点左侧时，右边界应如何更新？",
+        "answer": 1,
+        "options": [
+          "令 right = mid - 1，循环条件仍写 left < right。",
+          "令 right = mid，循环条件保持 left < right。"
+        ],
+        "feedback": [
+          "再看材料中的条件。左闭右开区间中 right 是不可达边界，mid 已排除，把 right 直接赋为 mid 即可保持区间语义一致，循环条件为 left < right。",
+          "判断正确。左闭右开区间中 right 是不可达边界，mid 已排除，把 right 直接赋为 mid 即可保持区间语义一致，循环条件为 left < right。"
+        ],
+        "hint": "在 [left, right) 区间中，循环条件为 left < right，right 表示不可达边界。目标在右侧时 left = mid + 1，在左侧时 right = mid，因为 mid 已排除，right 直接赋 mid 即可保持区间语义一致。"
+      }
+    ],
+    "game": {
+      "kind": "classification",
+      "prompt": "判断每个案例中二分查找的边界更新写法是否正确。",
+      "categories": [
+        "正确",
+        "错误"
+      ],
+      "cards": [
+        {
+          "text": "在闭区间 [left,right] 中，目标偏大时执行 left=mid+1，偏小时执行 right=mid-1。",
+          "category": 0,
+          "why": "两个边界都跳过了已检查的中点，区间严格收缩且不遗漏。"
+        },
+        {
+          "text": "在左闭右开区间 [left,right) 中，目标偏小时执行 right=mid+1。",
+          "category": 1,
+          "why": "右边界本就不包含，写成 mid+1 会跳过 mid 左侧可能存在的答案。"
+        },
+        {
+          "text": "在闭区间 [left,right] 中，目标偏大时执行 left=mid，循环条件仍为 left<=right。",
+          "category": 1,
+          "why": "left 可能停在 mid 不动，区间无法收缩而陷入死循环。"
+        },
+        {
+          "text": "在左闭右开区间 [left,right) 中，目标偏小时执行 right=mid，循环条件为 left<right。",
+          "category": 0,
+          "why": "mid 已被排除，right 取 mid 保持开区间语义并正确收缩。"
+        }
+      ],
+      "feedback": "先看区间开闭，再检查被排除的 mid 是否真正离开新区间。"
+    },
+    "remedy": "把区间想成一排抽屉，right 是关着的抽屉把手，mid 已经被拉开看过了；目标在左边时，新范围到 mid 之前为止，所以 right 直接指向 mid，让 mid 留在外面不再检查。",
+    "duration": 45,
+    "allowTutor": true
+  },
+  "agents": [
+    {
+      "id": "director",
+      "label": "课程导演",
+      "status": "done",
+      "attempts": 1,
+      "ms": 3643
+    },
+    {
+      "id": "visual",
+      "label": "演示与实验计算",
+      "status": "computed",
+      "attempts": 0
+    },
+    {
+      "id": "teacher",
+      "label": "主讲教师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 4462
+    },
+    {
+      "id": "check",
+      "label": "随堂测验员",
+      "status": "done",
+      "attempts": 1,
+      "ms": 2185
+    },
+    {
+      "id": "game",
+      "label": "游戏设计师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 2872
+    },
+    {
+      "id": "stations",
+      "label": "地图任务设计师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 3805
+    },
+    {
+      "id": "coach",
+      "label": "迁移教练",
+      "status": "done",
+      "attempts": 1,
+      "ms": 3223
+    }
+  ],
+  "calls": [
+    {
+      "generationStage": "teaching-director",
+      "provider": "gateway",
+      "status": "ok",
+      "model": "deepseek-v4.1-flash",
+      "inputTokens": 498,
+      "outputTokens": 117,
+      "latencyMs": 3647
+    },
+    {
+      "generationStage": "teaching-teacher",
+      "provider": "gateway",
+      "status": "ok",
+      "model": "deepseek-v4.1-flash",
+      "inputTokens": 550,
+      "outputTokens": 516,
+      "latencyMs": 4464
+    },
+    {
+      "generationStage": "teaching-check",
+      "provider": "gateway",
+      "status": "ok",
+      "model": "deepseek-v4.1-flash",
+      "inputTokens": 594,
+      "outputTokens": 194,
+      "latencyMs": 2187
+    },
+    {
+      "generationStage": "teaching-game",
+      "provider": "gateway",
+      "status": "ok",
+      "model": "deepseek-v4.1-flash",
+      "inputTokens": 620,
+      "outputTokens": 274,
+      "latencyMs": 2875
+    },
+    {
+      "generationStage": "teaching-stations",
+      "provider": "gateway",
+      "status": "ok",
+      "model": "deepseek-v4.1-flash",
+      "inputTokens": 590,
+      "outputTokens": 560,
+      "latencyMs": 3805
+    },
+    {
+      "generationStage": "teaching-coach",
+      "provider": "gateway",
+      "status": "ok",
+      "model": "deepseek-v4.1-flash",
+      "inputTokens": 824,
+      "outputTokens": 211,
+      "latencyMs": 3224
+    }
+  ],
+  "source": "model",
+  "usage": {
+    "inputTokens": 3676,
+    "outputTokens": 1872
+  },
+  "version": "playable-lesson/2.0",
+  "duration": 45
+}

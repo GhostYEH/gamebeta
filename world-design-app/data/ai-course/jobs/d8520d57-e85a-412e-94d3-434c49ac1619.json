@@ -1,0 +1,149 @@
+{
+  "agents": [
+    {
+      "id": "director",
+      "label": "课程导演",
+      "status": "done",
+      "attempts": 1,
+      "ms": 2305
+    },
+    {
+      "id": "visual",
+      "label": "演示与实验计算",
+      "status": "computed",
+      "attempts": 0
+    },
+    {
+      "id": "teacher",
+      "label": "主讲教师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 2568
+    },
+    {
+      "id": "check",
+      "label": "随堂测验员",
+      "status": "done",
+      "attempts": 1,
+      "ms": 2788
+    },
+    {
+      "id": "game",
+      "label": "游戏设计师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 3660
+    },
+    {
+      "id": "stations",
+      "label": "地图任务设计师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 3939
+    },
+    {
+      "id": "coach",
+      "label": "迁移教练",
+      "status": "done",
+      "attempts": 1,
+      "ms": 4128
+    }
+  ],
+  "id": "d8520d57-e85a-412e-94d3-434c49ac1619",
+  "status": "failed",
+  "stage": "schema-validation",
+  "progress": {
+    "done": 2,
+    "total": 7
+  },
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 17419
+    },
+    {
+      "name": "world-compose",
+      "status": "failed",
+      "ms": 546
+    },
+    {
+      "name": "schema-validation",
+      "status": "running",
+      "ms": 0
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "quality-control",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "publish",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "token-summary",
+      "status": "pending",
+      "ms": 0
+    }
+  ],
+  "result": {
+    "ok": false,
+    "runId": "8942d579-116c-4d2d-8b37-c8a3430bad49",
+    "pipelineVersion": "ai-learning-loop/2.1.0",
+    "generatedAt": "2026-12-13T08:45:46.751Z",
+    "startedAt": "2026-12-13T08:45:28.727Z",
+    "elapsedMs": 17965,
+    "cached": false,
+    "cacheKey": "d0b15fe38fa81528cfbd7ab3c74276ee304298260e86b07e1bb73ae6856e501f",
+    "generationMode": null,
+    "aiUsed": false,
+    "llm": null,
+    "failedStage": "world-compose",
+    "error": {
+      "message": "阶段 world-compose 失败（exit 1）",
+      "stderrTail": "",
+      "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d8520d57-e85a-412e-94d3-434c49ac1619\\course-spec.json --learning-design G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d8520d57-e85a-412e-94d3-434c49ac1619\\learning-design.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d8520d57-e85a-412e-94d3-434c49ac1619 --json --world-id world.topic-d8520d57-e85a-412e-94d3-434c49ac1619 --world-shell shell.hewang --playable-lesson G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d8520d57-e85a-412e-94d3-434c49ac1619\\playable-lesson.json --map-agent --chapter-id chap.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.1"
+    },
+    "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d8520d57-e85a-412e-94d3-434c49ac1619",
+    "stages": [
+      {
+        "name": "course-parse",
+        "status": "done",
+        "ms": 17419,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\d8520d57-e85a-412e-94d3-434c49ac1619\\topic.txt --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d8520d57-e85a-412e-94d3-434c49ac1619 --json --use-llm --course-name 二分查找的适用条件与区间更新 --course-id course.topic-d8520d57-e85a-412e-94d3-434c49ac1619 --duration 45 --topic-only --make-playable",
+        "cached": false
+      },
+      {
+        "name": "world-compose",
+        "status": "failed",
+        "ms": 546,
+        "exitCode": 1,
+        "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d8520d57-e85a-412e-94d3-434c49ac1619\\course-spec.json --learning-design G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d8520d57-e85a-412e-94d3-434c49ac1619\\learning-design.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d8520d57-e85a-412e-94d3-434c49ac1619 --json --world-id world.topic-d8520d57-e85a-412e-94d3-434c49ac1619 --world-shell shell.hewang --playable-lesson G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d8520d57-e85a-412e-94d3-434c49ac1619\\playable-lesson.json --map-agent --chapter-id chap.course-topic-d8520d57-e85a-412e-94d3-434c49ac1619.1",
+        "cached": false,
+        "error": "[compile-bundle] OK world.topic-d8520d57-e85a-412e-94d3-434c49ac1619 rev=0 mode=shell assets=24 out=G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d8520d57-e85a-412e-94d3-434c49ac1619\n{\n  \"ok\": false,\n  \"worldId\": \"world.topic-d8520d57-e85a-412e-94d3-434c49ac1619\",\n  \"bundlePath\": \"G:\\\\组件测试\\\\world-design-app\\\\data\\\\ai-course\\\\builds\\\\d8520d57-e85a-412e-94d3-434c49ac1619\\\\bundle.json\",\n  \"template\": \"tpl.nexus\",\n  \"confidence\": 0.7649,\n  \"overflow\": false,\n  \"worldShell\": \"shell.hewang\",\n  \"fixedMap\": true,\n  \"validation\": {\n    \"ok\": false,\n    \"errors\": 1,\n    \"warnings\": 2\n  },\n  \"stages\": [\n    {\n      \"name\": \"template-select\",\n      \"status\": \"done\",\n      \"ms\": 5,\n      \"cached\": false\n    },\n    {\n      \"name\": \"game-design\",\n      \"status\": \"done\",\n      \"ms\": 4,\n      \"cached\": false\n    },\n    {\n      \"name\": \"specialize\",\n      \"status\": \"done\",\n      \"ms\": 4,\n      \"cached\": false\n    },\n    {\n      \"name\": \"bind-knowledge\",\n      \"status\": \"done\",\n      \"ms\": 2,\n      \"cached\": false\n    },\n    {\n      \"name\": \"map-design\",\n      \"status\": \"done\",\n      \"ms\": 11,\n      \"cached\": false\n    },\n    {\n      \"name\": \"asset-manifest\",\n      \"status\": \"done\",\n      \"ms\": 214,\n      \"cached\": false\n    },\n    {\n      \"name\": \"compile-bundle\",\n      \"status\": \"done\",\n      \"ms\": 94,\n      \"cached\": false\n    },\n    {\n      \"name\": \"validate\",\n      \"status\": \"done\",\n      \"ms\": 68,\n      \"cached\": false\n    }\n  ]\n}\n"
+      }
+    ]
+  },
+  "error": {
+    "code": "pipeline_failed",
+    "message": "阶段 world-compose 失败（exit 1）"
+  },
+  "failedStage": "world-compose",
+  "createdAt": "2026-12-13T08:45:28.571Z",
+  "updatedAt": "2026-12-13T08:45:46.770Z",
+  "mode": "hybrid",
+  "kind": "generate",
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\d8520d57-e85a-412e-94d3-434c49ac1619",
+  "uploadPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\d8520d57-e85a-412e-94d3-434c49ac1619\\topic.txt",
+  "worldId": null,
+  "courseName": "二分查找的适用条件与区间更新",
+  "godotUrl": null
+}

@@ -1,0 +1,362 @@
+{
+  "schemaVersion": "teaching-lesson/1.0",
+  "lessonId": "lesson.template.world-modern-history",
+  "worldId": "world.world-modern-history",
+  "title": "世界近代史：从大航海到工业革命",
+  "subtitle": "模板世界 · 地理大发现·学习活动",
+  "knowledgePoint": {
+    "id": "kp.course-world-modern-history.t1",
+    "title": "地理大发现",
+    "summary": "地理大发现是指 15 至 17 世纪欧洲国家通过远洋航行开辟新航路、建立跨洲联系的历史过程。"
+  },
+  "npcId": "npc.gatekeeper",
+  "questId": "quest.world-modern-history",
+  "estimatedMinutes": 10,
+  "steps": [
+    {
+      "stepId": "intro",
+      "kind": "introduction",
+      "title": "开场：世界近代史：从大航海到工业革命",
+      "speaker": "引导员·世界近代",
+      "pages": [
+        "欢迎来到「世界近代史：从大航海到工业革命」。",
+        "本节先建立核心概念，再用一条原文材料做例题，最后到地理大发现·学习活动完成实践。"
+      ],
+      "objectives": [
+        "对照教材原文，识别「地理大发现」、「商业革命与价格革命」的定义与关键特征，说明其判定依据并完成课堂练习。",
+        "对照教材原文，识别「英国资产阶级革命」、「美国独立战争」、「法国大革命与《人权宣言》」的定义与关键特征，说明其判定依据并完成课堂练习。",
+        "对照教材原文，识别「蒸汽机与工厂制度」、「工业资本主义与社会结构」的定义与关键特征，说明其判定依据并完成课堂练习。"
+      ]
+    },
+    {
+      "stepId": "concept",
+      "kind": "concept",
+      "title": "核心概念：地理大发现",
+      "speaker": "引导员·世界近代",
+      "pages": [
+        "地理大发现：地理大发现是指 15 至 17 世纪欧洲国家通过远洋航行开辟新航路、建立跨洲联系的历史过程。",
+        "商业革命与价格革命：商业革命是指新航路开辟后世界市场扩大、商品种类与贸易路线发生重大变化的经济现象。",
+        "英国资产阶级革命：英国资产阶级革命是指 17 世纪英国议会与王权围绕征税权与立法权展开的政治冲突过程，以 1688 年光荣革命确立议会主权告终。"
+      ],
+      "keyTerms": [
+        {
+          "term": "地理大发现",
+          "def": "地理大发现是指 15 至 17 世纪欧洲国家通过远洋航行开辟新航路、建立跨洲联系的历史过程。"
+        },
+        {
+          "term": "商业革命与价格革命",
+          "def": "商业革命是指新航路开辟后世界市场扩大、商品种类与贸易路线发生重大变化的经济现象。"
+        },
+        {
+          "term": "英国资产阶级革命",
+          "def": "英国资产阶级革命是指 17 世纪英国议会与王权围绕征税权与立法权展开的政治冲突过程，以 1688 年光荣革命确立议会主权告终。"
+        },
+        {
+          "term": "美国独立战争",
+          "def": "美国独立战争是指北美十三个殖民地为反抗英国税收与贸易限制而进行的独立运动，1776 年《独立宣言》宣告天赋人权与人民主权。"
+        }
+      ]
+    },
+    {
+      "stepId": "explanation",
+      "kind": "explanation",
+      "title": "原理与公式：地理大发现",
+      "speaker": "引导员·世界近代",
+      "pages": [
+        "地理大发现是指 15 至 17 世纪欧洲国家通过远洋航行开辟新航路、建立跨洲联系的历史过程。",
+        "判断这类问题时，先确认对象与条件，再看得出的关系或结论。"
+      ],
+      "formulas": []
+    },
+    {
+      "stepId": "example",
+      "kind": "worked_example",
+      "title": "例题：用原文材料走一遍",
+      "speaker": "引导员·世界近代",
+      "prompt": "用「地理大发现」的定义，判断下面这段材料在讲什么。",
+      "pages": [
+        "地理大发现是指 15 至 17 世纪欧洲国家通过远洋航行开辟新航路、建立跨洲联系的历史过程。"
+      ],
+      "takeaway": "先找对象，再找对象发生的行为，最后核对条件；不要只凭关键词。"
+    },
+    {
+      "stepId": "check",
+      "kind": "knowledge_check",
+      "title": "理解检查",
+      "speaker": "引导员·世界近代",
+      "activityId": "act.world-modern-history.check",
+      "prompt": "以下材料最直接对应哪个概念？\n地理大发现是指 15 至 17 世纪欧洲国家通过远洋航行开辟新航路、建立跨洲联系的历史过程。",
+      "hints": [
+        "先回忆「地理大发现」的定义。",
+        "把材料中的对象、行为、条件分别圈出来。",
+        "如果两个选项都像，回到原文找限定词。"
+      ],
+      "success": "正确。这段材料在讲「地理大发现」。",
+      "retry": "再选一次。先判断材料描述的对象，再核对条件。"
+    },
+    {
+      "stepId": "apply",
+      "kind": "application",
+      "title": "场景实践：地理大发现·学习活动",
+      "speaker": "引导员·世界近代",
+      "pages": [
+        "概念清楚了，去现场动手。",
+        "到地理大发现·学习活动，把本节知识点卡片放回它所属的章节或结构位置。",
+        "完成后回到导师处总结。"
+      ],
+      "activityId": "act.world-modern-history.apply",
+      "guidance": "走到「地理大发现·学习活动」，按 E 打开活动工作台。"
+    },
+    {
+      "stepId": "summary",
+      "kind": "summary",
+      "title": "本节总结",
+      "speaker": "引导员·世界近代",
+      "points": [
+        "地理大发现：地理大发现是指 15 至 17 世纪欧洲国家通过远洋航行开辟新航路、建立跨洲联系的历史过程。",
+        "商业革命与价格革命：商业革命是指新航路开辟后世界市场扩大、商品种类与贸易路线发生重大变化的经济现象。",
+        "英国资产阶级革命：英国资产阶级革命是指 17 世纪英国议会与王权围绕征税权与立法权展开的政治冲突过程，以 1688 年光荣革命确立议会主权告终。",
+        "美国独立战争：美国独立战争是指北美十三个殖民地为反抗英国税收与贸易限制而进行的独立运动，1776 年《独立宣言》宣告天赋人权与人民主权。"
+      ],
+      "next": "下一节可以继续看「商业革命与价格革命」。",
+      "completion": "你已完成本节：世界近代史：从大航海到工业革命。"
+    }
+  ],
+  "activities": [
+    {
+      "activityId": "act.world-modern-history.check",
+      "title": "理解检查：地理大发现",
+      "type": "choice",
+      "knowledgePointId": "kp.course-world-modern-history.t1",
+      "interaction": {
+        "type": "choice",
+        "validator": "choice",
+        "params": {
+          "prompt": "以下材料最直接对应哪个概念？\n地理大发现是指 15 至 17 世纪欧洲国家通过远洋航行开辟新航路、建立跨洲联系的历史过程。",
+          "options": [
+            {
+              "id": "a",
+              "text": "地理大发现",
+              "correct": true,
+              "diagnosis": "正确：材料中的对象、行为或条件与该概念一致。"
+            },
+            {
+              "id": "b",
+              "text": "美国独立战争",
+              "correct": false,
+              "diagnosis": "材料描述的不是「美国独立战争」，请回到概念定义核对对象与条件。",
+              "remedy": "用“对象 → 行为 → 条件”三步对照原文。"
+            },
+            {
+              "id": "c",
+              "text": "商业革命与价格革命",
+              "correct": false,
+              "diagnosis": "材料描述的不是「商业革命与价格革命」，请回到概念定义核对对象与条件。",
+              "remedy": "用“对象 → 行为 → 条件”三步对照原文。"
+            },
+            {
+              "id": "d",
+              "text": "英国资产阶级革命",
+              "correct": false,
+              "diagnosis": "材料描述的不是「英国资产阶级革命」，请回到概念定义核对对象与条件。",
+              "remedy": "用“对象 → 行为 → 条件”三步对照原文。"
+            }
+          ],
+          "success": "正确。这段材料在讲「地理大发现」。",
+          "failure": "先找材料描述的对象，再核对它发生的行为与条件。"
+        }
+      },
+      "evidence": {
+        "evidenceId": "ev.act.world-modern-history.check",
+        "rubric": [
+          {
+            "id": "accuracy",
+            "label": "结果正确",
+            "weight": 50
+          },
+          {
+            "id": "independence",
+            "label": "独立完成",
+            "weight": 30
+          },
+          {
+            "id": "hintEconomy",
+            "label": "提示使用",
+            "weight": 20
+          }
+        ]
+      }
+    },
+    {
+      "activityId": "act.world-modern-history.apply",
+      "title": "场景实践：把本节概念放回课程结构",
+      "type": "sort",
+      "knowledgePointId": "kp.course-world-modern-history.t1",
+      "interaction": {
+        "type": "sort",
+        "validator": "sort",
+        "params": {
+          "prompt": "把本节的知识点卡片放回它所属的章节或结构位置。",
+          "categories": [
+            {
+              "id": "cat-1",
+              "label": "第一章 大航海与全球联系的建立"
+            },
+            {
+              "id": "cat-2",
+              "label": "第二章 革命时代"
+            },
+            {
+              "id": "cat-3",
+              "label": "第三章 工业革命与社会转型"
+            }
+          ],
+          "cards": [
+            {
+              "id": "card-1",
+              "label": "地理大发现"
+            },
+            {
+              "id": "card-2",
+              "label": "商业革命与价格革命"
+            },
+            {
+              "id": "card-3",
+              "label": "英国资产阶级革命"
+            },
+            {
+              "id": "card-4",
+              "label": "美国独立战争"
+            },
+            {
+              "id": "card-5",
+              "label": "法国大革命与《人权宣言》"
+            },
+            {
+              "id": "card-6",
+              "label": "蒸汽机与工厂制度"
+            }
+          ],
+          "answer": {
+            "card-1": "cat-1",
+            "card-2": "cat-1",
+            "card-3": "cat-2",
+            "card-4": "cat-2",
+            "card-5": "cat-2",
+            "card-6": "cat-3"
+          },
+          "feedback": "先判断这个知识点在回答哪一类问题，再选择对应的章节位置。",
+          "success": "分类正确。你已经把本节知识点放回课程结构。"
+        }
+      },
+      "evidence": {
+        "evidenceId": "ev.act.world-modern-history.apply",
+        "rubric": [
+          {
+            "id": "accuracy",
+            "label": "结果正确",
+            "weight": 50
+          },
+          {
+            "id": "independence",
+            "label": "独立完成",
+            "weight": 30
+          },
+          {
+            "id": "hintEconomy",
+            "label": "提示使用",
+            "weight": 20
+          }
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "questId": "quest.world-modern-history",
+      "title": "世界近代史：从大航海到工业革命",
+      "summary": "完成「世界近代史：从大航海到工业革命」的理解检查与场景实践。",
+      "status": "available",
+      "prerequisites": [],
+      "activityIds": [
+        "act.world-modern-history.check",
+        "act.world-modern-history.apply"
+      ],
+      "objectives": [
+        {
+          "objectiveId": "obj.check",
+          "title": "通过理解检查",
+          "activityIds": [
+            "act.world-modern-history.check"
+          ],
+          "required": true,
+          "knowledgePointIds": [
+            "kp.course-world-modern-history.t1"
+          ]
+        },
+        {
+          "objectiveId": "obj.apply",
+          "title": "完成场景实践",
+          "activityIds": [
+            "act.world-modern-history.apply"
+          ],
+          "required": true,
+          "knowledgePointIds": [
+            "kp.course-world-modern-history.t1",
+            "kp.course-world-modern-history.t2",
+            "kp.course-world-modern-history.t3"
+          ]
+        },
+        {
+          "objectiveId": "obj.learning.1",
+          "title": "对照教材原文，识别「地理大发现」、「商业革命与价格革命」的定义与关键特征，说明其判定依据并完成课堂练习。",
+          "activityIds": [
+            "act.world-modern-history.check"
+          ],
+          "required": false,
+          "knowledgePointIds": [
+            "kp.course-world-modern-history.t1",
+            "kp.course-world-modern-history.t2"
+          ]
+        },
+        {
+          "objectiveId": "obj.learning.2",
+          "title": "对照教材原文，识别「英国资产阶级革命」、「美国独立战争」、「法国大革命与《人权宣言》」的定义与关键特征，说明其判定依据并完成课堂练习。",
+          "activityIds": [
+            "act.world-modern-history.check"
+          ],
+          "required": false,
+          "knowledgePointIds": [
+            "kp.course-world-modern-history.t3",
+            "kp.course-world-modern-history.t4",
+            "kp.course-world-modern-history.t5"
+          ]
+        }
+      ],
+      "evidence": [],
+      "rewards": {
+        "items": [],
+        "unlockQuests": []
+      },
+      "lessonId": "lesson.template.world-modern-history"
+    }
+  ],
+  "stationBinding": {
+    "facilityId": null,
+    "interactableId": "int.historic.quest-board",
+    "worldActivityId": "act.world-modern-history.apply",
+    "lessonActivityId": "act.world-modern-history.apply",
+    "stationName": "地理大发现·学习活动",
+    "promptReady": "E 进入地理大发现·学习活动 · 完成本节实践",
+    "promptLocked": "地理大发现·学习活动待机 · 先完成课堂理解检查",
+    "promptDone": "实践已完成 · 回导师处听总结",
+    "promptReview": "E 复习 · 地理大发现·学习活动"
+  },
+  "provenance": {
+    "mode": "deterministic-course-package",
+    "llmGenerated": false,
+    "source": "course-spec + learning-design + game-design",
+    "worldMode": "template",
+    "generatedAt": "2026-12-08T10:19:25.899Z"
+  }
+}

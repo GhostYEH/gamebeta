@@ -1,0 +1,29 @@
+{
+  "sceneDesignId": "sd-d0810e9dbd9a",
+  "grammar": "theater",
+  "biome": "interior",
+  "focal": {
+    "focalId": "focal.1",
+    "kind": "table-board",
+    "title": "关系词证据桌：先行词与缺失成分",
+    "gameObjectId": "obj.kp.relative-pronoun-role",
+    "renderer": "canvas-board"
+  },
+  "counts": {
+    "entities": 17,
+    "interactive": 8,
+    "props": 3,
+    "ambientEntities": 1,
+    "assets": 12
+  },
+  "route": [
+    "scene.obj.task-1.target.1",
+    "scene.obj.task-2.target.1",
+    "scene.obj.task-2.target.2",
+    "scene.obj.task-3.tool.1",
+    "scene.obj.task-3.target.2",
+    "scene.obj.task-3.obstacle.3"
+  ],
+  "blockout": "allowed-after-blockout",
+  "status": "review"
+}

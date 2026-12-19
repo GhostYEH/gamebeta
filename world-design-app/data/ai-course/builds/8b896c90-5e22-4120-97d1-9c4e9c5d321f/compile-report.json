@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "worldId": "world.topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f",
+  "courseId": "course.topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f",
+  "chapterId": "chap.course-topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f.1",
+  "revision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "mode": "generic",
+  "specHash": "8a464d5ac54350c5809ba18f7f63537227e7df4a1da2dcbcf7692233569d4bc8",
+  "addedFields": [
+    "revision",
+    "chapters",
+    "expansion",
+    "compatibility",
+    "dialogues"
+  ],
+  "counts": {
+    "regions": 7,
+    "buildings": 4,
+    "interiors": 2,
+    "npcs": 5,
+    "quests": 1,
+    "activities": 11,
+    "interactables": 7,
+    "portals": 4,
+    "assetReferences": 31,
+    "manifestAssets": 31
+  },
+  "unreferencedAssets": 0,
+  "warnings": [],
+  "errors": []
+}

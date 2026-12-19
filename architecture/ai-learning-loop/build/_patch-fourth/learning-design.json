@@ -1,0 +1,90 @@
+{
+  "designVersion": "1.0",
+  "contract": "learning-design",
+  "designId": "ld-fourth-probe",
+  "basicInformation": {
+    "subject": "化学",
+    "topic": "第四章 卤代烃",
+    "language": "zh-CN"
+  },
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.4",
+      "description": "对照教材原文，识别「卤代烃命名与亲核取代」的定义与关键特征，说明判定依据并完成课堂练习。",
+      "cognitiveLevel": "analyze",
+      "expectedEvidence": "提交能说明亲核取代机理的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.3"
+      ],
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t11"
+      ],
+      "transfer": "在同类情境中判断亲核取代的适用条件。",
+      "misconceptionIds": []
+    }
+  ],
+  "knowledgeStructure": [
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t11",
+      "title": "卤代烃命名与亲核取代",
+      "type": "procedure",
+      "explanation": "第四章新增知识点。",
+      "keyConcepts": [
+        "卤代烃",
+        "亲核取代"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-organic-chemistry.t10"
+      ],
+      "relationships": [],
+      "examples": [],
+      "difficulty": 3,
+      "masteryEvidence": "学生能复述亲核取代步骤并给出依据。",
+      "sourceRefs": [
+        "卤代烃中的卤素可被亲核试剂取代。"
+      ]
+    }
+  ],
+  "assessmentDesign": [
+    {
+      "assessmentId": "ab.goal.4",
+      "objectiveId": "goal.4",
+      "assessmentType": "quiz",
+      "expectedResult": "提交亲核取代答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立说明亲核取代步骤。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t11"
+      ],
+      "misconceptionIds": [],
+      "transfer": ""
+    }
+  ],
+  "misconceptions": [],
+  "teachingContent": {
+    "conceptExplanations": [],
+    "workedExamples": [],
+    "connections": [],
+    "formulasAndRules": [],
+    "keyTips": []
+  },
+  "quality": {
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checks": [],
+    "stats": {}
+  },
+  "provenance": {
+    "sourceMode": "material",
+    "generatedAt": "2026-12-06T06:21:51.899Z",
+    "model": "probe"
+  }
+}

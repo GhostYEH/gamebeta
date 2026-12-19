@@ -1,0 +1,52 @@
+{
+  "source": "map-agent",
+  "version": "course-map/1.0",
+  "roadKit": "campus",
+  "rationale": "采用铺装校园路连接三处。报到亭北向面向实验楼，便于引导进入；摆长对照实验室南向承接报到人流",
+  "fallbackReason": null,
+  "sites": [
+    {
+      "role": "entry",
+      "kit": "pavilion",
+      "entrance": "north",
+      "grid": [
+        -2,
+        1
+      ],
+      "name": "单摆实验报到亭"
+    },
+    {
+      "role": "practice",
+      "kit": "lab",
+      "entrance": "south",
+      "grid": [
+        0,
+        0
+      ],
+      "name": "摆长对照实验室"
+    },
+    {
+      "role": "review",
+      "kit": "studio",
+      "entrance": "west",
+      "grid": [
+        2,
+        1
+      ],
+      "name": "周期计算研讨室"
+    }
+  ],
+  "links": [
+    [
+      "entry",
+      "practice"
+    ],
+    [
+      "practice",
+      "review"
+    ]
+  ],
+  "buildings": 3,
+  "paths": 2,
+  "roadTiles": 25
+}

@@ -1,0 +1,141 @@
+{
+  "ok": true,
+  "worldId": "world.topic-d1a7897f-09f7-448d-a46c-becb69367aab",
+  "courseId": "course.topic-d1a7897f-09f7-448d-a46c-becb69367aab",
+  "chapterId": "chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1",
+  "templateId": "tpl.nature",
+  "mode": "new",
+  "geometry": {
+    "geometryInvariant": true,
+    "comparedFieldCount": 3125,
+    "differences": []
+  },
+  "teaching": {
+    "lessonCount": 5,
+    "experiments": []
+  },
+  "templateSourceSha256": {
+    "before": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "after": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "unchanged": true
+  },
+  "manifestStep": "exporter",
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t1",
+        "title": "分数单位不同，不能直接合并",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nature.a",
+        "activityId": "act.nature.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t2",
+        "title": "通分是统一计数单位",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nature.a",
+        "activityId": "act.nature.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.t3",
+        "title": "通分只改形式不改大小",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nature.b",
+        "activityId": "act.nature.slot-b",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-b",
+        "evidenceId": "ev.goal-1.slot-b",
+        "chapterId": "chap.course-topic-d1a7897f-09f7-448d-a46c-becb69367aab.1"
+      }
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0
+  },
+  "stages": [
+    {
+      "name": "template-select",
+      "status": "done",
+      "ms": 5,
+      "cached": false
+    },
+    {
+      "name": "game-design",
+      "status": "done",
+      "ms": 4,
+      "cached": false
+    },
+    {
+      "name": "specialize",
+      "status": "done",
+      "ms": 3,
+      "cached": false
+    },
+    {
+      "name": "bind-knowledge",
+      "status": "done",
+      "ms": 1,
+      "cached": false
+    },
+    {
+      "name": "asset-manifest",
+      "status": "done",
+      "ms": 229,
+      "cached": false
+    },
+    {
+      "name": "compile-bundle",
+      "status": "done",
+      "ms": 90,
+      "cached": false
+    },
+    {
+      "name": "validate",
+      "status": "done",
+      "ms": 78,
+      "cached": false
+    }
+  ],
+  "llmUsed": false,
+  "tokenEntries": [
+    {
+      "generationStage": "world-compose",
+      "status": "deterministic",
+      "inputTokens": "unavailable",
+      "outputTokens": "unavailable"
+    }
+  ]
+}

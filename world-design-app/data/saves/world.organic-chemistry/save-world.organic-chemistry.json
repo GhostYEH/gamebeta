@@ -1,0 +1,159 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.organic-chemistry",
+    "worldId": "world.organic-chemistry",
+    "createdAt": "2026-12-06T14:57:04+08:00",
+    "updatedAt": "2026-12-06T07:04:59.567Z",
+    "runtime": "node/v22.23.2",
+    "storeVersion": "1.0",
+    "checksum": "sha256:e16ab2b1b324a89e0202a500603caa45e59d806f1c33fe60d4a92886b6c2cedf"
+  },
+  "state": {
+    "activities": {},
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-06T14:57:04+08:00",
+    "evidence": {},
+    "flags": {
+      "flag.talked": true,
+      "teach.active": "lesson.organic-chemistry.hybridization"
+    },
+    "learning": {
+      "knowledgePoints": {},
+      "objectives": [],
+      "summary": {
+        "lessons": {}
+      }
+    },
+    "player": {
+      "facing": [],
+      "inventory": [],
+      "position": [
+        0.604934751987457,
+        -0.0791602209210396,
+        46.0321464538574
+      ],
+      "scene": "region.lab.meter-gate"
+    },
+    "quests": {
+      "quest.lab.arrival": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.lab.calibration": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.lesson.hybridization": {
+        "objectiveStates": {},
+        "status": "active"
+      },
+      "quest.lesson.sigma-pi": {
+        "objectiveStates": {},
+        "status": "available"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.organic-chemistry",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-06T07:04:59.567Z",
+    "worldId": "world.organic-chemistry",
+    "worldRevision": 0,
+    "worldVersion": "1.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.organic-chemistry",
+      "saveId": "save-world.organic-chemistry",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.organic-chemistry",
+      "worldVersion": "1.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-06T14:57:04+08:00",
+    "updatedAt": "2026-12-06T07:04:59.567Z",
+    "player": {
+      "sceneId": "region.lab.meter-gate",
+      "spawnPointId": null,
+      "position": [
+        0.604934751987457,
+        -0.0791602209210396,
+        46.0321464538574
+      ],
+      "facing": [],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.lab.arrival",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.lab.calibration",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.lesson.hybridization",
+        "status": "active",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.lesson.sigma-pi",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {},
+    "assessments": {},
+    "evidenceRefs": [],
+    "flags": {
+      "flag.talked": true,
+      "teach.active": "lesson.organic-chemistry.hybridization"
+    },
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-06T07:04:59.567Z"
+    }
+  }
+}

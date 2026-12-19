@@ -1,0 +1,1112 @@
+{
+  "gameDesignVersion": "1.0",
+  "contract": "game-design",
+  "gameDesignId": "gd-1d410e1d2674",
+  "learningDesignRef": {
+    "designId": "ld-83ef354ded75",
+    "designVersion": "1.0",
+    "contract": "learning-design",
+    "planVersion": 2,
+    "planProvided": false
+  },
+  "basicInformation": {
+    "subject": "化学",
+    "subjectArea": "chemistry",
+    "topic": "化学键与官能团反应",
+    "targetAudience": "本科学习者",
+    "audienceCode": "general",
+    "difficulty": 3,
+    "estimatedDuration": 45,
+    "language": "zh-CN"
+  },
+  "gameSetting": {
+    "gameTitle": "化学键与官能团反应：证据任务",
+    "narrative": "你进入一个围绕“化学键与官能团反应”搭建的任务空间。这里不要求背下所有结论，而是要求你观察、操作并提交可核对的学习证据；每完成一个任务，场景会记录你真正做成的事情。",
+    "theme": "概念与证据",
+    "worldContext": "一座由知识点表征、证据卡和可操作对象组成的语义工作空间；场景只负责摆放对象，不替学生给出答案。"
+  },
+  "missions": [
+    {
+      "missionId": "mission.1",
+      "title": "化学键与官能团反应：证据任务",
+      "description": "按学习目标完成一组可观察任务，并提交能支持判断的证据。",
+      "relatedObjectives": [
+        "goal.organic.1",
+        "goal.organic.2",
+        "goal.organic.3"
+      ],
+      "completionCondition": "完成本任务链的全部任务并提交证据。",
+      "completionRule": {
+        "type": "all-tasks",
+        "taskIds": [
+          "task.1",
+          "task.2",
+          "task.3"
+        ],
+        "minTasks": 3
+      },
+      "levelIds": [
+        "level.1",
+        "level.2",
+        "level.3"
+      ],
+      "taskIds": [
+        "task.1",
+        "task.2",
+        "task.3"
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "levelId": "level.1",
+      "missionId": "mission.1",
+      "sequence": 1,
+      "title": "能区分 sp3/sp2/sp 杂化并预测分子构型",
+      "relatedKnowledgePoints": [
+        "kp.organic.hybrid"
+      ],
+      "objectiveIds": [
+        "goal.organic.1"
+      ],
+      "difficulty": 3,
+      "unlockCondition": "进入任务空间即可开始",
+      "unlockRule": {
+        "type": "start",
+        "refs": []
+      },
+      "taskIds": [
+        "task.1"
+      ]
+    },
+    {
+      "levelId": "level.2",
+      "missionId": "mission.1",
+      "sequence": 2,
+      "title": "能根据官能团判断可能的反应类型并写出反应方程式",
+      "relatedKnowledgePoints": [
+        "kp.organic.group",
+        "kp.organic.sn"
+      ],
+      "objectiveIds": [
+        "goal.organic.2"
+      ],
+      "difficulty": 3,
+      "unlockCondition": "完成 level.1 后解锁",
+      "unlockRule": {
+        "type": "level-complete",
+        "refs": [
+          "level.1"
+        ]
+      },
+      "taskIds": [
+        "task.2"
+      ]
+    },
+    {
+      "levelId": "level.3",
+      "missionId": "mission.1",
+      "sequence": 3,
+      "title": "能辨认构造异构与立体异构并说明差异",
+      "relatedKnowledgePoints": [
+        "kp.organic.isomer"
+      ],
+      "objectiveIds": [
+        "goal.organic.3"
+      ],
+      "difficulty": 3,
+      "unlockCondition": "完成 level.2 后解锁",
+      "unlockRule": {
+        "type": "level-complete",
+        "refs": [
+          "level.2"
+        ]
+      },
+      "taskIds": [
+        "task.3"
+      ]
+    }
+  ],
+  "gameTasks": [
+    {
+      "taskId": "task.1",
+      "levelId": "level.1",
+      "missionId": "mission.1",
+      "sequence": 1,
+      "taskType": "exploration",
+      "mode": "exploration",
+      "description": "围绕“能区分 sp3/sp2/sp 杂化并预测分子构型”，先探索发现，记录你的判断依据并提交可核对证据。",
+      "relatedKnowledgePoints": [
+        "kp.organic.hybrid"
+      ],
+      "objectiveId": "goal.organic.1",
+      "misconceptionIds": [],
+      "assessmentId": "ab.goal.organic.1",
+      "requiredActions": [
+        "observe",
+        "inspect",
+        "select"
+      ],
+      "expectedResult": "提交与「能区分 sp3/sp2/sp 杂化并预测分子构型」对应的可观察证据并通过探针判定。",
+      "validationRule": {
+        "validatorId": "submit.payload",
+        "rule": "visitedObjectIds 覆盖任务要求的最少对象；observation 必须引用一个可观察特征，并说明它如何支持或修正判断。",
+        "evidenceFields": [
+          "visitedObjectIds",
+          "observation"
+        ]
+      },
+      "successFeedback": "证据已记录，任务完成。",
+      "failureFeedback": "先对照关键概念，定位失败发生在哪一步，再重试。",
+      "interaction": {
+        "interactionType": "exploration",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "visitedObjectIds",
+            "observation"
+          ],
+          "properties": {
+            "visitedObjectIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "minItems": 1,
+              "maxItems": 8
+            },
+            "observation": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 500
+            }
+          }
+        },
+        "action": "observe",
+        "actions": [
+          "observe",
+          "inspect",
+          "select"
+        ],
+        "submitAction": "submit",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.1",
+        "evidenceFields": [
+          "visitedObjectIds",
+          "observation"
+        ]
+      },
+      "execution": {
+        "status": "planned",
+        "validator": {
+          "id": "submit.payload",
+          "status": "planned",
+          "owner": "集成阶段（提交校验运行时）",
+          "entry": "game-vite/src/activities/submit-validate.ts"
+        },
+        "note": "合同已定义，运行时尚无执行器；不得标记为可玩。"
+      }
+    },
+    {
+      "taskId": "task.2",
+      "levelId": "level.2",
+      "missionId": "mission.1",
+      "sequence": 2,
+      "taskType": "sequencing",
+      "mode": "exploration",
+      "description": "围绕“能根据官能团判断可能的反应类型并写出反应方程式”，先顺序编排，记录你的判断依据并提交可核对证据。",
+      "relatedKnowledgePoints": [
+        "kp.organic.group",
+        "kp.organic.sn"
+      ],
+      "objectiveId": "goal.organic.2",
+      "misconceptionIds": [],
+      "assessmentId": "ab.goal.organic.2",
+      "requiredActions": [
+        "order",
+        "compare"
+      ],
+      "expectedResult": "提交与「能根据官能团判断可能的反应类型并写出反应方程式」对应的可观察证据并通过探针判定。",
+      "validationRule": {
+        "validatorId": "route.order",
+        "rule": "orderedIds 满足依赖/时间顺序；rationale 指出首个关键依赖，并说明互换后会在哪里失败。",
+        "evidenceFields": [
+          "orderedIds",
+          "rationale"
+        ]
+      },
+      "successFeedback": "证据已记录，任务完成。",
+      "failureFeedback": "先对照关键概念，定位失败发生在哪一步，再重试。",
+      "interaction": {
+        "interactionType": "sequencing",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "orderedIds",
+            "rationale"
+          ],
+          "properties": {
+            "orderedIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "minItems": 2,
+              "maxItems": 8
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 400
+            }
+          }
+        },
+        "action": "order",
+        "actions": [
+          "order",
+          "compare"
+        ],
+        "submitAction": "submit",
+        "validationRef": "route.order",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.2",
+        "evidenceFields": [
+          "orderedIds",
+          "rationale"
+        ]
+      },
+      "execution": {
+        "status": "playable",
+        "validator": {
+          "id": "route.order",
+          "status": "available",
+          "owner": "runtime/route",
+          "entry": "game-vite/src/game/KnowledgeGame.ts"
+        },
+        "note": "运行时有已登记的校验器，可进入试玩。"
+      }
+    },
+    {
+      "taskId": "task.3",
+      "levelId": "level.3",
+      "missionId": "mission.1",
+      "sequence": 3,
+      "taskType": "matching",
+      "mode": "exploration",
+      "description": "围绕“能辨认构造异构与立体异构并说明差异”，先配对连接，记录你的判断依据并提交可核对证据。",
+      "relatedKnowledgePoints": [
+        "kp.organic.isomer"
+      ],
+      "objectiveId": "goal.organic.3",
+      "misconceptionIds": [],
+      "assessmentId": "ab.goal.organic.3",
+      "requiredActions": [
+        "compare",
+        "select"
+      ],
+      "expectedResult": "提交与「能辨认构造异构与立体异构并说明差异」对应的可观察证据并通过探针判定。",
+      "validationRule": {
+        "validatorId": "submit.payload",
+        "rule": "pairs 中每个 leftId/rightId 的对应关系成立；rationale 说明共同判定条件，不能只靠名称相似。",
+        "evidenceFields": [
+          "pairs",
+          "rationale"
+        ]
+      },
+      "successFeedback": "证据已记录，任务完成。",
+      "failureFeedback": "先对照关键概念，定位失败发生在哪一步，再重试。",
+      "interaction": {
+        "interactionType": "matching",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pairs",
+            "rationale"
+          ],
+          "properties": {
+            "pairs": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "leftId",
+                  "rightId"
+                ],
+                "properties": {
+                  "leftId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "rightId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  }
+                }
+              }
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 400
+            }
+          }
+        },
+        "action": "compare",
+        "actions": [
+          "compare",
+          "select"
+        ],
+        "submitAction": "submit",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.3",
+        "evidenceFields": [
+          "pairs",
+          "rationale"
+        ]
+      },
+      "execution": {
+        "status": "planned",
+        "validator": {
+          "id": "submit.payload",
+          "status": "planned",
+          "owner": "集成阶段（提交校验运行时）",
+          "entry": "game-vite/src/activities/submit-validate.ts"
+        },
+        "note": "合同已定义，运行时尚无执行器；不得标记为可玩。"
+      }
+    }
+  ],
+  "gameObjects": [
+    {
+      "objectId": "obj.kp.organic-hybrid",
+      "label": "杂化轨道与分子构型",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.organic.hybrid",
+      "objectiveId": "goal.organic.1",
+      "interactionId": "task.1",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "structure",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.kp.organic-group",
+      "label": "官能团与反应类型",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.organic.group",
+      "objectiveId": "goal.organic.2",
+      "interactionId": "task.2",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "board",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.kp.organic-sn",
+      "label": "亲核取代反应",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.organic.sn",
+      "objectiveId": "goal.organic.2",
+      "interactionId": "task.2",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "device",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.kp.organic-isomer",
+      "label": "同分异构现象",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.organic.isomer",
+      "objectiveId": "goal.organic.3",
+      "interactionId": "task.3",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "structure",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.2 后解锁"
+    },
+    {
+      "objectId": "obj.task-1.target.1",
+      "label": "目标对象：杂化轨道与分子构型",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.organic.hybrid",
+      "objectiveId": "goal.organic.1",
+      "interactionId": "task.1",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.task-1.evidence.2",
+      "label": "证据材料：杂化轨道与分子构型",
+      "semanticRole": "evidence",
+      "relatedConceptId": "kp.organic.hybrid",
+      "objectiveId": "goal.organic.1",
+      "interactionId": "task.1",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "document",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.task-2.target.1",
+      "label": "目标对象：官能团与反应类型",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.organic.group",
+      "objectiveId": "goal.organic.2",
+      "interactionId": "task.2",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.task-2.target.2",
+      "label": "目标对象：亲核取代反应",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.organic.sn",
+      "objectiveId": "goal.organic.2",
+      "interactionId": "task.2",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.task-2.target.3",
+      "label": "目标对象：官能团与反应类型",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.organic.group",
+      "objectiveId": "goal.organic.2",
+      "interactionId": "task.2",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.task-2.evidence.4",
+      "label": "证据材料：亲核取代反应",
+      "semanticRole": "evidence",
+      "relatedConceptId": "kp.organic.sn",
+      "objectiveId": "goal.organic.2",
+      "interactionId": "task.2",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "document",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.task-3.target.1",
+      "label": "目标对象：同分异构现象",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.organic.isomer",
+      "objectiveId": "goal.organic.3",
+      "interactionId": "task.3",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.2 后解锁"
+    },
+    {
+      "objectId": "obj.task-3.target.2",
+      "label": "目标对象：同分异构现象",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.organic.isomer",
+      "objectiveId": "goal.organic.3",
+      "interactionId": "task.3",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.2 后解锁"
+    },
+    {
+      "objectId": "obj.task-3.evidence.3",
+      "label": "证据材料：同分异构现象",
+      "semanticRole": "evidence",
+      "relatedConceptId": "kp.organic.isomer",
+      "objectiveId": "goal.organic.3",
+      "interactionId": "task.3",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "document",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.2 后解锁"
+    }
+  ],
+  "rewards": [
+    {
+      "rewardId": "reward.1",
+      "rewardType": "insight",
+      "rewardCondition": {
+        "type": "task-complete",
+        "taskId": "task.1",
+        "evidenceFields": [
+          "visitedObjectIds",
+          "observation"
+        ]
+      },
+      "rewardValue": "解锁提示：杂化轨道与分子构型",
+      "relatedTaskId": "task.1",
+      "objectiveId": "goal.organic.1"
+    },
+    {
+      "rewardId": "reward.2",
+      "rewardType": "evidence",
+      "rewardCondition": {
+        "type": "task-complete",
+        "taskId": "task.2",
+        "evidenceFields": [
+          "orderedIds",
+          "rationale"
+        ]
+      },
+      "rewardValue": "获得评估证据：提交与「能根据官能团判断可能的反应类型并写出反应方程式」对应的可观察证据并通过探针判定。",
+      "relatedTaskId": "task.2",
+      "objectiveId": "goal.organic.2"
+    },
+    {
+      "rewardId": "reward.3",
+      "rewardType": "evidence",
+      "rewardCondition": {
+        "type": "task-complete",
+        "taskId": "task.3",
+        "evidenceFields": [
+          "pairs",
+          "rationale"
+        ]
+      },
+      "rewardValue": "获得评估证据：提交与「能辨认构造异构与立体异构并说明差异」对应的可观察证据并通过探针判定。",
+      "relatedTaskId": "task.3",
+      "objectiveId": "goal.organic.3"
+    }
+  ],
+  "mechanicPlan": [
+    {
+      "objectiveId": "goal.organic.1",
+      "modes": [
+        "exploration"
+      ],
+      "mechanicIds": [
+        "exploration"
+      ],
+      "rationale": "依据目标“能区分 sp3/sp2/sp 杂化并预测分子构型”的认知层级和可提交证据，选择exploration任务。"
+    },
+    {
+      "objectiveId": "goal.organic.2",
+      "modes": [
+        "exploration"
+      ],
+      "mechanicIds": [
+        "sequencing"
+      ],
+      "rationale": "依据目标“能根据官能团判断可能的反应类型并写出反应方程式”的认知层级和可提交证据，选择sequencing任务。"
+    },
+    {
+      "objectiveId": "goal.organic.3",
+      "modes": [
+        "exploration"
+      ],
+      "mechanicIds": [
+        "matching"
+      ],
+      "rationale": "依据目标“能辨认构造异构与立体异构并说明差异”的认知层级和可提交证据，选择matching任务。"
+    }
+  ],
+  "sceneInterface": {
+    "objects": [
+      {
+        "objectId": "obj.kp.organic-hybrid",
+        "conceptId": "kp.organic.hybrid",
+        "objectiveId": "goal.organic.1",
+        "interactionId": "task.1",
+        "semanticRole": "representation",
+        "assetCategory": "structure",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.kp.organic-group",
+        "conceptId": "kp.organic.group",
+        "objectiveId": "goal.organic.2",
+        "interactionId": "task.2",
+        "semanticRole": "representation",
+        "assetCategory": "board",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.kp.organic-sn",
+        "conceptId": "kp.organic.sn",
+        "objectiveId": "goal.organic.2",
+        "interactionId": "task.2",
+        "semanticRole": "representation",
+        "assetCategory": "device",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.kp.organic-isomer",
+        "conceptId": "kp.organic.isomer",
+        "objectiveId": "goal.organic.3",
+        "interactionId": "task.3",
+        "semanticRole": "representation",
+        "assetCategory": "structure",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.2 后解锁"
+      },
+      {
+        "objectId": "obj.task-1.target.1",
+        "conceptId": "kp.organic.hybrid",
+        "objectiveId": "goal.organic.1",
+        "interactionId": "task.1",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.task-1.evidence.2",
+        "conceptId": "kp.organic.hybrid",
+        "objectiveId": "goal.organic.1",
+        "interactionId": "task.1",
+        "semanticRole": "evidence",
+        "assetCategory": "document",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.task-2.target.1",
+        "conceptId": "kp.organic.group",
+        "objectiveId": "goal.organic.2",
+        "interactionId": "task.2",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.task-2.target.2",
+        "conceptId": "kp.organic.sn",
+        "objectiveId": "goal.organic.2",
+        "interactionId": "task.2",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.task-2.target.3",
+        "conceptId": "kp.organic.group",
+        "objectiveId": "goal.organic.2",
+        "interactionId": "task.2",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.task-2.evidence.4",
+        "conceptId": "kp.organic.sn",
+        "objectiveId": "goal.organic.2",
+        "interactionId": "task.2",
+        "semanticRole": "evidence",
+        "assetCategory": "document",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.task-3.target.1",
+        "conceptId": "kp.organic.isomer",
+        "objectiveId": "goal.organic.3",
+        "interactionId": "task.3",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.2 后解锁"
+      },
+      {
+        "objectId": "obj.task-3.target.2",
+        "conceptId": "kp.organic.isomer",
+        "objectiveId": "goal.organic.3",
+        "interactionId": "task.3",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.2 后解锁"
+      },
+      {
+        "objectId": "obj.task-3.evidence.3",
+        "conceptId": "kp.organic.isomer",
+        "objectiveId": "goal.organic.3",
+        "interactionId": "task.3",
+        "semanticRole": "evidence",
+        "assetCategory": "document",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.2 后解锁"
+      }
+    ]
+  },
+  "interactionInterface": {
+    "tasks": [
+      {
+        "taskId": "task.1",
+        "interactionType": "exploration",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "visitedObjectIds",
+            "observation"
+          ],
+          "properties": {
+            "visitedObjectIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "minItems": 1,
+              "maxItems": 8
+            },
+            "observation": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 500
+            }
+          }
+        },
+        "action": "observe",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.1"
+      },
+      {
+        "taskId": "task.2",
+        "interactionType": "sequencing",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "orderedIds",
+            "rationale"
+          ],
+          "properties": {
+            "orderedIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "minItems": 2,
+              "maxItems": 8
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 400
+            }
+          }
+        },
+        "action": "order",
+        "validationRef": "route.order",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.2"
+      },
+      {
+        "taskId": "task.3",
+        "interactionType": "matching",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pairs",
+            "rationale"
+          ],
+          "properties": {
+            "pairs": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "leftId",
+                  "rightId"
+                ],
+                "properties": {
+                  "leftId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "rightId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  }
+                }
+              }
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 400
+            }
+          }
+        },
+        "action": "compare",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.3"
+      }
+    ]
+  },
+  "quality": {
+    "ok": true,
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "gd-1d410e1d2674"
+      },
+      {
+        "id": "learningDesign.ref",
+        "status": "pass",
+        "detail": "引用了 ld-83ef354ded75"
+      },
+      {
+        "id": "objectives.coverage",
+        "status": "pass",
+        "detail": "3 个目标均被覆盖"
+      },
+      {
+        "id": "knowledge.coverage",
+        "status": "pass",
+        "detail": "4/4 个知识点进入游戏层"
+      },
+      {
+        "id": "missions.integrity",
+        "status": "pass",
+        "detail": "1 条任务链引用完整"
+      },
+      {
+        "id": "levels.integrity",
+        "status": "pass",
+        "detail": "3 个关卡顺序与解锁链完整"
+      },
+      {
+        "id": "tasks.refs",
+        "status": "pass",
+        "detail": "3 个任务引用完整"
+      },
+      {
+        "id": "tasks.execution",
+        "status": "pass",
+        "detail": "3 个任务有机器可读 interaction"
+      },
+      {
+        "id": "mechanics.fit",
+        "status": "pass",
+        "detail": "3 个任务的机制、模式、动作匹配"
+      },
+      {
+        "id": "mechanics.cognitive-fit",
+        "status": "pass",
+        "detail": "任务机制与目标认知层级匹配"
+      },
+      {
+        "id": "mechanics.procedural-fit",
+        "status": "pass",
+        "detail": "程序性/过程性目标包含真实操作任务"
+      },
+      {
+        "id": "mechanics.diversity",
+        "status": "pass",
+        "detail": "机制：exploration、sequencing、matching"
+      },
+      {
+        "id": "objects.scene",
+        "status": "pass",
+        "detail": "13 个语义对象引用完整"
+      },
+      {
+        "id": "rewards.tied",
+        "status": "pass",
+        "detail": "3 个奖励均绑定学习行为"
+      },
+      {
+        "id": "feedback.refs",
+        "status": "pass",
+        "detail": "反馈引用完整"
+      },
+      {
+        "id": "interaction.schema",
+        "status": "pass",
+        "detail": "交互合同字段齐全"
+      },
+      {
+        "id": "scene.interface",
+        "status": "pass",
+        "detail": "13 个场景语义引用一致"
+      },
+      {
+        "id": "interaction.interface",
+        "status": "pass",
+        "detail": "3 个交互任务投影一致"
+      },
+      {
+        "id": "tasks.nontrivial",
+        "status": "pass",
+        "detail": "任务描述、结果和反馈均非空"
+      },
+      {
+        "id": "modes.valid",
+        "status": "pass",
+        "detail": "模式：exploration"
+      },
+      {
+        "id": "misconceptions.coverage",
+        "status": "pass",
+        "detail": "0/0 条误解被任务使用"
+      },
+      {
+        "id": "execution.honesty",
+        "status": "pass",
+        "detail": "可玩 1 个，合同态 2 个"
+      }
+    ],
+    "stats": {
+      "objectives": 3,
+      "levels": 3,
+      "tasks": 3,
+      "objects": 13,
+      "rewards": 3,
+      "modes": [
+        "exploration"
+      ],
+      "taskTypes": [
+        "exploration",
+        "sequencing",
+        "matching"
+      ],
+      "playableTasks": 1,
+      "plannedTasks": 2,
+      "unsupportedTasks": 0,
+      "misconceptionCoverage": 1
+    }
+  },
+  "provenance": {
+    "generatedAt": "2026-12-06T05:48:33.690Z",
+    "model": "unknown",
+    "sourceDesignId": "ld-83ef354ded75",
+    "planVersion": 2,
+    "generationMode": "deterministic",
+    "attempts": 1,
+    "usage": {}
+  },
+  "compatibility": {
+    "learningDesignVersion": "1.0",
+    "learningDesignContract": "learning-design",
+    "planVersion": 2,
+    "idSchemes": {
+      "mission": "mission.N",
+      "level": "level.N",
+      "task": "task.N",
+      "object": "obj.*",
+      "reward": "reward.N"
+    }
+  }
+}

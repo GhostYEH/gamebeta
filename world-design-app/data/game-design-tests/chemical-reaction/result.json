@@ -1,0 +1,41 @@
+{
+  "summary": {
+    "designId": "gd-64c6de4674a2",
+    "gameTitle": "速率与平衡调控台",
+    "subject": "化学",
+    "topic": "化学反应原理：反应速率与化学平衡",
+    "quality": "review",
+    "generationMode": "llm",
+    "tasks": 4,
+    "levels": 2,
+    "objects": 19,
+    "rewards": 4,
+    "modes": [
+      "simulation",
+      "exploration",
+      "challenge"
+    ],
+    "taskTypes": [
+      "experiment",
+      "classification",
+      "matching",
+      "diagnosis"
+    ],
+    "playableTasks": 0,
+    "plannedTasks": 4,
+    "unsupportedTasks": 0
+  },
+  "model": "deepseek-v4.1-flash",
+  "usage": {
+    "cache_read_tokens": 0,
+    "completion_tokens": 12712,
+    "prompt_cache_hit_tokens": 0,
+    "prompt_tokens": 4667,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "source": "upstream",
+    "total_tokens": 17379
+  },
+  "elapsedMs": 58826
+}

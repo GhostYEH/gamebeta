@@ -1,0 +1,52 @@
+{
+  "total": 3,
+  "bound": 3,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t1",
+      "title": "欧姆定律的定量关系",
+      "kind": "relation",
+      "status": "bound",
+      "slotId": "slot.nature.b",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.discovery.1",
+      "chapterId": "chap.course-topic-d5e87105-9876-4842-be39-a942656afb08.1",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t2",
+      "title": "控制变量与固定电压条件",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nature.a",
+      "activityId": "act.nature.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-d5e87105-9876-4842-be39-a942656afb08.1",
+      "regionId": "island.science",
+      "interactableId": "int.facility.10.physics-bench"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t3",
+      "title": "电阻对电流的阻碍作用",
+      "kind": "relation",
+      "status": "bound",
+      "slotId": "slot.nature.b",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.discovery.1",
+      "chapterId": "chap.course-topic-d5e87105-9876-4842-be39-a942656afb08.1",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree"
+    }
+  ]
+}

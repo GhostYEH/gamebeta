@@ -1,0 +1,130 @@
+{
+  "total": 10,
+  "bound": 7,
+  "pendingExpansion": 3,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t1",
+      "title": "杂化轨道",
+      "kind": "relation",
+      "status": "bound",
+      "slotId": "slot.lab.a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "chapterId": "chap.course-organic-chemistry.1"
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t2",
+      "title": "σ 键与 π 键",
+      "kind": "relation",
+      "status": "bound",
+      "slotId": "slot.lab.a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "chapterId": "chap.course-organic-chemistry.1"
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t3",
+      "title": "键极性与官能团",
+      "kind": "relation",
+      "status": "bound",
+      "slotId": "slot.lab.climax",
+      "activityId": "act.lab.slot-climax",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.goal-1.slot-climax",
+      "chapterId": "chap.course-organic-chemistry.1"
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t4",
+      "title": "烷烃与同分异构",
+      "kind": "structure",
+      "status": "bound",
+      "slotId": "slot.lab.b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "goal.2",
+      "assessmentId": "assess.goal-2.slot-b",
+      "evidenceId": "ev.goal-2.slot-b",
+      "chapterId": "chap.course-organic-chemistry.2"
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t5",
+      "title": "烯烃与加成反应",
+      "kind": "process",
+      "status": "bound",
+      "slotId": "slot.lab.c",
+      "activityId": "act.lab.slot-c",
+      "objectiveId": "goal.2",
+      "assessmentId": "assess.goal-2.slot-c",
+      "evidenceId": "ev.goal-2.slot-c",
+      "chapterId": "chap.course-organic-chemistry.2"
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t6",
+      "title": "炔烃与芳香烃",
+      "kind": "relation",
+      "status": "pending-expansion",
+      "reason": "既有知识槽与自动扩容槽位容量不足；建议在扩建区 region.lab.spare-pad 新增 relation 型槽位。",
+      "targetRegionId": "region.lab.spare-pad",
+      "targetSlotAccepts": [
+        "relation"
+      ],
+      "chapterId": "chap.course-organic-chemistry.2"
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t7",
+      "title": "官能团的识别",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.lab.b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "goal.2",
+      "assessmentId": "assess.goal-2.slot-b",
+      "evidenceId": "ev.goal-2.slot-b",
+      "chapterId": "chap.course-organic-chemistry.2"
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t8",
+      "title": "手性与对映异构",
+      "kind": "structure",
+      "status": "pending-expansion",
+      "reason": "既有知识槽与自动扩容槽位容量不足；建议在扩建区 region.lab.spare-pad 新增 structure 型槽位。",
+      "targetRegionId": "region.lab.spare-pad",
+      "targetSlotAccepts": [
+        "structure"
+      ],
+      "chapterId": "chap.course-organic-chemistry.3"
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t9",
+      "title": "亲电加成机理",
+      "kind": "process",
+      "status": "bound",
+      "slotId": "slot.lab.c",
+      "activityId": "act.lab.slot-c",
+      "objectiveId": "goal.2",
+      "assessmentId": "assess.goal-2.slot-c",
+      "evidenceId": "ev.goal-2.slot-c",
+      "chapterId": "chap.course-organic-chemistry.3"
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t10",
+      "title": "取代反应",
+      "kind": "process",
+      "status": "pending-expansion",
+      "reason": "既有知识槽与自动扩容槽位容量不足；建议在扩建区 region.lab.spare-pad 新增 process 型槽位。",
+      "targetRegionId": "region.lab.spare-pad",
+      "targetSlotAccepts": [
+        "process"
+      ],
+      "chapterId": "chap.course-organic-chemistry.3"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "templateId": "tpl.nature",
+  "worldId": "world.biology.ecosystem",
+  "chapterId": "chap.bio.ecosystem.field",
+  "courseId": "course.biology.ecosystem",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 4,
+    "boundPoints": 4,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.nature.upper-sample",
+    "placed": 0
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.nature.a",
+      "regionId": "region.nature.field-station",
+      "interactableId": "int.nature.slot.slot-a",
+      "activityId": "act.nature.slot-a",
+      "objectiveId": "goal.bio.3",
+      "objectiveIds": [
+        "goal.bio.3"
+      ],
+      "assessmentId": "assess.goal-bio-3.slot-a",
+      "evidenceId": "ev.goal-bio-3.slot-a",
+      "knowledgePointIds": [
+        "kp.bio.succession",
+        "kp.bio.habitat"
+      ],
+      "sourceKpIds": [
+        "kp.bio.succession",
+        "kp.bio.habitat"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "structure",
+        "process"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.nature.b",
+      "regionId": "region.nature.eco-lab",
+      "interactableId": "int.nature.slot.slot-b",
+      "activityId": "act.nature.slot-b",
+      "objectiveId": "goal.bio.2",
+      "objectiveIds": [
+        "goal.bio.2",
+        "goal.bio.1"
+      ],
+      "assessmentId": "assess.goal-bio-2.slot-b",
+      "evidenceId": "ev.goal-bio-2.slot-b",
+      "knowledgePointIds": [
+        "kp.bio.energy",
+        "kp.bio.population"
+      ],
+      "sourceKpIds": [
+        "kp.bio.energy",
+        "kp.bio.population"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "relation",
+        "parameter",
+        "process",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.nature.c",
+      "regionId": "region.nature.wetland",
+      "interactableId": "int.nature.slot.slot-c",
+      "activityId": "act.nature.slot-c",
+      "objectiveId": "goal.bio.1",
+      "objectiveIds": [
+        "goal.bio.1"
+      ],
+      "assessmentId": "assess.goal-bio-1.slot-c",
+      "evidenceId": "ev.goal-bio-1.slot-c",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 2,
+      "accepts": [
+        "process",
+        "relation",
+        "affect",
+        "argument"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.nature.climax",
+      "regionId": "region.nature.ridge-tower",
+      "interactableId": "int.nature.slot.slot-climax",
+      "activityId": "act.nature.slot-climax",
+      "objectiveId": "goal.bio.1",
+      "objectiveIds": [
+        "goal.bio.1"
+      ],
+      "assessmentId": "assess.goal-bio-1.slot-climax",
+      "evidenceId": "ev.goal-bio-1.slot-climax",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 5,
+    "assessments": 5,
+    "coverage": 4
+  }
+}

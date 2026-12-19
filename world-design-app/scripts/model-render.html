@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>Model Preview Renderer</title>
+<style>
+  html, body { margin: 0; width: 640px; height: 460px; overflow: hidden; background: #121820; }
+  canvas { display: block; }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "/game-vite/node_modules/three/build/three.module.js",
+    "three/addons/": "/game-vite/node_modules/three/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const params = new URLSearchParams(location.search);
+const modelId = params.get('model') || '';
+
+const PALETTES = {
+  workshop:        ['#2a1a10', '#6b4a2f'],
+  museum:          ['#241c13', '#5c4a33'],
+  studio:          ['#0d1a2a', '#1d3550'],
+  'training-ground': ['#132218', '#29452c'],
+  'job-site':      ['#241f17', '#4a3f2c'],
+  'debate-hall':   ['#1f1714', '#4a352c'],
+  observatory:     ['#071426', '#142c4a'],
+  'memory-palace': ['#171022', '#33264a'],
+  'spiral-tower':  ['#151d2a', '#2e3d54'],
+  bazaar:          ['#24150e', '#54341f'],
+  theater:         ['#240e12', '#4a2028'],
+  archipelago:     ['#0a1e28', '#1a3a42'],
+  archive:         ['#241d15', '#4a3a2a'],
+  laboratory:      ['#0d1d26', '#1c3a46'],
+  district:        ['#141b24', '#2a3442'],
+};
+
+const grammar = Object.keys(PALETTES)
+  .sort((a, b) => b.length - a.length)
+  .find((name) => modelId.startsWith(`model.${name}-`)) || 'workshop';
+const [top, bottom] = PALETTES[grammar] || PALETTES.workshop;
+
+const scene = new THREE.Scene();
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(640, 460);
+renderer.setPixelRatio(1);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.15;
+document.body.appendChild(renderer.domElement);
+
+const gradient = document.createElement('canvas');
+gradient.width = 32;
+gradient.height = 460;
+const ctx = gradient.getContext('2d');
+const g = ctx.createLinearGradient(0, 0, 0, 460);
+g.addColorStop(0, top);
+g.addColorStop(1, bottom);
+ctx.fillStyle = g;
+ctx.fillRect(0, 0, 32, 460);
+const bg = new THREE.CanvasTexture(gradient);
+bg.colorSpace = THREE.SRGBColorSpace;
+scene.background = bg;
+
+scene.add(new THREE.HemisphereLight(0xffffff, new THREE.Color(bottom), 1.5));
+scene.add(new THREE.AmbientLight(0xffffff, 0.4));
+const key = new THREE.DirectionalLight(0xfff3dd, 2.6);
+key.position.set(5, 8, 6);
+key.castShadow = true;
+key.shadow.mapSize.set(1024, 1024);
+key.shadow.camera.left = -5;
+key.shadow.camera.right = 5;
+key.shadow.camera.top = 5;
+key.shadow.camera.bottom = -5;
+scene.add(key);
+const rim = new THREE.PointLight(0x8fd4ff, 25, 20, 2);
+rim.position.set(-5, 3, -4);
+scene.add(rim);
+
+const ground = new THREE.Mesh(
+  new THREE.CircleGeometry(4.2, 64),
+  new THREE.MeshStandardMaterial({ color: new THREE.Color(bottom), roughness: 0.95, metalness: 0.05 }),
+);
+ground.rotation.x = -Math.PI / 2;
+ground.position.y = 0;
+ground.receiveShadow = true;
+scene.add(ground);
+
+const camera = new THREE.OrthographicCamera(-2.6, 2.6, 1.87, -1.87, 0.1, 100);
+camera.position.set(6.2, 5.2, 6.8);
+camera.lookAt(0, 1.25, 0);
+
+const manifest = await fetch('/content/asset-kits.generated.json').then((r) => r.json());
+const asset = manifest.find((item) => item.id === modelId);
+if (asset) {
+  try {
+    const gltf = await new GLTFLoader().loadAsync(asset.src.replace('/game/', '/public/game/'));
+    const object = gltf.scene;
+    const box = new THREE.Box3().setFromObject(object);
+    const size = box.getSize(new THREE.Vector3());
+    const center = box.getCenter(new THREE.Vector3());
+    const extent = Math.max(size.x, size.y, size.z);
+    const scale = 2.3 / Math.max(extent, 0.001);
+    object.scale.setScalar(scale);
+    object.position.set(-center.x * scale, 0.06 - box.min.y * scale, -center.z * scale);
+    object.rotation.y = 0.62;
+    object.traverse((child) => {
+      if (child.isMesh) {
+        child.castShadow = true;
+        child.receiveShadow = true;
+      }
+    });
+    scene.add(object);
+  } catch (error) {
+    console.error('load failed', modelId, error);
+  }
+}
+
+const clock = new THREE.Clock();
+function animate() {
+  renderer.render(scene, camera);
+  requestAnimationFrame(animate);
+}
+animate();
+
+await new Promise((resolve) => setTimeout(resolve, 260));
+document.body.dataset.ready = '1';
+window.__ready = true;
+</script>
+</body>
+</html>

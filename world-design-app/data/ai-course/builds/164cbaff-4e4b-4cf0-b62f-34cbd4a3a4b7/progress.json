@@ -1,0 +1,18 @@
+{
+  "startedAt": "2026-12-06T08:29:54.238Z",
+  "updatedAt": "2026-12-06T08:29:54.358Z",
+  "done": false,
+  "currentStage": "world-compose",
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 117
+    },
+    {
+      "name": "world-compose",
+      "status": "running",
+      "ms": 0
+    }
+  ]
+}

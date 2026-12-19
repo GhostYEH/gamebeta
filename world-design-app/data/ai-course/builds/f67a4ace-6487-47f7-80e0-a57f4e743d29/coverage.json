@@ -1,0 +1,82 @@
+{
+  "total": 6,
+  "bound": 6,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t1",
+      "title": "向量及其运算",
+      "kind": "procedure",
+      "status": "bound",
+      "slotId": "slot.academy.b",
+      "activityId": "act.academy.slot-b",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "chapterId": "chap.course-linear-algebra.1"
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t2",
+      "title": "线性相关性",
+      "kind": "relation",
+      "status": "bound",
+      "slotId": "slot.academy.b",
+      "activityId": "act.academy.slot-b",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "chapterId": "chap.course-linear-algebra.1"
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t3",
+      "title": "矩阵乘法",
+      "kind": "procedure",
+      "status": "bound",
+      "slotId": "slot.academy.climax",
+      "activityId": "act.academy.slot-climax",
+      "objectiveId": "goal.2",
+      "assessmentId": "assess.goal-2.slot-climax",
+      "evidenceId": "ev.goal-2.slot-climax",
+      "chapterId": "chap.course-linear-algebra.2"
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t4",
+      "title": "线性变换",
+      "kind": "process",
+      "status": "bound",
+      "slotId": "slot.academy.a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.3",
+      "assessmentId": "assess.goal-3.slot-a",
+      "evidenceId": "ev.goal-3.slot-a",
+      "chapterId": "chap.course-linear-algebra.2"
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t5",
+      "title": "高斯消元",
+      "kind": "procedure",
+      "status": "bound",
+      "slotId": "slot.academy.c",
+      "activityId": "act.academy.slot-c",
+      "objectiveId": "goal.3",
+      "assessmentId": "assess.goal-3.slot-c",
+      "evidenceId": "ev.goal-3.slot-c",
+      "chapterId": "chap.course-linear-algebra.3"
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t6",
+      "title": "主元与秩",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.3",
+      "assessmentId": "assess.goal-3.slot-a",
+      "evidenceId": "ev.goal-3.slot-a",
+      "chapterId": "chap.course-linear-algebra.3"
+    }
+  ]
+}

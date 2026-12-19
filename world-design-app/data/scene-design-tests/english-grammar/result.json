@@ -1,0 +1,28 @@
+{
+  "sceneDesignId": "sd-d0810e9dbd9a",
+  "grammar": "theater",
+  "biome": "interior",
+  "focal": "table-board",
+  "focalTitle": "关系词证据桌：先行词与缺失成分",
+  "generationMode": "llm",
+  "model": "deepseek-v4.1-flash",
+  "quality": "review",
+  "validation": "review",
+  "counts": {
+    "entities": 17,
+    "interactive": 8,
+    "props": 3,
+    "ambientEntities": 1,
+    "assets": 12
+  },
+  "blockout": "allowed-after-blockout",
+  "route": [
+    "scene.obj.task-1.target.1",
+    "scene.obj.task-2.target.1",
+    "scene.obj.task-2.target.2",
+    "scene.obj.task-3.tool.1",
+    "scene.obj.task-3.target.2",
+    "scene.obj.task-3.obstacle.3"
+  ],
+  "elapsedMs": 23360
+}

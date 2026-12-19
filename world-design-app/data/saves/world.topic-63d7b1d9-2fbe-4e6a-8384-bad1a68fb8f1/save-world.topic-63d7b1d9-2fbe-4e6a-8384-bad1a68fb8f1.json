@@ -1,0 +1,114 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1",
+    "worldId": "world.topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1",
+    "createdAt": "2026-12-06T17:46:52+08:00",
+    "updatedAt": "2026-12-06T09:46:52.409Z",
+    "runtime": "node/v24.21.0",
+    "storeVersion": "1.0",
+    "checksum": "sha256:1706a0a1dd8ba8069cf5d5a3fb2fb600ffe1e1ea7e9c055dd60e286f7e3108e4"
+  },
+  "state": {
+    "activities": {},
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-06T17:46:52+08:00",
+    "evidence": {},
+    "flags": {},
+    "learning": {
+      "knowledgePoints": {},
+      "objectives": [],
+      "summary": {
+        "lessons": {}
+      }
+    },
+    "player": {
+      "facing": [],
+      "inventory": [],
+      "position": [
+        -0.133635714650154,
+        -0.119730114936829,
+        8.93488025665283
+      ],
+      "scene": "region.course.entry"
+    },
+    "quests": {
+      "quest.lab.arrival": {
+        "objectiveStates": {},
+        "status": "available"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-06T09:46:52.409Z",
+    "worldId": "world.topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1",
+    "worldRevision": 0,
+    "worldVersion": "1.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1",
+      "saveId": "save-world.topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.topic-63d7b1d9-2fbe-4e6a-8384-bad1a68fb8f1",
+      "worldVersion": "1.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-06T17:46:52+08:00",
+    "updatedAt": "2026-12-06T09:46:52.409Z",
+    "player": {
+      "sceneId": "region.course.entry",
+      "spawnPointId": null,
+      "position": [
+        -0.133635714650154,
+        -0.119730114936829,
+        8.93488025665283
+      ],
+      "facing": [],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.lab.arrival",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {},
+    "assessments": {},
+    "evidenceRefs": [],
+    "flags": {},
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-06T09:46:52.409Z"
+    }
+  }
+}

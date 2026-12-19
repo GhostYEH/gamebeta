@@ -1,0 +1,161 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2-c0d2d4d469dc17d157fb4a64",
+    "worldId": "world.topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2",
+    "createdAt": "2026-12-13T12:12:00Z",
+    "updatedAt": "2026-12-13T12:12:00.168Z",
+    "runtime": "node/v24.21.0",
+    "storeVersion": "1.0",
+    "checksum": "sha256:c3b579f2fda5f4fb7b2e96b2b956e86176d8ccf7efe19c83304b533a8b260c89"
+  },
+  "state": {
+    "activities": {},
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-13T12:12:00Z",
+    "evidence": {},
+    "flags": {},
+    "learning": {
+      "knowledgePoints": {},
+      "objectives": [],
+      "summary": {
+        "lessons": {}
+      }
+    },
+    "player": {
+      "facing": [
+        0.587785243988037,
+        0,
+        -0.80901700258255
+      ],
+      "inventory": [],
+      "position": [
+        25.2700004577637,
+        0.0799998790025711,
+        105.940002441406
+      ],
+      "scene": "island.central"
+    },
+    "quests": {
+      "quest.academy.arrival": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.discovery.1": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.discovery.2": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.shell.orientation": {
+        "objectiveStates": {},
+        "status": "active"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2-c0d2d4d469dc17d157fb4a64",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-13T12:12:00.168Z",
+    "worldId": "world.topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2",
+    "worldRevision": 0,
+    "worldVersion": "2.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2",
+      "saveId": "save-world.topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2-c0d2d4d469dc17d157fb4a64",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.topic-b22983a6-9a5d-4b27-a9af-c17e23b5d3a2",
+      "worldVersion": "2.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-13T12:12:00Z",
+    "updatedAt": "2026-12-13T12:12:00.168Z",
+    "player": {
+      "sceneId": "island.central",
+      "spawnPointId": null,
+      "position": [
+        25.2700004577637,
+        0.0799998790025711,
+        105.940002441406
+      ],
+      "facing": [
+        0.587785243988037,
+        0,
+        -0.80901700258255
+      ],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.academy.arrival",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.discovery.1",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.discovery.2",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.shell.orientation",
+        "status": "active",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {},
+    "assessments": {},
+    "evidenceRefs": [],
+    "flags": {},
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-13T12:12:00.168Z"
+    }
+  }
+}

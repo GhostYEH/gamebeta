@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2026-12-06T00:52:39.388Z",
+  "counts": {
+    "regions": 7,
+    "buildings": 5,
+    "interiors": 3,
+    "landmarks": 6,
+    "paths": 10,
+    "npcs": 6,
+    "quests": 7,
+    "activities": 9,
+    "interactables": 23,
+    "portals": 6,
+    "assetReferences": 54,
+    "manifestAssets": 54,
+    "missingAssets": 26,
+    "learningMappings": 4,
+    "knowledgePointsCovered": 7,
+    "assessments": 5,
+    "errors": 0,
+    "warnings": 0
+  },
+  "errors": [],
+  "warnings": [],
+  "manifestNotUsed": []
+}

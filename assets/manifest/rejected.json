@@ -1,0 +1,82 @@
+{
+ "generatedAt": "2026-12-06",
+ "policy": "Candidates were rejected on actual GLB load tests, style match, silhouette at isometric view, or license. Name matching alone was never accepted.",
+ "items": [
+  {
+   "id": "poly-lab-equipment-mattbower",
+   "name": "Lab Equipment",
+   "author": "matt bower",
+   "source": "https://poly.pizza/m/fSWYfMERNak",
+   "license": "CC-BY",
+   "stage": "GLB load test",
+   "reason": "Three.js GLTFLoader 报 Invalid typed array length，几何/缓冲损坏；且为 CC-BY，需署名。"
+  },
+  {
+   "id": "poly-lab-blocks-doncarson",
+   "name": "Blocks Lab Equipment",
+   "author": "Don Carson",
+   "source": "https://poly.pizza/m/atB26Z6BPd0",
+   "license": "CC-BY",
+   "stage": "GLB load test",
+   "reason": "GLB 缓冲损坏（Invalid typed array length），无法加载。"
+  },
+  {
+   "id": "poly-map-marker-chrisross",
+   "name": "Map Marker",
+   "author": "Chris Ross",
+   "source": "https://poly.pizza/m/6ij4nru_NPh",
+   "license": "CC-BY",
+   "stage": "GLB load test",
+   "reason": "GLB 缓冲损坏（Invalid typed array length），无法验证几何。"
+  },
+  {
+   "id": "poly-cart-quaternius",
+   "name": "Cart",
+   "author": "Quaternius",
+   "source": "https://poly.pizza/m/l7bDe7ak6j",
+   "license": "CC0-1.0",
+   "stage": "style review",
+   "reason": "中世纪带篷马车，与工业/实验室 Biome 风格冲突；仅保留来源记录。"
+  },
+  {
+   "id": "kenney-plant-bush",
+   "name": "plant_bush",
+   "source": "Kenney Nature Kit",
+   "license": "CC0-1.0",
+   "stage": "isometric review",
+   "reason": "交叉平面叶片，在固定等距相机下像纸片。"
+  },
+  {
+   "id": "kenney-stairs-center-open",
+   "name": "stairs-center / stairs-open",
+   "source": "Kenney Building Kit",
+   "license": "CC0-1.0",
+   "stage": "silhouette review",
+   "reason": "台阶过浅，等距距离下辨识度弱；改用 stairs-closed。"
+  },
+  {
+   "id": "kenney-screen-hanging-wide",
+   "name": "screen-hanging-wide",
+   "source": "Kenney Space Station Kit",
+   "license": "CC0-1.0",
+   "stage": "orientation review",
+   "reason": "外壳背对默认相机，屏幕几乎不可见；改用 screen-panel-wide。"
+  },
+  {
+   "id": "kenney-border",
+   "name": "border",
+   "source": "Kenney Platformer Kit",
+   "license": "CC0-1.0",
+   "stage": "semantic review",
+   "reason": "低矮路缘，不是栏杆；改用 balcony-rail。"
+  },
+  {
+   "id": "kenney-plating",
+   "name": "plating",
+   "source": "Kenney Space Station Kit",
+   "license": "CC0-1.0",
+   "stage": "semantic review",
+   "reason": "竖立墙板，不是可行走平台；不用于 platform 槽位。"
+  }
+ ]
+}

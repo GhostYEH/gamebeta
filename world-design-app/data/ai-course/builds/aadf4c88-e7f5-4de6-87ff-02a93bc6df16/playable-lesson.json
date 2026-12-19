@@ -1,0 +1,315 @@
+{
+  "title": "折半查找·20分钟",
+  "goal": "学生能在升序1–15闭区间（中点向下取整）中，对目标3、8、13分别写出每轮left/right/mid与排除依据，并在≤4轮内得出找到或未找到的结论，正确说明每轮候选区间减半",
+  "hook": "如果一次比较就能排除一半的数，最少几次能确定1–15里有没有你要找的数？",
+  "explanation": [
+    "原理：二分查找只在有序数组上有效，用left、right两个指针表示当前候选闭区间，初始覆盖整个数组；每轮取中点mid（向下取整）与目标比较，相等则命中，中点值小于目标则目标只可能在右半区，令left=mid+1，否则令right=mid-1，从而每轮排除一半元素，区间长度减半，最多约log₂n轮结束。",
+    "边界：必须有序且区间定义清晰；循环条件为left<=right，区间为空即终止并返回未找到；中点向下取整，mid+1与mid-1的更新不能写错，否则会漏解或死循环；只适用于可随机访问的有序结构。"
+  ],
+  "example": "在升序1–15闭区间查找目标8（中点向下取整）：第0轮left=1,right=15,mid=8，中点值8等于目标，找到，共1轮。查找目标3：第0轮left=1,right=15,mid=8，8>3，排除右半区及mid，令right=7；第1轮left=1,right=7,mid=4，4>3，令right=3；第2轮left=1,right=3,mid=2，2<3，令left=3；第3轮left=3,right=3,mid=3，命中，共4轮。查找目标13：第0轮left=1,right=15,mid=8，8<13，令left=9；第1轮left=9,right=15,mid=12，12<13，令left=13；第2轮left=13,right=15,mid=14，14>13，令right=13；第3轮left=13,right=13,mid=13，命中，共4轮。每轮候选区间长度依次减半，均在≤4轮内得出结论。",
+  "check": {
+    "prompt": "在升序数组 1–15 上用闭区间二分查找目标 8（中点向下取整）。第一轮取 mid=8，发现中点值等于目标。接下来最合理的做法是？",
+    "options": [
+      "继续令 left=mid+1，在右半区再找一遍，以确保没有遗漏",
+      "立即结束查找并报告找到，因为中点已等于目标",
+      "把 right 改为 mid-1，再在左半区继续查找，因为目标可能还出现在左边"
+    ],
+    "answer": 1,
+    "feedback": [
+      "误区：把‘排除一半’误当成每轮都必须继续收缩。中点已等于目标时，查找已经成功，继续搜索右半区既无必要，也可能错过正确终止条件。",
+      "正确：二分查找每轮先比较中点；若中点值等于目标，应立即返回找到。这里第一轮 mid=8 已命中目标 8，无需再缩小任何区间。",
+      "误区：混淆了‘中点大于目标’时的分支。只有当中点值大于目标时才令 right=mid-1 去左半区；本题中点等于目标，继续查左半区属于错误套用排除规则。"
+    ],
+    "hint": "先想清楚：这一轮比较的结果已经告诉了你目标在哪里吗？"
+  },
+  "summary": [
+    "结论一：二分查找依靠有序前提和中点比较，每轮将候选区间折半排除，因此查找1–15内的目标最多4轮即可确定结果。",
+    "结论二：正确性依赖left<=right的终止条件与mid±1的区间更新，写错边界会导致漏解或死循环。"
+  ],
+  "scene": {
+    "entry": "先猜一个数：只允许问“比中点大还是小",
+    "building": "折半查找实验馆",
+    "station": "二分查找模拟台"
+  },
+  "practice": {
+    "kind": "classification",
+    "prompt": "下面有四个关于二分查找的真实小案例，请判断每个案例的做法是否符合“正确缩小搜索范围”的要求，并按类别分拣。",
+    "categories": [
+      "正确缩小范围",
+      "未正确缩小范围"
+    ],
+    "cards": [
+      {
+        "text": "在升序1–15中找8，初始left=1、right=15，mid=8，正好命中，结束。",
+        "category": 0,
+        "why": "中点等于目标，直接找到并终止，区间处理正确。"
+      },
+      {
+        "text": "在升序1–15中找3，第一轮mid=8，发现8>3后把left改成9，继续在右半区找。",
+        "category": 1,
+        "why": "中点大于目标应排除右半区并令right=mid-1，把left改成9方向反了。"
+      },
+      {
+        "text": "在升序1–15中找13，第一轮mid=8，8<13，于是令left=9；第二轮在9–15中取mid=12，12<13，令left=13，第三轮命中13。",
+        "category": 0,
+        "why": "每轮按中点比较排除一半，区间收缩方向和边界更新都正确。"
+      },
+      {
+        "text": "在升序1–15中找3，第一轮mid=8，8>3，于是令right=7；第二轮在1–7中取mid=4，4>3，却仍令right=7继续查找。",
+        "category": 1,
+        "why": "第二轮中点4大于目标后应令right=3，仍保留7没有排除已确定不可能的右半部分。"
+      }
+    ],
+    "feedback": "诀窍：先看数组是否有序；每轮用mid与目标比较，相等即结束，mid偏小则left=mid+1，mid偏大则right=mid-1，确保候选区间每轮减半。"
+  },
+  "studio": {
+    "version": 1,
+    "title": "折半查找·20分钟",
+    "goal": "学生能在升序1–15闭区间（中点向下取整）中，对目标3、8、13分别写出每轮left/right/mid与排除依据，并在≤4轮内得出找到或未找到的结论，正确说明每轮候选区间减半",
+    "hook": "如果一次比较就能排除一半的数，最少几次能确定1–15里有没有你要找的数？",
+    "example": "在升序1–15闭区间查找目标8（中点向下取整）：第0轮left=1,right=15,mid=8，中点值8等于目标，找到，共1轮。查找目标3：第0轮left=1,right=15,mid=8，8>3，排除右半区及mid，令right=7；第1轮left=1,right=7,mid=4，4>3，令right=3；第2轮left=1,right=3,mid=2，2<3，令left=3；第3轮left=3,right=3,mid=3，命中，共4轮。查找目标13：第0轮left=1,right=15,mid=8，8<13，令left=9；第1轮left=9,right=15,mid=12，12<13，令left=13；第2轮left=13,right=15,mid=14，14>13，令right=13；第3轮left=13,right=13,mid=13，命中，共4轮。每轮候选区间长度依次减半，均在≤4轮内得出结论。",
+    "explanation": [
+      "原理：二分查找只在有序数组上有效，用left、right两个指针表示当前候选闭区间，初始覆盖整个数组；每轮取中点mid（向下取整）与目标比较，相等则命中，中点值小于目标则目标只可能在右半区，令left=mid+1，否则令right=mid-1，从而每轮排除一半元素，区间长度减半，最多约log₂n轮结束。",
+      "边界：必须有序且区间定义清晰；循环条件为left<=right，区间为空即终止并返回未找到；中点向下取整，mid+1与mid-1的更新不能写错，否则会漏解或死循环；只适用于可随机访问的有序结构。"
+    ],
+    "summary": [
+      "结论一：二分查找依靠有序前提和中点比较，每轮将候选区间折半排除，因此查找1–15内的目标最多4轮即可确定结果。",
+      "结论二：正确性依赖left<=right的终止条件与mid±1的区间更新，写错边界会导致漏解或死循环。"
+    ],
+    "facts": [
+      {
+        "id": "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t1",
+        "title": "有序前提与区间定义",
+        "detail": "二分查找只在有序数组中有效。用两个指针 left 和 right 表示当前候选区间，初始为整个数组。每次迭代只在该闭区间内查找，区间外的元素已被排除。"
+      },
+      {
+        "id": "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t2",
+        "title": "中点比较与折半排除",
+        "detail": "取中点 mid 与目标比较：若相等则找到；若中点值小于目标，说明目标只可能在右半区，令 left=mid+1；否则令 right=mid-1，从而一次性排除一半元素。"
+      },
+      {
+        "id": "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t3",
+        "title": "区间收缩与复杂度",
+        "detail": "每轮比较后候选区间长度减半，因此最多约 log₂n 轮即可结束，时间复杂度 O(log n)。循环条件 left<=right 保证区间为空时终止，未找到则返回失败。"
+      }
+    ],
+    "frames": [
+      {
+        "label": "有序前提与区间定义",
+        "detail": "二分查找只在有序数组中有效。用两个指针 left 和 right 表示当前候选区间，初始为整个数组。每次迭代只在该闭区间内查找，区间外的元素已被排除。",
+        "change": "材料推演"
+      },
+      {
+        "label": "中点比较与折半排除",
+        "detail": "取中点 mid 与目标比较：若相等则找到；若中点值小于目标，说明目标只可能在右半区，令 left=mid+1；否则令 right=mid-1，从而一次性排除一半元素。",
+        "change": "材料推演"
+      },
+      {
+        "label": "区间收缩与复杂度",
+        "detail": "每轮比较后候选区间长度减半，因此最多约 log₂n 轮即可结束，时间复杂度 O(log n)。循环条件 left<=right 保证区间为空时终止，未找到则返回失败。",
+        "change": "材料推演"
+      }
+    ],
+    "lab": {
+      "kind": "simulation",
+      "model": "binary",
+      "title": "折半查找实验",
+      "variable": "查找目标",
+      "values": [
+        3,
+        8,
+        13
+      ],
+      "controls": "升序整数 1 至 15，闭区间，取中点时向下取整"
+    },
+    "quizzes": [
+      {
+        "prompt": "在升序数组 1–15 上用闭区间二分查找目标 8（中点向下取整）。第一轮取 mid=8，发现中点值等于目标。接下来最合理的做法是？",
+        "options": [
+          "继续令 left=mid+1，在右半区再找一遍，以确保没有遗漏",
+          "立即结束查找并报告找到，因为中点已等于目标",
+          "把 right 改为 mid-1，再在左半区继续查找，因为目标可能还出现在左边"
+        ],
+        "answer": 1,
+        "feedback": [
+          "误区：把‘排除一半’误当成每轮都必须继续收缩。中点已等于目标时，查找已经成功，继续搜索右半区既无必要，也可能错过正确终止条件。",
+          "正确：二分查找每轮先比较中点；若中点值等于目标，应立即返回找到。这里第一轮 mid=8 已命中目标 8，无需再缩小任何区间。",
+          "误区：混淆了‘中点大于目标’时的分支。只有当中点值大于目标时才令 right=mid-1 去左半区；本题中点等于目标，继续查左半区属于错误套用排除规则。"
+        ],
+        "hint": "先想清楚：这一轮比较的结果已经告诉了你目标在哪里吗？"
+      },
+      {
+        "prompt": "在升序数组 1–15 上用闭区间二分查找目标 6（中点向下取整）。第0轮 left=1, right=15, mid=8，中点值 8 大于目标 6。第1轮应如何更新区间并继续查找？",
+        "options": [
+          "令 left=9，因为目标 6 比中点 8 小，所以继续在右半区查找",
+          "令 right=7，因为目标 6 比中点 8 小，所以排除 mid 及右半区，在左半区继续查找",
+          "令 right=8，保留 mid=8 继续参与下一轮比较"
+        ],
+        "answer": 1,
+        "feedback": [
+          "诊断：方向判断反了。中点值 8 大于目标 6，目标只可能在左半区，不应令 left=9 去右半区。",
+          "诊断：正确。8>6，排除 mid=8 及右半区，令 right=7，下一轮在 [1,7] 中继续查找。",
+          "诊断：保留了已排除的 mid。8 已确认不是目标，应令 right=mid-1=7，而不是 right=8。"
+        ],
+        "hint": "中点值比目标大时，目标可能在哪一侧？mid 本身还需要再比较吗？"
+      }
+    ],
+    "game": {
+      "kind": "classification",
+      "prompt": "下面有四个关于二分查找的真实小案例，请判断每个案例的做法是否符合“正确缩小搜索范围”的要求，并按类别分拣。",
+      "categories": [
+        "正确缩小范围",
+        "未正确缩小范围"
+      ],
+      "cards": [
+        {
+          "text": "在升序1–15中找8，初始left=1、right=15，mid=8，正好命中，结束。",
+          "category": 0,
+          "why": "中点等于目标，直接找到并终止，区间处理正确。"
+        },
+        {
+          "text": "在升序1–15中找3，第一轮mid=8，发现8>3后把left改成9，继续在右半区找。",
+          "category": 1,
+          "why": "中点大于目标应排除右半区并令right=mid-1，把left改成9方向反了。"
+        },
+        {
+          "text": "在升序1–15中找13，第一轮mid=8，8<13，于是令left=9；第二轮在9–15中取mid=12，12<13，令left=13，第三轮命中13。",
+          "category": 0,
+          "why": "每轮按中点比较排除一半，区间收缩方向和边界更新都正确。"
+        },
+        {
+          "text": "在升序1–15中找3，第一轮mid=8，8>3，于是令right=7；第二轮在1–7中取mid=4，4>3，却仍令right=7继续查找。",
+          "category": 1,
+          "why": "第二轮中点4大于目标后应令right=3，仍保留7没有排除已确定不可能的右半部分。"
+        }
+      ],
+      "feedback": "诀窍：先看数组是否有序；每轮用mid与目标比较，相等即结束，mid偏小则left=mid+1，mid偏大则right=mid-1，确保候选区间每轮减半。"
+    },
+    "remedy": "二分查找就像猜数字游戏：你说一个数，我只回答“大了”还是“小了”，你每次都能把不可能的范围砍掉一半，所以不用一个一个试。",
+    "duration": 20,
+    "allowTutor": true
+  },
+  "agents": [
+    {
+      "id": "director",
+      "label": "课程导演",
+      "status": "done",
+      "attempts": 1,
+      "ms": 2037
+    },
+    {
+      "id": "teacher",
+      "label": "主讲教师",
+      "status": "done",
+      "attempts": 2,
+      "ms": 8904
+    },
+    {
+      "id": "visual",
+      "label": "演示设计师",
+      "status": "fallback",
+      "attempts": 2,
+      "reason": "invalid_fields",
+      "ms": 6041
+    },
+    {
+      "id": "check",
+      "label": "随堂测验员",
+      "status": "done",
+      "attempts": 1,
+      "ms": 2607
+    },
+    {
+      "id": "game",
+      "label": "游戏设计师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 2816
+    },
+    {
+      "id": "coach",
+      "label": "迁移教练",
+      "status": "done",
+      "attempts": 1,
+      "ms": 3931
+    }
+  ],
+  "calls": [
+    {
+      "generationStage": "teaching-director",
+      "provider": "gateway",
+      "status": "ok",
+      "model": "deepseek-v4.1-flash",
+      "inputTokens": 412,
+      "outputTokens": 133,
+      "latencyMs": 2044
+    },
+    {
+      "generationStage": "teaching-teacher",
+      "provider": "gateway",
+      "status": "unavailable",
+      "latencyMs": 5063
+    },
+    {
+      "generationStage": "teaching-visual",
+      "provider": "gateway",
+      "status": "ok",
+      "model": "deepseek-v4.1-flash",
+      "inputTokens": 525,
+      "outputTokens": 558,
+      "latencyMs": 3817
+    },
+    {
+      "generationStage": "teaching-visual",
+      "provider": "gateway",
+      "status": "ok",
+      "model": "deepseek-v4.1-flash",
+      "inputTokens": 550,
+      "outputTokens": 251,
+      "latencyMs": 2224
+    },
+    {
+      "generationStage": "teaching-teacher",
+      "provider": "gateway",
+      "status": "ok",
+      "model": "deepseek-v4.1-flash",
+      "inputTokens": 511,
+      "outputTokens": 495,
+      "latencyMs": 3849
+    },
+    {
+      "generationStage": "teaching-check",
+      "provider": "gateway",
+      "status": "ok",
+      "model": "deepseek-v4.1-flash",
+      "inputTokens": 516,
+      "outputTokens": 293,
+      "latencyMs": 2614
+    },
+    {
+      "generationStage": "teaching-game",
+      "provider": "gateway",
+      "status": "ok",
+      "model": "deepseek-v4.1-flash",
+      "inputTokens": 557,
+      "outputTokens": 383,
+      "latencyMs": 2825
+    },
+    {
+      "generationStage": "teaching-coach",
+      "provider": "gateway",
+      "status": "ok",
+      "model": "deepseek-v4.1-flash",
+      "inputTokens": 842,
+      "outputTokens": 350,
+      "latencyMs": 3938
+    }
+  ],
+  "source": "model",
+  "usage": {
+    "inputTokens": 3913,
+    "outputTokens": 2463
+  },
+  "version": "playable-lesson/2.0",
+  "duration": 20
+}

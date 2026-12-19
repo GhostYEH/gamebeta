@@ -1,0 +1,720 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://world-design.local/schemas/task-graph.schema.json",
+  "title": "WorldTaskGraph",
+  "description": "章节生成的任务图契约。定义节点、依赖、并发类别、幂等键、重试策略、验收检查和 gap 处理。骨架节点必须串行冻结；只有叶子节点允许并行。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "graphId",
+    "chapterId",
+    "pipelineVersion",
+    "createdAt",
+    "nodes",
+    "edges",
+    "policies"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "graphId": {
+      "$ref": "#/$defs/id"
+    },
+    "chapterId": {
+      "$ref": "#/$defs/id"
+    },
+    "pipelineVersion": {
+      "$ref": "#/$defs/version"
+    },
+    "createdAt": {
+      "$ref": "#/$defs/timestamp"
+    },
+    "budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "maxWallClockMinutes",
+        "maxUsd",
+        "maxAssets"
+      ],
+      "properties": {
+        "maxWallClockMinutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxUsd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "maxAssets": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/node"
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/edge"
+      }
+    },
+    "policies": {
+      "$ref": "#/$defs/policies"
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*(\\.[a-z0-9][a-z0-9-]*)+$",
+      "maxLength": 120
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "timestamp": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?Z$"
+    },
+    "taskType": {
+      "type": "string",
+      "enum": [
+        "outline",
+        "world-bible",
+        "world-map",
+        "blockout",
+        "island-brief",
+        "island-scene",
+        "asset-batch",
+        "audio-batch",
+        "compile",
+        "validate-schema",
+        "validate-references",
+        "validate-coverage",
+        "validate-connectivity",
+        "qa-visual",
+        "qa-functional",
+        "qa-pedagogical",
+        "human-review",
+        "publish"
+      ]
+    },
+    "failureCode": {
+      "type": "string",
+      "enum": [
+        "schema-invalid",
+        "missing-input",
+        "missing-dependency",
+        "duplicate-id",
+        "reference-unresolved",
+        "asset-missing",
+        "budget-exceeded",
+        "connectivity-broken",
+        "narrative-discontinuity",
+        "pedagogical-gap",
+        "content-accuracy",
+        "style-drift",
+        "render-error",
+        "runtime-error",
+        "timeout",
+        "rate-limited",
+        "provider-error",
+        "validation-failed",
+        "accessibility-fail",
+        "human-rejected"
+      ]
+    },
+    "checkType": {
+      "type": "string",
+      "enum": [
+        "schema",
+        "id-uniqueness",
+        "reference-integrity",
+        "knowledge-coverage",
+        "objective-alignment",
+        "assessment-alignment",
+        "connectivity",
+        "narrative-continuity",
+        "style-consistency",
+        "budget",
+        "performance",
+        "accessibility",
+        "runtime-smoke",
+        "visual-regression",
+        "pedagogical-review"
+      ]
+    },
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "title",
+        "concurrencyClass",
+        "dependsOn",
+        "inputs",
+        "outputs",
+        "idempotencyKey",
+        "retry",
+        "timeoutSeconds",
+        "acceptanceChecks",
+        "failurePolicy",
+        "assignee",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "$ref": "#/$defs/taskType"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "concurrencyClass": {
+          "type": "string",
+          "enum": [
+            "serial-spine",
+            "parallel-content",
+            "parallel-scene",
+            "queued-asset",
+            "serial-integration"
+          ]
+        },
+        "dependsOn": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "inputs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ioRef"
+          }
+        },
+        "outputs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ioRef"
+          }
+        },
+        "idempotencyKey": {
+          "type": "string",
+          "minLength": 16,
+          "maxLength": 200,
+          "description": "建议为 sha256(canonical_json(chapterId, taskType, targetId, outlineVersion, bibleVersion, mapVersion, specVersion, pipelineVersion))。重试必须复用同一个键。"
+        },
+        "retry": {
+          "$ref": "#/$defs/retry"
+        },
+        "timeoutSeconds": {
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 7200
+        },
+        "acceptanceChecks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/acceptanceCheck"
+          }
+        },
+        "failurePolicy": {
+          "$ref": "#/$defs/failurePolicy"
+        },
+        "assignee": {
+          "$ref": "#/$defs/assignee"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "ready",
+            "running",
+            "succeeded",
+            "failed-retryable",
+            "failed-terminal",
+            "blocked",
+            "skipped",
+            "stale",
+            "cancelled"
+          ]
+        },
+        "priority": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "metadata": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "maxLength": 300
+          }
+        }
+      }
+    },
+    "ioRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "ref"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "chapter-spec",
+            "island-brief",
+            "world-spec",
+            "asset-manifest",
+            "audio-manifest",
+            "task-graph",
+            "validation-report",
+            "qa-report",
+            "scene-bundle",
+            "screenshot",
+            "metric",
+            "human-approval",
+            "artifact"
+          ]
+        },
+        "ref": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400
+        },
+        "required": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "retry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "strategy",
+        "maxAttempts",
+        "backoffSeconds",
+        "regenerateOn"
+      ],
+      "properties": {
+        "strategy": {
+          "type": "string",
+          "enum": [
+            "none",
+            "immediate",
+            "exponential-backoff",
+            "bounded-regenerate",
+            "manual"
+          ]
+        },
+        "maxAttempts": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "backoffSeconds": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 3600
+        },
+        "regenerateOn": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/failureCode"
+          }
+        }
+      }
+    },
+    "acceptanceCheck": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "required",
+        "description"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "$ref": "#/$defs/checkType"
+        },
+        "required": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "threshold": {
+          "type": "number"
+        }
+      }
+    },
+    "failurePolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "onRetryable",
+        "onTerminal",
+        "producesGap"
+      ],
+      "properties": {
+        "onRetryable": {
+          "type": "string",
+          "enum": [
+            "retry-same-key",
+            "retry-with-backoff",
+            "pause-and-ask",
+            "skip-and-continue"
+          ]
+        },
+        "onTerminal": {
+          "type": "string",
+          "enum": [
+            "mark-gap",
+            "block-dependents",
+            "ask-human",
+            "fallback-placeholder"
+          ]
+        },
+        "producesGap": {
+          "type": "boolean"
+        },
+        "gapSeverity": {
+          "type": "string",
+          "enum": [
+            "blocking",
+            "degraded",
+            "cosmetic"
+          ]
+        }
+      }
+    },
+    "assignee": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "role"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "agent",
+            "service",
+            "human"
+          ]
+        },
+        "role": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "model": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "skill": {
+          "type": "string",
+          "maxLength": 120
+        }
+      }
+    },
+    "edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "from",
+        "to",
+        "type",
+        "required"
+      ],
+      "properties": {
+        "from": {
+          "$ref": "#/$defs/id"
+        },
+        "to": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "data",
+            "control",
+            "gate"
+          ]
+        },
+        "required": {
+          "type": "boolean"
+        },
+        "label": {
+          "type": "string",
+          "maxLength": 120
+        }
+      }
+    },
+    "policies": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "maxConcurrency",
+        "rateLimits",
+        "gapHandling",
+        "versioning",
+        "humanGates",
+        "costLimits",
+        "observability"
+      ],
+      "properties": {
+        "maxConcurrency": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "llm",
+            "scene",
+            "asset",
+            "browser"
+          ],
+          "properties": {
+            "llm": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 64
+            },
+            "scene": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16
+            },
+            "asset": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16
+            },
+            "browser": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 8
+            }
+          }
+        },
+        "rateLimits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "provider",
+              "requestsPerMinute",
+              "burst"
+            ],
+            "properties": {
+              "provider": {
+                "type": "string",
+                "maxLength": 60
+              },
+              "requestsPerMinute": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "burst": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        },
+        "gapHandling": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "allowCompileWithGaps",
+            "placeholderAsset",
+            "reportGaps"
+          ],
+          "properties": {
+            "allowCompileWithGaps": {
+              "type": "boolean"
+            },
+            "placeholderAsset": {
+              "type": "boolean"
+            },
+            "reportGaps": {
+              "type": "boolean"
+            },
+            "blockReleaseOn": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "blocking",
+                  "degraded",
+                  "cosmetic"
+                ]
+              }
+            }
+          }
+        },
+        "versioning": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "freezeOn",
+            "invalidateOn"
+          ],
+          "properties": {
+            "freezeOn": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "outline-approved",
+                  "bible-approved",
+                  "map-approved",
+                  "blockout-approved"
+                ]
+              }
+            },
+            "invalidateOn": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "outline-change",
+                  "bible-change",
+                  "map-change",
+                  "asset-contract-change",
+                  "pipeline-change",
+                  "schema-change"
+                ]
+              }
+            }
+          }
+        },
+        "humanGates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "gate",
+              "required",
+              "approverRole"
+            ],
+            "properties": {
+              "gate": {
+                "type": "string",
+                "enum": [
+                  "G0-brief",
+                  "G1-outline",
+                  "G2-map",
+                  "G3-blockout",
+                  "G4-island-acceptance",
+                  "G5-integration",
+                  "G6-release"
+                ]
+              },
+              "required": {
+                "type": "boolean"
+              },
+              "approverRole": {
+                "type": "string",
+                "maxLength": 80
+              }
+            }
+          }
+        },
+        "costLimits": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "maxUsd",
+            "maxTokens",
+            "maxAssets",
+            "maxRegenerationsPerNode"
+          ],
+          "properties": {
+            "maxUsd": {
+              "type": "number",
+              "minimum": 0
+            },
+            "maxTokens": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "maxAssets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "maxRegenerationsPerNode": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "observability": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "trace",
+            "logLevel",
+            "metrics"
+          ],
+          "properties": {
+            "trace": {
+              "type": "boolean"
+            },
+            "logLevel": {
+              "type": "string",
+              "enum": [
+                "debug",
+                "info",
+                "warn",
+                "error"
+              ]
+            },
+            "metrics": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "latency",
+                  "token-usage",
+                  "cost",
+                  "retry-count",
+                  "gap-count",
+                  "asset-cache-hit-rate",
+                  "scene-draw-calls",
+                  "scene-triangles",
+                  "qa-pass-rate"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "worldId": "world.physics.mechanics",
+  "courseId": "course.university-physics",
+  "chapterId": "chap.newton-laws",
+  "generatedAt": "2026-12-06T03:31:32.603Z",
+  "command": "node architecture/world-generation/tools/generate-world.mjs --learning-design world-design-app/data/learning-design-tests/newton-laws/design.json --game-design world-design-app/data/game-design-tests/newton-laws/design.json --use-llm --seed 1337",
+  "stages": [
+    {
+      "name": "load-sources",
+      "elapsedMs": 0.7,
+      "status": "ok"
+    },
+    {
+      "name": "world-brief",
+      "elapsedMs": 27.2,
+      "status": "ok"
+    },
+    {
+      "name": "semantic-plan",
+      "elapsedMs": 0.1,
+      "status": "ok"
+    },
+    {
+      "name": "layout-solve",
+      "elapsedMs": 0.8,
+      "status": "ok"
+    },
+    {
+      "name": "assemble-spec",
+      "elapsedMs": 0.9,
+      "status": "ok"
+    },
+    {
+      "name": "asset-select",
+      "elapsedMs": 102.6,
+      "status": "ok"
+    },
+    {
+      "name": "compile-bundle",
+      "elapsedMs": 92.9,
+      "status": "ok"
+    },
+    {
+      "name": "validate",
+      "elapsedMs": 148.3,
+      "status": "ok"
+    }
+  ],
+  "counts": {
+    "regions": 2,
+    "interiors": 1,
+    "buildings": 1,
+    "paths": 1,
+    "npcs": 1,
+    "quests": 1,
+    "activities": 2,
+    "interactables": 2,
+    "portals": 2,
+    "landmarks": 1,
+    "assetReferences": 20,
+    "missingAssets": 0,
+    "learningMappings": 1,
+    "assessmentPlan": 1
+  },
+  "objectiveCoverage": [
+    {
+      "objectiveId": "goal.1",
+      "title": "给定一个含水平面或斜向拉力的简单运动情境，学生能画出研究对象受力图、求出合外力并应用F_net=ma预测加速度大小和方向，达到受力对象不混、方向与单位正确、预测",
+      "covered": true,
+      "chapterId": "chap.newton-laws",
+      "questIds": [
+        "quest.q1.force-motion"
+      ],
+      "activityIds": [
+        "act.01.force-assembly",
+        "act.02.motion-sort"
+      ],
+      "assessmentId": "assess.goal-1",
+      "status": "base-mapping",
+      "reason": "基础章节已绑定映射"
+    },
+    {
+      "objectiveId": "goal.2",
+      "title": "给定电梯、体重秤或相连小车等复合情境，学生能选择系统边界、区分内力与外力、标出相互作用力对，并用牛顿第二、第三定律预测或解释加速度/示数变化，达到系统选择与力的",
+      "covered": false,
+      "chapterId": "chap.newton-laws-2",
+      "questIds": [],
+      "activityIds": [],
+      "assessmentId": null,
+      "status": "planned-in-patch",
+      "reason": "由第二章节 append-only 补丁绑定"
+    }
+  ],
+  "validator": {
+    "ok": true,
+    "exitCode": 0,
+    "bundleMode": true,
+    "errors": [],
+    "warnings": []
+  },
+  "assetExporter": {
+    "status": "exporter",
+    "summary": {
+      "worldId": "world.physics.mechanics",
+      "source": "world-spec",
+      "referenced": 20,
+      "exported": 20,
+      "copy": false,
+      "copied": 0,
+      "skippedIdentical": 0,
+      "overwritten": 0,
+      "bytesCopied": 0,
+      "elapsedMs": 15.91,
+      "out": "G:\\组件测试\\architecture\\world-generation\\build\\world.physics.mechanics\\asset-manifest.json"
+    },
+    "reason": null
+  },
+  "tokenLedger": {
+    "path": "architecture/world-generation/build/token-usage.jsonl",
+    "lines": 1,
+    "summary": {
+      "llm": {
+        "prompt": 0,
+        "completion": 0,
+        "total": 0,
+        "calls": 0
+      },
+      "deterministic": 0,
+      "blocked": 1
+    }
+  },
+  "semanticSource": "ld-design.json",
+  "seed": 1337,
+  "status": "PASS",
+  "unresolved": [],
+  "patch": {
+    "patchId": "patch.002.system-diagnosis",
+    "path": "architecture/world-generation/build/world.physics.mechanics/patches/patch.002.system-diagnosis.json",
+    "operations": 13
+  }
+}

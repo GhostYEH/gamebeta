@@ -1,0 +1,330 @@
+{
+  "ok": true,
+  "worldId": "world.topic-57b47f1d-6496-4917-af4c-1c44539d6c23",
+  "courseId": "course.topic-57b47f1d-6496-4917-af4c-1c44539d6c23",
+  "chapterId": "chap.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.1",
+  "templateId": "tpl.academy",
+  "mode": "new",
+  "geometry": {
+    "geometryInvariant": true,
+    "comparedFieldCount": 3143,
+    "differences": []
+  },
+  "teaching": {
+    "agents": [
+      {
+        "id": "director",
+        "label": "课程导演",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3250
+      },
+      {
+        "id": "teacher",
+        "label": "主讲教师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1846
+      },
+      {
+        "id": "check",
+        "label": "随堂测验员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1473
+      },
+      {
+        "id": "visual",
+        "label": "演示设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2802
+      },
+      {
+        "id": "game",
+        "label": "游戏设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2176
+      },
+      {
+        "id": "stations",
+        "label": "地图任务设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2027,
+        "expected": 3,
+        "accepted": 3
+      },
+      {
+        "id": "narrator",
+        "label": "对话导师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2978,
+        "expected": 3,
+        "accepted": 3
+      },
+      {
+        "id": "lab",
+        "label": "探究设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2433
+      },
+      {
+        "id": "work",
+        "label": "成果任务设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1533
+      },
+      {
+        "id": "coach",
+        "label": "迁移教练",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2634
+      },
+      {
+        "id": "expedition",
+        "label": "群岛向导",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1275
+      },
+      {
+        "id": "review",
+        "label": "课堂审校员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 753
+      },
+      {
+        "id": "work-audit",
+        "label": "独立解题员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1321
+      },
+      {
+        "id": "activity",
+        "label": "课堂玩法编排 · 补上关键一步",
+        "status": "local",
+        "attempts": 0
+      }
+    ],
+    "studio": {
+      "frames": 4,
+      "quizzes": 2,
+      "lab": "有云是否一定下雨：三组因果推演比较",
+      "cards": 4
+    },
+    "lessonCount": 2,
+    "source": "model",
+    "mainLesson": {
+      "title": "云为什么会下雨：从上升、降温到雨滴落下",
+      "practice": "classification",
+      "model": null
+    },
+    "experiments": []
+  },
+  "mapDesign": {
+    "source": "world-shell",
+    "fixed": true,
+    "shellId": "shell.hewang",
+    "shellHash": "b11dae6c9441880df2412fb1898a15f1fda008f37c37c2e4876f726ebc27e45b",
+    "roadKit": "islands",
+    "paths": 37,
+    "roadTiles": 0,
+    "route": "先在雪山观测岛 · 气象观测站与「气象员·云」按 E 对话。去气象观测站看看。把每条线索分到你认为合适的一栏，想想为什么。回来跟我说说你的发现吧。",
+    "sites": [
+      {
+        "role": "entry",
+        "name": "引导员·阿禾"
+      },
+      {
+        "role": "practice",
+        "name": "雪山观测岛 · 气象观测站"
+      },
+      {
+        "role": "review",
+        "name": "自然森林岛 · 水文实验台"
+      }
+    ],
+    "itinerary": [
+      {
+        "lessonId": "lesson.generated",
+        "questId": "quest.academy.arrival",
+        "title": "云为什么会下雨：从上升、降温到雨滴落下",
+        "teacher": "气象员·云",
+        "npcId": "npc.anchor.snow.meteorologist",
+        "facilityId": "facility.21.weather-station",
+        "mission": "分清条件和结果",
+        "question": "同一团空气往上走时，为什么会越来越凉？",
+        "start": "雪山观测岛 · 气象观测站",
+        "location": "雪山观测岛 · 气象观测站",
+        "activityId": "act.academy.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "knowledgePointIds": [
+          "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+          "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2"
+        ]
+      },
+      {
+        "lessonId": "lesson.study.001",
+        "questId": "quest.discovery.1",
+        "title": "另一条线索 · 云滴长大后才能落为雨",
+        "teacher": "水文研究员·溪",
+        "npcId": "npc.anchor.hydrology.researcher",
+        "facilityId": "facility.16.hydrology-bench",
+        "mission": "分清条件和结果",
+        "question": "水汽到了什么状态才会聚成云滴？",
+        "start": "自然森林岛 · 水文实验台",
+        "location": "自然森林岛 · 水文实验台",
+        "activityId": "act.discovery.1",
+        "evidenceId": "ev.discovery.1",
+        "knowledgePointIds": [
+          "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3"
+        ]
+      }
+    ]
+  },
+  "templateSourceSha256": {
+    "before": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "after": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "unchanged": true
+  },
+  "manifestStep": "exporter",
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+        "title": "空气上升减少自身承压",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.academy.a",
+        "activityId": "act.academy.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.1",
+        "regionId": "island.snow",
+        "interactableId": "int.facility.21.weather-station"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+        "title": "降温使水汽达到饱和并凝结",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.academy.a",
+        "activityId": "act.academy.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.1",
+        "regionId": "island.snow",
+        "interactableId": "int.facility.21.weather-station"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3",
+        "title": "云滴长大后才能落为雨",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.academy.climax",
+        "activityId": "act.discovery.1",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-climax",
+        "evidenceId": "ev.discovery.1",
+        "chapterId": "chap.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.1",
+        "regionId": "island.nature",
+        "interactableId": "int.facility.16.hydrology-bench"
+      }
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "errorsList": []
+  },
+  "stages": [
+    {
+      "name": "template-select",
+      "status": "done",
+      "ms": 7,
+      "cached": false
+    },
+    {
+      "name": "game-design",
+      "status": "done",
+      "ms": 6,
+      "cached": false
+    },
+    {
+      "name": "specialize",
+      "status": "done",
+      "ms": 6,
+      "cached": false
+    },
+    {
+      "name": "bind-knowledge",
+      "status": "done",
+      "ms": 2,
+      "cached": false
+    },
+    {
+      "name": "map-design",
+      "status": "done",
+      "ms": 16,
+      "cached": false
+    },
+    {
+      "name": "asset-manifest",
+      "status": "done",
+      "ms": 246,
+      "cached": false
+    },
+    {
+      "name": "compile-bundle",
+      "status": "done",
+      "ms": 122,
+      "cached": false
+    },
+    {
+      "name": "validate",
+      "status": "done",
+      "ms": 75,
+      "cached": false
+    }
+  ],
+  "llmUsed": false,
+  "tokenEntries": [
+    {
+      "generationStage": "map-design",
+      "status": "deterministic",
+      "inputTokens": "unavailable",
+      "outputTokens": "unavailable"
+    }
+  ]
+}

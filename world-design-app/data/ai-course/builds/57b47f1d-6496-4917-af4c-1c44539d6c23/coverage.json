@@ -1,0 +1,52 @@
+{
+  "total": 3,
+  "bound": 3,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+      "title": "空气上升减少自身承压",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.1",
+      "regionId": "island.snow",
+      "interactableId": "int.facility.21.weather-station"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+      "title": "降温使水汽达到饱和并凝结",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.1",
+      "regionId": "island.snow",
+      "interactableId": "int.facility.21.weather-station"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3",
+      "title": "云滴长大后才能落为雨",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.academy.climax",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.discovery.1",
+      "chapterId": "chap.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.1",
+      "regionId": "island.nature",
+      "interactableId": "int.facility.16.hydrology-bench"
+    }
+  ]
+}

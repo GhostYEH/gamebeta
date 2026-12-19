@@ -1,0 +1,28 @@
+{
+  "sceneDesignId": "sd-311c5d46446a",
+  "grammar": "archive",
+  "biome": "historical",
+  "focal": "diagram-board",
+  "focalTitle": "多因素机制链板：工业革命先发解释",
+  "generationMode": "llm",
+  "model": "deepseek-v4.1-flash",
+  "quality": "review",
+  "validation": "review",
+  "counts": {
+    "entities": 16,
+    "interactive": 6,
+    "props": 3,
+    "ambientEntities": 1,
+    "assets": 13
+  },
+  "blockout": "allowed-after-blockout",
+  "route": [
+    "scene.obj.task-1.target.1",
+    "scene.obj.task-2.target.1",
+    "scene.obj.task-2.target.2",
+    "scene.obj.task-3.target.1",
+    "scene.obj.task-3.tool.2",
+    "scene.obj.task-4.target.1"
+  ],
+  "elapsedMs": 25315
+}

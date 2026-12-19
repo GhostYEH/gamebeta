@@ -1,0 +1,556 @@
+{
+  "gameDesignVersion": "1.0",
+  "contract": "game-design",
+  "gameDesignId": "gd-087d71194fce",
+  "learningDesignRef": {
+    "designId": "ld-5d7353954be4",
+    "designVersion": "1.0",
+    "contract": "learning-design",
+    "planVersion": 2,
+    "planProvided": false
+  },
+  "basicInformation": {
+    "subject": "物理学",
+    "subjectArea": "natural-science",
+    "topic": "摆长如何影响单摆周期",
+    "targetAudience": "终身学习者",
+    "audienceCode": "lifelong",
+    "difficulty": 3,
+    "estimatedDuration": 20,
+    "language": "zh-CN"
+  },
+  "gameSetting": {
+    "gameTitle": "摆长如何影响单摆周期：证据任务",
+    "narrative": "你进入一个围绕“摆长如何影响单摆周期”搭建的任务空间。这里不要求背下所有结论，而是要求你观察、操作并提交可核对的学习证据；每完成一个任务，场景会记录你真正做成的事情。",
+    "theme": "概念与证据",
+    "worldContext": "一座由知识点表征、证据卡和可操作对象组成的语义工作空间；场景只负责摆放对象，不替学生给出答案。"
+  },
+  "missions": [
+    {
+      "missionId": "mission.1",
+      "title": "摆长如何影响单摆周期：证据任务",
+      "description": "按学习目标完成一组可观察任务，并提交能支持判断的证据。",
+      "relatedObjectives": [
+        "goal.1"
+      ],
+      "completionCondition": "完成本任务链的全部任务并提交证据。",
+      "completionRule": {
+        "type": "all-tasks",
+        "taskIds": [
+          "task.1"
+        ],
+        "minTasks": 1
+      },
+      "levelIds": [
+        "level.1"
+      ],
+      "taskIds": [
+        "task.1"
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "levelId": "level.1",
+      "missionId": "mission.1",
+      "sequence": 1,
+      "title": "对照教材原文",
+      "relatedKnowledgePoints": [
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1",
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t2",
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t3"
+      ],
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "difficulty": 3,
+      "unlockCondition": "进入任务空间即可开始",
+      "unlockRule": {
+        "type": "start",
+        "refs": []
+      },
+      "taskIds": [
+        "task.1"
+      ]
+    }
+  ],
+  "gameTasks": [
+    {
+      "taskId": "task.1",
+      "levelId": "level.1",
+      "missionId": "mission.1",
+      "sequence": 1,
+      "taskType": "exploration",
+      "mode": "exploration",
+      "description": "围绕“对照教材原文”，先探索发现，记录你的判断依据并提交可核对证据。",
+      "relatedKnowledgePoints": [
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1",
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t2",
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t3"
+      ],
+      "objectiveId": "goal.1",
+      "misconceptionIds": [
+        "goal.1.m1"
+      ],
+      "assessmentId": "ab.goal.1",
+      "requiredActions": [
+        "observe",
+        "inspect",
+        "select"
+      ],
+      "expectedResult": "提交能说明「单摆周期公式中摆长的位置」的课堂答题记录。",
+      "validationRule": {
+        "validatorId": "submit.payload",
+        "rule": "visitedObjectIds 覆盖任务要求的最少对象；observation 必须引用一个可观察特征，并说明它如何支持或修正判断。",
+        "evidenceFields": [
+          "visitedObjectIds",
+          "observation"
+        ]
+      },
+      "successFeedback": "证据已记录，任务完成。",
+      "failureFeedback": "先对照关键概念，定位失败发生在哪一步，再重试。",
+      "interaction": {
+        "interactionType": "exploration",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "visitedObjectIds",
+            "observation"
+          ],
+          "properties": {
+            "visitedObjectIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "minItems": 1,
+              "maxItems": 8
+            },
+            "observation": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 500
+            }
+          }
+        },
+        "action": "observe",
+        "actions": [
+          "observe",
+          "inspect",
+          "select"
+        ],
+        "submitAction": "submit",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.1",
+        "evidenceFields": [
+          "visitedObjectIds",
+          "observation"
+        ]
+      },
+      "execution": {
+        "status": "planned",
+        "validator": {
+          "id": "submit.payload",
+          "status": "planned",
+          "owner": "集成阶段（提交校验运行时）",
+          "entry": "game-vite/src/activities/submit-validate.ts"
+        },
+        "note": "合同已定义，运行时尚无执行器；不得标记为可玩。"
+      }
+    }
+  ],
+  "gameObjects": [
+    {
+      "objectId": "obj.kp.course-topic-bbe66a46-6169-4552-815d-d90",
+      "label": "单摆周期公式中摆长的位置",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1",
+      "objectiveId": "goal.1",
+      "interactionId": "task.1",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "instrument",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.kp.course-topic-bbe66a46-6169-4552-815d-d90",
+      "label": "摆长影响周期的实验探究方法",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t2",
+      "objectiveId": "goal.1",
+      "interactionId": "task.1",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "device",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.kp.course-topic-bbe66a46-6169-4552-815d-d90",
+      "label": "摆长与周期关系的适用条件",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t3",
+      "objectiveId": "goal.1",
+      "interactionId": "task.1",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "board",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.task-1.target.1",
+      "label": "目标对象：单摆周期公式中摆长的位置",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1",
+      "objectiveId": "goal.1",
+      "interactionId": "task.1",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.task-1.evidence.2",
+      "label": "证据材料：摆长影响周期的实验探究方法",
+      "semanticRole": "evidence",
+      "relatedConceptId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t2",
+      "objectiveId": "goal.1",
+      "interactionId": "task.1",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "document",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    }
+  ],
+  "rewards": [
+    {
+      "rewardId": "reward.1",
+      "rewardType": "insight",
+      "rewardCondition": {
+        "type": "misconception-repaired",
+        "taskId": "task.1",
+        "evidenceFields": [
+          "visitedObjectIds",
+          "observation"
+        ]
+      },
+      "rewardValue": "解锁提示：单摆周期公式中摆长的位置",
+      "relatedTaskId": "task.1",
+      "objectiveId": "goal.1"
+    }
+  ],
+  "mechanicPlan": [
+    {
+      "objectiveId": "goal.1",
+      "modes": [
+        "exploration"
+      ],
+      "mechanicIds": [
+        "exploration"
+      ],
+      "rationale": "依据目标“对照教材原文”的认知层级和可提交证据，选择exploration任务。"
+    }
+  ],
+  "sceneInterface": {
+    "objects": [
+      {
+        "objectId": "obj.kp.course-topic-bbe66a46-6169-4552-815d-d90",
+        "conceptId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1",
+        "objectiveId": "goal.1",
+        "interactionId": "task.1",
+        "semanticRole": "representation",
+        "assetCategory": "instrument",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.kp.course-topic-bbe66a46-6169-4552-815d-d90",
+        "conceptId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t2",
+        "objectiveId": "goal.1",
+        "interactionId": "task.1",
+        "semanticRole": "representation",
+        "assetCategory": "device",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.kp.course-topic-bbe66a46-6169-4552-815d-d90",
+        "conceptId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t3",
+        "objectiveId": "goal.1",
+        "interactionId": "task.1",
+        "semanticRole": "representation",
+        "assetCategory": "board",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.task-1.target.1",
+        "conceptId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1",
+        "objectiveId": "goal.1",
+        "interactionId": "task.1",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.task-1.evidence.2",
+        "conceptId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t2",
+        "objectiveId": "goal.1",
+        "interactionId": "task.1",
+        "semanticRole": "evidence",
+        "assetCategory": "document",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      }
+    ]
+  },
+  "interactionInterface": {
+    "tasks": [
+      {
+        "taskId": "task.1",
+        "interactionType": "exploration",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "visitedObjectIds",
+            "observation"
+          ],
+          "properties": {
+            "visitedObjectIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "minItems": 1,
+              "maxItems": 8
+            },
+            "observation": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 500
+            }
+          }
+        },
+        "action": "observe",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.1"
+      }
+    ]
+  },
+  "quality": {
+    "ok": false,
+    "status": "fail",
+    "errors": [
+      {
+        "code": "duplicate-object-id",
+        "message": "objectId 重复",
+        "ref": ""
+      },
+      {
+        "code": "scene-object-mismatch",
+        "message": "obj.kp.course-topic-bbe66a46-6169-4552-815d-d90 的场景投影与设计对象不一致",
+        "ref": "obj.kp.course-topic-bbe66a46-6169-4552-815d-d90"
+      },
+      {
+        "code": "scene-object-mismatch",
+        "message": "obj.kp.course-topic-bbe66a46-6169-4552-815d-d90 的场景投影与设计对象不一致",
+        "ref": "obj.kp.course-topic-bbe66a46-6169-4552-815d-d90"
+      }
+    ],
+    "warnings": [
+      {
+        "code": "misconceptions-unused",
+        "message": "2 条误解中只有 1 条进入任务",
+        "ref": ""
+      },
+      {
+        "code": "all-planned",
+        "message": "当前所有任务都没有可用执行器，全部标记为 planned/unsupported",
+        "ref": ""
+      }
+    ],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "gd-087d71194fce"
+      },
+      {
+        "id": "learningDesign.ref",
+        "status": "pass",
+        "detail": "引用了 ld-5d7353954be4"
+      },
+      {
+        "id": "objectives.coverage",
+        "status": "pass",
+        "detail": "1 个目标均被覆盖"
+      },
+      {
+        "id": "knowledge.coverage",
+        "status": "pass",
+        "detail": "3/3 个知识点进入游戏层"
+      },
+      {
+        "id": "missions.integrity",
+        "status": "pass",
+        "detail": "1 条任务链引用完整"
+      },
+      {
+        "id": "levels.integrity",
+        "status": "pass",
+        "detail": "1 个关卡顺序与解锁链完整"
+      },
+      {
+        "id": "tasks.refs",
+        "status": "pass",
+        "detail": "1 个任务引用完整"
+      },
+      {
+        "id": "tasks.execution",
+        "status": "pass",
+        "detail": "1 个任务有机器可读 interaction"
+      },
+      {
+        "id": "mechanics.fit",
+        "status": "pass",
+        "detail": "1 个任务的机制、模式、动作匹配"
+      },
+      {
+        "id": "mechanics.cognitive-fit",
+        "status": "pass",
+        "detail": "任务机制与目标认知层级匹配"
+      },
+      {
+        "id": "mechanics.procedural-fit",
+        "status": "pass",
+        "detail": "程序性/过程性目标包含真实操作任务"
+      },
+      {
+        "id": "mechanics.diversity",
+        "status": "pass",
+        "detail": "机制：exploration"
+      },
+      {
+        "id": "objects.scene",
+        "status": "fail",
+        "detail": "5 个语义对象引用完整"
+      },
+      {
+        "id": "rewards.tied",
+        "status": "pass",
+        "detail": "1 个奖励均绑定学习行为"
+      },
+      {
+        "id": "feedback.refs",
+        "status": "pass",
+        "detail": "反馈引用完整"
+      },
+      {
+        "id": "interaction.schema",
+        "status": "pass",
+        "detail": "交互合同字段齐全"
+      },
+      {
+        "id": "scene.interface",
+        "status": "fail",
+        "detail": "5 个场景语义引用一致"
+      },
+      {
+        "id": "interaction.interface",
+        "status": "pass",
+        "detail": "1 个交互任务投影一致"
+      },
+      {
+        "id": "tasks.nontrivial",
+        "status": "pass",
+        "detail": "任务描述、结果和反馈均非空"
+      },
+      {
+        "id": "modes.valid",
+        "status": "pass",
+        "detail": "模式：exploration"
+      },
+      {
+        "id": "misconceptions.coverage",
+        "status": "pass",
+        "detail": "1/2 条误解被任务使用"
+      },
+      {
+        "id": "execution.honesty",
+        "status": "pass",
+        "detail": "可玩 0 个，合同态 1 个"
+      }
+    ],
+    "stats": {
+      "objectives": 1,
+      "levels": 1,
+      "tasks": 1,
+      "objects": 5,
+      "rewards": 1,
+      "modes": [
+        "exploration"
+      ],
+      "taskTypes": [
+        "exploration"
+      ],
+      "playableTasks": 0,
+      "plannedTasks": 1,
+      "unsupportedTasks": 0,
+      "misconceptionCoverage": 0.5
+    }
+  },
+  "provenance": {
+    "generatedAt": "2026-12-13T08:25:08.076Z",
+    "model": "unknown",
+    "sourceDesignId": "ld-5d7353954be4",
+    "planVersion": 2,
+    "generationMode": "fallback",
+    "attempts": 1,
+    "usage": {}
+  },
+  "compatibility": {
+    "learningDesignVersion": "1.0",
+    "learningDesignContract": "learning-design",
+    "planVersion": 2,
+    "idSchemes": {
+      "mission": "mission.N",
+      "level": "level.N",
+      "task": "task.N",
+      "object": "obj.*",
+      "reward": "reward.N"
+    }
+  }
+}

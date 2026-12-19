@@ -1,0 +1,1292 @@
+{
+  "selected": "tpl.nexus",
+  "scores": [
+    {
+      "templateId": "tpl.nexus",
+      "total": 0.915,
+      "dimensions": {
+        "subjectFit": 1,
+        "activityFit": 0.95,
+        "experimentNeed": 0.7,
+        "spatialExpression": 1,
+        "interactionFit": 0.75,
+        "capacityFit": 1,
+        "assetAvailability": 1
+      },
+      "notes": [
+        "subjectArea=computer-science → 标签 [computer-science]；模板主题域 [computer-science/mathematics/interdisciplinary/engineering]",
+        "活动信号命中：实验 0、观测 0、制作 0、算法 3、叙事 0、论辩 0",
+        "实验实践需求强度=0.00；模板实验适配=0.30"
+      ],
+      "slots": [
+        {
+          "key": "slot-a",
+          "slotId": "slot.nexus.a",
+          "label": "结构接口槽",
+          "kind": "structure",
+          "accepts": [
+            "structure",
+            "relation",
+            "argument"
+          ],
+          "purpose": "承载结构、接口、依赖、抽象层级型知识点。",
+          "regionId": "region.nexus.terminal-hall",
+          "position": [
+            -30,
+            0,
+            26
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.nexus.slot.slot-a",
+          "status": "empty",
+          "probe": {
+            "prompt": "终端厅最适合先接入哪类知识？",
+            "options": [
+              "结构拆分与接口定义",
+              "高温反应",
+              "历史年代"
+            ],
+            "answer": 0,
+            "success": "结构接口槽已点亮：这里接受可拆分、可连接的结构知识。",
+            "failure": "终端厅关心结构、接口与抽象关系。"
+          },
+          "extensions": {
+            "templateId": "tpl.nexus",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-b",
+          "slotId": "slot.nexus.b",
+          "label": "算法流程槽",
+          "kind": "algorithm",
+          "accepts": [
+            "process",
+            "procedure",
+            "parameter"
+          ],
+          "purpose": "承载算法、状态、流程、复杂度与资源型知识点。",
+          "regionId": "region.nexus.server-bay",
+          "position": [
+            30,
+            0,
+            26
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.nexus.slot.slot-b",
+          "status": "empty",
+          "probe": {
+            "prompt": "服务器舱最适合训练什么？",
+            "options": [
+              "算法流程与状态追踪",
+              "合唱排练",
+              "文物修复"
+            ],
+            "answer": 0,
+            "success": "算法流程槽已点亮：这里接受可执行、可追踪的流程。",
+            "failure": "服务器舱训练算法、状态与资源约束。"
+          },
+          "extensions": {
+            "templateId": "tpl.nexus",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-c",
+          "slotId": "slot.nexus.c",
+          "label": "网络因果槽",
+          "kind": "graph",
+          "accepts": [
+            "relation",
+            "structure",
+            "process",
+            "argument"
+          ],
+          "purpose": "承载图、网络、因果、系统与依赖型知识点。",
+          "regionId": "region.nexus.data-fall",
+          "position": [
+            0,
+            0,
+            -6
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.nexus.slot.slot-c",
+          "status": "empty",
+          "probe": {
+            "prompt": "数据瀑布最适合观察什么？",
+            "options": [
+              "节点之间的连接与因果",
+              "材料的硬度",
+              "色彩的冷暖"
+            ],
+            "answer": 0,
+            "success": "网络因果槽已点亮：这里接受节点、边与因果链。",
+            "failure": "数据瀑布展示的是连接、流向与因果。"
+          },
+          "extensions": {
+            "templateId": "tpl.nexus",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-climax",
+          "slotId": "slot.nexus.climax",
+          "label": "综合校准槽",
+          "kind": "synthesis",
+          "accepts": [
+            "any"
+          ],
+          "purpose": "章节终审；要求前三槽全部点亮后，综合调用结构、算法与网络知识。",
+          "regionId": "region.nexus.root-core",
+          "position": [
+            0,
+            0,
+            -28
+          ],
+          "capacity": 1,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.nexus.slot.slot-climax",
+          "status": "empty",
+          "probe": {
+            "prompt": "根节点核心在什么条件下开放？",
+            "options": [
+              "三处节点槽全部点亮",
+              "与接口守卫对话一次",
+              "进入终端厅即可"
+            ],
+            "answer": 0,
+            "success": "模板校准完成：数字抽象枢纽已准备好接入第一门计算课程。",
+            "failure": "根节点只认完整的拓扑链。"
+          },
+          "extensions": {
+            "templateId": "tpl.nexus",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        }
+      ],
+      "totalCapacity": 7
+    },
+    {
+      "templateId": "tpl.academy",
+      "total": 0.5898,
+      "dimensions": {
+        "subjectFit": 0.5,
+        "activityFit": 0.4,
+        "experimentNeed": 0.75,
+        "spatialExpression": 0.3,
+        "interactionFit": 0.43333333333333335,
+        "capacityFit": 1,
+        "assetAvailability": 1
+      },
+      "notes": [
+        "subjectArea=computer-science → 标签 [computer-science]；模板主题域 [mathematics/language-literature/law-politics/business-economics/education-psychology/humanities-history/other]",
+        "活动信号命中：实验 0、观测 0、制作 0、算法 3、叙事 0、论辩 0",
+        "实验实践需求强度=0.00；模板实验适配=0.25"
+      ],
+      "slots": [
+        {
+          "key": "slot-a",
+          "slotId": "slot.academy.a",
+          "label": "档案知识槽",
+          "kind": "archive",
+          "accepts": [
+            "memory",
+            "argument",
+            "structure"
+          ],
+          "purpose": "承载术语、时间线、分类、证据链等记忆/论证型知识点。",
+          "regionId": "region.academy.library-court",
+          "position": [
+            -30,
+            0,
+            20
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.academy.slot.slot-a",
+          "status": "empty",
+          "probe": {
+            "prompt": "图书馆前庭最适合先接入哪类学习活动？",
+            "options": [
+              "查阅资料并整理证据",
+              "高温材料烧结",
+              "机械零件拆装"
+            ],
+            "answer": 0,
+            "success": "档案知识槽已点亮：这里接受可检索、可引用的知识。",
+            "failure": "再想想：图书馆的核心动作是查阅与证据整理。"
+          },
+          "extensions": {
+            "templateId": "tpl.academy",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-b",
+          "slotId": "slot.academy.b",
+          "label": "实验知识槽",
+          "kind": "experiment",
+          "accepts": [
+            "relation",
+            "parameter",
+            "process",
+            "procedure"
+          ],
+          "purpose": "承载变量、映射、流程与可重复实验型知识点。",
+          "regionId": "region.academy.research-court",
+          "position": [
+            30,
+            0,
+            20
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.academy.slot.slot-b",
+          "status": "empty",
+          "probe": {
+            "prompt": "研究中心前庭最需要哪种空间能力？",
+            "options": [
+              "调参数并对照结果",
+              "陈列历史旗帜",
+              "举办大型演出"
+            ],
+            "answer": 0,
+            "success": "实验知识槽已点亮：这里接受可调参、可复现的知识。",
+            "failure": "研究中心的关键是变量与对照，不是陈列。"
+          },
+          "extensions": {
+            "templateId": "tpl.academy",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-c",
+          "slotId": "slot.academy.c",
+          "label": "论辩知识槽",
+          "kind": "discourse",
+          "accepts": [
+            "argument",
+            "affect",
+            "metacognition"
+          ],
+          "purpose": "承载前提-推理-反驳、立场与反思型知识点。",
+          "regionId": "region.academy.open-lecture",
+          "position": [
+            0,
+            0,
+            -8
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.academy.slot.slot-c",
+          "status": "empty",
+          "probe": {
+            "prompt": "露天讲堂最适合承载什么？",
+            "options": [
+              "提出主张并接受追问",
+              "存放易燃溶剂",
+              "进行精密焊接"
+            ],
+            "answer": 0,
+            "success": "论辩知识槽已点亮：这里接受可被追问的主张。",
+            "failure": "讲堂不是仓库，也不是车间；它接受主张与反驳。"
+          },
+          "extensions": {
+            "templateId": "tpl.academy",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-climax",
+          "slotId": "slot.academy.climax",
+          "label": "综合校准槽",
+          "kind": "synthesis",
+          "accepts": [
+            "any"
+          ],
+          "purpose": "章节终审；要求前三槽全部点亮后，综合调用三类知识。",
+          "regionId": "region.academy.bachelor-tower",
+          "position": [
+            0,
+            0,
+            -28
+          ],
+          "capacity": 1,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.academy.slot.slot-climax",
+          "status": "empty",
+          "probe": {
+            "prompt": "终审槽在什么条件下开放？",
+            "options": [
+              "三处教学知识槽全部点亮",
+              "与任意 NPC 对话一次",
+              "进入图书馆即可"
+            ],
+            "answer": 0,
+            "success": "模板校准完成：河湾学院已准备好接入第一门课程。",
+            "failure": "终审不是入口；先把三处教学槽点亮。"
+          },
+          "extensions": {
+            "templateId": "tpl.academy",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        }
+      ],
+      "totalCapacity": 7
+    },
+    {
+      "templateId": "tpl.workshop",
+      "total": 0.543,
+      "dimensions": {
+        "subjectFit": 0.45,
+        "activityFit": 0.4,
+        "experimentNeed": 0.5,
+        "spatialExpression": 0.2,
+        "interactionFit": 0.5499999999999999,
+        "capacityFit": 1,
+        "assetAvailability": 1
+      },
+      "notes": [
+        "subjectArea=computer-science → 标签 [computer-science]；模板主题域 [engineering/vocational-technical/arts-design/interdisciplinary]",
+        "活动信号命中：实验 0、观测 0、制作 0、算法 3、叙事 0、论辩 0",
+        "实验实践需求强度=0.00；模板实验适配=0.50"
+      ],
+      "slots": [
+        {
+          "key": "slot-a",
+          "slotId": "slot.workshop.a",
+          "label": "工序装配槽",
+          "kind": "procedure",
+          "accepts": [
+            "procedure",
+            "structure",
+            "process"
+          ],
+          "purpose": "承载拆装、装配顺序、工具使用与安全边界型知识点。",
+          "regionId": "region.workshop.main-workshop",
+          "position": [
+            -30,
+            0,
+            26
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.workshop.slot.slot-a",
+          "status": "empty",
+          "probe": {
+            "prompt": "主工坊最适合训练什么？",
+            "options": [
+              "按工序卡拆装并检查",
+              "背诵文学流派",
+              "观察星体运动"
+            ],
+            "answer": 0,
+            "success": "工序装配槽已点亮：这里接受有顺序、有工具的操作。",
+            "failure": "主工坊的核心是工序、工具与安全。"
+          },
+          "extensions": {
+            "templateId": "tpl.workshop",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-b",
+          "slotId": "slot.workshop.b",
+          "label": "材料质检槽",
+          "kind": "classification",
+          "accepts": [
+            "memory",
+            "structure",
+            "parameter"
+          ],
+          "purpose": "承载分类、规格、库存、来料检验型知识点。",
+          "regionId": "region.workshop.material-yard",
+          "position": [
+            30,
+            0,
+            26
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.workshop.slot.slot-b",
+          "status": "empty",
+          "probe": {
+            "prompt": "材料仓最先要做哪件事？",
+            "options": [
+              "按规格分类并检验",
+              "排练合唱",
+              "进行公开辩论"
+            ],
+            "answer": 0,
+            "success": "材料质检槽已点亮：这里接受可分类、可检验的知识。",
+            "failure": "材料仓的关键是规格、分类与质检。"
+          },
+          "extensions": {
+            "templateId": "tpl.workshop",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-c",
+          "slotId": "slot.workshop.c",
+          "label": "节拍流程槽",
+          "kind": "process",
+          "accepts": [
+            "process",
+            "procedure",
+            "relation"
+          ],
+          "purpose": "承载流程、节拍、瓶颈、故障诊断型知识点。",
+          "regionId": "region.workshop.assembly-line",
+          "position": [
+            0,
+            0,
+            -8
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.workshop.slot.slot-c",
+          "status": "empty",
+          "probe": {
+            "prompt": "装配线最适合观察什么？",
+            "options": [
+              "节拍、瓶颈与异常",
+              "历史年代与人物",
+              "语法与修辞"
+            ],
+            "answer": 0,
+            "success": "节拍流程槽已点亮：这里接受可观察、可优化的流程。",
+            "failure": "装配线观察的是节拍、瓶颈与异常。"
+          },
+          "extensions": {
+            "templateId": "tpl.workshop",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-climax",
+          "slotId": "slot.workshop.climax",
+          "label": "综合校准槽",
+          "kind": "synthesis",
+          "accepts": [
+            "any"
+          ],
+          "purpose": "章节终审；要求前三槽全部点亮后，综合调用工序、材料与流程知识。",
+          "regionId": "region.workshop.control-tower",
+          "position": [
+            0,
+            0,
+            -27
+          ],
+          "capacity": 1,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.workshop.slot.slot-climax",
+          "status": "empty",
+          "probe": {
+            "prompt": "总控塔在什么条件下接收试运行记录？",
+            "options": [
+              "三处工序槽全部点亮",
+              "与仓姐对话一次",
+              "进入主工坊即可"
+            ],
+            "answer": 0,
+            "success": "模板校准完成：工序工坊镇已准备好接入第一门职业课程。",
+            "failure": "总控塔只认完整的工序校准链。"
+          },
+          "extensions": {
+            "templateId": "tpl.workshop",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        }
+      ],
+      "totalCapacity": 7
+    },
+    {
+      "templateId": "tpl.historic",
+      "total": 0.4947,
+      "dimensions": {
+        "subjectFit": 0.15,
+        "activityFit": 0.3,
+        "experimentNeed": 0.85,
+        "spatialExpression": 0.2,
+        "interactionFit": 0.4666666666666667,
+        "capacityFit": 1,
+        "assetAvailability": 1
+      },
+      "notes": [
+        "subjectArea=computer-science → 标签 [computer-science]；模板主题域 [humanities-history/law-politics/language-literature/business-economics/education-psychology]",
+        "活动信号命中：实验 0、观测 0、制作 0、算法 3、叙事 0、论辩 0",
+        "实验实践需求强度=0.00；模板实验适配=0.15"
+      ],
+      "slots": [
+        {
+          "key": "slot-a",
+          "slotId": "slot.historic.a",
+          "label": "证据档案槽",
+          "kind": "archive",
+          "accepts": [
+            "memory",
+            "argument",
+            "structure"
+          ],
+          "purpose": "承载时间线、事件、人物、出处与证据链型知识点。",
+          "regionId": "region.historic.archive-quarter",
+          "position": [
+            -30,
+            0,
+            24
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.historic.slot.slot-a",
+          "status": "empty",
+          "probe": {
+            "prompt": "档案馆街区最适合训练什么？",
+            "options": [
+              "建立时间线并核对出处",
+              "进行高温烧结",
+              "调试机械臂"
+            ],
+            "answer": 0,
+            "success": "证据档案槽已点亮：这里接受可追溯、可引用的知识。",
+            "failure": "档案馆的核心是时间线、出处与证据。"
+          },
+          "extensions": {
+            "templateId": "tpl.historic",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-b",
+          "slotId": "slot.historic.b",
+          "label": "立场论辩槽",
+          "kind": "debate",
+          "accepts": [
+            "argument",
+            "affect",
+            "metacognition"
+          ],
+          "purpose": "承载立场、前提、反驳、程序与判例型知识点。",
+          "regionId": "region.historic.council-quarter",
+          "position": [
+            30,
+            0,
+            24
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.historic.slot.slot-b",
+          "status": "empty",
+          "probe": {
+            "prompt": "议事厅街区最适合承载什么？",
+            "options": [
+              "提出主张并接受反驳",
+              "存放散装水泥",
+              "进行跑步训练"
+            ],
+            "answer": 0,
+            "success": "立场论辩槽已点亮：这里接受可被追问的主张。",
+            "failure": "议事厅接受主张、前提与反驳。"
+          },
+          "extensions": {
+            "templateId": "tpl.historic",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-c",
+          "slotId": "slot.historic.c",
+          "label": "案例叙事槽",
+          "kind": "narrative",
+          "accepts": [
+            "memory",
+            "argument",
+            "affect",
+            "process"
+          ],
+          "purpose": "承载案例、角色、交易、情境决策与叙事型知识点。",
+          "regionId": "region.historic.market-lane",
+          "position": [
+            0,
+            0,
+            -6
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.historic.slot.slot-c",
+          "status": "empty",
+          "probe": {
+            "prompt": "市集巷最适合哪种学习活动？",
+            "options": [
+              "在具体案例中做情境决策",
+              "测量材料硬度",
+              "练习焊接"
+            ],
+            "answer": 0,
+            "success": "案例叙事槽已点亮：这里接受有角色、有情境的知识。",
+            "failure": "市集巷承载案例、角色与情境决策。"
+          },
+          "extensions": {
+            "templateId": "tpl.historic",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-climax",
+          "slotId": "slot.historic.climax",
+          "label": "综合校准槽",
+          "kind": "synthesis",
+          "accepts": [
+            "any"
+          ],
+          "purpose": "章节终审；要求前三槽全部点亮后，综合调用证据、立场与叙事知识。",
+          "regionId": "region.historic.old-tower",
+          "position": [
+            0,
+            0,
+            -27
+          ],
+          "capacity": 1,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.historic.slot.slot-climax",
+          "status": "empty",
+          "probe": {
+            "prompt": "旧钟楼在什么条件下开放终审？",
+            "options": [
+              "三处档案槽全部点亮",
+              "与说书人对话一次",
+              "进入档案馆即可"
+            ],
+            "answer": 0,
+            "success": "模板校准完成：旧城档案区已准备好接入第一门人文课程。",
+            "failure": "旧钟楼只认完整的编目链。"
+          },
+          "extensions": {
+            "templateId": "tpl.historic",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        }
+      ],
+      "totalCapacity": 7
+    },
+    {
+      "templateId": "tpl.laboratory",
+      "total": 0.4918,
+      "dimensions": {
+        "subjectFit": 0.45,
+        "activityFit": 0.5,
+        "experimentNeed": 0,
+        "spatialExpression": 0.4,
+        "interactionFit": 0.4333333333333333,
+        "capacityFit": 1,
+        "assetAvailability": 1
+      },
+      "notes": [
+        "subjectArea=computer-science → 标签 [computer-science]；模板主题域 [natural-science/medicine-health/engineering/interdisciplinary]",
+        "活动信号命中：实验 0、观测 0、制作 0、算法 3、叙事 0、论辩 0",
+        "实验实践需求强度=0.00；模板实验适配=1.00"
+      ],
+      "slots": [
+        {
+          "key": "slot-a",
+          "slotId": "slot.lab.a",
+          "label": "力学参数槽",
+          "kind": "experiment",
+          "accepts": [
+            "parameter",
+            "relation",
+            "process"
+          ],
+          "purpose": "承载力、运动、能量等可调参数与可测量关系的知识点。",
+          "regionId": "region.lab.mechanics-yard",
+          "position": [
+            -30,
+            0,
+            24
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.lab.slot.slot-a",
+          "status": "empty",
+          "probe": {
+            "prompt": "力学实验楼最先需要哪种空间能力？",
+            "options": [
+              "固定基准并调参数测量",
+              "陈列历史文献",
+              "进行开放辩论"
+            ],
+            "answer": 0,
+            "success": "力学参数槽已点亮：这里接受可测量、可复现的实验。",
+            "failure": "力学实验的核心是基准、参数与测量。"
+          },
+          "extensions": {
+            "templateId": "tpl.laboratory",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-b",
+          "slotId": "slot.lab.b",
+          "label": "测量验证槽",
+          "kind": "measure",
+          "accepts": [
+            "procedure",
+            "parameter",
+            "structure"
+          ],
+          "purpose": "承载测量、误差、对照、验证与质量判断型知识点。",
+          "regionId": "region.lab.analysis-yard",
+          "position": [
+            30,
+            0,
+            24
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.lab.slot.slot-b",
+          "status": "empty",
+          "probe": {
+            "prompt": "分析测试中心的核心动作是什么？",
+            "options": [
+              "对照测量并复核误差",
+              "排练舞台剧",
+              "存放档案原件"
+            ],
+            "answer": 0,
+            "success": "测量验证槽已点亮：这里接受可复核的数据链。",
+            "failure": "分析中心关心的是测量、误差与复核。"
+          },
+          "extensions": {
+            "templateId": "tpl.laboratory",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-c",
+          "slotId": "slot.lab.c",
+          "label": "流程安全槽",
+          "kind": "procedure",
+          "accepts": [
+            "procedure",
+            "process",
+            "metacognition"
+          ],
+          "purpose": "承载工序、顺序、安全边界与故障诊断型知识点。",
+          "regionId": "region.lab.test-track",
+          "position": [
+            0,
+            0,
+            -6
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.lab.slot.slot-c",
+          "status": "empty",
+          "probe": {
+            "prompt": "测试轨道场最适合训练什么？",
+            "options": [
+              "按工序启动并处理异常",
+              "背诵名词定义",
+              "欣赏绘画作品"
+            ],
+            "answer": 0,
+            "success": "流程安全槽已点亮：这里接受有顺序、有边界的操作。",
+            "failure": "轨道场训练的是流程与异常处理。"
+          },
+          "extensions": {
+            "templateId": "tpl.laboratory",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-climax",
+          "slotId": "slot.lab.climax",
+          "label": "综合校准槽",
+          "kind": "synthesis",
+          "accepts": [
+            "any"
+          ],
+          "purpose": "章节终审；要求前三槽全部点亮后，综合调用实验、测量与流程知识。",
+          "regionId": "region.lab.force-core",
+          "position": [
+            0,
+            0,
+            -25
+          ],
+          "capacity": 1,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.lab.slot.slot-climax",
+          "status": "empty",
+          "probe": {
+            "prompt": "力场核心在什么条件下开放？",
+            "options": [
+              "三处实验槽全部点亮",
+              "与门卫对话一次",
+              "进入任一实验楼"
+            ],
+            "answer": 0,
+            "success": "模板校准完成：力场实验场已准备好接入第一门实验课程。",
+            "failure": "核心只认完整的实验校准链。"
+          },
+          "extensions": {
+            "templateId": "tpl.laboratory",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        }
+      ],
+      "totalCapacity": 7
+    },
+    {
+      "templateId": "tpl.nature",
+      "total": 0.426,
+      "dimensions": {
+        "subjectFit": 0.15,
+        "activityFit": 0.3,
+        "experimentNeed": 0.44999999999999996,
+        "spatialExpression": 0.2,
+        "interactionFit": 0.39999999999999997,
+        "capacityFit": 1,
+        "assetAvailability": 1
+      },
+      "notes": [
+        "subjectArea=computer-science → 标签 [computer-science]；模板主题域 [natural-science/interdisciplinary/other/vocational-technical]",
+        "活动信号命中：实验 0、观测 0、制作 0、算法 3、叙事 0、论辩 0",
+        "实验实践需求强度=0.00；模板实验适配=0.55"
+      ],
+      "slots": [
+        {
+          "key": "slot-a",
+          "slotId": "slot.nature.a",
+          "label": "观察记录槽",
+          "kind": "observation",
+          "accepts": [
+            "memory",
+            "structure",
+            "process"
+          ],
+          "purpose": "承载观察、记录、分类、样地与季节变化型知识点。",
+          "regionId": "region.nature.field-station",
+          "position": [
+            -30,
+            0,
+            26
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.nature.slot.slot-a",
+          "status": "empty",
+          "probe": {
+            "prompt": "野外站最适合先训练什么？",
+            "options": [
+              "按样地记录并分类",
+              "排练戏剧",
+              "拆装发动机"
+            ],
+            "answer": 0,
+            "success": "观察记录槽已点亮：这里接受可复核的野外记录。",
+            "failure": "野外站的核心是观察、记录与分类。"
+          },
+          "extensions": {
+            "templateId": "tpl.nature",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-b",
+          "slotId": "slot.nature.b",
+          "label": "系统模型槽",
+          "kind": "model",
+          "accepts": [
+            "relation",
+            "parameter",
+            "process",
+            "structure"
+          ],
+          "purpose": "承载系统、因果、参数、模型与尺度型知识点。",
+          "regionId": "region.nature.eco-lab",
+          "position": [
+            30,
+            0,
+            26
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.nature.slot.slot-b",
+          "status": "empty",
+          "probe": {
+            "prompt": "生态实验室最适合承载什么？",
+            "options": [
+              "建立系统模型并验证因果",
+              "背诵历法",
+              "进行金属焊接"
+            ],
+            "answer": 0,
+            "success": "系统模型槽已点亮：这里接受可建模、可验证的系统知识。",
+            "failure": "生态实验室关心系统、因果与模型。"
+          },
+          "extensions": {
+            "templateId": "tpl.nature",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-c",
+          "slotId": "slot.nature.c",
+          "label": "湿地演化槽",
+          "kind": "field",
+          "accepts": [
+            "process",
+            "relation",
+            "affect",
+            "argument"
+          ],
+          "purpose": "承载尺度、演化、适应、证据与野外判断型知识点。",
+          "regionId": "region.nature.wetland",
+          "position": [
+            0,
+            0,
+            -6
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.nature.slot.slot-c",
+          "status": "empty",
+          "probe": {
+            "prompt": "湿地观察区最适合观察什么？",
+            "options": [
+              "尺度、演化与系统交汇",
+              "舞台灯光",
+              "法律条文"
+            ],
+            "answer": 0,
+            "success": "湿地演化槽已点亮：这里接受跨尺度的自然证据。",
+            "failure": "湿地观察的是尺度、演化与系统交汇。"
+          },
+          "extensions": {
+            "templateId": "tpl.nature",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-climax",
+          "slotId": "slot.nature.climax",
+          "label": "综合校准槽",
+          "kind": "synthesis",
+          "accepts": [
+            "any"
+          ],
+          "purpose": "章节终审；要求前三槽全部点亮后，综合调用观察、系统与野外证据知识。",
+          "regionId": "region.nature.ridge-tower",
+          "position": [
+            0,
+            0,
+            -28
+          ],
+          "capacity": 1,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.nature.slot.slot-climax",
+          "status": "empty",
+          "probe": {
+            "prompt": "山脊观测塔在什么条件下开放终审？",
+            "options": [
+              "三处自然槽全部点亮",
+              "与营地向导对话一次",
+              "进入野外站即可"
+            ],
+            "answer": 0,
+            "success": "模板校准完成：河谷观测站已准备好接入第一门自然课程。",
+            "failure": "山脊塔只认完整的观察链。"
+          },
+          "extensions": {
+            "templateId": "tpl.nature",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        }
+      ],
+      "totalCapacity": 7
+    }
+  ],
+  "rationale": [
+    "置信度公式：confidence = 0.55×top1.total(0.9150) + 0.45×min((top1-top2)/0.25,1)；top1-top2=0.3252 → confidence=0.9533",
+    "学科匹配：subjectArea=computer-science，课程标签 [computer-science]；首选模板主题域 [computer-science/mathematics/interdisciplinary/engineering]，subjectFit=1.00",
+    "活动类型：章节/主题文本命中 实验=0、观测=0、制作=0、算法=3、叙事=0、论辩=0；activityFit=0.95",
+    "实验实践需求：由实验/观测关键词计数得强度=0.00；experimentNeed 维度得分=0.70",
+    "空间表达：空间倾向权重见评分明细；spatialExpression=1.00",
+    "交互类型：交互信号命中见评分明细；interactionFit=0.75",
+    "容量：知识点 4 个 / 模板总容量 7（4 槽，教学槽各 2、终审槽 1）；capacityFit=1.00，容量可容纳",
+    "资产可用性：模板引用 30 件资产，目录解析 30 件；assetAvailability=1.00"
+  ],
+  "confidence": 0.9533,
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 4,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "needsUserConfirmation": false,
+  "weights": {
+    "subjectFit": 0.25,
+    "activityFit": 0.15,
+    "experimentNeed": 0.15,
+    "spatialExpression": 0.12,
+    "interactionFit": 0.13,
+    "capacityFit": 0.1,
+    "assetAvailability": 0.1
+  },
+  "courseProfile": {
+    "subjectArea": "computer-science",
+    "courseTags": [
+      "computer-science"
+    ],
+    "activityCounts": {
+      "experiment": 0,
+      "observation": 0,
+      "build": 0,
+      "algorithm": 3,
+      "narrative": 0,
+      "discourse": 0
+    },
+    "spatialCounts": {
+      "campus": 0,
+      "oldtown": 0,
+      "lab": 0,
+      "field": 0,
+      "abstract": 2,
+      "workshop": 0
+    },
+    "interactionCounts": {
+      "dialogue": 0,
+      "inspect": 0,
+      "simulation": 0,
+      "field": 0,
+      "sequencing": 1,
+      "classification": 1,
+      "decision": 1,
+      "construction": 0
+    },
+    "experimentNeed": 0,
+    "requiredPoints": 4
+  }
+}

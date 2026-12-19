@@ -1,0 +1,544 @@
+{
+  "planVersion": 2,
+  "title": "世界近代史：从大航海到工业革命",
+  "subject": "历史",
+  "subjectArea": "humanities-history",
+  "bigIdea": "第一章 大航海与全球联系的建立；第二章 革命时代；第三章 工业革命与社会转型",
+  "essentialQuestions": [
+    "能识别「地理大发现」、「商业革命与价格革命」的定义与关键特征；结合原文定位说明判定依据",
+    "能识别「英国资产阶级革命」、「美国独立战争」的定义与关键特征；结合原文定位说明判定依据",
+    "能识别「法国大革命与《人权宣言》」的定义与关键特征；结合原文定位说明判定依据",
+    "能识别「蒸汽机与工厂制度」、「工业资本主义与社会结构」的定义与关键特征；结合原文定位说明判定依据",
+    "「第一章 大航海与全球联系的建立」的核心概念如何理解与应用？",
+    "「第二章 革命时代」的核心概念如何理解与应用？"
+  ],
+  "primaryMethodId": "method.workshop-style",
+  "methodRationale": "以讲解与工作坊结合的方式，从原文定义出发组织概念识别与课堂练习。",
+  "difficulty": 3,
+  "learningScope": {
+    "includes": [
+      "第一章 大航海与全球联系的建立",
+      "第二章 革命时代",
+      "第三章 工业革命与社会转型",
+      "地理大发现",
+      "商业革命与价格革命",
+      "英国资产阶级革命",
+      "美国独立战争"
+    ],
+    "excludes": []
+  },
+  "prerequisiteGaps": [],
+  "knowledgePoints": [
+    {
+      "id": "kp.course-world-modern-history.t1",
+      "title": "地理大发现",
+      "type": "process",
+      "difficulty": 3,
+      "why": "地理大发现是指 15 至 17 世纪欧洲国家通过远洋航行开辟新航路、建立跨洲联系的历史过程。",
+      "prerequisites": [],
+      "evidence": "学生能在课堂任务中复述「地理大发现」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "地理大发现",
+        "第一章 大航海与全球联系的建立"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-world-modern-history.t2",
+          "type": "part-of",
+          "description": "商业革命与价格革命 与 地理大发现 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "地理大发现是指 15 至 17 世纪欧洲国家通过远洋航行开辟新航路、建立跨洲联系的历史过程。",
+        "达伽马绕过好望角到达印度，哥伦布横渡大西洋抵达美洲，麦哲伦船队完成环球航行。"
+      ],
+      "content": {
+        "coreClaim": "地理大发现是指 15 至 17 世纪欧洲国家通过远洋航行开辟新航路、建立跨洲联系的历史过程。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "地理大发现是指 15 至 17 世纪欧洲国家通过远洋航行开辟新航路、建立跨洲联系的历史过程。"
+      }
+    },
+    {
+      "id": "kp.course-world-modern-history.t2",
+      "title": "商业革命与价格革命",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "商业革命是指新航路开辟后世界市场扩大、商品种类与贸易路线发生重大变化的经济现象。",
+      "prerequisites": [
+        "kp.course-world-modern-history.t1"
+      ],
+      "evidence": "学生能在课堂任务中复述「商业革命与价格革命」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "商业革命与价格革命",
+        "第一章 大航海与全球联系的建立"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-world-modern-history.t3",
+          "type": "part-of",
+          "description": "英国资产阶级革命 与 商业革命与价格革命 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "商业革命是指新航路开辟后世界市场扩大、商品种类与贸易路线发生重大变化的经济现象。",
+        "价格革命：大量美洲贵金属流入欧洲，引发货币贬值与物价长期上涨，加速社会分化。"
+      ],
+      "content": {
+        "coreClaim": "商业革命是指新航路开辟后世界市场扩大、商品种类与贸易路线发生重大变化的经济现象。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "商业革命是指新航路开辟后世界市场扩大、商品种类与贸易路线发生重大变化的经济现象。"
+      }
+    },
+    {
+      "id": "kp.course-world-modern-history.t3",
+      "title": "英国资产阶级革命",
+      "type": "process",
+      "difficulty": 3,
+      "why": "英国资产阶级革命是指 17 世纪英国议会与王权围绕征税权与立法权展开的政治冲突过程，以 1688 年光荣革命确立议会主权告终。",
+      "prerequisites": [
+        "kp.course-world-modern-history.t2"
+      ],
+      "evidence": "学生能在课堂任务中复述「英国资产阶级革命」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "英国资产阶级革命",
+        "第二章 革命时代"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-world-modern-history.t4",
+          "type": "part-of",
+          "description": "美国独立战争 与 英国资产阶级革命 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "英国资产阶级革命是指 17 世纪英国议会与王权围绕征税权与立法权展开的政治冲突过程，以 1688 年光荣革命确立议会主权告终。",
+        "《权利法案》限制王权，确立议会立法权与财政权。"
+      ],
+      "content": {
+        "coreClaim": "英国资产阶级革命是指 17 世纪英国议会与王权围绕征税权与立法权展开的政治冲突过程，以 1688 年光荣革命确立议会主权告终。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "英国资产阶级革命是指 17 世纪英国议会与王权围绕征税权与立法权展开的政治冲突过程，以 1688 年光荣革命确立议会主权告终。"
+      }
+    },
+    {
+      "id": "kp.course-world-modern-history.t4",
+      "title": "美国独立战争",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "美国独立战争是指北美十三个殖民地为反抗英国税收与贸易限制而进行的独立运动，1776 年《独立宣言》宣告天赋人权与人民主权。",
+      "prerequisites": [
+        "kp.course-world-modern-history.t3"
+      ],
+      "evidence": "学生能在课堂任务中复述「美国独立战争」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "美国独立战争",
+        "第二章 革命时代"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-world-modern-history.t5",
+          "type": "part-of",
+          "description": "法国大革命与《人权宣言》 与 美国独立战争 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "美国独立战争是指北美十三个殖民地为反抗英国税收与贸易限制而进行的独立运动，1776 年《独立宣言》宣告天赋人权与人民主权。",
+        "1787 年宪法确立联邦制与三权分立。"
+      ],
+      "content": {
+        "coreClaim": "美国独立战争是指北美十三个殖民地为反抗英国税收与贸易限制而进行的独立运动，1776 年《独立宣言》宣告天赋人权与人民主权。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "美国独立战争是指北美十三个殖民地为反抗英国税收与贸易限制而进行的独立运动，1776 年《独立宣言》宣告天赋人权与人民主权。"
+      }
+    },
+    {
+      "id": "kp.course-world-modern-history.t5",
+      "title": "法国大革命与《人权宣言》",
+      "type": "process",
+      "difficulty": 3,
+      "why": "法国大革命是指 1789 年起的法国社会政治剧变过程，以《人权宣言》宣告自由、平等与主权在民。",
+      "prerequisites": [
+        "kp.course-world-modern-history.t4"
+      ],
+      "evidence": "学生能在课堂任务中复述「法国大革命与《人权宣言》」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "法国大革命与《人权宣言》",
+        "第二章 革命时代"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-world-modern-history.t6",
+          "type": "part-of",
+          "description": "蒸汽机与工厂制度 与 法国大革命与《人权宣言》 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "法国大革命是指 1789 年起的法国社会政治剧变过程，以《人权宣言》宣告自由、平等与主权在民。",
+        "革命经历君主立宪、共和国建立、雅各宾专政与拿破仑统治等阶段。"
+      ],
+      "content": {
+        "coreClaim": "法国大革命是指 1789 年起的法国社会政治剧变过程，以《人权宣言》宣告自由、平等与主权在民。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "法国大革命是指 1789 年起的法国社会政治剧变过程，以《人权宣言》宣告自由、平等与主权在民。"
+      }
+    },
+    {
+      "id": "kp.course-world-modern-history.t6",
+      "title": "蒸汽机与工厂制度",
+      "type": "process",
+      "difficulty": 3,
+      "why": "工业革命是指 18 世纪中后期起以机器生产取代手工劳动的技术与经济变革过程，蒸汽机改良是其关键动力。",
+      "prerequisites": [
+        "kp.course-world-modern-history.t5"
+      ],
+      "evidence": "学生能在课堂任务中复述「蒸汽机与工厂制度」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "蒸汽机与工厂制度",
+        "第三章 工业革命与社会转型"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-world-modern-history.t7",
+          "type": "part-of",
+          "description": "工业资本主义与社会结构 与 蒸汽机与工厂制度 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "工业革命是指 18 世纪中后期起以机器生产取代手工劳动的技术与经济变革过程，蒸汽机改良是其关键动力。",
+        "工厂制度：生产集中到工厂，工人按工时与工序协作，劳动生产率显著提高。"
+      ],
+      "content": {
+        "coreClaim": "工业革命是指 18 世纪中后期起以机器生产取代手工劳动的技术与经济变革过程，蒸汽机改良是其关键动力。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "工业革命是指 18 世纪中后期起以机器生产取代手工劳动的技术与经济变革过程，蒸汽机改良是其关键动力。"
+      }
+    },
+    {
+      "id": "kp.course-world-modern-history.t7",
+      "title": "工业资本主义与社会结构",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "工业资本主义是指以机器大工业为基础、以资本与雇佣劳动为核心关系的经济结构。",
+      "prerequisites": [
+        "kp.course-world-modern-history.t6"
+      ],
+      "evidence": "学生能在课堂任务中复述「工业资本主义与社会结构」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "工业资本主义与社会结构",
+        "第三章 工业革命与社会转型"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [],
+      "sourceRefs": [
+        "工业资本主义是指以机器大工业为基础、以资本与雇佣劳动为核心关系的经济结构。",
+        "社会结构分化为工业资产阶级与无产阶级，城市化加速，童工与工时问题引发社会立法。"
+      ],
+      "content": {
+        "coreClaim": "工业资本主义是指以机器大工业为基础、以资本与雇佣劳动为核心关系的经济结构。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "工业资本主义是指以机器大工业为基础、以资本与雇佣劳动为核心关系的经济结构。"
+      }
+    }
+  ],
+  "goals": [
+    {
+      "id": "goal.1",
+      "objective": "对照教材原文，识别「地理大发现」、「商业革命与价格革命」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-world-modern-history.t1",
+        "kp.course-world-modern-history.t2"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「地理大发现」、「商业革命与价格革命」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「地理大发现」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.1.m1",
+          "statement": "把「地理大发现」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「地理大发现」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-world-modern-history.t1"
+        },
+        {
+          "id": "goal.1.m2",
+          "statement": "混淆「地理大发现」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「地理大发现」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-world-modern-history.t1"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 地理大发现 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 地理大发现 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.1.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    },
+    {
+      "id": "goal.2",
+      "objective": "对照教材原文，识别「英国资产阶级革命」、「美国独立战争」、「法国大革命与《人权宣言》」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-world-modern-history.t3",
+        "kp.course-world-modern-history.t4",
+        "kp.course-world-modern-history.t5"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「英国资产阶级革命」、「美国独立战争」、「法国大革命与《人权宣言》」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「英国资产阶级革命」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.1"
+      ],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.2.m1",
+          "statement": "把「英国资产阶级革命」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「英国资产阶级革命」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-world-modern-history.t3"
+        },
+        {
+          "id": "goal.2.m2",
+          "statement": "混淆「英国资产阶级革命」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「英国资产阶级革命」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-world-modern-history.t3"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 英国资产阶级革命 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 英国资产阶级革命 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.2.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    },
+    {
+      "id": "goal.3",
+      "objective": "对照教材原文，识别「蒸汽机与工厂制度」、「工业资本主义与社会结构」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-world-modern-history.t6",
+        "kp.course-world-modern-history.t7"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「蒸汽机与工厂制度」、「工业资本主义与社会结构」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「蒸汽机与工厂制度」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.2"
+      ],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.3.m1",
+          "statement": "把「蒸汽机与工厂制度」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「蒸汽机与工厂制度」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-world-modern-history.t6"
+        },
+        {
+          "id": "goal.3.m2",
+          "statement": "混淆「蒸汽机与工厂制度」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「蒸汽机与工厂制度」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-world-modern-history.t6"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 蒸汽机与工厂制度 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 蒸汽机与工厂制度 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.3.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    }
+  ],
+  "lessonFlow": [
+    {
+      "id": "beat.1",
+      "phase": "launch",
+      "minutes": 12,
+      "title": "主题引入",
+      "teacherMove": "呈现课程主题与本章问题，激活已有认识。",
+      "studentMove": "阅读原文段落，写下对核心概念的初步理解。",
+      "artifact": "概念猜测卡",
+      "checkpoint": "能说出本章要解决的核心问题。",
+      "goalIds": [
+        "goal.1"
+      ]
+    },
+    {
+      "id": "beat.2",
+      "phase": "practice",
+      "minutes": 22,
+      "title": "概念识别与练习",
+      "teacherMove": "对照原文定义示范识别要点，组织课堂练习。",
+      "studentMove": "按定义逐项核对知识点并完成练习记录。",
+      "artifact": "课堂练习记录单",
+      "checkpoint": "知识点判定与原文依据一致。",
+      "goalIds": [
+        "goal.1",
+        "goal.2",
+        "goal.3"
+      ]
+    },
+    {
+      "id": "beat.3",
+      "phase": "feedback",
+      "minutes": 13,
+      "title": "反馈核对",
+      "teacherMove": "抽取典型作答，对照原文定义讲评。",
+      "studentMove": "根据反馈修正判断，标注遗漏的限定条件。",
+      "artifact": "订正记录",
+      "checkpoint": "误解点被识别并纠正。",
+      "goalIds": [
+        "goal.1",
+        "goal.2",
+        "goal.3"
+      ]
+    },
+    {
+      "id": "beat.4",
+      "phase": "transfer",
+      "minutes": 13,
+      "title": "迁移应用",
+      "teacherMove": "给出新的同类情境任务。",
+      "studentMove": "独立迁移知识点，说明适用条件与边界。",
+      "artifact": "迁移任务单",
+      "checkpoint": "能在新情境中正确应用知识点。",
+      "goalIds": [
+        "goal.3"
+      ]
+    }
+  ],
+  "timeBudget": {
+    "intro": 12,
+    "practice": 22,
+    "feedback": 13,
+    "transfer": 13
+  },
+  "warnings": [
+    "误解、世界化三件套、证据量规等脚手架字段由确定性适配层补全，需人工复核；事实性内容仅来自输入资料。"
+  ]
+}

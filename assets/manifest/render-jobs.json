@@ -1,0 +1,326 @@
+[
+ {
+  "model": "assets/approved/environment/env-arch-01.glb",
+  "out": "assets/previews/env-arch-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-wall-corner-01.glb",
+  "out": "assets/previews/env-wall-corner-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-door-01.glb",
+  "out": "assets/previews/env-door-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-door-02.glb",
+  "out": "assets/previews/env-door-02.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-floor-tile-01.glb",
+  "out": "assets/previews/env-floor-tile-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-floor-tile-02.glb",
+  "out": "assets/previews/env-floor-tile-02.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-floor-tile-03.glb",
+  "out": "assets/previews/env-floor-tile-03.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-pillar-01.glb",
+  "out": "assets/previews/env-pillar-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-pillar-02.glb",
+  "out": "assets/previews/env-pillar-02.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-platform-01.glb",
+  "out": "assets/previews/env-platform-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-platform-02.glb",
+  "out": "assets/previews/env-platform-02.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-railing-01.glb",
+  "out": "assets/previews/env-railing-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-stairs-01.glb",
+  "out": "assets/previews/env-stairs-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-wall-01.glb",
+  "out": "assets/previews/env-wall-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-wall-low-01.glb",
+  "out": "assets/previews/env-wall-low-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-window-01.glb",
+  "out": "assets/previews/env-window-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/environment/env-window-02.glb",
+  "out": "assets/previews/env-window-02.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/furniture/furn-bookshelf-01.glb",
+  "out": "assets/previews/furn-bookshelf-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/furniture/furn-bookshelf-02.glb",
+  "out": "assets/previews/furn-bookshelf-02.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/furniture/furn-cabinet-01.glb",
+  "out": "assets/previews/furn-cabinet-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/furniture/furn-cabinet-02.glb",
+  "out": "assets/previews/furn-cabinet-02.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/furniture/furn-chair-01.glb",
+  "out": "assets/previews/furn-chair-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/furniture/furn-chair-02.glb",
+  "out": "assets/previews/furn-chair-02.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/furniture/furn-desk-01.glb",
+  "out": "assets/previews/furn-desk-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/furniture/furn-display-case-01.glb",
+  "out": "assets/previews/furn-display-case-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/furniture/furn-stool-01.glb",
+  "out": "assets/previews/furn-stool-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/furniture/furn-storage-cart-01.glb",
+  "out": "assets/previews/furn-storage-cart-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/furniture/furn-workbench-01.glb",
+  "out": "assets/previews/furn-workbench-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/equipment/eq-computer-terminal-01.glb",
+  "out": "assets/previews/eq-computer-terminal-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/equipment/eq-control-console-01.glb",
+  "out": "assets/previews/eq-control-console-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/equipment/eq-display-screen-01.glb",
+  "out": "assets/previews/eq-display-screen-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/equipment/eq-industrial-machine-01.glb",
+  "out": "assets/previews/eq-industrial-machine-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/equipment/eq-industrial-machine-02.glb",
+  "out": "assets/previews/eq-industrial-machine-02.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/equipment/eq-industrial-machine-03.glb",
+  "out": "assets/previews/eq-industrial-machine-03.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/equipment/eq-lab-equipment-01.glb",
+  "out": "assets/previews/eq-lab-equipment-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/equipment/eq-lab-equipment-02.glb",
+  "out": "assets/previews/eq-lab-equipment-02.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/equipment/eq-storage-equipment-01.glb",
+  "out": "assets/previews/eq-storage-equipment-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/equipment/eq-storage-equipment-02.glb",
+  "out": "assets/previews/eq-storage-equipment-02.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/decoration/deco-books-01.glb",
+  "out": "assets/previews/deco-books-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/decoration/deco-ceiling-lamp-01.glb",
+  "out": "assets/previews/deco-ceiling-lamp-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/decoration/deco-container-01.glb",
+  "out": "assets/previews/deco-container-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/decoration/deco-container-02.glb",
+  "out": "assets/previews/deco-container-02.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/decoration/deco-prop-01.glb",
+  "out": "assets/previews/deco-prop-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/decoration/deco-prop-02.glb",
+  "out": "assets/previews/deco-prop-02.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/decoration/deco-desk-lamp-01.glb",
+  "out": "assets/previews/deco-desk-lamp-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/decoration/deco-plant-01.glb",
+  "out": "assets/previews/deco-plant-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/decoration/deco-wall-lamp-01.glb",
+  "out": "assets/previews/deco-wall-lamp-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/interactive/int-button-01.glb",
+  "out": "assets/previews/int-button-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/interactive/int-button-02.glb",
+  "out": "assets/previews/int-button-02.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/interactive/int-holographic-projector-01.glb",
+  "out": "assets/previews/int-holographic-projector-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/interactive/int-interactive-pedestal-01.glb",
+  "out": "assets/previews/int-interactive-pedestal-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/interactive/int-lever-01.glb",
+  "out": "assets/previews/int-lever-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/interactive/int-switch-01.glb",
+  "out": "assets/previews/int-switch-01.png",
+  "size": 1024,
+  "yaw": 0
+ },
+ {
+  "model": "assets/approved/interactive/int-task-marker-01.glb",
+  "out": "assets/previews/int-task-marker-01.png",
+  "size": 1024,
+  "yaw": 0
+ }
+]

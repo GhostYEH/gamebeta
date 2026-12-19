@@ -1,0 +1,58 @@
+{
+  "total": 4,
+  "bound": 4,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.bio.population",
+      "title": "种群数量与样方观测",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nature.b",
+      "activityId": "act.nature.slot-b",
+      "objectiveId": "goal.bio.2",
+      "assessmentId": "assess.goal-bio-2.slot-b",
+      "evidenceId": "ev.goal-bio-2.slot-b",
+      "chapterId": "chap.bio.ecosystem.field"
+    },
+    {
+      "knowledgePointId": "kp.bio.energy",
+      "title": "食物链与能量流动",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nature.b",
+      "activityId": "act.nature.slot-b",
+      "objectiveId": "goal.bio.2",
+      "assessmentId": "assess.goal-bio-2.slot-b",
+      "evidenceId": "ev.goal-bio-2.slot-b",
+      "chapterId": "chap.bio.ecosystem.field"
+    },
+    {
+      "knowledgePointId": "kp.bio.succession",
+      "title": "群落演替",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nature.a",
+      "activityId": "act.nature.slot-a",
+      "objectiveId": "goal.bio.3",
+      "assessmentId": "assess.goal-bio-3.slot-a",
+      "evidenceId": "ev.goal-bio-3.slot-a",
+      "chapterId": "chap.bio.ecosystem.field"
+    },
+    {
+      "knowledgePointId": "kp.bio.habitat",
+      "title": "生物栖息地环境",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nature.a",
+      "activityId": "act.nature.slot-a",
+      "objectiveId": "goal.bio.3",
+      "assessmentId": "assess.goal-bio-3.slot-a",
+      "evidenceId": "ev.goal-bio-3.slot-a",
+      "chapterId": "chap.bio.ecosystem.field"
+    }
+  ]
+}

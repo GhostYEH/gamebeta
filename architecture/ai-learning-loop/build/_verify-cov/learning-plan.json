@@ -1,0 +1,539 @@
+{
+  "planVersion": 2,
+  "title": "有机化学导论",
+  "subject": "化学",
+  "subjectArea": "natural-science",
+  "bigIdea": "第一章 有机化合物与化学键；第二章 烃；第三章 立体化学与反应机理",
+  "essentialQuestions": [
+    "能判断常见碳骨架的杂化类型；杂化轨道、σ 键与 π 键的形成方式",
+    "能识别「杂化轨道」、「σ 键与 π 键」的定义与关键特征；结合原文定位说明判定依据",
+    "能区分烷烃、烯烃、炔烃与芳香烃的结构特征；写出典型加成与取代反应的产物类型",
+    "能识别「烷烃与同分异构」、「烯烃与加成反应」的定义与关键特征；结合原文定位说明判定依据",
+    "能识别分子中的手性中心；手性与对映异构的概念",
+    "能识别「手性与对映异构」、「亲电加成机理」的定义与关键特征；结合原文定位说明判定依据"
+  ],
+  "primaryMethodId": "method.workshop-style",
+  "methodRationale": "以讲解与工作坊结合的方式，从原文定义出发组织概念识别与课堂练习。",
+  "difficulty": 3,
+  "learningScope": {
+    "includes": [
+      "第一章 有机化合物与化学键",
+      "第二章 烃",
+      "第三章 立体化学与反应机理"
+    ],
+    "excludes": []
+  },
+  "prerequisiteGaps": [],
+  "knowledgePoints": [
+    {
+      "id": "kp.course-organic-chemistry.t1",
+      "title": "杂化轨道",
+      "type": "relation",
+      "difficulty": 3,
+      "why": "杂化轨道是指原子中若干能量相近的轨道重新组合形成的等价新轨道。",
+      "prerequisites": [],
+      "evidence": "学生能在课堂任务中复述「杂化轨道」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "杂化轨道",
+        "第一章 有机化合物与化学键"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-organic-chemistry.t2",
+          "type": "part-of",
+          "description": "σ 键与 π 键 与 杂化轨道 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "杂化轨道是指原子中若干能量相近的轨道重新组合形成的等价新轨道。",
+        "sp3 杂化形成四个等价轨道，空间构型为四面体；sp2 杂化形成三个轨道，剩余一个未杂化 p 轨道。"
+      ],
+      "content": {
+        "coreClaim": "杂化轨道是指原子中若干能量相近的轨道重新组合形成的等价新轨道。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「杂化轨道」展开，所属章节为第一章 有机化合物与化学键；原文定位：第一章 有机化合物与化学键 / 1.1 杂化轨道 · 第9行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    },
+    {
+      "id": "kp.course-organic-chemistry.t2",
+      "title": "σ 键与 π 键",
+      "type": "relation",
+      "difficulty": 3,
+      "why": "σ 键是指沿键轴方向头碰头重叠形成的共价键，轨道重叠程度较大。",
+      "prerequisites": [
+        "kp.course-organic-chemistry.t1"
+      ],
+      "evidence": "学生能在课堂任务中复述「σ 键与 π 键」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "σ 键与 π 键",
+        "第一章 有机化合物与化学键"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-organic-chemistry.t3",
+          "type": "part-of",
+          "description": "键极性与官能团 与 σ 键与 π 键 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "σ 键是指沿键轴方向头碰头重叠形成的共价键，轨道重叠程度较大。",
+        "π 键是指两个 p 轨道肩并肩侧面重叠形成的共价键，不能绕键轴自由旋转。"
+      ],
+      "content": {
+        "coreClaim": "σ 键是指沿键轴方向头碰头重叠形成的共价键，轨道重叠程度较大。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「σ 键与 π 键」展开，所属章节为第一章 有机化合物与化学键；原文定位：第一章 有机化合物与化学键 / 1.2 σ 键与 π 键 · 第14行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    },
+    {
+      "id": "kp.course-organic-chemistry.t3",
+      "title": "键极性与官能团",
+      "type": "relation",
+      "difficulty": 3,
+      "why": "键极性：成键原子电负性差异导致电子云分布不均匀，键带有极性。",
+      "prerequisites": [
+        "kp.course-organic-chemistry.t2"
+      ],
+      "evidence": "学生能在课堂任务中复述「键极性与官能团」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "键极性与官能团",
+        "第一章 有机化合物与化学键"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-organic-chemistry.t4",
+          "type": "part-of",
+          "description": "烷烃与同分异构 与 键极性与官能团 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "键极性：成键原子电负性差异导致电子云分布不均匀，键带有极性。",
+        "官能团是指决定有机化合物化学性质的原子或原子团，如羟基、羰基、羧基。"
+      ],
+      "content": {
+        "coreClaim": "键极性：成键原子电负性差异导致电子云分布不均匀，键带有极性。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「键极性与官能团」展开，所属章节为第一章 有机化合物与化学键；原文定位：第一章 有机化合物与化学键 / 1.3 键极性与官能团 · 第19行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    },
+    {
+      "id": "kp.course-organic-chemistry.t4",
+      "title": "烷烃与同分异构",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "烷烃是指全部以单键相连的饱和烃，通式为 CnH2n+2。",
+      "prerequisites": [
+        "kp.course-organic-chemistry.t3"
+      ],
+      "evidence": "学生能在课堂任务中复述「烷烃与同分异构」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "烷烃与同分异构",
+        "第二章 烃"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-organic-chemistry.t5",
+          "type": "part-of",
+          "description": "烯烃与加成反应 与 烷烃与同分异构 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "烷烃是指全部以单键相连的饱和烃，通式为 CnH2n+2。",
+        "同分异构体：具有相同分子式但结构不同的化合物，互称同分异构体。"
+      ],
+      "content": {
+        "coreClaim": "烷烃是指全部以单键相连的饱和烃，通式为 CnH2n+2。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「烷烃与同分异构」展开，所属章节为第二章 烃；原文定位：第二章 烃 / 2.1 烷烃与同分异构 · 第26行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    },
+    {
+      "id": "kp.course-organic-chemistry.t5",
+      "title": "烯烃与加成反应",
+      "type": "process",
+      "difficulty": 3,
+      "why": "烯烃是指含有碳碳双键的不饱和烃，双键中包含一个 σ 键和一个 π 键。",
+      "prerequisites": [
+        "kp.course-organic-chemistry.t4"
+      ],
+      "evidence": "学生能在课堂任务中复述「烯烃与加成反应」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "烯烃与加成反应",
+        "第二章 烃"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-organic-chemistry.t6",
+          "type": "part-of",
+          "description": "炔烃与芳香烃 与 烯烃与加成反应 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "烯烃是指含有碳碳双键的不饱和烃，双键中包含一个 σ 键和一个 π 键。",
+        "加成反应：双键或三键中的 π 键断裂，两个原子或基团分别加到不饱和碳上。"
+      ],
+      "content": {
+        "coreClaim": "烯烃是指含有碳碳双键的不饱和烃，双键中包含一个 σ 键和一个 π 键。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「烯烃与加成反应」展开，所属章节为第二章 烃；原文定位：第二章 烃 / 2.2 烯烃与加成反应 · 第31行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    },
+    {
+      "id": "kp.course-organic-chemistry.t6",
+      "title": "炔烃与芳香烃",
+      "type": "relation",
+      "difficulty": 3,
+      "why": "炔烃是指含有碳碳三键的不饱和烃，三键由一个 σ 键和两个 π 键组成。",
+      "prerequisites": [
+        "kp.course-organic-chemistry.t5"
+      ],
+      "evidence": "学生能在课堂任务中复述「炔烃与芳香烃」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "炔烃与芳香烃",
+        "第二章 烃"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-organic-chemistry.t7",
+          "type": "part-of",
+          "description": "官能团的识别 与 炔烃与芳香烃 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "炔烃是指含有碳碳三键的不饱和烃，三键由一个 σ 键和两个 π 键组成。",
+        "芳香烃：分子中含有苯环结构的烃，苯环具有特殊的稳定共轭结构。"
+      ],
+      "content": {
+        "coreClaim": "炔烃是指含有碳碳三键的不饱和烃，三键由一个 σ 键和两个 π 键组成。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「炔烃与芳香烃」展开，所属章节为第二章 烃；原文定位：第二章 烃 / 2.3 炔烃与芳香烃 · 第36行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    },
+    {
+      "id": "kp.course-organic-chemistry.t7",
+      "title": "官能团的识别",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "官能团决定有机化合物的主要化学性质，常见官能团包括羟基、羰基、羧基与卤素原子。",
+      "prerequisites": [
+        "kp.course-organic-chemistry.t6"
+      ],
+      "evidence": "学生能在课堂任务中复述「官能团的识别」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "官能团的识别",
+        "第二章 烃"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [],
+      "sourceRefs": [
+        "官能团决定有机化合物的主要化学性质，常见官能团包括羟基、羰基、羧基与卤素原子。"
+      ],
+      "content": {
+        "coreClaim": "官能团决定有机化合物的主要化学性质，常见官能团包括羟基、羰基、羧基与卤素原子。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "资料围绕「官能团的识别」展开，所属章节为第二章 烃；原文定位：第二章 烃 / 2.4 官能团的识别 · 第41行。该知识点的完整解释需结合教材上下文复核。"
+      }
+    }
+  ],
+  "goals": [
+    {
+      "id": "goal.1",
+      "objective": "对照教材原文，识别「杂化轨道」、「σ 键与 π 键」、「键极性与官能团」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t1",
+        "kp.course-organic-chemistry.t2",
+        "kp.course-organic-chemistry.t3"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「杂化轨道」、「σ 键与 π 键」、「键极性与官能团」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「杂化轨道」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.1.m1",
+          "statement": "把「杂化轨道」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「杂化轨道」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-organic-chemistry.t1"
+        },
+        {
+          "id": "goal.1.m2",
+          "statement": "混淆「杂化轨道」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「杂化轨道」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-organic-chemistry.t1"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 杂化轨道 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 杂化轨道 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.1.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    },
+    {
+      "id": "goal.2",
+      "objective": "对照教材原文，识别「烷烃与同分异构」、「烯烃与加成反应」、「炔烃与芳香烃」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t4",
+        "kp.course-organic-chemistry.t5",
+        "kp.course-organic-chemistry.t6"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「烷烃与同分异构」、「烯烃与加成反应」、「炔烃与芳香烃」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「烷烃与同分异构」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "analyze",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.1"
+      ],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.2.m1",
+          "statement": "把「烷烃与同分异构」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「烷烃与同分异构」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-organic-chemistry.t4"
+        },
+        {
+          "id": "goal.2.m2",
+          "statement": "混淆「烷烃与同分异构」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「烷烃与同分异构」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-organic-chemistry.t4"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 烷烃与同分异构 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 烷烃与同分异构 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.2.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    },
+    {
+      "id": "goal.3",
+      "objective": "对照教材原文，识别「官能团的识别」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t7"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「官能团的识别」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「官能团的识别」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "analyze",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.2"
+      ],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.3.m1",
+          "statement": "把「官能团的识别」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「官能团的识别」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-organic-chemistry.t7"
+        },
+        {
+          "id": "goal.3.m2",
+          "statement": "混淆「官能团的识别」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「官能团的识别」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-organic-chemistry.t7"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 官能团的识别 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 官能团的识别 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.3.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    }
+  ],
+  "lessonFlow": [
+    {
+      "id": "beat.1",
+      "phase": "launch",
+      "minutes": 12,
+      "title": "主题引入",
+      "teacherMove": "呈现课程主题与本章问题，激活已有认识。",
+      "studentMove": "阅读原文段落，写下对核心概念的初步理解。",
+      "artifact": "概念猜测卡",
+      "checkpoint": "能说出本章要解决的核心问题。",
+      "goalIds": [
+        "goal.1"
+      ]
+    },
+    {
+      "id": "beat.2",
+      "phase": "practice",
+      "minutes": 22,
+      "title": "概念识别与练习",
+      "teacherMove": "对照原文定义示范识别要点，组织课堂练习。",
+      "studentMove": "按定义逐项核对知识点并完成练习记录。",
+      "artifact": "课堂练习记录单",
+      "checkpoint": "知识点判定与原文依据一致。",
+      "goalIds": [
+        "goal.1",
+        "goal.2",
+        "goal.3"
+      ]
+    },
+    {
+      "id": "beat.3",
+      "phase": "feedback",
+      "minutes": 13,
+      "title": "反馈核对",
+      "teacherMove": "抽取典型作答，对照原文定义讲评。",
+      "studentMove": "根据反馈修正判断，标注遗漏的限定条件。",
+      "artifact": "订正记录",
+      "checkpoint": "误解点被识别并纠正。",
+      "goalIds": [
+        "goal.1",
+        "goal.2",
+        "goal.3"
+      ]
+    },
+    {
+      "id": "beat.4",
+      "phase": "transfer",
+      "minutes": 13,
+      "title": "迁移应用",
+      "teacherMove": "给出新的同类情境任务。",
+      "studentMove": "独立迁移知识点，说明适用条件与边界。",
+      "artifact": "迁移任务单",
+      "checkpoint": "能在新情境中正确应用知识点。",
+      "goalIds": [
+        "goal.3"
+      ]
+    }
+  ],
+  "timeBudget": {
+    "intro": 12,
+    "practice": 22,
+    "feedback": 13,
+    "transfer": 13
+  },
+  "warnings": [
+    "误解、世界化三件套、证据量规等脚手架字段由确定性适配层补全，需人工复核；事实性内容仅来自输入资料。"
+  ]
+}

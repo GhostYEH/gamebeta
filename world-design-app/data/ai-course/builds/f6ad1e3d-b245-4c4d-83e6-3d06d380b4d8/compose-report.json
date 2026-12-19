@@ -1,0 +1,205 @@
+{
+  "ok": true,
+  "worldId": "world.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+  "courseId": "course.topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8",
+  "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1",
+  "templateId": "tpl.historic",
+  "mode": "new",
+  "geometry": {
+    "geometryInvariant": true,
+    "comparedFieldCount": 3054,
+    "differences": []
+  },
+  "teaching": {
+    "lessonCount": 5,
+    "source": "model",
+    "mainLesson": {
+      "title": "日记与档案互证",
+      "practice": "classification",
+      "model": null
+    },
+    "experiments": []
+  },
+  "mapDesign": {
+    "source": "map-agent",
+    "version": "course-map/1.0",
+    "roadKit": "campus",
+    "rationale": "采用由北向南的单向递进动线：报到亭入口朝南，正对分类馆北入口；分类馆完成私人日记与官方档案",
+    "fallbackReason": null,
+    "sites": [
+      {
+        "role": "entry",
+        "kit": "pavilion",
+        "entrance": "south",
+        "grid": [
+          0,
+          -1
+        ],
+        "name": "互证任务报到亭"
+      },
+      {
+        "role": "practice",
+        "kit": "archive",
+        "entrance": "north",
+        "grid": [
+          0,
+          0
+        ],
+        "name": "日记与档案分类馆"
+      },
+      {
+        "role": "review",
+        "kit": "studio",
+        "entrance": "north",
+        "grid": [
+          0,
+          2
+        ],
+        "name": "证据可信度研判室"
+      }
+    ],
+    "links": [
+      [
+        "entry",
+        "practice"
+      ],
+      [
+        "practice",
+        "review"
+      ]
+    ],
+    "buildings": 3,
+    "paths": 2,
+    "roadTiles": 20
+  },
+  "templateSourceSha256": {
+    "before": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "after": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "unchanged": true
+  },
+  "manifestStep": "exporter",
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t1",
+        "title": "先辨来源生成机制",
+        "kind": "process",
+        "status": "bound",
+        "slotId": "slot.historic.c",
+        "activityId": "act.historic.slot-c",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-c",
+        "evidenceId": "ev.goal-1.slot-c",
+        "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t2",
+        "title": "拆分要素做交叉互证",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.t3",
+        "title": "评估证据并谨慎表述",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-f6ad1e3d-b245-4c4d-83e6-3d06d380b4d8.1"
+      }
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0
+  },
+  "stages": [
+    {
+      "name": "template-select",
+      "status": "done",
+      "ms": 6,
+      "cached": false
+    },
+    {
+      "name": "game-design",
+      "status": "done",
+      "ms": 5,
+      "cached": false
+    },
+    {
+      "name": "specialize",
+      "status": "done",
+      "ms": 3,
+      "cached": false
+    },
+    {
+      "name": "bind-knowledge",
+      "status": "done",
+      "ms": 1,
+      "cached": false
+    },
+    {
+      "name": "map-design",
+      "status": "done",
+      "ms": 22575,
+      "cached": false
+    },
+    {
+      "name": "asset-manifest",
+      "status": "done",
+      "ms": 278,
+      "cached": false
+    },
+    {
+      "name": "compile-bundle",
+      "status": "done",
+      "ms": 155,
+      "cached": false
+    },
+    {
+      "name": "validate",
+      "status": "done",
+      "ms": 97,
+      "cached": false
+    }
+  ],
+  "llmUsed": true,
+  "tokenEntries": [
+    {
+      "generationStage": "map-design",
+      "status": "done",
+      "inputTokens": 463,
+      "outputTokens": 3190
+    }
+  ]
+}

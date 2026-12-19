@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "worldId": "world.world-modern-history",
+  "schemaVersion": "world-spec/1.0",
+  "bundlePath": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_history\\bundle.json",
+  "schemaDir": "G:\\组件测试\\architecture\\schema",
+  "counts": {
+    "regions": 7,
+    "interiors": 2,
+    "buildings": 4,
+    "paths": 6,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "interactables": 7,
+    "portals": 4,
+    "landmarks": 2,
+    "assetReferences": 39,
+    "missingAssets": 0,
+    "learningMappings": 6,
+    "assessmentPlan": 6
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,182 @@
+{
+  "ok": false,
+  "worldId": "world.template.workshop",
+  "schemaVersion": "world-spec/1.0",
+  "bundlePath": "G:\\组件测试\\architecture\\world-generation\\build\\template-audit\\workshop\\bundle.json",
+  "schemaDir": "G:\\组件测试\\architecture\\schema",
+  "counts": {
+    "regions": 7,
+    "interiors": 2,
+    "buildings": 4,
+    "paths": 6,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "interactables": 7,
+    "portals": 4,
+    "landmarks": 2,
+    "assetReferences": 35,
+    "missingAssets": 0,
+    "learningMappings": 0,
+    "assessmentPlan": 0
+  },
+  "errors": [
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[0].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[1].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[2].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[3].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[4].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[5].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[14].id",
+      "message": "字符串不匹配模式 ^[a-z][a-z0-9-]*\\.[a-z0-9][a-z0-9-]*$: eq-conveyor"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[14].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[15].id",
+      "message": "字符串不匹配模式 ^[a-z][a-z0-9-]*\\.[a-z0-9][a-z0-9-]*$: eq-gear"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[15].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[26].id",
+      "message": "字符串不匹配模式 ^[a-z][a-z0-9-]*\\.[a-z0-9][a-z0-9-]*$: nat-bush"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[26].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[27].id",
+      "message": "字符串不匹配模式 ^[a-z][a-z0-9-]*\\.[a-z0-9][a-z0-9-]*$: nat-fence"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[27].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[28].id",
+      "message": "字符串不匹配模式 ^[a-z][a-z0-9-]*\\.[a-z0-9][a-z0-9-]*$: nat-grass-tuft"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[28].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[29].id",
+      "message": "字符串不匹配模式 ^[a-z][a-z0-9-]*\\.[a-z0-9][a-z0-9-]*$: nat-log"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[29].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[30].id",
+      "message": "字符串不匹配模式 ^[a-z][a-z0-9-]*\\.[a-z0-9][a-z0-9-]*$: nat-rock-a"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[30].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[31].id",
+      "message": "字符串不匹配模式 ^[a-z][a-z0-9-]*\\.[a-z0-9][a-z0-9-]*$: nat-rock-b"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[31].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[32].id",
+      "message": "字符串不匹配模式 ^[a-z][a-z0-9-]*\\.[a-z0-9][a-z0-9-]*$: nat-rock-small"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[32].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[33].id",
+      "message": "字符串不匹配模式 ^[a-z][a-z0-9-]*\\.[a-z0-9][a-z0-9-]*$: nat-stone-tall"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[33].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[34].id",
+      "message": "字符串不匹配模式 ^[a-z][a-z0-9-]*\\.[a-z0-9][a-z0-9-]*$: nat-tree-small"
+    },
+    {
+      "code": "SCHEMA",
+      "path": "$.assetManifest.assets[34].runtime.collision",
+      "message": "类型应为 string，实际为 object"
+    }
+  ],
+  "warnings": [
+    {
+      "code": "TEACH-004",
+      "path": "$.activities[7].assessmentId",
+      "message": "活动 act.workshop.slot-a 类型为 inspection 但没有评估"
+    },
+    {
+      "code": "TEACH-004",
+      "path": "$.activities[8].assessmentId",
+      "message": "活动 act.workshop.slot-b 类型为 inspection 但没有评估"
+    },
+    {
+      "code": "TEACH-004",
+      "path": "$.activities[9].assessmentId",
+      "message": "活动 act.workshop.slot-c 类型为 inspection 但没有评估"
+    }
+  ]
+}

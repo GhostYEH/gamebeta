@@ -1,0 +1,91 @@
+{
+  "id": "164cbaff-4e4b-4cf0-b62f-34cbd4a3a4b7",
+  "status": "failed",
+  "stage": "world-compose",
+  "progress": {
+    "done": 1,
+    "total": 7
+  },
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 117
+    },
+    {
+      "name": "world-compose",
+      "status": "running",
+      "ms": 0
+    },
+    {
+      "name": "schema-validation",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "quality-control",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "publish",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "token-summary",
+      "status": "pending",
+      "ms": 0
+    }
+  ],
+  "result": {
+    "ok": false,
+    "runId": "262fb7e4-85f7-4821-8e63-f254e4202725",
+    "pipelineVersion": "ai-learning-loop/1.1.0",
+    "generatedAt": "2026-12-06T08:29:54.361Z",
+    "startedAt": "2026-12-06T08:29:54.238Z",
+    "elapsedMs": 117,
+    "cached": false,
+    "cacheKey": "e2117220c0ec5c71e856e3cecaa8748d26d2a01f4a871073537f28914519dbf4",
+    "generationMode": null,
+    "aiUsed": false,
+    "llm": null,
+    "failedStage": "course-parse",
+    "error": {
+      "code": "input_not_usable_for_world_generation",
+      "message": "课程资料未达到生成世界的准入条件（章节/知识点为空，或 Learning Plan V2 未通过校验）",
+      "reasons": [],
+      "hint": "请补充课程大纲/教材内容后重试；系统不会用编造内容补齐缺失知识点。"
+    },
+    "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\164cbaff-4e4b-4cf0-b62f-34cbd4a3a4b7",
+    "stages": [
+      {
+        "name": "course-parse",
+        "status": "done",
+        "ms": 117,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\164cbaff-4e4b-4cf0-b62f-34cbd4a3a4b7\\pendulum-period-trial.md --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\164cbaff-4e4b-4cf0-b62f-34cbd4a3a4b7 --json --course-name 初中物理：摆长如何影响单摆周期",
+        "cached": false
+      }
+    ]
+  },
+  "error": {
+    "code": "input_not_usable_for_world_generation",
+    "message": "课程资料未达到生成世界的准入条件（章节/知识点为空，或 Learning Plan V2 未通过校验）"
+  },
+  "failedStage": "course-parse",
+  "createdAt": "2026-12-06T08:29:54.089Z",
+  "updatedAt": "2026-12-06T08:29:54.370Z",
+  "mode": "deterministic",
+  "kind": "generate",
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\164cbaff-4e4b-4cf0-b62f-34cbd4a3a4b7",
+  "uploadPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\164cbaff-4e4b-4cf0-b62f-34cbd4a3a4b7\\pendulum-period-trial.md",
+  "worldId": null,
+  "courseName": "初中物理：摆长如何影响单摆周期",
+  "godotUrl": null
+}

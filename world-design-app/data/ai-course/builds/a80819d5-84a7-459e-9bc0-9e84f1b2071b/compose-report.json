@@ -1,0 +1,285 @@
+{
+  "ok": true,
+  "worldId": "world.topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b",
+  "courseId": "course.topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b",
+  "chapterId": "chap.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.1",
+  "templateId": "tpl.nexus",
+  "mode": "new",
+  "geometry": {
+    "geometryInvariant": true,
+    "comparedFieldCount": 2948,
+    "differences": []
+  },
+  "teaching": {
+    "agents": [
+      {
+        "id": "director",
+        "label": "课程导演",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2596
+      },
+      {
+        "id": "visual",
+        "label": "演示与实验计算",
+        "status": "computed",
+        "attempts": 0
+      },
+      {
+        "id": "teacher",
+        "label": "主讲教师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2645
+      },
+      {
+        "id": "check",
+        "label": "随堂测验员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2285
+      },
+      {
+        "id": "game",
+        "label": "游戏设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2380
+      },
+      {
+        "id": "stations",
+        "label": "地图任务设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2766
+      },
+      {
+        "id": "narrator",
+        "label": "课堂讲解员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2516
+      },
+      {
+        "id": "coach",
+        "label": "迁移教练",
+        "status": "done",
+        "attempts": 1,
+        "ms": 5508
+      },
+      {
+        "id": "review",
+        "label": "课堂审校员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2267
+      }
+    ],
+    "studio": {
+      "frames": 3,
+      "quizzes": 3,
+      "lab": "电流对照台",
+      "cards": 4
+    },
+    "lessonCount": 2,
+    "source": "model",
+    "mainLesson": {
+      "title": "电阻变大电流变小的原因",
+      "practice": "comparison",
+      "model": "ohm-current"
+    },
+    "experiments": [
+      "电流对照台"
+    ]
+  },
+  "mapDesign": {
+    "source": "world-shell",
+    "fixed": true,
+    "shellId": "shell.hewang",
+    "shellHash": "c7359aad7d26343c1d2a5cf5b0509abd0f73fb6c0d8bc61aa5d9ba2bdd0de9f3",
+    "roadKit": "islands",
+    "paths": 37,
+    "roadTiles": 0,
+    "route": "先在世界之门旁与「引导员·阿禾」按 E 对话。按 M 查找「科学实验岛 · 物理实验台」，到设施前按 E 操作。完成后回到引导员·阿禾处总结。",
+    "sites": [
+      {
+        "role": "entry",
+        "name": "引导员·阿禾"
+      },
+      {
+        "role": "practice",
+        "name": "科学实验岛 · 物理实验台"
+      },
+      {
+        "role": "review",
+        "name": "知识之树岛 · 知识之树"
+      }
+    ],
+    "itinerary": [
+      {
+        "lessonId": "lesson.generated",
+        "questId": "quest.nexus.arrival",
+        "title": "主课 · 电阻变大电流变小的原因",
+        "teacher": "引导员·阿禾",
+        "start": "世界之门旁",
+        "location": "科学实验岛 · 物理实验台",
+        "activityId": "act.nexus.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "knowledgePointIds": [
+          "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t2",
+          "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t3"
+        ]
+      },
+      {
+        "lessonId": "lesson.study.001",
+        "questId": "quest.discovery.1",
+        "title": "研习任务 · 欧姆定律的内容与公式",
+        "teacher": "守树人·卷",
+        "start": "知识之树岛 · 知识之树",
+        "location": "知识之树岛 · 知识之树",
+        "activityId": "act.discovery.1",
+        "evidenceId": "ev.discovery.1",
+        "knowledgePointIds": [
+          "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t1"
+        ]
+      }
+    ]
+  },
+  "templateSourceSha256": {
+    "before": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "after": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "unchanged": true
+  },
+  "manifestStep": "exporter",
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t1",
+        "title": "欧姆定律的内容与公式",
+        "kind": "parameter",
+        "status": "bound",
+        "slotId": "slot.nexus.b",
+        "activityId": "act.discovery.1",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-b",
+        "evidenceId": "ev.discovery.1",
+        "chapterId": "chap.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.1",
+        "regionId": "island.knowledge",
+        "interactableId": "int.facility.35.knowledge-tree"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t2",
+        "title": "电压不变时电流与电阻成反比",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nexus.a",
+        "activityId": "act.nexus.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.1",
+        "regionId": "island.science",
+        "interactableId": "int.facility.10.physics-bench"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t3",
+        "title": "电阻是导体本身的性质",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nexus.a",
+        "activityId": "act.nexus.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.1",
+        "regionId": "island.science",
+        "interactableId": "int.facility.10.physics-bench"
+      }
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "errorsList": []
+  },
+  "stages": [
+    {
+      "name": "template-select",
+      "status": "done",
+      "ms": 5,
+      "cached": false
+    },
+    {
+      "name": "game-design",
+      "status": "done",
+      "ms": 5,
+      "cached": false
+    },
+    {
+      "name": "specialize",
+      "status": "done",
+      "ms": 3,
+      "cached": false
+    },
+    {
+      "name": "bind-knowledge",
+      "status": "done",
+      "ms": 1,
+      "cached": false
+    },
+    {
+      "name": "map-design",
+      "status": "done",
+      "ms": 12,
+      "cached": false
+    },
+    {
+      "name": "asset-manifest",
+      "status": "done",
+      "ms": 345,
+      "cached": false
+    },
+    {
+      "name": "compile-bundle",
+      "status": "done",
+      "ms": 102,
+      "cached": false
+    },
+    {
+      "name": "validate",
+      "status": "done",
+      "ms": 63,
+      "cached": false
+    }
+  ],
+  "llmUsed": false,
+  "tokenEntries": [
+    {
+      "generationStage": "map-design",
+      "status": "deterministic",
+      "inputTokens": "unavailable",
+      "outputTokens": "unavailable"
+    }
+  ]
+}

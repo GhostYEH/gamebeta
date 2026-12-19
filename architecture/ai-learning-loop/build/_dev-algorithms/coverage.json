@@ -1,0 +1,58 @@
+{
+  "total": 4,
+  "bound": 4,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.cs.sort",
+      "title": "排序算法与复杂度",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nexus.b",
+      "activityId": "act.nexus.slot-b",
+      "objectiveId": "goal.cs.1",
+      "assessmentId": "assess.goal-cs-1.slot-b",
+      "evidenceId": "ev.goal-cs-1.slot-b",
+      "chapterId": "chap.cs.algo.core"
+    },
+    {
+      "knowledgePointId": "kp.cs.graph",
+      "title": "图的遍历（BFS/DFS）",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nexus.a",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "goal.cs.2",
+      "assessmentId": "assess.goal-cs-2.slot-a",
+      "evidenceId": "ev.goal-cs-2.slot-a",
+      "chapterId": "chap.cs.algo.core"
+    },
+    {
+      "knowledgePointId": "kp.cs.divide",
+      "title": "递归与分治",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nexus.b",
+      "activityId": "act.nexus.slot-b",
+      "objectiveId": "goal.cs.1",
+      "assessmentId": "assess.goal-cs-1.slot-b",
+      "evidenceId": "ev.goal-cs-1.slot-b",
+      "chapterId": "chap.cs.algo.core"
+    },
+    {
+      "knowledgePointId": "kp.cs.hash",
+      "title": "哈希与索引结构",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nexus.a",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "goal.cs.2",
+      "assessmentId": "assess.goal-cs-2.slot-a",
+      "evidenceId": "ev.goal-cs-2.slot-a",
+      "chapterId": "chap.cs.algo.core"
+    }
+  ]
+}

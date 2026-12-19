@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "worldId": "world.physics.mechanics",
+  "baseRevision": 0,
+  "targetRevision": 1,
+  "patchId": "patch.002.system-diagnosis",
+  "appliedOps": [
+    "add:chapter:chap.newton-laws-2",
+    "add:region:region.interaction-chamber",
+    "add:path:path.branch-1",
+    "add:spawnPoint:spawn.chamber.entry",
+    "add:quest:quest.q2.system-diagnosis",
+    "add:activity:act.03.pair-match",
+    "add:interactable:int.pair-board",
+    "add:assessment:assess.goal-2",
+    "add:learningMapping:goal.2",
+    "add:assetReference:eq.lab-equipment-02",
+    "add:assetReference:int.button-01",
+    "add:assetReference:deco.container-01",
+    "update:region:region.force-lab"
+  ],
+  "validator": {
+    "patchExitCode": 0,
+    "candidateExitCode": 0,
+    "bundleExitCode": 0,
+    "counts": {
+      "regions": 3,
+      "interiors": 1,
+      "buildings": 1,
+      "paths": 2,
+      "npcs": 1,
+      "quests": 2,
+      "activities": 3,
+      "interactables": 3,
+      "portals": 2,
+      "landmarks": 1,
+      "assetReferences": 23,
+      "missingAssets": 0,
+      "learningMappings": 2,
+      "assessmentPlan": 2
+    }
+  },
+  "out": "G:\\组件测试\\architecture\\world-generation\\build\\world.physics.mechanics\\bundle.rev1.json"
+}

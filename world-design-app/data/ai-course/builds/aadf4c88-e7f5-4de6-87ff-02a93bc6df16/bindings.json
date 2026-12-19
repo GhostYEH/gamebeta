@@ -1,0 +1,180 @@
+{
+  "templateId": "tpl.nexus",
+  "worldId": "world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+  "chapterId": "chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+  "courseId": "course.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 3,
+    "boundPoints": 3,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.nexus.extension-node",
+    "placed": 0
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t1",
+        "title": "有序前提与区间定义",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nexus.a",
+        "activityId": "act.nexus.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+        "regionId": "island.workshop",
+        "interactableId": "int.facility.13.engineering-workbench"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t2",
+        "title": "中点比较与折半排除",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nexus.a",
+        "activityId": "act.nexus.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+        "regionId": "island.workshop",
+        "interactableId": "int.facility.13.engineering-workbench"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t3",
+        "title": "区间收缩与复杂度",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nexus.c",
+        "activityId": "act.nexus.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-c",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+        "regionId": "island.workshop",
+        "interactableId": "int.facility.13.engineering-workbench"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.nexus.a",
+      "regionId": "island.workshop",
+      "interactableId": "int.facility.13.engineering-workbench",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "knowledgePointIds": [
+        "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t1",
+        "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t2"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t1",
+        "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t2"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "structure",
+        "relation",
+        "argument"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.nexus.b",
+      "regionId": "island.workshop",
+      "interactableId": "int.facility.13.engineering-workbench",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.generated.practice",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 2,
+      "accepts": [
+        "process",
+        "procedure",
+        "parameter"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.nexus.c",
+      "regionId": "island.workshop",
+      "interactableId": "int.facility.13.engineering-workbench",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-c",
+      "evidenceId": "ev.generated.practice",
+      "knowledgePointIds": [
+        "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t3"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t3"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "relation",
+        "structure",
+        "process",
+        "argument"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.nexus.climax",
+      "regionId": "island.workshop",
+      "interactableId": "int.facility.13.engineering-workbench",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.generated.practice",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 4,
+    "assessments": 4,
+    "coverage": 3
+  }
+}

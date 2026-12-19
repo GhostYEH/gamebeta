@@ -1,0 +1,395 @@
+{
+  "planVersion": 2,
+  "title": "二分查找的适用条件与区间更新",
+  "subject": "计算机科学",
+  "subjectArea": "computer-science",
+  "bigIdea": "第1章 主题讲解与应用",
+  "essentialQuestions": [
+    "能识别「二分查找的有序性前提」、「单调判定函数的适用条件」的定义与关键特征；结合原文定位说明判定依据",
+    "能识别「左闭右闭区间的更新规则」、「左闭右开区间的更新规则」的定义与关键特征；结合原文定位说明判定依据",
+    "能识别「循环不变量与边界收缩正确性」的定义与关键特征；结合原文定位说明判定依据",
+    "「第1章 主题讲解与应用」的核心概念如何理解与应用？"
+  ],
+  "primaryMethodId": "method.workshop-style",
+  "methodRationale": "以讲解与工作坊结合的方式，从原文定义出发组织概念识别与课堂练习。",
+  "difficulty": 3,
+  "learningScope": {
+    "includes": [
+      "第1章 主题讲解与应用",
+      "二分查找的有序性前提",
+      "单调判定函数的适用条件",
+      "左闭右闭区间的更新规则",
+      "左闭右开区间的更新规则",
+      "循环不变量与边界收缩正确性"
+    ],
+    "excludes": []
+  },
+  "prerequisiteGaps": [],
+  "knowledgePoints": [
+    {
+      "id": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t1",
+      "title": "二分查找的有序性前提",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "二分查找要求数据按关键字单调排列（升序或降序），否则无法通过比较中间元素排除一半区间。对于非有序数据需先排序，排序成本为 O(n log n)，适用于多次查找场景。",
+      "prerequisites": [],
+      "evidence": "学生能在课堂任务中复述「二分查找的有序性前提」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "二分查找的有序性前提",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t2",
+          "type": "part-of",
+          "description": "单调判定函数的适用条件 与 二分查找的有序性前提 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "二分查找要求数据按关键字单调排列（升序或降序），否则无法通过比较中间元素排除一半区间。对于非有序数据需先排序，排序成本为 O(n log n)，适用于多次查找场景。"
+      ],
+      "content": {
+        "coreClaim": "二分查找要求数据按关键字单调排列（升序或降序），否则无法通过比较中间元素排除一半区间。对于非有序数据需先排序，排序成本为 O(n log n)，适用于多次查找场景。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "二分查找要求数据按关键字单调排列（升序或降序），否则无法通过比较中间元素排除一半区间。对于非有序数据需先排序，排序成本为 O(n log n)，适用于多次查找场景。"
+      }
+    },
+    {
+      "id": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t2",
+      "title": "单调判定函数的适用条件",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "二分不限于有序数组，只要存在布尔判定函数 f(x)，在区间上呈单调变化（如先 false 后 true），即可二分定位边界。这使二分可用于答案搜索、最值问题等更广泛的场景。",
+      "prerequisites": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t1"
+      ],
+      "evidence": "学生能在课堂任务中复述「单调判定函数的适用条件」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "单调判定函数的适用条件",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t3",
+          "type": "part-of",
+          "description": "左闭右闭区间的更新规则 与 单调判定函数的适用条件 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "二分不限于有序数组，只要存在布尔判定函数 f(x)，在区间上呈单调变化（如先 false 后 true），即可二分定位边界。这使二分可用于答案搜索、最值问题等更广泛的场景。"
+      ],
+      "content": {
+        "coreClaim": "二分不限于有序数组，只要存在布尔判定函数 f(x)，在区间上呈单调变化（如先 false 后 true），即可二分定位边界。这使二分可用于答案搜索、最值问题等更广泛的场景。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "二分不限于有序数组，只要存在布尔判定函数 f(x)，在区间上呈单调变化（如先 false 后 true），即可二分定位边界。这使二分可用于答案搜索、最值问题等更广泛的场景。"
+      }
+    },
+    {
+      "id": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t3",
+      "title": "左闭右闭区间的更新规则",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "在 [left, right] 区间中，循环条件为 left <= right，中间点取 mid = left + (right-left)/2。当目标在右侧时 left = mid + 1，在左侧时 right = mid - 1，两边界均向内收缩且不遗漏。",
+      "prerequisites": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t2"
+      ],
+      "evidence": "学生能在课堂任务中复述「左闭右闭区间的更新规则」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "左闭右闭区间的更新规则",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t4",
+          "type": "part-of",
+          "description": "左闭右开区间的更新规则 与 左闭右闭区间的更新规则 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "在 [left, right] 区间中，循环条件为 left <= right，中间点取 mid = left + (right-left)/2。当目标在右侧时 left = mid + 1，在左侧时 right = mid - 1，两边界均向内收缩且不遗漏。"
+      ],
+      "content": {
+        "coreClaim": "在 [left, right] 区间中，循环条件为 left <= right，中间点取 mid = left + (right-left)/2。当目标在右侧时 left = mid + 1，在左侧时 right = mid - 1，两边界均向内收缩且不遗漏。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "在 [left, right] 区间中，循环条件为 left <= right，中间点取 mid = left + (right-left)/2。当目标在右侧时 left = mid + 1，在左侧时 right = mid - 1，两边界均向内收缩且不遗漏。"
+      }
+    },
+    {
+      "id": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t4",
+      "title": "左闭右开区间的更新规则",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "在 [left, right) 区间中，循环条件为 left < right，right 表示不可达边界。目标在右侧时 left = mid + 1，在左侧时 right = mid，因为 mid 已排除，right 直接赋 mid 即可保持区间语义一致。",
+      "prerequisites": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t3"
+      ],
+      "evidence": "学生能在课堂任务中复述「左闭右开区间的更新规则」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "左闭右开区间的更新规则",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t5",
+          "type": "part-of",
+          "description": "循环不变量与边界收缩正确性 与 左闭右开区间的更新规则 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "在 [left, right) 区间中，循环条件为 left < right，right 表示不可达边界。目标在右侧时 left = mid + 1，在左侧时 right = mid，因为 mid 已排除，right 直接赋 mid 即可保持区间语义一致。"
+      ],
+      "content": {
+        "coreClaim": "在 [left, right) 区间中，循环条件为 left < right，right 表示不可达边界。目标在右侧时 left = mid + 1，在左侧时 right = mid，因为 mid 已排除，right 直接赋 mid 即可保持区间语义一致。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "在 [left, right) 区间中，循环条件为 left < right，right 表示不可达边界。目标在右侧时 left = mid + 1，在左侧时 right = mid，因为 mid 已排除，right 直接赋 mid 即可保持区间语义一致。"
+      }
+    },
+    {
+      "id": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t5",
+      "title": "循环不变量与边界收缩正确性",
+      "type": "process",
+      "difficulty": 3,
+      "why": "二分的关键是维护循环不变量：目标若存在必在区间内。每次更新必须保证已排除的 mid 不再进入新区间，且边界严格收缩，否则会造成死循环或遗漏。选定区间开闭形式后全程不可混用。",
+      "prerequisites": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t4"
+      ],
+      "evidence": "学生能在课堂任务中复述「循环不变量与边界收缩正确性」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "循环不变量与边界收缩正确性",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [],
+      "sourceRefs": [
+        "二分的关键是维护循环不变量：目标若存在必在区间内。每次更新必须保证已排除的 mid 不再进入新区间，且边界严格收缩，否则会造成死循环或遗漏。选定区间开闭形式后全程不可混用。"
+      ],
+      "content": {
+        "coreClaim": "二分的关键是维护循环不变量：目标若存在必在区间内。每次更新必须保证已排除的 mid 不再进入新区间，且边界严格收缩，否则会造成死循环或遗漏。选定区间开闭形式后全程不可混用。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "二分的关键是维护循环不变量：目标若存在必在区间内。每次更新必须保证已排除的 mid 不再进入新区间，且边界严格收缩，否则会造成死循环或遗漏。选定区间开闭形式后全程不可混用。"
+      }
+    }
+  ],
+  "goals": [
+    {
+      "id": "goal.1",
+      "objective": "对照教材原文，识别「二分查找的有序性前提」、「单调判定函数的适用条件」、「左闭右闭区间的更新规则」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t1",
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t2",
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t3"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「二分查找的有序性前提」、「单调判定函数的适用条件」、「左闭右闭区间的更新规则」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「二分查找的有序性前提」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.1.m1",
+          "statement": "把「二分查找的有序性前提」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「二分查找的有序性前提」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t1"
+        },
+        {
+          "id": "goal.1.m2",
+          "statement": "混淆「二分查找的有序性前提」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「二分查找的有序性前提」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t1"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 二分查找的有序性前提 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 二分查找的有序性前提 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.1.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    },
+    {
+      "id": "goal.2",
+      "objective": "对照教材原文，识别「左闭右开区间的更新规则」、「循环不变量与边界收缩正确性」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t4",
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t5"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「左闭右开区间的更新规则」、「循环不变量与边界收缩正确性」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「左闭右开区间的更新规则」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.1"
+      ],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.2.m1",
+          "statement": "把「左闭右开区间的更新规则」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「左闭右开区间的更新规则」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t4"
+        },
+        {
+          "id": "goal.2.m2",
+          "statement": "混淆「左闭右开区间的更新规则」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「左闭右开区间的更新规则」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t4"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 左闭右开区间的更新规则 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 左闭右开区间的更新规则 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.2.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    }
+  ],
+  "lessonFlow": [
+    {
+      "id": "beat.1",
+      "phase": "launch",
+      "minutes": 9,
+      "title": "主题引入",
+      "teacherMove": "呈现课程主题与本章问题，激活已有认识。",
+      "studentMove": "阅读原文段落，写下对核心概念的初步理解。",
+      "artifact": "概念猜测卡",
+      "checkpoint": "能说出本章要解决的核心问题。",
+      "goalIds": [
+        "goal.1"
+      ]
+    },
+    {
+      "id": "beat.2",
+      "phase": "practice",
+      "minutes": 17,
+      "title": "概念识别与练习",
+      "teacherMove": "对照原文定义示范识别要点，组织课堂练习。",
+      "studentMove": "按定义逐项核对知识点并完成练习记录。",
+      "artifact": "课堂练习记录单",
+      "checkpoint": "知识点判定与原文依据一致。",
+      "goalIds": [
+        "goal.1",
+        "goal.2"
+      ]
+    },
+    {
+      "id": "beat.3",
+      "phase": "feedback",
+      "minutes": 10,
+      "title": "反馈核对",
+      "teacherMove": "抽取典型作答，对照原文定义讲评。",
+      "studentMove": "根据反馈修正判断，标注遗漏的限定条件。",
+      "artifact": "订正记录",
+      "checkpoint": "误解点被识别并纠正。",
+      "goalIds": [
+        "goal.1",
+        "goal.2"
+      ]
+    },
+    {
+      "id": "beat.4",
+      "phase": "transfer",
+      "minutes": 9,
+      "title": "迁移应用",
+      "teacherMove": "给出新的同类情境任务。",
+      "studentMove": "独立迁移知识点，说明适用条件与边界。",
+      "artifact": "迁移任务单",
+      "checkpoint": "能在新情境中正确应用知识点。",
+      "goalIds": [
+        "goal.2"
+      ]
+    }
+  ],
+  "timeBudget": {
+    "intro": 9,
+    "practice": 17,
+    "feedback": 10,
+    "transfer": 9
+  },
+  "warnings": [
+    "误解、世界化三件套、证据量规等脚手架字段由确定性适配层补全，需人工复核；事实性内容仅来自输入资料。"
+  ]
+}

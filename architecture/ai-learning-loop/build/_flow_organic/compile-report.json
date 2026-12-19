@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "worldId": "world.organic-chemistry",
+  "courseId": "course.organic-chemistry",
+  "chapterId": "chap.course-organic-chemistry.1",
+  "revision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "mode": "generic",
+  "specHash": "2bcde6dc109f1885bb8f596afe57e0b69d43817d7ad070d9558074c13eb0825d",
+  "addedFields": [
+    "revision",
+    "chapters",
+    "expansion",
+    "compatibility",
+    "dialogues"
+  ],
+  "counts": {
+    "regions": 7,
+    "buildings": 4,
+    "interiors": 2,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 14,
+    "interactables": 10,
+    "portals": 4,
+    "assetReferences": 31,
+    "manifestAssets": 31
+  },
+  "unreferencedAssets": 0,
+  "warnings": [],
+  "errors": []
+}

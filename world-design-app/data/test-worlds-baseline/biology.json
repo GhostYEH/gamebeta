@@ -1,0 +1,193 @@
+{
+  "islandId": "island.electron.factory",
+  "title": "电子急流工厂",
+  "grammar": "workshop",
+  "oneLine": "把电子传递链当成一条会发电的瀑布，亲手验证水、氧气、ATP、NADPH 的关系。",
+  "entryState": "玩家刚从叶片外圈进入，已知捕光发生在类囊体膜附近；身上带着空白巡检板、三枚待验证标签和临时值班工程师权限。",
+  "exitState": "离岛时玩家必须能让电子路线、水阀、涡轮和接驳台全部通过验收，拿到 ATP、NADPH 两张出货单和氧气来源标签，并能向下一区说明这批货物为何能继续推动碳固定。",
+  "story": {
+    "premise": "电子急流工厂的夜班突然失去亮度，传送带停摆，氧气警报却在无人点火时响起。",
+    "beat": "玩家以临时值班工程师身份巡线、开阀、校准涡轮、打包两份货，赶在下一班运输门开启前恢复交接。",
+    "obstacle": "控制室只剩闪烁箭头和错位标签，玩家必须先读懂现场的因果线索，才能决定每个开关的价值。",
+    "reveal": "最后一枚货签盖章后，墙后的运输门显出下一站名字：卡尔文装配区正在等待这批高能补给。"
+  },
+  "art": {
+    "mood": "潮湿金属厂房里电流像青色瀑布坠落，橙色警报灯把每一次开阀都照成紧张的夜班抢修。",
+    "palette": [
+      "#0a0a1a",
+      "#18e0ff",
+      "#ffb020"
+    ],
+    "materials": [
+      "深蓝程序化金属框架、半透明膜片与网格地板",
+      "青色发光导轨、脉冲节点与半透明能量条",
+      "橙色水阀、红色警报框与高对比危险条纹"
+    ]
+  },
+  "entities": [
+    {
+      "id": "ent.spawn.briefing",
+      "label": "值班入门台",
+      "role": "spawn-point",
+      "description": "玩家出现处的程序化控制台，提供巡检板与三枚空白标签。",
+      "interactionPrimitive": "observe"
+    },
+    {
+      "id": "ent.sun.port",
+      "label": "光子输入阀",
+      "role": "light",
+      "description": "一束可调节的青白光柱，用来给捕光天线发送短脉冲。",
+      "interactionPrimitive": "set-parameter"
+    },
+    {
+      "id": "ent.antenna.psii",
+      "label": "捕光天线塔",
+      "role": "landmark",
+      "description": "由层叠半透明膜片和发光天线构成的地标，光子激发后会把电子推向轨道起点。",
+      "interactionPrimitive": "inspect"
+    },
+    {
+      "id": "ent.electron.rail",
+      "label": "电子急流导轨",
+      "role": "interactable",
+      "description": "悬在半空的发光折线轨道，电子标记沿它移动，旁边显示逐级变化的电位刻度。",
+      "interactionPrimitive": "trace"
+    },
+    {
+      "id": "ent.water.valve",
+      "label": "水裂解阀",
+      "role": "interactable",
+      "description": "橙色高压阀连接储水舱和裂解舱，是工厂补电子、排气的入口。",
+      "interactionPrimitive": "run"
+    },
+    {
+      "id": "ent.oxygen.vent",
+      "label": "氧气排气塔",
+      "role": "vfx-socket",
+      "description": "裂解舱顶端的气泡喷口，用程序化气泡标记离开工厂的气体。",
+      "interactionPrimitive": "observe"
+    },
+    {
+      "id": "ent.mislabel.board",
+      "label": "错位标签墙",
+      "role": "signage",
+      "description": "记录几张可疑货签的告示墙，专门让玩家核对氧气来源。",
+      "interactionPrimitive": "annotate"
+    },
+    {
+      "id": "ent.proton.chamber",
+      "label": "质子蓄能腔",
+      "role": "terrain",
+      "description": "两侧带亮点密度条的透明腔体，电子导轨旁的地形会随运行状态改变亮度。",
+      "interactionPrimitive": "measure"
+    },
+    {
+      "id": "ent.atp.turbine",
+      "label": "ATP 涡轮",
+      "role": "interactable",
+      "description": "嵌在膜片上的发光转子，出口槽位等待 ADP 与 Pi 入仓。",
+      "interactionPrimitive": "assemble"
+    },
+    {
+      "id": "ent.nadp.dock",
+      "label": "NADP+ 接驳台",
+      "role": "interactable",
+      "description": "接驳臂上挂着 NADP+ 空托盘，接满后输出 NADPH 货包。",
+      "interactionPrimitive": "connect"
+    },
+    {
+      "id": "ent.cargo.belt",
+      "label": "光反应出货带",
+      "role": "portal",
+      "description": "工厂尽头的传送门，验收后的 ATP、NADPH 与氧气标签会在这里打章离岛。",
+      "interactionPrimitive": "collect"
+    },
+    {
+      "id": "ent.pressure.barrier",
+      "label": "高压隔离栏",
+      "role": "boundary",
+      "description": "红色程序化警戒栏，标出不可站立的裂解舱边缘。",
+      "interactionPrimitive": "highlight"
+    }
+  ],
+  "interactions": [
+    {
+      "id": "int.pulse.start",
+      "primitive": "set-parameter",
+      "target": "ent.sun.port",
+      "learnerAction": "将光子强度旋钮调到绿色区间，按下短脉冲，观察捕光天线是否亮起。",
+      "feedback": "无脉冲时轨道保持暗色并提示没有激发源；恰当脉冲时天线泛青，电子轨首端弹出高能电子标记。"
+    },
+    {
+      "id": "int.trace.electron",
+      "primitive": "trace",
+      "target": "ent.electron.rail",
+      "learnerAction": "按住电子标记，沿发光导轨从光系统拖到下一节点，每到节点记录一次电位变化。",
+      "feedback": "顺序正确时节点依次点亮，并提示释放的能量用于建立质子梯度；跳步或逆行时电路红灯亮起并提示从头追踪。"
+    },
+    {
+      "id": "int.split.water",
+      "primitive": "run",
+      "target": "ent.water.valve",
+      "learnerAction": "打开水裂解阀门，先标记水中氧原子的来源，再让水流进入光系统旁的裂解舱。",
+      "feedback": "阀门开启后氧气气泡从裂解舱排出，电子补入天线空位，质子进入蓄能腔；若关阀则天线空位无法恢复。"
+    },
+    {
+      "id": "int.charge.gradient",
+      "primitive": "measure",
+      "target": "ent.proton.chamber",
+      "learnerAction": "用探针比较蓄能腔两侧亮点密度，调整电子传递速率直到读数稳定在绿色区间。",
+      "feedback": "亮点密度差不足时涡轮保持灰暗；稳定时两侧条形图分离，涡轮接口获得可做功标记。"
+    },
+    {
+      "id": "int.assemble.atp",
+      "primitive": "assemble",
+      "target": "ent.atp.turbine",
+      "learnerAction": "把质子回流箭头、ADP 与 Pi 拖到涡轮槽位，启动一轮发电。",
+      "feedback": "匹配正确时涡轮旋转并输出 ATP 标记；把氧气或 NADPH 当零件放入会被退回，并提示产物身份不符。"
+    },
+    {
+      "id": "int.connect.nadp",
+      "primitive": "connect",
+      "target": "ent.nadp.dock",
+      "learnerAction": "把电子导轨末端和质子接口接到 NADP+ 接驳台，生成还原力货包。",
+      "feedback": "连接正确时 NADP+ 变为 NADPH 并入仓；只接电子不接质子会出现未充满的还原力包。"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "as.excitation.sequence",
+      "type": "formative-inline",
+      "prompt": "请用巡检板把“光子激发叶绿素、电子离开并沿传递链移动、释放的能量用于建立质子梯度”排成正确顺序，并标出你依据的仪表读数。",
+      "successCriteria": [
+        "顺序正确且没有漏掉建立质子梯度这一步",
+        "能指出至少一处读数或视觉变化作为证据",
+        "不把电子流说成水流或氧气流"
+      ],
+      "gate": false
+    },
+    {
+      "id": "as.oxygen.source",
+      "type": "performance-task",
+      "prompt": "关闭并重新开启水裂解阀门，给氧气气泡贴上来源标签，并说明它来自哪一种原料。",
+      "successCriteria": [
+        "能把氧气来源标到水",
+        "能说明水同时补充电子和质子",
+        "能纠正把氧气来源归于二氧化碳的标签"
+      ],
+      "gate": false
+    },
+    {
+      "id": "as.energy.cargo",
+      "type": "teach-back",
+      "prompt": "向下一站调度员讲解 ATP 与 NADPH 这两个包裹各带什么、分别怎样形成，并说明为什么两者都不能缺席。",
+      "successCriteria": [
+        "能说出 ATP 由质子梯度驱动 ATP 合成酶生成并提供能量",
+        "能说出 NADP+ 接收电子和质子形成 NADPH并提供还原力",
+        "能把二者与后续固定二氧化碳的工厂需求正确对应"
+      ],
+      "gate": true
+    }
+  ],
+  "qaRisks": []
+}

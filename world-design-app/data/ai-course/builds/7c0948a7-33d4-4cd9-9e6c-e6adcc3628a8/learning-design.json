@@ -1,0 +1,619 @@
+{
+  "designVersion": "1.0",
+  "contract": "learning-design",
+  "designId": "ld-c08b08cf60a4",
+  "basicInformation": {
+    "subject": "历史",
+    "subjectArea": "humanities-history",
+    "topic": "如何辨别历史日记、回忆录与转述材料的可信度",
+    "targetAudience": "终身学习者",
+    "audienceCode": "lifelong",
+    "difficulty": 3,
+    "estimatedDuration": 45,
+    "learningScope": {
+      "includes": [
+        "第1章 主题讲解与应用",
+        "史料类型与来源辨析",
+        "写作动机与立场考察",
+        "时间距离与记忆衰减",
+        "内部一致性与细节可核性",
+        "外部印证与多源互证"
+      ],
+      "excludes": []
+    },
+    "language": "zh-CN"
+  },
+  "prerequisiteGaps": [],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.1",
+      "description": "对照教材原文，识别「史料类型与来源辨析」、「写作动机与立场考察」、「时间距离与记忆衰减」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "analyze",
+      "expectedEvidence": "提交能说明「史料类型与来源辨析」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [],
+      "knowledgePointIds": [
+        "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t1",
+        "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t2",
+        "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t3"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ]
+    },
+    {
+      "objectiveId": "goal.2",
+      "description": "对照教材原文，识别「内部一致性与细节可核性」、「外部印证与多源互证」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "analyze",
+      "expectedEvidence": "提交能说明「内部一致性与细节可核性」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t4",
+        "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t5"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.2.m1",
+        "goal.2.m2"
+      ]
+    }
+  ],
+  "knowledgeStructure": [
+    {
+      "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t1",
+      "title": "史料类型与来源辨析",
+      "explanation": "资料列出「史料类型与来源辨析」，解释需结合章节「第1章 主题讲解与应用」补充。",
+      "keyConcepts": [
+        "史料类型与来源辨析",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t2",
+          "type": "part-of",
+          "description": "写作动机与立场考察 与 史料类型与来源辨析 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「史料类型与来源辨析」并给出与原文一致的判断依据。",
+      "sourceRefs": []
+    },
+    {
+      "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t2",
+      "title": "写作动机与立场考察",
+      "explanation": "资料列出「写作动机与立场考察」，解释需结合章节「第1章 主题讲解与应用」补充。",
+      "keyConcepts": [
+        "写作动机与立场考察",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t1"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t3",
+          "type": "part-of",
+          "description": "时间距离与记忆衰减 与 写作动机与立场考察 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「写作动机与立场考察」并给出与原文一致的判断依据。",
+      "sourceRefs": []
+    },
+    {
+      "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t3",
+      "title": "时间距离与记忆衰减",
+      "explanation": "记录与事件的时间间隔越长，记忆失真风险越高。日记即时性强但可能片面；回忆录经长期沉淀，易受后续经历与集体记忆污染。需关注是否存在事后补写、修改或统一润色痕迹。",
+      "keyConcepts": [
+        "时间距离与记忆衰减",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t2"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t4",
+          "type": "part-of",
+          "description": "内部一致性与细节可核性 与 时间距离与记忆衰减 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「时间距离与记忆衰减」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "记录与事件的时间间隔越长，记忆失真风险越高。日记即时性强但可能片面；回忆录经长期沉淀，易受后续经历与集体记忆污染。需关注是否存在事后补写、修改或统一润色痕迹。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t4",
+      "title": "内部一致性与细节可核性",
+      "explanation": "检查文本自身逻辑、时间线、人物关系是否自洽，并寻找可与其他独立史料印证的专名、地点、数字等硬信息。细节越具体且能被外部证据验证，可信度越高；含糊笼统或孤证需谨慎。",
+      "keyConcepts": [
+        "内部一致性与细节可核性",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t3"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t5",
+          "type": "part-of",
+          "description": "外部印证与多源互证 与 内部一致性与细节可核性 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「内部一致性与细节可核性」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "检查文本自身逻辑、时间线、人物关系是否自洽，并寻找可与其他独立史料印证的专名、地点、数字等硬信息。细节越具体且能被外部证据验证，可信度越高；含糊笼统或孤证需谨慎。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t5",
+      "title": "外部印证与多源互证",
+      "explanation": "将目标材料与档案、报刊、他人日记、实物等独立来源交叉比对。多源一致可提升可信度，矛盾处需分析差异原因。转述材料尤须追溯其上游来源，避免循环引证与孤证立论。",
+      "keyConcepts": [
+        "外部印证与多源互证",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t4"
+      ],
+      "relationships": [],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「外部印证与多源互证」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "将目标材料与档案、报刊、他人日记、实物等独立来源交叉比对。多源一致可提升可信度，矛盾处需分析差异原因。转述材料尤须追溯其上游来源，避免循环引证与孤证立论。"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconceptionId": "goal.1.m1",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t1",
+      "description": "把「史料类型与来源辨析」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「史料类型与来源辨析」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.1.m2",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t1",
+      "description": "混淆「史料类型与来源辨析」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「史料类型与来源辨析」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    },
+    {
+      "misconceptionId": "goal.2.m1",
+      "objectiveId": "goal.2",
+      "relatedKnowledgePoint": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t4",
+      "description": "把「内部一致性与细节可核性」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「内部一致性与细节可核性」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.2.m2",
+      "objectiveId": "goal.2",
+      "relatedKnowledgePoint": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t4",
+      "description": "混淆「内部一致性与细节可核性」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「内部一致性与细节可核性」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    }
+  ],
+  "teachingContent": {
+    "conceptExplanations": [
+      {
+        "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t1",
+        "text": "资料列出「史料类型与来源辨析」，解释需结合章节「第1章 主题讲解与应用」补充。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t2",
+        "text": "资料列出「写作动机与立场考察」，解释需结合章节「第1章 主题讲解与应用」补充。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t3",
+        "text": "记录与事件的时间间隔越长，记忆失真风险越高。日记即时性强但可能片面；回忆录经长期沉淀，易受后续经历与集体记忆污染。需关注是否存在事后补写、修改或统一润色痕迹。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t4",
+        "text": "检查文本自身逻辑、时间线、人物关系是否自洽，并寻找可与其他独立史料印证的专名、地点、数字等硬信息。细节越具体且能被外部证据验证，可信度越高；含糊笼统或孤证需谨慎。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t5",
+        "text": "将目标材料与档案、报刊、他人日记、实物等独立来源交叉比对。多源一致可提升可信度，矛盾处需分析差异原因。转述材料尤须追溯其上游来源，避免循环引证与孤证立论。"
+      }
+    ],
+    "formulasAndRules": [],
+    "workedExamples": [
+      {
+        "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t1",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t2",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t3",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t4",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t5",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      }
+    ],
+    "connections": [
+      {
+        "fromKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t1",
+        "toKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t2",
+        "type": "part-of",
+        "description": "写作动机与立场考察 与 史料类型与来源辨析 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t1",
+        "toKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t2",
+        "type": "prerequisite",
+        "description": "先修知识：史料类型与来源辨析"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t2",
+        "toKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t3",
+        "type": "part-of",
+        "description": "时间距离与记忆衰减 与 写作动机与立场考察 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t2",
+        "toKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t3",
+        "type": "prerequisite",
+        "description": "先修知识：写作动机与立场考察"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t3",
+        "toKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t4",
+        "type": "part-of",
+        "description": "内部一致性与细节可核性 与 时间距离与记忆衰减 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t3",
+        "toKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t4",
+        "type": "prerequisite",
+        "description": "先修知识：时间距离与记忆衰减"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t4",
+        "toKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t5",
+        "type": "part-of",
+        "description": "外部印证与多源互证 与 内部一致性与细节可核性 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t4",
+        "toKnowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t5",
+        "type": "prerequisite",
+        "description": "先修知识：内部一致性与细节可核性"
+      }
+    ],
+    "keyTips": [
+      {
+        "objectiveId": "goal.1",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.1",
+        "text": "对照定义句中的关键词逐项核对。"
+      },
+      {
+        "objectiveId": "goal.2",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.2",
+        "text": "对照定义句中的关键词逐项核对。"
+      }
+    ]
+  },
+  "assessmentDesign": [
+    {
+      "assessmentId": "ab.goal.1",
+      "objectiveId": "goal.1",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「史料类型与来源辨析」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 史料类型与来源辨析 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t1",
+        "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t2",
+        "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t3"
+      ],
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    },
+    {
+      "assessmentId": "ab.goal.2",
+      "objectiveId": "goal.2",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「内部一致性与细节可核性」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 内部一致性与细节可核性 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t4",
+        "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t5"
+      ],
+      "misconceptionIds": [
+        "goal.2.m1",
+        "goal.2.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    }
+  ],
+  "quality": {
+    "status": "review",
+    "errors": [],
+    "warnings": [
+      {
+        "code": "source-coverage-partial",
+        "message": "60% 的知识点能追溯到材料原文，其余为补充解释",
+        "ref": ""
+      }
+    ],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "designId=ld-c08b08cf60a4"
+      },
+      {
+        "id": "ids.unique",
+        "status": "pass",
+        "detail": "5 个知识点、2 个目标"
+      },
+      {
+        "id": "refs.integrity",
+        "status": "pass",
+        "detail": "引用完整"
+      },
+      {
+        "id": "prerequisites.dag",
+        "status": "pass",
+        "detail": "先修关系无环且顺序合理"
+      },
+      {
+        "id": "objectives.prerequisites",
+        "status": "pass",
+        "detail": "目标先修顺序合理"
+      },
+      {
+        "id": "objectives.verifiable",
+        "status": "pass",
+        "detail": "2 个目标均含可观察动作与证据要求"
+      },
+      {
+        "id": "knowledge.fields",
+        "status": "pass",
+        "detail": "关键概念与掌握证据已检查"
+      },
+      {
+        "id": "knowledge.connected",
+        "status": "pass",
+        "detail": "5 个节点、12 条边、1 个连通分量"
+      },
+      {
+        "id": "knowledge.duplicates",
+        "status": "pass",
+        "detail": "重复对：0"
+      },
+      {
+        "id": "knowledge.count",
+        "status": "pass",
+        "detail": "5 个知识点，平均 9 分钟/个"
+      },
+      {
+        "id": "knowledge.depth-fit",
+        "status": "pass",
+        "detail": "平均 3 / 最高 3，上限 5"
+      },
+      {
+        "id": "misconceptions.quality",
+        "status": "pass",
+        "detail": "4 条误解"
+      },
+      {
+        "id": "assessment.aligned",
+        "status": "pass",
+        "detail": "2 个考核与 2 个目标一一对应"
+      },
+      {
+        "id": "teaching.complete",
+        "status": "pass",
+        "detail": "5 条概念解释、5 组示例、8 条联系"
+      },
+      {
+        "id": "subject.consistency",
+        "status": "pass",
+        "detail": "本学科方法命中 2 个知识点；最强外部学科 engineering 主题词命中 1 个"
+      },
+      {
+        "id": "formulas.fit",
+        "status": "pass",
+        "detail": "0 条公式通过结构检查"
+      },
+      {
+        "id": "source.grounding",
+        "status": "warn",
+        "detail": "3/5 个知识点可追溯到原文"
+      },
+      {
+        "id": "scope.present",
+        "status": "pass",
+        "detail": "包含 6 项，排除 0 项"
+      },
+      {
+        "id": "prerequisite.gaps",
+        "status": "pass",
+        "detail": "未发现外部先修缺口"
+      },
+      {
+        "id": "audience.fit",
+        "status": "pass",
+        "detail": "终身学习者 / 45 分钟"
+      },
+      {
+        "id": "compatibility.plan-v2",
+        "status": "pass",
+        "detail": "5 个知识点、2 个目标与 V2 完全一致"
+      }
+    ],
+    "stats": {
+      "subjectFamily": "history",
+      "knowledgePoints": 5,
+      "objectives": 2,
+      "misconceptions": 4,
+      "assessments": 2,
+      "formulas": 0,
+      "rules": 0,
+      "relationships": 4,
+      "prerequisiteEdges": 4,
+      "connections": 8,
+      "sourceRefs": 3,
+      "sourceCoverage": 0.6,
+      "graphComponents": 1,
+      "duplicatePairs": 0,
+      "difficultyMean": 3,
+      "difficultyMax": 3
+    }
+  },
+  "provenance": {
+    "sourceMode": "material",
+    "sourceChars": 584,
+    "generatedAt": "2026-12-13T02:53:02.486Z",
+    "model": "plan-projection",
+    "planVersion": 2,
+    "projection": "native",
+    "derivedFields": []
+  },
+  "compatibility": {
+    "planVersion": 2,
+    "planSchema": "learning-plan-v2",
+    "idSchemes": {
+      "knowledgePoint": "kp.*",
+      "objective": "goal.N",
+      "assessment": "ab.goal.N",
+      "misconception": "goal.N.mK"
+    }
+  }
+}

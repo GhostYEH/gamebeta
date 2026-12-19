@@ -1,0 +1,84 @@
+{
+  "templateId": "tpl.workshop",
+  "worldId": "world.template.workshop",
+  "chapterId": "chap.workshop.base",
+  "courseId": "course.workshop",
+  "knowledgeSource": "world-design-app/data/learning-design-tests/newton-laws/design.json",
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.workshop.a",
+      "regionId": "region.workshop.main-workshop",
+      "interactableId": "int.workshop.slot.slot-a",
+      "activityId": "act.workshop.slot-a",
+      "objectiveId": "obj.act.workshop.slot-a",
+      "assessmentId": "assess.obj-act-workshop-slot-a",
+      "evidenceId": "ev.obj-act-workshop-slot-a",
+      "knowledgePointIds": [
+        "kp.force-motion-relation"
+      ],
+      "sourceKpIds": [
+        "kp.force-motion-relation"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.workshop.b",
+      "regionId": "region.workshop.material-yard",
+      "interactableId": "int.workshop.slot.slot-b",
+      "activityId": "act.workshop.slot-b",
+      "objectiveId": "obj.act.workshop.slot-b",
+      "assessmentId": "assess.obj-act-workshop-slot-b",
+      "evidenceId": "ev.obj-act-workshop-slot-b",
+      "knowledgePointIds": [
+        "kp.net-force-fbd"
+      ],
+      "sourceKpIds": [
+        "kp.net-force-fbd"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.workshop.c",
+      "regionId": "region.workshop.assembly-line",
+      "interactableId": "int.workshop.slot.slot-c",
+      "activityId": "act.workshop.slot-c",
+      "objectiveId": "obj.act.workshop.slot-c",
+      "assessmentId": "assess.obj-act-workshop-slot-c",
+      "evidenceId": "ev.obj-act-workshop-slot-c",
+      "knowledgePointIds": [
+        "kp.newton-second-law"
+      ],
+      "sourceKpIds": [
+        "kp.newton-second-law"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.workshop.climax",
+      "regionId": "region.workshop.control-tower",
+      "interactableId": "int.workshop.slot.slot-climax",
+      "activityId": "act.workshop.slot-climax",
+      "objectiveId": "obj.act.workshop.slot-climax",
+      "assessmentId": "assess.obj-act-workshop-slot-climax",
+      "evidenceId": "ev.obj-act-workshop-slot-climax",
+      "knowledgePointIds": [
+        "kp.interaction-pairs",
+        "kp.third-law",
+        "kp.system-modeling"
+      ],
+      "sourceKpIds": [
+        "kp.interaction-pairs",
+        "kp.third-law",
+        "kp.system-modeling"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 4,
+    "assessments": 4,
+    "coverage": 6,
+    "objectivesGenerated": 6
+  }
+}

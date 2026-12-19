@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "ten-step-acceptance/1.0",
+  "generatedAt": "2026-12-08T10:23:02.530Z",
+  "worldMode": "template",
+  "courseId": "course.organic-chemistry",
+  "lessonId": "lesson.template.organic-chemistry",
+  "bundle": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic6\\bundle.json",
+  "shellId": null,
+  "binding": null,
+  "stages": [
+    {
+      "id": "01-course-parse",
+      "name": "课程输入与解析",
+      "status": "pass",
+      "ms": 9,
+      "evidence": {
+        "courseId": "course.organic-chemistry",
+        "courseName": "有机化学导论",
+        "subjectArea": "chemistry",
+        "chapters": 3,
+        "topics": 10,
+        "missingInformation": 1
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "02-learning-design",
+      "name": "学习设计",
+      "status": "pass",
+      "ms": 15,
+      "evidence": {
+        "objectives": 3,
+        "knowledgePoints": 7,
+        "misconceptions": 6,
+        "assessments": 3
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "03-game-design",
+      "name": "游戏设计",
+      "status": "pass",
+      "ms": 7,
+      "evidence": {
+        "levels": 3,
+        "tasks": 3,
+        "activities": 0,
+        "validation": true
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "04-world-scene",
+      "name": "世界与场景",
+      "status": "pass",
+      "ms": 283,
+      "evidence": {
+        "mode": "template",
+        "templateId": "tpl.laboratory",
+        "worldId": "world.organic-chemistry",
+        "regions": 7,
+        "buildings": 4,
+        "npcs": 5,
+        "geometryInvariant": true
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "05-asset-match",
+      "name": "资产匹配",
+      "status": "pass",
+      "ms": 14,
+      "evidence": {
+        "totalRefs": 119,
+        "uniqueAssetIds": 31,
+        "resolvedRate": 1,
+        "missing": 0,
+        "categories": 8
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "06-compile-validate",
+      "name": "编译与校验",
+      "status": "pass",
+      "ms": 77,
+      "evidence": {
+        "mode": "template",
+        "schemaOk": true,
+        "errors": 0,
+        "warnings": 0,
+        "quality": "programmatic-ok"
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "07-course-package",
+      "name": "课包编排",
+      "status": "pass",
+      "ms": 173,
+      "evidence": {
+        "lessonId": "lesson.template.organic-chemistry",
+        "worldId": "world.organic-chemistry",
+        "steps": 7,
+        "activities": 2,
+        "objectives": 4,
+        "formulas": 0,
+        "publish": "not-published"
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "08-runtime-check",
+      "name": "运行时检查",
+      "status": "pass",
+      "ms": 1,
+      "evidence": {
+        "steps": 7,
+        "activities": 2,
+        "npcId": "npc.gatekeeper",
+        "station": "杂化轨道·学习活动",
+        "validators": [
+          "choice",
+          "sort"
+        ]
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "09-evaluation-save",
+      "name": "评价与存档",
+      "status": "pass",
+      "ms": 2,
+      "evidence": {
+        "rubricDims": [
+          3,
+          3
+        ],
+        "questObjectives": 4,
+        "persistence": {
+          "schemaExists": true,
+          "saveClientExists": true
+        }
+      },
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "10-acceptance-delivery",
+      "name": "验收与交付",
+      "status": "partial",
+      "ms": 0,
+      "evidence": {
+        "schema": "pass",
+        "coursePackage": "pass",
+        "runtimeContract": "pass",
+        "evaluation": "pass",
+        "browserE2E": "not-run",
+        "tokenLedger": "deterministic-no-llm",
+        "note": "真实浏览器未跑时记 partial，不写 PASS"
+      },
+      "error": null,
+      "warnings": null
+    }
+  ],
+  "checks": {
+    "schema": "pass",
+    "coursePackage": "pass",
+    "runtimeContract": "pass",
+    "evaluation": "pass",
+    "browserE2E": "not-run",
+    "tokenLedger": "deterministic-no-llm"
+  },
+  "browser": {
+    "status": "not-run",
+    "note": "本次未启动真实浏览器；不伪造键鼠 E2E 结果"
+  },
+  "token": {
+    "mode": "deterministic",
+    "llmUsed": false,
+    "note": "本流程不调用模型；token 记 deterministic，不记 0，也不伪造账本。"
+  },
+  "verdict": "partial"
+}

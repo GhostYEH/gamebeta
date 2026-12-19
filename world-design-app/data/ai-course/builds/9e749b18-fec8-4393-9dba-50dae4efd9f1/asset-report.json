@@ -1,0 +1,437 @@
+{
+  "ok": true,
+  "bundleId": "world.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+  "totalRefs": 62,
+  "uniqueAssetIds": 21,
+  "resolved": 62,
+  "missing": [],
+  "requested": [],
+  "checks": [
+    {
+      "assetId": "arch.house-01",
+      "fileExists": true,
+      "glbBytes": 121052,
+      "category": "building",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          6.1,
+          3.66,
+          6.522
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "arch.library-01",
+      "fileExists": true,
+      "glbBytes": 223424,
+      "category": "building",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          14.1,
+          6.06,
+          10.523
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "arch.research-center-01",
+      "fileExists": true,
+      "glbBytes": 298820,
+      "category": "building",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          14.1,
+          8.4,
+          10.523
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "furn.bookshelf-01",
+      "fileExists": true,
+      "glbBytes": 18160,
+      "category": "furniture",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          0.82,
+          1.804,
+          0.512
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "furn.display-case-01",
+      "fileExists": true,
+      "glbBytes": 22380,
+      "category": "furniture",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          1.676,
+          0.81,
+          1.101
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "furn.desk-01",
+      "fileExists": true,
+      "glbBytes": 15540,
+      "category": "furniture",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          1.506,
+          0.788,
+          0.804
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "char.npc-01",
+      "fileExists": true,
+      "glbBytes": 569708,
+      "category": "character",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          1.752,
+          1.76,
+          0.322
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "char.teacher-01",
+      "fileExists": true,
+      "glbBytes": 596572,
+      "category": "character",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          1.653,
+          1.72,
+          0.479
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "char.researcher-01",
+      "fileExists": true,
+      "glbBytes": 569468,
+      "category": "character",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          1.618,
+          1.68,
+          0.295
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "char.shopkeeper-01",
+      "fileExists": true,
+      "glbBytes": 566216,
+      "category": "character",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          1.792,
+          1.8,
+          0.329
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "eq.display-screen-01",
+      "fileExists": true,
+      "glbBytes": 15204,
+      "category": "equipment",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          1.2,
+          0.991,
+          0.657
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "env.pillar-01",
+      "fileExists": true,
+      "glbBytes": 7524,
+      "category": "structure",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          0.5,
+          2.4,
+          0.5
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "int.holographic-projector-01",
+      "fileExists": true,
+      "glbBytes": 16848,
+      "category": "interactive",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          0.8,
+          0.64,
+          0.8
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "deco.prop-01",
+      "fileExists": true,
+      "glbBytes": 4700,
+      "category": "decoration",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          0.368,
+          1.05,
+          0.368
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "int.interactive-pedestal-01",
+      "fileExists": true,
+      "glbBytes": 65292,
+      "category": "interactive",
+      "usageFit": "match",
+      "scaleHints": {
+        "size": [
+          0.697,
+          0.926,
+          0.697
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "nat.path-straight",
+      "fileExists": true,
+      "glbBytes": 6088,
+      "category": "nature",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          2,
+          0.1,
+          2
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "not-required",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "nat.path-corner",
+      "fileExists": true,
+      "glbBytes": 3956,
+      "category": "nature",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          2,
+          0.1,
+          2
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "not-required",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "nat.path-cross",
+      "fileExists": true,
+      "glbBytes": 6852,
+      "category": "nature",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          2,
+          0.1,
+          2
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "not-required",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "furn-bench",
+      "fileExists": true,
+      "glbBytes": 10924,
+      "category": "furniture",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          1.6,
+          1.88,
+          0.8
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "nat-stone-tall",
+      "fileExists": true,
+      "glbBytes": 6812,
+      "category": "nature",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          6.753,
+          1.802,
+          5.67
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    },
+    {
+      "assetId": "nat-tree-broad",
+      "fileExists": true,
+      "glbBytes": 9776,
+      "category": "nature",
+      "usageFit": "unknown",
+      "scaleHints": {
+        "size": [
+          1.591,
+          3.6,
+          1.378
+        ],
+        "unit": "m"
+      },
+      "orientationHint": "+Z",
+      "hasMaterial": true,
+      "collisionState": "proxy-valid",
+      "license": "CC0-1.0",
+      "flags": []
+    }
+  ],
+  "summary": {
+    "resolvedRate": 1,
+    "missingCount": 0,
+    "categoryCount": 8,
+    "duplicateRefs": 41
+  }
+}

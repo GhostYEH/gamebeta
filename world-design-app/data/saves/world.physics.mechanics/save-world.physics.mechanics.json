@@ -1,0 +1,125 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.physics.mechanics",
+    "worldId": "world.physics.mechanics",
+    "createdAt": "2026-12-06T12:05:25+08:00",
+    "updatedAt": "2026-12-06T04:45:43.667Z",
+    "runtime": "node/v22.23.2",
+    "storeVersion": "1.0",
+    "checksum": "sha256:510e9d298413df9879e96878de7443c434738840e1215ecc09e2e0dd6cbeb5b4"
+  },
+  "state": {
+    "activities": {},
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-06T12:05:25+08:00",
+    "evidence": {},
+    "flags": {},
+    "learning": {
+      "knowledgePoints": {},
+      "objectives": [],
+      "summary": {}
+    },
+    "player": {
+      "facing": [],
+      "inventory": [],
+      "position": [
+        -8.34340190887451,
+        -0.0790931433439255,
+        7.3409423828125
+      ],
+      "scene": "region.mechanics-plaza"
+    },
+    "quests": {
+      "quest.q1.force-motion": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.q2.system-diagnosis": {
+        "objectiveStates": {},
+        "status": "available"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.physics.mechanics",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-06T04:45:43.667Z",
+    "worldId": "world.physics.mechanics",
+    "worldRevision": 1,
+    "worldVersion": "1.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.physics.mechanics",
+      "saveId": "save-world.physics.mechanics",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.physics.mechanics",
+      "worldVersion": "1.0.0",
+      "worldRevision": 1,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 1,
+    "createdAt": "2026-12-06T12:05:25+08:00",
+    "updatedAt": "2026-12-06T04:45:43.667Z",
+    "player": {
+      "sceneId": "region.mechanics-plaza",
+      "spawnPointId": null,
+      "position": [
+        -8.34340190887451,
+        -0.0790931433439255,
+        7.3409423828125
+      ],
+      "facing": [],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.q1.force-motion",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.q2.system-diagnosis",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {},
+    "assessments": {},
+    "evidenceRefs": [],
+    "flags": {},
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-06T04:45:43.667Z"
+    }
+  }
+}

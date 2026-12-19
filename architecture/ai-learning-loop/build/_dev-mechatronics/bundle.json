@@ -1,0 +1,7092 @@
+{
+  "bundleVersion": "runtime-world-bundle/1.0",
+  "worldId": "world.engineering.mechatronics",
+  "courseId": "course.engineering.mechatronics",
+  "chapterId": "chap.eng.mech.assembly",
+  "worldRevision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "worldSpec": {
+    "schemaVersion": "world-spec/1.0",
+    "worldId": "world.engineering.mechatronics",
+    "worldVersion": "1.0.0",
+    "title": "机电装配工序实践·工序工坊镇",
+    "englishTitle": "Process Works · 机电装配工序实践",
+    "language": "zh-CN",
+    "worldTheme": "机电装配工序实践（工程技术）：机械装配工序、传感器接线规范、调试与故障排查流程",
+    "worldPremise": "这里是为「机电装配工序实践」搭建的可步行研习馆，馆藏以工程技术领域的核心脉络为线索，把分散的知识点整理成可进入、可操作的展区与终端。你作为前来探究的学习者，需要沿展区逐一核对馆藏条目，弄清每一项知识从何而来、如何判别，最终把零散认识汇集成可提交的学习证据。首个要面对的条目是「机械装配工序」。",
+    "worldIdentity": "承接「机电装配工序实践」课程的研习世界，把核心知识点推进为可观察证据。",
+    "mainStory": "研习馆深处的终审终端需要一份完整核验记录：从认识机械装配工序起步，依次梳理传感器接线规范、调试与故障排查流程 等关键条目，找出条目之间的联系与判别依据。途中你会在引导员与实践助手处获得提示，也需要自己完成探针与证据提交；当所有知识槽被点亮、证据彼此印证，主线任务即告完成。",
+    "playerRole": "本科学习者",
+    "mainConflict": "将「机械装配工序」从概念认识推进为可核对的学习证据。",
+    "learningMotivation": "按工序完成传感器接线与机械装配，在调试流程中排查故障并进行工艺选型。",
+    "tone": "务实、粗粝、有节奏感。",
+    "targetAudience": "工程、职业教育、设计与制作课程；适合需要工序、工具、安全边界的知识点。",
+    "coordinateSystem": {
+      "engine": "Godot 4",
+      "renderer": "gl_compatibility",
+      "units": "meter",
+      "upAxis": "Y",
+      "forwardAxis": "+Z",
+      "handedness": "right-handed (Godot)",
+      "origin": "工序工坊镇南门出生点中心地面，Y=0",
+      "axes": {
+        "x": "+X 东，-X 西",
+        "z": "+Z 南，-Z 北",
+        "y": "+Y 上"
+      },
+      "assetConvention": "asset forward +Z, origin center-bottom, minY=0"
+    },
+    "worldScale": {
+      "bounds": {
+        "x": [
+          -56,
+          56
+        ],
+        "z": [
+          -56,
+          56
+        ],
+        "y": [
+          0,
+          12
+        ]
+      },
+      "size": {
+        "x": 112,
+        "z": 112,
+        "y": 12
+      },
+      "playableAreaSqM": 9100,
+      "outdoorRegionCount": 7,
+      "interiorCount": 2,
+      "buildingCount": 4,
+      "targetPlaytimeMinutes": 20,
+      "walkSpeed": 4.5,
+      "runSpeed": 6.2,
+      "fastTravel": false,
+      "rationale": "112×112 m 容纳 7 个区域、2 座可进入建筑与 1 条主环线；基础循环 20 分钟内完成，不把时间浪费在空跑。"
+    },
+    "mapTopology": {
+      "type": "hub-and-spoke-with-loop",
+      "description": "开放主地图（7 个室外区域）+ 2 个可进入室内场景；室内通过传送门切换，模板校准状态跨场景保留。",
+      "mainAxis": "打卡门 → 调度广场 → 主工坊区 → 材料仓区 → 装配线 → 总控塔 → 新产线预留地",
+      "branches": [
+        "中央枢纽 → 主工坊区",
+        "中央枢纽 → 材料仓区",
+        "中央枢纽 → 装配线"
+      ],
+      "loops": [
+        "教学支路之间保留一条环路，避免回头路"
+      ],
+      "gates": [
+        "quest.arrival → 地图碑与两座建筑",
+        "quest.calibration → 三处教学槽 + 终审终端"
+      ],
+      "whyNotBigger": "模板只承担“空间自检 + 知识槽校准”；更大的地图属于具体课程生成阶段，由 WorldPatch 扩展。"
+    },
+    "regions": [
+      {
+        "regionId": "region.workshop.clock-gate",
+        "name": "打卡门",
+        "type": "story",
+        "bounds": {
+          "x": [
+            -12,
+            12
+          ],
+          "z": [
+            38,
+            50
+          ],
+          "y": [
+            0.2,
+            12
+          ]
+        },
+        "polygon": [
+          [
+            -12,
+            38
+          ],
+          [
+            12,
+            38
+          ],
+          [
+            12,
+            50
+          ],
+          [
+            -12,
+            50
+          ]
+        ],
+        "elevation": 0.2,
+        "mapColor": "#CDBB9A",
+        "mapLabel": [
+          0,
+          40
+        ],
+        "teachingPurpose": "不承载新知识；完成打卡、安全帽与任务板。",
+        "gamePurpose": "新章节入口；引导玩家进入「机电装配工序实践」课程世界。",
+        "buildings": [
+          "building.clock-kiosk"
+        ],
+        "npcs": [
+          "npc.foreman"
+        ],
+        "interactables": [
+          "int.workshop.quest-board"
+        ],
+        "quests": [
+          "quest.workshop.arrival"
+        ],
+        "landmarks": [],
+        "entryCondition": "新游戏开始。",
+        "exitCondition": "可随时离开。",
+        "connections": [
+          {
+            "to": "region.workshop.dispatch-plaza",
+            "via": "path.main",
+            "type": "walk"
+          }
+        ],
+        "extensions": {
+          "key": "clock-gate"
+        }
+      },
+      {
+        "regionId": "region.workshop.dispatch-plaza",
+        "name": "调度广场",
+        "type": "hub",
+        "bounds": {
+          "x": [
+            -18,
+            18
+          ],
+          "z": [
+            16,
+            36
+          ],
+          "y": [
+            0.2,
+            12
+          ]
+        },
+        "polygon": [
+          [
+            -18,
+            16
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            18,
+            36
+          ],
+          [
+            -18,
+            36
+          ]
+        ],
+        "elevation": 0.2,
+        "mapColor": "#D8C7A6",
+        "mapLabel": [
+          0,
+          18
+        ],
+        "teachingPurpose": "方向枢纽；用调度塔提示三条产线支路。",
+        "gamePurpose": "地图碑、调度员、主路分叉。",
+        "buildings": [],
+        "npcs": [
+          "npc.dispatcher"
+        ],
+        "interactables": [
+          "int.workshop.map-stele"
+        ],
+        "quests": [
+          "quest.workshop.calibration"
+        ],
+        "landmarks": [],
+        "entryCondition": "从相邻区域步行进入。",
+        "exitCondition": "可随时离开。",
+        "connections": [
+          {
+            "to": "region.workshop.clock-gate",
+            "via": "path.main",
+            "type": "walk"
+          },
+          {
+            "to": "region.workshop.control-tower",
+            "via": "path.main",
+            "type": "walk"
+          },
+          {
+            "to": "region.workshop.main-workshop",
+            "via": "path.workshop",
+            "type": "walk"
+          },
+          {
+            "to": "region.workshop.material-yard",
+            "via": "path.material",
+            "type": "walk"
+          }
+        ],
+        "extensions": {
+          "key": "dispatch-plaza"
+        }
+      },
+      {
+        "regionId": "region.workshop.main-workshop",
+        "name": "机械装配工序展区",
+        "type": "teaching",
+        "bounds": {
+          "x": [
+            -50,
+            -20
+          ],
+          "z": [
+            0,
+            28
+          ],
+          "y": [
+            0.2,
+            12
+          ]
+        },
+        "polygon": [
+          [
+            -50,
+            0
+          ],
+          [
+            -20,
+            0
+          ],
+          [
+            -20,
+            28
+          ],
+          [
+            -50,
+            28
+          ]
+        ],
+        "elevation": 0.2,
+        "mapColor": "#CBB795",
+        "mapLabel": [
+          0,
+          2
+        ],
+        "teachingPurpose": "承载「机械装配工序」相关的学习活动与知识探针。",
+        "gamePurpose": "玩家在此区域完成「机械装配工序」对应的交互并点亮知识槽。",
+        "buildings": [
+          "building.main-workshop"
+        ],
+        "npcs": [],
+        "interactables": [
+          "int.workshop.slot.slot-a"
+        ],
+        "quests": [],
+        "landmarks": [],
+        "entryCondition": "从相邻区域步行进入。",
+        "exitCondition": "可随时离开。",
+        "connections": [
+          {
+            "to": "region.workshop.dispatch-plaza",
+            "via": "path.workshop",
+            "type": "walk"
+          },
+          {
+            "to": "region.workshop.assembly-line",
+            "via": "path.line",
+            "type": "walk"
+          },
+          {
+            "to": "region.workshop.assembly-line",
+            "via": "path.loop",
+            "type": "walk"
+          }
+        ],
+        "extensions": {
+          "key": "main-workshop"
+        }
+      },
+      {
+        "regionId": "region.workshop.material-yard",
+        "name": "传感器接线规范展区",
+        "type": "teaching",
+        "bounds": {
+          "x": [
+            20,
+            50
+          ],
+          "z": [
+            0,
+            28
+          ],
+          "y": [
+            0.2,
+            12
+          ]
+        },
+        "polygon": [
+          [
+            20,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            50,
+            28
+          ],
+          [
+            20,
+            28
+          ]
+        ],
+        "elevation": 0.2,
+        "mapColor": "#C7BBA2",
+        "mapLabel": [
+          0,
+          2
+        ],
+        "teachingPurpose": "承载「传感器接线规范」相关的学习活动与知识探针。",
+        "gamePurpose": "玩家在此区域完成「传感器接线规范」对应的交互并点亮知识槽。",
+        "buildings": [
+          "building.material-depot"
+        ],
+        "npcs": [],
+        "interactables": [
+          "int.workshop.slot.slot-b"
+        ],
+        "quests": [],
+        "landmarks": [],
+        "entryCondition": "从相邻区域步行进入。",
+        "exitCondition": "可随时离开。",
+        "connections": [
+          {
+            "to": "region.workshop.dispatch-plaza",
+            "via": "path.material",
+            "type": "walk"
+          },
+          {
+            "to": "region.workshop.assembly-line",
+            "via": "path.line",
+            "type": "walk"
+          },
+          {
+            "to": "region.workshop.assembly-line",
+            "via": "path.loop",
+            "type": "walk"
+          }
+        ],
+        "extensions": {
+          "key": "material-yard"
+        }
+      },
+      {
+        "regionId": "region.workshop.assembly-line",
+        "name": "调试与故障排查流程展区",
+        "type": "teaching",
+        "bounds": {
+          "x": [
+            -22,
+            22
+          ],
+          "z": [
+            -14,
+            12
+          ],
+          "y": [
+            0.2,
+            12
+          ]
+        },
+        "polygon": [
+          [
+            -22,
+            -14
+          ],
+          [
+            22,
+            -14
+          ],
+          [
+            22,
+            12
+          ],
+          [
+            -22,
+            12
+          ]
+        ],
+        "elevation": 0.2,
+        "mapColor": "#C2B396",
+        "mapLabel": [
+          0,
+          -12
+        ],
+        "teachingPurpose": "承载「调试与故障排查流程」相关的学习活动与知识探针。",
+        "gamePurpose": "玩家在此区域完成「调试与故障排查流程」对应的交互并点亮知识槽。",
+        "buildings": [],
+        "npcs": [],
+        "interactables": [
+          "int.workshop.slot.slot-c"
+        ],
+        "quests": [],
+        "landmarks": [],
+        "entryCondition": "从相邻区域步行进入。",
+        "exitCondition": "可随时离开。",
+        "connections": [
+          {
+            "to": "region.workshop.main-workshop",
+            "via": "path.line",
+            "type": "walk"
+          },
+          {
+            "to": "region.workshop.material-yard",
+            "via": "path.line",
+            "type": "walk"
+          },
+          {
+            "to": "region.workshop.main-workshop",
+            "via": "path.loop",
+            "type": "walk"
+          },
+          {
+            "to": "region.workshop.material-yard",
+            "via": "path.loop",
+            "type": "walk"
+          }
+        ],
+        "extensions": {
+          "key": "assembly-line"
+        }
+      },
+      {
+        "regionId": "region.workshop.control-tower",
+        "name": "机电装配工序实践终审庭",
+        "type": "climax",
+        "bounds": {
+          "x": [
+            -16,
+            16
+          ],
+          "z": [
+            -48,
+            -20
+          ],
+          "y": [
+            0.2,
+            12
+          ]
+        },
+        "polygon": [
+          [
+            -16,
+            -48
+          ],
+          [
+            16,
+            -48
+          ],
+          [
+            16,
+            -20
+          ],
+          [
+            -16,
+            -20
+          ]
+        ],
+        "elevation": 0.2,
+        "mapColor": "#D2C2A4",
+        "mapLabel": [
+          0,
+          -46
+        ],
+        "teachingPurpose": "综合校准；要求前三槽全部点亮。",
+        "gamePurpose": "综合调用全部已点亮知识槽，完成章节终审校准。",
+        "buildings": [
+          "building.control-tower"
+        ],
+        "npcs": [
+          "npc.qc"
+        ],
+        "interactables": [
+          "int.workshop.slot.slot-climax"
+        ],
+        "quests": [],
+        "landmarks": [],
+        "entryCondition": "从相邻区域步行进入。",
+        "exitCondition": "完成三处知识槽后激活终审。",
+        "connections": [
+          {
+            "to": "region.workshop.dispatch-plaza",
+            "via": "path.main",
+            "type": "walk"
+          },
+          {
+            "to": "region.workshop.new-line-pad",
+            "via": "path.extension",
+            "type": "walk"
+          }
+        ],
+        "extensions": {
+          "key": "control-tower"
+        }
+      },
+      {
+        "regionId": "region.workshop.new-line-pad",
+        "name": "新产线预留地",
+        "type": "extension",
+        "bounds": {
+          "x": [
+            30,
+            50
+          ],
+          "z": [
+            -46,
+            -30
+          ],
+          "y": [
+            0.2,
+            12
+          ]
+        },
+        "polygon": [
+          [
+            30,
+            -46
+          ],
+          [
+            50,
+            -46
+          ],
+          [
+            50,
+            -30
+          ],
+          [
+            30,
+            -30
+          ]
+        ],
+        "elevation": 0.2,
+        "mapColor": "#BFAF92",
+        "mapLabel": [
+          0,
+          -44
+        ],
+        "teachingPurpose": "预留扩展地块；WorldPatch 新增产线从这里接入。",
+        "gamePurpose": "扩展标记、未来工位。",
+        "buildings": [],
+        "npcs": [],
+        "interactables": [
+          "int.workshop.extension-marker"
+        ],
+        "quests": [],
+        "landmarks": [],
+        "entryCondition": "从相邻区域步行进入。",
+        "exitCondition": "可随时离开。",
+        "connections": [
+          {
+            "to": "region.workshop.control-tower",
+            "via": "path.extension",
+            "type": "walk"
+          }
+        ],
+        "extensions": {
+          "key": "new-line-pad"
+        }
+      }
+    ],
+    "terrain": {
+      "base": {
+        "id": "terrain.base",
+        "name": "工序工坊镇基面",
+        "y": 0,
+        "material": "stone-grass",
+        "color": "#B8A88E"
+      },
+      "layers": [
+        {
+          "id": "terrain.workshop.clock-gate",
+          "name": "打卡门台地",
+          "y": 0.2,
+          "bounds": {
+            "x": [
+              -12,
+              12
+            ],
+            "z": [
+              38,
+              50
+            ],
+            "y": [
+              0.2,
+              0.2
+            ]
+          },
+          "surface": "stone-tile",
+          "color": "#CDBB9A"
+        },
+        {
+          "id": "terrain.workshop.dispatch-plaza",
+          "name": "调度广场台地",
+          "y": 0.2,
+          "bounds": {
+            "x": [
+              -18,
+              18
+            ],
+            "z": [
+              16,
+              36
+            ],
+            "y": [
+              0.2,
+              0.2
+            ]
+          },
+          "surface": "stone-tile",
+          "color": "#D8C7A6"
+        },
+        {
+          "id": "terrain.workshop.main-workshop",
+          "name": "主工坊区台地",
+          "y": 0.2,
+          "bounds": {
+            "x": [
+              -50,
+              -20
+            ],
+            "z": [
+              0,
+              28
+            ],
+            "y": [
+              0.2,
+              0.2
+            ]
+          },
+          "surface": "grass",
+          "color": "#CBB795"
+        },
+        {
+          "id": "terrain.workshop.material-yard",
+          "name": "材料仓区台地",
+          "y": 0.2,
+          "bounds": {
+            "x": [
+              20,
+              50
+            ],
+            "z": [
+              0,
+              28
+            ],
+            "y": [
+              0.2,
+              0.2
+            ]
+          },
+          "surface": "grass",
+          "color": "#C7BBA2"
+        },
+        {
+          "id": "terrain.workshop.assembly-line",
+          "name": "装配线台地",
+          "y": 0.2,
+          "bounds": {
+            "x": [
+              -22,
+              22
+            ],
+            "z": [
+              -14,
+              12
+            ],
+            "y": [
+              0.2,
+              0.2
+            ]
+          },
+          "surface": "grass",
+          "color": "#C2B396"
+        },
+        {
+          "id": "terrain.workshop.control-tower",
+          "name": "总控塔台地",
+          "y": 0.2,
+          "bounds": {
+            "x": [
+              -16,
+              16
+            ],
+            "z": [
+              -48,
+              -20
+            ],
+            "y": [
+              0.2,
+              0.2
+            ]
+          },
+          "surface": "grass",
+          "color": "#D2C2A4"
+        },
+        {
+          "id": "terrain.workshop.new-line-pad",
+          "name": "新产线预留地台地",
+          "y": 0.1,
+          "bounds": {
+            "x": [
+              30,
+              50
+            ],
+            "z": [
+              -46,
+              -30
+            ],
+            "y": [
+              0.1,
+              0.1
+            ]
+          },
+          "surface": "gravel",
+          "color": "#BFAF92"
+        }
+      ]
+    },
+    "paths": [
+      {
+        "pathId": "path.main",
+        "name": "工坊主轴",
+        "kind": "main",
+        "width": 7,
+        "points": [
+          [
+            0,
+            0.2,
+            50
+          ],
+          [
+            0,
+            0.2,
+            36
+          ],
+          [
+            0,
+            0.2,
+            16
+          ],
+          [
+            0,
+            0.2,
+            -20
+          ],
+          [
+            0,
+            0.2,
+            -31
+          ]
+        ],
+        "from": "region.workshop.clock-gate",
+        "to": "region.workshop.control-tower",
+        "surface": "stone-paved",
+        "extensions": {
+          "traffic": "player+npc"
+        }
+      },
+      {
+        "pathId": "path.workshop",
+        "name": "主工坊支路",
+        "kind": "secondary",
+        "width": 5,
+        "points": [
+          [
+            0,
+            0.2,
+            30
+          ],
+          [
+            -20,
+            0.2,
+            30
+          ],
+          [
+            -34,
+            0.2,
+            30
+          ],
+          [
+            -34,
+            0.2,
+            22
+          ]
+        ],
+        "from": "region.workshop.dispatch-plaza",
+        "to": "region.workshop.main-workshop",
+        "surface": "packed-earth",
+        "extensions": {
+          "traffic": "player"
+        }
+      },
+      {
+        "pathId": "path.material",
+        "name": "材料仓支路",
+        "kind": "secondary",
+        "width": 5,
+        "points": [
+          [
+            0,
+            0.2,
+            30
+          ],
+          [
+            20,
+            0.2,
+            30
+          ],
+          [
+            34,
+            0.2,
+            30
+          ],
+          [
+            34,
+            0.2,
+            22
+          ]
+        ],
+        "from": "region.workshop.dispatch-plaza",
+        "to": "region.workshop.material-yard",
+        "surface": "packed-earth",
+        "extensions": {
+          "traffic": "player"
+        }
+      },
+      {
+        "pathId": "path.line",
+        "name": "装配线",
+        "kind": "secondary",
+        "width": 5,
+        "points": [
+          [
+            -18,
+            0.2,
+            2
+          ],
+          [
+            18,
+            0.2,
+            2
+          ]
+        ],
+        "from": "region.workshop.main-workshop",
+        "to": "region.workshop.material-yard",
+        "surface": "packed-earth",
+        "extensions": {
+          "traffic": "player"
+        }
+      },
+      {
+        "pathId": "path.loop",
+        "name": "工位环路",
+        "kind": "service",
+        "width": 4,
+        "points": [
+          [
+            -18,
+            0.2,
+            14
+          ],
+          [
+            -18,
+            0.2,
+            0
+          ],
+          [
+            18,
+            0.2,
+            0
+          ],
+          [
+            18,
+            0.2,
+            14
+          ]
+        ],
+        "from": "region.workshop.main-workshop",
+        "to": "region.workshop.material-yard",
+        "surface": "packed-earth",
+        "extensions": {
+          "traffic": "player"
+        }
+      },
+      {
+        "pathId": "path.extension",
+        "name": "新产线便道",
+        "kind": "service",
+        "width": 4,
+        "points": [
+          [
+            16,
+            0.2,
+            -30
+          ],
+          [
+            30,
+            0.2,
+            -30
+          ]
+        ],
+        "from": "region.workshop.control-tower",
+        "to": "region.workshop.new-line-pad",
+        "surface": "packed-earth",
+        "extensions": {
+          "traffic": "player"
+        }
+      }
+    ],
+    "buildings": [
+      {
+        "buildingId": "building.main-workshop",
+        "name": "主工坊",
+        "type": "enterable",
+        "footprint": {
+          "x": [
+            -40,
+            -28
+          ],
+          "z": [
+            7.75,
+            14.25
+          ],
+          "y": [
+            0,
+            3.8
+          ]
+        },
+        "height": 3.8,
+        "floors": 1,
+        "entrances": [
+          {
+            "id": "building.main-workshop.door",
+            "position": [
+              -34,
+              0.2,
+              14.6
+            ],
+            "facing": "south",
+            "width": 2.2
+          }
+        ],
+        "interiorId": "interior.workshop.workshop-floor",
+        "theme": "钢架工坊；内部是一条可拆装的装配线。",
+        "assetRefs": [
+          "arch.workshop-01"
+        ],
+        "extensions": {
+          "prefabAssetId": "arch.workshop-01",
+          "mapColor": "#F0E3CC",
+          "scaleMode": "fit-footprint"
+        }
+      },
+      {
+        "buildingId": "building.material-depot",
+        "name": "材料调度中心",
+        "type": "enterable",
+        "footprint": {
+          "x": [
+            26.95,
+            41.05
+          ],
+          "z": [
+            5.75,
+            16.25
+          ],
+          "y": [
+            0,
+            8.4
+          ]
+        },
+        "height": 8.4,
+        "floors": 1,
+        "entrances": [
+          {
+            "id": "building.material-depot.door",
+            "position": [
+              34,
+              0.2,
+              16.6
+            ],
+            "facing": "south",
+            "width": 2.2
+          }
+        ],
+        "interiorId": "interior.workshop.material-office",
+        "theme": "材料仓与调度办公合建；一层是质检与库存区。",
+        "assetRefs": [
+          "arch.research-center-01"
+        ],
+        "extensions": {
+          "prefabAssetId": "arch.research-center-01",
+          "mapColor": "#E8E0CC",
+          "scaleMode": "fit-footprint"
+        }
+      },
+      {
+        "buildingId": "building.clock-kiosk",
+        "name": "打卡亭",
+        "type": "service",
+        "footprint": {
+          "x": [
+            -9.5,
+            -4.5
+          ],
+          "z": [
+            42,
+            46
+          ],
+          "y": [
+            0,
+            3.2
+          ]
+        },
+        "height": 3.2,
+        "floors": 1,
+        "entrances": [
+          {
+            "id": "building.clock-kiosk.door",
+            "position": [
+              -7,
+              0.2,
+              42
+            ],
+            "facing": "south",
+            "width": 2.2
+          }
+        ],
+        "interiorId": null,
+        "theme": "带打卡钟的木质岗亭。",
+        "assetRefs": [
+          "env.wall-low-01",
+          "env.wall-01",
+          "env.door-01"
+        ],
+        "extensions": {
+          "prefabAssetId": null,
+          "mapColor": "#F0DDBE",
+          "scaleMode": "fit-footprint"
+        }
+      },
+      {
+        "buildingId": "building.control-tower",
+        "name": "总控塔",
+        "type": "landmark-building",
+        "footprint": {
+          "x": [
+            -3.1,
+            3.1
+          ],
+          "z": [
+            -38.25,
+            -31.75
+          ],
+          "y": [
+            0,
+            8.5
+          ]
+        },
+        "height": 8.5,
+        "floors": 1,
+        "entrances": [
+          {
+            "id": "building.control-tower.door",
+            "position": [
+              0,
+              0.2,
+              -31.6
+            ],
+            "facing": "south",
+            "width": 2.2
+          }
+        ],
+        "interiorId": null,
+        "theme": "产线总控塔，塔身挂着节拍灯。",
+        "assetRefs": [
+          "arch.tower-01"
+        ],
+        "extensions": {
+          "prefabAssetId": "arch.tower-01",
+          "mapColor": "#DCCBAB",
+          "scaleMode": "fit-footprint"
+        }
+      }
+    ],
+    "interiors": [
+      {
+        "interiorId": "interior.workshop.workshop-floor",
+        "name": "主工坊 · 装配层",
+        "parentBuilding": "building.main-workshop",
+        "sceneKey": "interior.workshop.workshop-floor",
+        "bounds": {
+          "x": [
+            -11,
+            11
+          ],
+          "z": [
+            -7,
+            7
+          ],
+          "y": [
+            0,
+            4
+          ]
+        },
+        "spawn": [
+          8.8,
+          0,
+          0
+        ],
+        "exitPortal": "portal.workshop.workshop-floor.exit",
+        "zones": [
+          {
+            "id": "zone.workshop.entry",
+            "name": "入口区",
+            "bounds": {
+              "x": [
+                5,
+                11
+              ],
+              "z": [
+                -5,
+                5
+              ],
+              "y": [
+                0,
+                0
+              ]
+            },
+            "type": "entry"
+          },
+          {
+            "id": "zone.workshop.line",
+            "name": "装配线",
+            "bounds": {
+              "x": [
+                -6,
+                5
+              ],
+              "z": [
+                -5,
+                5
+              ],
+              "y": [
+                0,
+                0
+              ]
+            },
+            "type": "workcell"
+          },
+          {
+            "id": "zone.workshop.tools",
+            "name": "工具区",
+            "bounds": {
+              "x": [
+                -11,
+                -6
+              ],
+              "z": [
+                -5,
+                5
+              ],
+              "y": [
+                0,
+                0
+              ]
+            },
+            "type": "storage"
+          }
+        ],
+        "layoutObjects": [
+          {
+            "id": "obj.workshop.workshop-floor.exit",
+            "label": "出口门",
+            "kind": "door",
+            "rect": [
+              9.799999999999999,
+              11.4,
+              -1.2,
+              1.2
+            ],
+            "position": [
+              10.6,
+              0
+            ],
+            "assetId": "env.door-02",
+            "rotationDeg": 90,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.workshop-floor.1",
+            "label": "卷帘门",
+            "kind": "furniture",
+            "position": [
+              10.6,
+              0
+            ],
+            "assetId": "env.door-02",
+            "rotationDeg": 90,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.workshop-floor.2",
+            "label": "装配工作台",
+            "kind": "furniture",
+            "position": [
+              -7,
+              -2.4
+            ],
+            "assetId": "furn.workbench-01",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.workshop-floor.3",
+            "label": "观察窗机床",
+            "kind": "furniture",
+            "position": [
+              -3,
+              -5.2
+            ],
+            "assetId": "eq.industrial-machine-01",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.workshop-floor.4",
+            "label": "管线接口机",
+            "kind": "furniture",
+            "position": [
+              3,
+              -5.2
+            ],
+            "assetId": "eq.industrial-machine-02",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.workshop-floor.5",
+            "label": "方形料斗",
+            "kind": "furniture",
+            "position": [
+              7.6,
+              -5.2
+            ],
+            "assetId": "eq.industrial-machine-03",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.workshop-floor.6",
+            "label": "传送带",
+            "kind": "furniture",
+            "position": [
+              0,
+              0.4
+            ],
+            "assetId": "eq-conveyor",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.workshop-floor.7",
+            "label": "工具车",
+            "kind": "furniture",
+            "position": [
+              -6.2,
+              3.6
+            ],
+            "assetId": "furn.storage-cart-01",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.workshop-floor.8",
+            "label": "周转箱 A",
+            "kind": "furniture",
+            "position": [
+              4.4,
+              4.4
+            ],
+            "assetId": "eq.storage-equipment-02",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.workshop-floor.9",
+            "label": "周转箱 B",
+            "kind": "furniture",
+            "position": [
+              6.2,
+              4.4
+            ],
+            "assetId": "eq.storage-equipment-02",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.workshop-floor.10",
+            "label": "圆桶",
+            "kind": "furniture",
+            "position": [
+              8.2,
+              2.6
+            ],
+            "assetId": "deco.container-01",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.workshop-floor.11",
+            "label": "工位控制台",
+            "kind": "furniture",
+            "position": [
+              0,
+              5.2
+            ],
+            "assetId": "eq.control-console-01",
+            "rotationDeg": 180,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.workshop-floor.12",
+            "label": "工位看板",
+            "kind": "furniture",
+            "position": [
+              0,
+              6.8
+            ],
+            "assetId": "eq.display-screen-01",
+            "rotationDeg": 180,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.workshop-floor.13",
+            "label": "大齿轮",
+            "kind": "furniture",
+            "position": [
+              -9,
+              4.6
+            ],
+            "assetId": "eq-gear",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.workshop-floor.14",
+            "label": "盆栽",
+            "kind": "furniture",
+            "position": [
+              9,
+              -2.2
+            ],
+            "assetId": "deco.plant-01",
+            "rotationDeg": 0,
+            "scale": 1
+          }
+        ],
+        "npcs": [
+          "npc.foreman"
+        ],
+        "interactables": [],
+        "quests": [
+          "quest.workshop.arrival",
+          "quest.workshop.calibration"
+        ],
+        "assetRefs": [
+          "env.door-02",
+          "furn.workbench-01",
+          "eq.industrial-machine-01",
+          "eq.industrial-machine-02",
+          "eq.industrial-machine-03",
+          "eq-conveyor",
+          "furn.storage-cart-01",
+          "eq.storage-equipment-02",
+          "deco.container-01",
+          "eq.control-console-01",
+          "eq.display-screen-01",
+          "eq-gear",
+          "deco.plant-01"
+        ],
+        "extensions": {
+          "theme": "锈橙钢架 + 青绿安全线；以产线、工位、仓储和总控塔组织的职业工坊镇。",
+          "roomType": "workshop-floor",
+          "fogColor": "#E4D6BE"
+        }
+      },
+      {
+        "interiorId": "interior.workshop.material-office",
+        "name": "材料调度中心 · 质检厅",
+        "parentBuilding": "building.material-depot",
+        "sceneKey": "interior.workshop.material-office",
+        "bounds": {
+          "x": [
+            -10,
+            10
+          ],
+          "z": [
+            -7,
+            7
+          ],
+          "y": [
+            0,
+            4.2
+          ]
+        },
+        "spawn": [
+          8.2,
+          0,
+          0
+        ],
+        "exitPortal": "portal.workshop.material-office.exit",
+        "zones": [
+          {
+            "id": "zone.material.entry",
+            "name": "入口区",
+            "bounds": {
+              "x": [
+                5,
+                10
+              ],
+              "z": [
+                -5,
+                5
+              ],
+              "y": [
+                0,
+                0
+              ]
+            },
+            "type": "entry"
+          },
+          {
+            "id": "zone.material.stock",
+            "name": "库存区",
+            "bounds": {
+              "x": [
+                -6,
+                5
+              ],
+              "z": [
+                -5,
+                5
+              ],
+              "y": [
+                0,
+                0
+              ]
+            },
+            "type": "storage"
+          },
+          {
+            "id": "zone.material.qc",
+            "name": "质检区",
+            "bounds": {
+              "x": [
+                -10,
+                -6
+              ],
+              "z": [
+                -5,
+                5
+              ],
+              "y": [
+                0,
+                0
+              ]
+            },
+            "type": "experiment"
+          }
+        ],
+        "layoutObjects": [
+          {
+            "id": "obj.workshop.material-office.exit",
+            "label": "出口门",
+            "kind": "door",
+            "rect": [
+              9.799999999999999,
+              11.4,
+              -1.2,
+              1.2
+            ],
+            "position": [
+              10.6,
+              0
+            ],
+            "assetId": "env.door-02",
+            "rotationDeg": 90,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.material-office.1",
+            "label": "卷帘门",
+            "kind": "furniture",
+            "position": [
+              10.6,
+              0
+            ],
+            "assetId": "env.door-02",
+            "rotationDeg": 90,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.material-office.2",
+            "label": "装配工作台",
+            "kind": "furniture",
+            "position": [
+              -7,
+              -2.4
+            ],
+            "assetId": "furn.workbench-01",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.material-office.3",
+            "label": "观察窗机床",
+            "kind": "furniture",
+            "position": [
+              -3,
+              -5.2
+            ],
+            "assetId": "eq.industrial-machine-01",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.material-office.4",
+            "label": "管线接口机",
+            "kind": "furniture",
+            "position": [
+              3,
+              -5.2
+            ],
+            "assetId": "eq.industrial-machine-02",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.material-office.5",
+            "label": "方形料斗",
+            "kind": "furniture",
+            "position": [
+              7.6,
+              -5.2
+            ],
+            "assetId": "eq.industrial-machine-03",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.material-office.6",
+            "label": "传送带",
+            "kind": "furniture",
+            "position": [
+              0,
+              0.4
+            ],
+            "assetId": "eq-conveyor",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.material-office.7",
+            "label": "工具车",
+            "kind": "furniture",
+            "position": [
+              -6.2,
+              3.6
+            ],
+            "assetId": "furn.storage-cart-01",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.material-office.8",
+            "label": "周转箱 A",
+            "kind": "furniture",
+            "position": [
+              4.4,
+              4.4
+            ],
+            "assetId": "eq.storage-equipment-02",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.material-office.9",
+            "label": "周转箱 B",
+            "kind": "furniture",
+            "position": [
+              6.2,
+              4.4
+            ],
+            "assetId": "eq.storage-equipment-02",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.material-office.10",
+            "label": "圆桶",
+            "kind": "furniture",
+            "position": [
+              8.2,
+              2.6
+            ],
+            "assetId": "deco.container-01",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.material-office.11",
+            "label": "工位控制台",
+            "kind": "furniture",
+            "position": [
+              0,
+              5.2
+            ],
+            "assetId": "eq.control-console-01",
+            "rotationDeg": 180,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.material-office.12",
+            "label": "工位看板",
+            "kind": "furniture",
+            "position": [
+              0,
+              6.8
+            ],
+            "assetId": "eq.display-screen-01",
+            "rotationDeg": 180,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.material-office.13",
+            "label": "大齿轮",
+            "kind": "furniture",
+            "position": [
+              -9,
+              4.6
+            ],
+            "assetId": "eq-gear",
+            "rotationDeg": 0,
+            "scale": 1
+          },
+          {
+            "id": "obj.workshop.material-office.14",
+            "label": "盆栽",
+            "kind": "furniture",
+            "position": [
+              9,
+              -2.2
+            ],
+            "assetId": "deco.plant-01",
+            "rotationDeg": 0,
+            "scale": 1
+          }
+        ],
+        "npcs": [
+          "npc.storekeeper"
+        ],
+        "interactables": [],
+        "quests": [
+          "quest.workshop.arrival",
+          "quest.workshop.calibration"
+        ],
+        "assetRefs": [
+          "env.door-02",
+          "furn.workbench-01",
+          "eq.industrial-machine-01",
+          "eq.industrial-machine-02",
+          "eq.industrial-machine-03",
+          "eq-conveyor",
+          "furn.storage-cart-01",
+          "eq.storage-equipment-02",
+          "deco.container-01",
+          "eq.control-console-01",
+          "eq.display-screen-01",
+          "eq-gear",
+          "deco.plant-01"
+        ],
+        "extensions": {
+          "theme": "锈橙钢架 + 青绿安全线；以产线、工位、仓储和总控塔组织的职业工坊镇。",
+          "roomType": "material-office",
+          "fogColor": "#E4D6BE"
+        }
+      }
+    ],
+    "landmarks": [
+      {
+        "landmarkId": "landmark.workshop.hub",
+        "name": "工序工坊镇中央地标",
+        "type": "concept",
+        "regionId": "region.workshop.dispatch-plaza",
+        "position": [
+          0,
+          0.2,
+          24
+        ],
+        "assetRefs": [
+          "env.pillar-01",
+          "deco.prop-01"
+        ],
+        "narrativeMeaning": "模板方向枢纽；三条教学支路从脚下展开。"
+      },
+      {
+        "landmarkId": "landmark.workshop.climax",
+        "name": "终审地标",
+        "type": "terminal",
+        "regionId": "region.workshop.control-tower",
+        "position": [
+          0,
+          0.2,
+          -25.5
+        ],
+        "assetRefs": [
+          "int.interactive-pedestal-01",
+          "deco.prop-01"
+        ],
+        "narrativeMeaning": "模板校准终端；三处知识槽全部点亮后响应。"
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "npc.foreman",
+        "name": "引导员·机电装配",
+        "title": "引导员",
+        "role": "引导员",
+        "sceneId": "region.workshop.clock-gate",
+        "position": [
+          0,
+          0,
+          45.5
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ],
+        "appearance": {
+          "bodyColor": "#7A5A3A",
+          "accentColor": "#C9762C",
+          "silhouette": "worker"
+        },
+        "dialogueTopics": [
+          "机械装配工序",
+          "传感器接线规范",
+          "装配接线与调试工序"
+        ],
+        "barks": [
+          "先理清「机械装配工序」，再去对应展区完成探针。",
+          "本章围绕 机械装配工序、传感器接线规范、调试与故障排查流程 展开。"
+        ],
+        "questIds": [
+          "quest.workshop.arrival"
+        ],
+        "extensions": {
+          "characterAssetId": "char.shopkeeper-01",
+          "intro": "欢迎进入「机电装配工序实践」课程世界。按工序完成传感器接线与机械装配，在调试流程中排查故障并进行工艺选型。"
+        }
+      },
+      {
+        "npcId": "npc.dispatcher",
+        "name": "学科顾问·机电装配",
+        "title": "学科顾问",
+        "role": "学科顾问",
+        "sceneId": "region.workshop.dispatch-plaza",
+        "position": [
+          -6,
+          0,
+          30
+        ],
+        "facing": [
+          1,
+          0,
+          0
+        ],
+        "appearance": {
+          "bodyColor": "#436E66",
+          "accentColor": "#DEA552",
+          "silhouette": "guide"
+        },
+        "dialogueTopics": [
+          "机械装配工序",
+          "传感器接线规范",
+          "装配接线与调试工序"
+        ],
+        "barks": [
+          "先理清「机械装配工序」，再去对应展区完成探针。",
+          "本章围绕 机械装配工序、传感器接线规范、调试与故障排查流程 展开。"
+        ],
+        "questIds": [
+          "quest.workshop.calibration"
+        ],
+        "extensions": {
+          "characterAssetId": "char.teacher-01",
+          "intro": "欢迎进入「机电装配工序实践」课程世界。按工序完成传感器接线与机械装配，在调试流程中排查故障并进行工艺选型。"
+        }
+      },
+      {
+        "npcId": "npc.craftmaster",
+        "name": "实践助手·机电装配",
+        "title": "实践助手",
+        "role": "实践助手",
+        "sceneId": "interior.workshop.workshop-floor",
+        "position": [
+          -2,
+          0,
+          -3.4
+        ],
+        "facing": [
+          0,
+          0,
+          1
+        ],
+        "appearance": {
+          "bodyColor": "#6E5A3E",
+          "accentColor": "#C9762C",
+          "silhouette": "scholar"
+        },
+        "dialogueTopics": [
+          "机械装配工序",
+          "传感器接线规范",
+          "装配接线与调试工序"
+        ],
+        "barks": [
+          "先理清「机械装配工序」，再去对应展区完成探针。",
+          "本章围绕 机械装配工序、传感器接线规范、调试与故障排查流程 展开。"
+        ],
+        "questIds": [],
+        "extensions": {
+          "characterAssetId": "char.shopkeeper-01",
+          "intro": "欢迎进入「机电装配工序实践」课程世界。按工序完成传感器接线与机械装配，在调试流程中排查故障并进行工艺选型。"
+        }
+      },
+      {
+        "npcId": "npc.storekeeper",
+        "name": "讨论对手·机电装配",
+        "title": "讨论对手",
+        "role": "讨论对手",
+        "sceneId": "interior.workshop.material-office",
+        "position": [
+          3,
+          0,
+          3.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ],
+        "appearance": {
+          "bodyColor": "#5A6E5A",
+          "accentColor": "#DEA552",
+          "silhouette": "scholar"
+        },
+        "dialogueTopics": [
+          "机械装配工序",
+          "传感器接线规范",
+          "装配接线与调试工序"
+        ],
+        "barks": [
+          "先理清「机械装配工序」，再去对应展区完成探针。",
+          "本章围绕 机械装配工序、传感器接线规范、调试与故障排查流程 展开。"
+        ],
+        "questIds": [],
+        "extensions": {
+          "characterAssetId": "char.shopkeeper-01",
+          "intro": "欢迎进入「机电装配工序实践」课程世界。按工序完成传感器接线与机械装配，在调试流程中排查故障并进行工艺选型。"
+        }
+      },
+      {
+        "npcId": "npc.qc",
+        "name": "终审员·机电装配",
+        "title": "终审员",
+        "role": "终审员",
+        "sceneId": "region.workshop.control-tower",
+        "position": [
+          3.5,
+          0,
+          -27
+        ],
+        "facing": [
+          0,
+          0,
+          1
+        ],
+        "appearance": {
+          "bodyColor": "#5E5A4E",
+          "accentColor": "#C9762C",
+          "silhouette": "guide"
+        },
+        "dialogueTopics": [
+          "机械装配工序",
+          "传感器接线规范",
+          "装配接线与调试工序"
+        ],
+        "barks": [
+          "先理清「机械装配工序」，再去对应展区完成探针。",
+          "本章围绕 机械装配工序、传感器接线规范、调试与故障排查流程 展开。"
+        ],
+        "questIds": [
+          "quest.workshop.calibration"
+        ],
+        "extensions": {
+          "characterAssetId": "char.npc-01",
+          "intro": "欢迎进入「机电装配工序实践」课程世界。按工序完成传感器接线与机械装配，在调试流程中排查故障并进行工艺选型。"
+        }
+      }
+    ],
+    "quests": [
+      {
+        "questId": "quest.workshop.arrival",
+        "title": "初识机电装配工序实践",
+        "type": "main",
+        "giver": "npc.foreman",
+        "regionId": "region.workshop.clock-gate",
+        "prerequisites": [],
+        "objectiveIds": [
+          "goal.eng.1",
+          "goal.eng.2"
+        ],
+        "activityIds": [
+          "act.workshop.map",
+          "act.workshop.slot-a"
+        ],
+        "evidenceIds": [],
+        "completion": "按工序完成传感器接线与机械装配，在调试流程中排查故障并进行工艺选型。完成基础移动、对话与查看地图。",
+        "rewards": {
+          "unlockRegions": [],
+          "unlockQuests": [
+            "quest.workshop.calibration"
+          ],
+          "items": [
+            "item.template-badge"
+          ]
+        },
+        "mapBadge": [
+          -6,
+          35
+        ]
+      },
+      {
+        "questId": "quest.workshop.calibration",
+        "title": "机电装配工序实践综合校准",
+        "type": "main",
+        "giver": "npc.dispatcher",
+        "regionId": "region.workshop.dispatch-plaza",
+        "prerequisites": [
+          "quest.workshop.arrival"
+        ],
+        "objectiveIds": [
+          "goal.eng.1",
+          "goal.eng.2",
+          "goal.eng.3"
+        ],
+        "activityIds": [
+          "act.workshop.slot-a",
+          "act.workshop.slot-b",
+          "act.workshop.slot-c",
+          "act.workshop.slot-climax"
+        ],
+        "evidenceIds": [],
+        "completion": "点亮三处教学知识槽，结合「能按调试流程定位故障并给出选型理由」完成终审终端校准。",
+        "rewards": {
+          "unlockRegions": [],
+          "unlockQuests": [],
+          "items": [
+            "item.template-calibrated"
+          ]
+        },
+        "mapBadge": [
+          0,
+          -25
+        ]
+      }
+    ],
+    "activities": [
+      {
+        "activityId": "act.workshop.map",
+        "title": "机械装配工序·学习活动",
+        "type": "dialogue",
+        "mode": "exploration",
+        "regionId": "region.workshop.clock-gate",
+        "npcId": "npc.foreman",
+        "interactableId": "int.workshop.map-stele",
+        "objectiveIds": [],
+        "knowledgePointIds": [],
+        "gameDesignTaskIds": [
+          "task.1"
+        ],
+        "required": true,
+        "interaction": {
+          "type": "dialogue",
+          "actions": [
+            "talk",
+            "inspect-map",
+            "enter-building"
+          ],
+          "validator": "template.orientation"
+        },
+        "assessmentId": null,
+        "note": "对应目标：能按工序卡完成机械装配并自检间隙；知识点：机械装配工序。",
+        "purpose": "围绕「机械装配工序」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+        "playerAction": "order、compare",
+        "completionCriteria": "提交与「能按工序卡完成机械装配并自检间隙」对应的可观察证据并通过探针判定。",
+        "learningEvidence": "提交与「能按工序卡完成机械装配并自检间隙」对应的可观察证据并通过探针判定。"
+      },
+      {
+        "activityId": "act.workshop.extension",
+        "title": "传感器接线规范·学习活动",
+        "type": "inspection",
+        "mode": "exploration",
+        "regionId": "region.workshop.new-line-pad",
+        "interactableId": "int.workshop.extension-marker",
+        "objectiveIds": [],
+        "knowledgePointIds": [],
+        "gameDesignTaskIds": [
+          "task.1"
+        ],
+        "required": false,
+        "interaction": {
+          "type": "inspection",
+          "actions": [
+            "inspect"
+          ],
+          "validator": "template.extension-marker"
+        },
+        "assessmentId": null,
+        "note": "对应目标：能按规范完成传感器接线并通断检查；知识点：传感器接线规范。",
+        "purpose": "围绕「传感器接线规范」展开：在本环节中观察核验与证据登记，说清关键判别依据并提交可核对证据。",
+        "playerAction": "order、compare",
+        "completionCriteria": "提交与「能按工序卡完成机械装配并自检间隙」对应的可观察证据并通过探针判定。",
+        "learningEvidence": "提交与「能按工序卡完成机械装配并自检间隙」对应的可观察证据并通过探针判定。"
+      },
+      {
+        "activityId": "act.workshop.npc.greeter",
+        "title": "调试与故障排查流程·学习活动",
+        "type": "dialogue",
+        "mode": "exploration",
+        "regionId": "region.workshop.clock-gate",
+        "npcId": "npc.foreman",
+        "objectiveIds": [],
+        "knowledgePointIds": [],
+        "gameDesignTaskIds": [
+          "task.1"
+        ],
+        "required": true,
+        "interaction": {
+          "type": "dialogue",
+          "actions": [
+            "talk",
+            "ask-topic"
+          ],
+          "validator": "dialogue.flags"
+        },
+        "assessmentId": null,
+        "note": "对应目标：能按调试流程定位故障并给出选型理由；知识点：调试与故障排查流程。",
+        "purpose": "围绕「调试与故障排查流程」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+        "playerAction": "order、compare",
+        "completionCriteria": "提交与「能按工序卡完成机械装配并自检间隙」对应的可观察证据并通过探针判定。",
+        "learningEvidence": "提交与「能按工序卡完成机械装配并自检间隙」对应的可观察证据并通过探针判定。"
+      },
+      {
+        "activityId": "act.workshop.npc.guide",
+        "title": "元器件工艺选型·学习活动",
+        "type": "dialogue",
+        "mode": "exploration",
+        "regionId": "region.workshop.dispatch-plaza",
+        "npcId": "npc.dispatcher",
+        "objectiveIds": [],
+        "knowledgePointIds": [],
+        "gameDesignTaskIds": [
+          "task.1"
+        ],
+        "required": true,
+        "interaction": {
+          "type": "dialogue",
+          "actions": [
+            "talk",
+            "ask-topic"
+          ],
+          "validator": "dialogue.flags"
+        },
+        "assessmentId": null,
+        "note": "对应目标：能按工序卡完成机械装配并自检间隙；知识点：元器件工艺选型。",
+        "purpose": "围绕「元器件工艺选型」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+        "playerAction": "order、compare",
+        "completionCriteria": "提交与「能按工序卡完成机械装配并自检间隙」对应的可观察证据并通过探针判定。",
+        "learningEvidence": "提交与「能按工序卡完成机械装配并自检间隙」对应的可观察证据并通过探针判定。"
+      },
+      {
+        "activityId": "act.workshop.npc.mechanic",
+        "title": "机械装配工序·学习活动",
+        "type": "dialogue",
+        "mode": "exploration",
+        "regionId": "region.workshop.main-workshop",
+        "npcId": "npc.craftmaster",
+        "objectiveIds": [],
+        "knowledgePointIds": [],
+        "gameDesignTaskIds": [
+          "task.1"
+        ],
+        "required": false,
+        "interaction": {
+          "type": "dialogue",
+          "actions": [
+            "talk",
+            "ask-topic"
+          ],
+          "validator": "dialogue.flags"
+        },
+        "assessmentId": null,
+        "note": "对应目标：能按规范完成传感器接线并通断检查；知识点：机械装配工序。",
+        "purpose": "围绕「机械装配工序」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+        "playerAction": "order、compare",
+        "completionCriteria": "提交与「能按工序卡完成机械装配并自检间隙」对应的可观察证据并通过探针判定。",
+        "learningEvidence": "提交与「能按工序卡完成机械装配并自检间隙」对应的可观察证据并通过探针判定。"
+      },
+      {
+        "activityId": "act.workshop.npc.storekeeper",
+        "title": "传感器接线规范·学习活动",
+        "type": "dialogue",
+        "mode": "exploration",
+        "regionId": "region.workshop.material-yard",
+        "npcId": "npc.storekeeper",
+        "objectiveIds": [],
+        "knowledgePointIds": [],
+        "gameDesignTaskIds": [
+          "task.1"
+        ],
+        "required": false,
+        "interaction": {
+          "type": "dialogue",
+          "actions": [
+            "talk",
+            "ask-topic"
+          ],
+          "validator": "dialogue.flags"
+        },
+        "assessmentId": null,
+        "note": "对应目标：能按调试流程定位故障并给出选型理由；知识点：传感器接线规范。",
+        "purpose": "围绕「传感器接线规范」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+        "playerAction": "order、compare",
+        "completionCriteria": "提交与「能按工序卡完成机械装配并自检间隙」对应的可观察证据并通过探针判定。",
+        "learningEvidence": "提交与「能按工序卡完成机械装配并自检间隙」对应的可观察证据并通过探针判定。"
+      },
+      {
+        "activityId": "act.workshop.npc.qc",
+        "title": "调试与故障排查流程·学习活动",
+        "type": "dialogue",
+        "mode": "exploration",
+        "regionId": "region.workshop.control-tower",
+        "npcId": "npc.qc",
+        "objectiveIds": [],
+        "knowledgePointIds": [],
+        "gameDesignTaskIds": [
+          "task.1"
+        ],
+        "required": true,
+        "interaction": {
+          "type": "dialogue",
+          "actions": [
+            "talk",
+            "ask-topic"
+          ],
+          "validator": "dialogue.flags"
+        },
+        "assessmentId": null,
+        "note": "对应目标：能按工序卡完成机械装配并自检间隙；知识点：调试与故障排查流程。",
+        "purpose": "围绕「调试与故障排查流程」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+        "playerAction": "order、compare",
+        "completionCriteria": "提交与「能按工序卡完成机械装配并自检间隙」对应的可观察证据并通过探针判定。",
+        "learningEvidence": "提交与「能按工序卡完成机械装配并自检间隙」对应的可观察证据并通过探针判定。"
+      },
+      {
+        "activityId": "act.workshop.slot-a",
+        "title": "元器件工艺选型·学习活动",
+        "type": "inspection",
+        "mode": "exploration",
+        "regionId": "region.workshop.main-workshop",
+        "interactableId": "int.workshop.slot.slot-a",
+        "objectiveIds": [
+          "goal.eng.1",
+          "goal.eng.2"
+        ],
+        "knowledgePointIds": [
+          "kp.eng.assembly",
+          "kp.eng.wiring"
+        ],
+        "gameDesignTaskIds": [
+          "task.1"
+        ],
+        "required": true,
+        "interaction": {
+          "type": "inspection",
+          "actions": [
+            "inspect",
+            "activate-slot"
+          ],
+          "validator": "template.slot-probe"
+        },
+        "assessmentId": "assess.goal-eng-1.slot-a",
+        "note": "对应目标：能按规范完成传感器接线并通断检查；知识点：元器件工艺选型。",
+        "purpose": "围绕「机械装配工序、传感器接线规范」展开探究：按理解层级要求，在对应展区完成观察、判别与证据记录。",
+        "playerAction": "order、compare",
+        "completionCriteria": "能够说清「机械装配工序、传感器接线规范」的关键特征与判别依据，并提交达到理解层级的可核对记录。",
+        "learningEvidence": "形成「机械装配工序、传感器接线规范」对应的观察记录、判断理由与证据条目。"
+      },
+      {
+        "activityId": "act.workshop.slot-b",
+        "title": "机械装配工序·学习活动",
+        "type": "inspection",
+        "mode": "exploration",
+        "regionId": "region.workshop.material-yard",
+        "interactableId": "int.workshop.slot.slot-b",
+        "objectiveIds": [
+          "goal.eng.3"
+        ],
+        "knowledgePointIds": [
+          "kp.eng.selection"
+        ],
+        "gameDesignTaskIds": [
+          "task.2"
+        ],
+        "required": true,
+        "interaction": {
+          "type": "inspection",
+          "actions": [
+            "inspect",
+            "activate-slot"
+          ],
+          "validator": "template.slot-probe"
+        },
+        "assessmentId": "assess.goal-eng-3.slot-b",
+        "note": "对应目标：能按调试流程定位故障并给出选型理由；知识点：机械装配工序。",
+        "purpose": "围绕「元器件工艺选型」展开探究：按理解层级要求，在对应展区完成观察、判别与证据记录。",
+        "playerAction": "order、compare",
+        "completionCriteria": "能够说清「元器件工艺选型」的关键特征与判别依据，并提交达到理解层级的可核对记录。",
+        "learningEvidence": "形成「元器件工艺选型」对应的观察记录、判断理由与证据条目。"
+      },
+      {
+        "activityId": "act.workshop.slot-c",
+        "title": "传感器接线规范·学习活动",
+        "type": "inspection",
+        "mode": "exploration",
+        "regionId": "region.workshop.assembly-line",
+        "interactableId": "int.workshop.slot.slot-c",
+        "objectiveIds": [
+          "goal.eng.3"
+        ],
+        "knowledgePointIds": [
+          "kp.eng.debug"
+        ],
+        "gameDesignTaskIds": [
+          "task.3"
+        ],
+        "required": true,
+        "interaction": {
+          "type": "inspection",
+          "actions": [
+            "inspect",
+            "activate-slot"
+          ],
+          "validator": "template.slot-probe"
+        },
+        "assessmentId": "assess.goal-eng-3.slot-c",
+        "note": "对应目标：能按工序卡完成机械装配并自检间隙；知识点：传感器接线规范。",
+        "purpose": "围绕「调试与故障排查流程」展开探究：按理解层级要求，在对应展区完成观察、判别与证据记录。",
+        "playerAction": "compare、select",
+        "completionCriteria": "能够说清「调试与故障排查流程」的关键特征与判别依据，并提交达到理解层级的可核对记录。",
+        "learningEvidence": "形成「调试与故障排查流程」对应的观察记录、判断理由与证据条目。"
+      },
+      {
+        "activityId": "act.workshop.slot-climax",
+        "title": "调试与故障排查流程·学习活动",
+        "type": "inspection",
+        "mode": "exploration",
+        "regionId": "region.workshop.control-tower",
+        "interactableId": "int.workshop.slot.slot-climax",
+        "objectiveIds": [
+          "goal.eng.1"
+        ],
+        "knowledgePointIds": [],
+        "gameDesignTaskIds": [
+          "task.3"
+        ],
+        "required": false,
+        "interaction": {
+          "type": "inspection",
+          "actions": [
+            "inspect",
+            "activate-slot"
+          ],
+          "validator": "template.slot-probe"
+        },
+        "assessmentId": "assess.goal-eng-1.slot-climax",
+        "note": "对应目标：能按规范完成传感器接线并通断检查；知识点：调试与故障排查流程。",
+        "purpose": "围绕「调试与故障排查流程」展开：在本环节中观察核验与证据登记，说清关键判别依据并提交可核对证据。",
+        "playerAction": "compare、select",
+        "completionCriteria": "提交与「能按调试流程定位故障并给出选型理由」对应的可观察证据并通过探针判定。",
+        "learningEvidence": "提交与「能按调试流程定位故障并给出选型理由」对应的可观察证据并通过探针判定。"
+      }
+    ],
+    "interactables": [
+      {
+        "interactableId": "int.workshop.quest-board",
+        "name": "机械装配工序quest-board",
+        "kind": "quest-board",
+        "location": {
+          "scene": "region.workshop.clock-gate",
+          "position": [
+            0,
+            0.2,
+            41
+          ]
+        },
+        "assetRefs": [
+          "eq.display-screen-01",
+          "env.pillar-01"
+        ],
+        "interaction": "inspect",
+        "activityId": "act.workshop.map",
+        "state": "available",
+        "extensions": {
+          "purpose": "接入「机械装配工序」的知识探针与证据提交。"
+        }
+      },
+      {
+        "interactableId": "int.workshop.map-stele",
+        "name": "传感器接线规范map-stele",
+        "kind": "map-stele",
+        "location": {
+          "scene": "region.workshop.dispatch-plaza",
+          "position": [
+            -6,
+            0.2,
+            33
+          ]
+        },
+        "assetRefs": [
+          "int.holographic-projector-01",
+          "env.pillar-01"
+        ],
+        "interaction": "inspect",
+        "activityId": "act.workshop.map",
+        "state": "available",
+        "extensions": {
+          "purpose": "接入「传感器接线规范」的知识探针与证据提交。"
+        }
+      },
+      {
+        "interactableId": "int.workshop.extension-marker",
+        "name": "调试与故障排查流程extension-marker",
+        "kind": "extension-marker",
+        "location": {
+          "scene": "region.workshop.new-line-pad",
+          "position": [
+            40,
+            0.1,
+            -38
+          ]
+        },
+        "assetRefs": [
+          "env.pillar-01",
+          "deco.prop-01"
+        ],
+        "interaction": "inspect",
+        "activityId": "act.workshop.extension",
+        "state": "available",
+        "extensions": {
+          "purpose": "接入「调试与故障排查流程」的知识探针与证据提交。"
+        }
+      },
+      {
+        "interactableId": "int.workshop.slot.slot-a",
+        "name": "元器件工艺选型knowledge-slot-console",
+        "kind": "knowledge-slot-console",
+        "location": {
+          "scene": "region.workshop.main-workshop",
+          "position": [
+            -30,
+            0.2,
+            26
+          ]
+        },
+        "assetRefs": [
+          "int.interactive-pedestal-01",
+          "eq.display-screen-01"
+        ],
+        "interaction": "inspect",
+        "activityId": "act.workshop.slot-a",
+        "state": "available",
+        "extensions": {
+          "slotId": "slot.workshop.a",
+          "probe": {
+            "prompt": "主工坊最适合训练什么？",
+            "options": [
+              "按工序卡拆装并检查",
+              "背诵文学流派",
+              "观察星体运动"
+            ],
+            "answer": 0,
+            "success": "工序装配槽已点亮：这里接受有顺序、有工具的操作。",
+            "failure": "主工坊的核心是工序、工具与安全。"
+          },
+          "unlockRule": "always",
+          "purpose": "接入「元器件工艺选型」的知识探针与证据提交。"
+        }
+      },
+      {
+        "interactableId": "int.workshop.slot.slot-b",
+        "name": "机械装配工序knowledge-slot-console",
+        "kind": "knowledge-slot-console",
+        "location": {
+          "scene": "region.workshop.material-yard",
+          "position": [
+            30,
+            0.2,
+            26
+          ]
+        },
+        "assetRefs": [
+          "int.interactive-pedestal-01",
+          "eq.display-screen-01"
+        ],
+        "interaction": "inspect",
+        "activityId": "act.workshop.slot-b",
+        "state": "available",
+        "extensions": {
+          "slotId": "slot.workshop.b",
+          "probe": {
+            "prompt": "材料仓最先要做哪件事？",
+            "options": [
+              "按规格分类并检验",
+              "排练合唱",
+              "进行公开辩论"
+            ],
+            "answer": 0,
+            "success": "材料质检槽已点亮：这里接受可分类、可检验的知识。",
+            "failure": "材料仓的关键是规格、分类与质检。"
+          },
+          "unlockRule": "always",
+          "purpose": "接入「机械装配工序」的知识探针与证据提交。"
+        }
+      },
+      {
+        "interactableId": "int.workshop.slot.slot-c",
+        "name": "传感器接线规范knowledge-slot-console",
+        "kind": "knowledge-slot-console",
+        "location": {
+          "scene": "region.workshop.assembly-line",
+          "position": [
+            0,
+            0.2,
+            -8
+          ]
+        },
+        "assetRefs": [
+          "int.interactive-pedestal-01",
+          "eq.display-screen-01"
+        ],
+        "interaction": "inspect",
+        "activityId": "act.workshop.slot-c",
+        "state": "available",
+        "extensions": {
+          "slotId": "slot.workshop.c",
+          "probe": {
+            "prompt": "装配线最适合观察什么？",
+            "options": [
+              "节拍、瓶颈与异常",
+              "历史年代与人物",
+              "语法与修辞"
+            ],
+            "answer": 0,
+            "success": "节拍流程槽已点亮：这里接受可观察、可优化的流程。",
+            "failure": "装配线观察的是节拍、瓶颈与异常。"
+          },
+          "unlockRule": "always",
+          "purpose": "接入「传感器接线规范」的知识探针与证据提交。"
+        }
+      },
+      {
+        "interactableId": "int.workshop.slot.slot-climax",
+        "name": "调试与故障排查流程knowledge-slot-console",
+        "kind": "knowledge-slot-console",
+        "location": {
+          "scene": "region.workshop.control-tower",
+          "position": [
+            0,
+            0.2,
+            -27
+          ]
+        },
+        "assetRefs": [
+          "int.interactive-pedestal-01",
+          "eq.display-screen-01"
+        ],
+        "interaction": "inspect",
+        "activityId": "act.workshop.slot-climax",
+        "state": "locked",
+        "extensions": {
+          "slotId": "slot.workshop.climax",
+          "probe": {
+            "prompt": "总控塔在什么条件下接收试运行记录？",
+            "options": [
+              "三处工序槽全部点亮",
+              "与仓姐对话一次",
+              "进入主工坊即可"
+            ],
+            "answer": 0,
+            "success": "模板校准完成：工序工坊镇已准备好接入第一门职业课程。",
+            "failure": "总控塔只认完整的工序校准链。"
+          },
+          "unlockRule": "all-3-slots-active",
+          "purpose": "接入「调试与故障排查流程」的知识探针与证据提交。"
+        }
+      }
+    ],
+    "spawnPoints": {
+      "spawn.player.start": {
+        "scene": "region.workshop.clock-gate",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "spawn.player.respawn": {
+        "scene": "region.workshop.clock-gate",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "spawn.workshop.start": {
+        "scene": "region.workshop.clock-gate",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "spawn.workshop.respawn": {
+        "scene": "region.workshop.clock-gate",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "spawn.workshop.outdoor": {
+        "scene": "region.workshop.clock-gate",
+        "position": [
+          0,
+          0,
+          44
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "spawn.workshop.workshop-floor": {
+        "scene": "interior.workshop.workshop-floor",
+        "position": [
+          8.8,
+          0,
+          0
+        ],
+        "facing": [
+          -1,
+          0,
+          0
+        ]
+      },
+      "spawn.workshop.material-office": {
+        "scene": "interior.workshop.material-office",
+        "position": [
+          8.2,
+          0,
+          0
+        ],
+        "facing": [
+          -1,
+          0,
+          0
+        ]
+      }
+    },
+    "portals": [
+      {
+        "portalId": "portal.workshop.workshop.entry",
+        "name": "主工坊入口",
+        "from": {
+          "scene": "region.workshop.main-workshop",
+          "position": [
+            -34,
+            0.2,
+            14.6
+          ],
+          "facing": "north"
+        },
+        "to": {
+          "scene": "interior.workshop.workshop-floor",
+          "spawn": "spawn.workshop.workshop-floor",
+          "position": [
+            8.8,
+            0,
+            0
+          ]
+        },
+        "trigger": "interact",
+        "interactionText": "进入主工坊",
+        "fadeSeconds": 0.3,
+        "exitPortalId": "portal.workshop.workshop-floor.exit"
+      },
+      {
+        "portalId": "portal.workshop.workshop-floor.exit",
+        "name": "主工坊 · 装配层出口",
+        "from": {
+          "scene": "interior.workshop.workshop-floor",
+          "position": [
+            9.8,
+            0,
+            0
+          ],
+          "facing": "east"
+        },
+        "to": {
+          "scene": "region.workshop.main-workshop",
+          "spawn": "spawn.workshop.outdoor",
+          "position": [
+            -34,
+            0.2,
+            15.799999999999999
+          ]
+        },
+        "trigger": "interact",
+        "interactionText": "返回户外",
+        "fadeSeconds": 0.3,
+        "exitPortalId": "portal.workshop.workshop.entry"
+      },
+      {
+        "portalId": "portal.workshop.material.entry",
+        "name": "材料调度中心入口",
+        "from": {
+          "scene": "region.workshop.material-yard",
+          "position": [
+            34,
+            0.2,
+            16.6
+          ],
+          "facing": "north"
+        },
+        "to": {
+          "scene": "interior.workshop.material-office",
+          "spawn": "spawn.workshop.material-office",
+          "position": [
+            8.2,
+            0,
+            0
+          ]
+        },
+        "trigger": "interact",
+        "interactionText": "进入材料调度中心",
+        "fadeSeconds": 0.3,
+        "exitPortalId": "portal.workshop.material-office.exit"
+      },
+      {
+        "portalId": "portal.workshop.material-office.exit",
+        "name": "材料调度中心 · 质检厅出口",
+        "from": {
+          "scene": "interior.workshop.material-office",
+          "position": [
+            8.8,
+            0,
+            0
+          ],
+          "facing": "east"
+        },
+        "to": {
+          "scene": "region.workshop.material-yard",
+          "spawn": "spawn.workshop.outdoor",
+          "position": [
+            34,
+            0.2,
+            17.8
+          ]
+        },
+        "trigger": "interact",
+        "interactionText": "返回户外",
+        "fadeSeconds": 0.3,
+        "exitPortalId": "portal.workshop.material.entry"
+      }
+    ],
+    "navigation": {
+      "outdoor": {
+        "navId": "nav.workshop.outdoor",
+        "scene": "res://scenes/template/TemplateWorld.tscn",
+        "bounds": {
+          "x": [
+            -56,
+            56
+          ],
+          "z": [
+            -56,
+            56
+          ]
+        },
+        "cellSize": 0.25,
+        "cellHeight": 0.2,
+        "agentRadius": 0.45,
+        "agentHeight": 1.8,
+        "stepHeight": 0.35,
+        "maxSlopeDeg": 30,
+        "walkable": [
+          "terrain.workshop.clock-gate",
+          "terrain.workshop.dispatch-plaza",
+          "terrain.workshop.main-workshop",
+          "terrain.workshop.material-yard",
+          "terrain.workshop.assembly-line",
+          "terrain.workshop.control-tower",
+          "terrain.workshop.new-line-pad",
+          "path.main",
+          "path.workshop",
+          "path.material",
+          "path.line",
+          "path.loop",
+          "path.extension"
+        ],
+        "blocked": [
+          "building.main-workshop",
+          "building.material-depot",
+          "building.clock-kiosk",
+          "building.control-tower"
+        ],
+        "bridges": [],
+        "bakeMode": "runtime-grid"
+      },
+      "interiors": [
+        {
+          "navId": "nav.workshop.workshop-floor",
+          "scene": "res://scenes/template/TemplateInterior.tscn",
+          "bounds": {
+            "x": [
+              -11,
+              11
+            ],
+            "z": [
+              -7,
+              7
+            ]
+          },
+          "agentRadius": 0.4,
+          "stepHeight": 0.3,
+          "maxSlopeDeg": 30
+        },
+        {
+          "navId": "nav.workshop.material-office",
+          "scene": "res://scenes/template/TemplateInterior.tscn",
+          "bounds": {
+            "x": [
+              -10,
+              10
+            ],
+            "z": [
+              -7,
+              7
+            ]
+          },
+          "agentRadius": 0.4,
+          "stepHeight": 0.3,
+          "maxSlopeDeg": 30
+        }
+      ]
+    },
+    "assetReferences": [
+      {
+        "assetId": "arch.research-center-01",
+        "name": "研究中心 Research Center",
+        "category": "environment",
+        "usedIn": [
+          "building.material-depot"
+        ],
+        "role": "building-prefab",
+        "estimatedCount": 1,
+        "placementRule": "按 footprint 缩放并贴合地面",
+        "required": true
+      },
+      {
+        "assetId": "arch.tower-01",
+        "name": "钟塔 Tower",
+        "category": "environment",
+        "usedIn": [
+          "building.control-tower"
+        ],
+        "role": "building-prefab",
+        "estimatedCount": 1,
+        "placementRule": "按 footprint 缩放并贴合地面",
+        "required": true
+      },
+      {
+        "assetId": "arch.workshop-01",
+        "name": "工坊 Workshop",
+        "category": "environment",
+        "usedIn": [
+          "building.main-workshop"
+        ],
+        "role": "building-prefab",
+        "estimatedCount": 1,
+        "placementRule": "按 footprint 缩放并贴合地面",
+        "required": true
+      },
+      {
+        "assetId": "char.npc-01",
+        "name": "通用NPC Generic NPC",
+        "category": "character",
+        "usedIn": [
+          "region.workshop.control-tower"
+        ],
+        "role": "npc-character",
+        "estimatedCount": 2,
+        "placementRule": "NPC 外观，按角色朝向站立",
+        "required": true
+      },
+      {
+        "assetId": "char.shopkeeper-01",
+        "name": "店主 Shopkeeper",
+        "category": "character",
+        "usedIn": [
+          "region.workshop.clock-gate",
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office",
+          "region.workshop.main-workshop",
+          "region.workshop.material-yard"
+        ],
+        "role": "npc-character",
+        "estimatedCount": 6,
+        "placementRule": "NPC 外观，按角色朝向站立",
+        "required": true
+      },
+      {
+        "assetId": "char.teacher-01",
+        "name": "教师 Teacher",
+        "category": "character",
+        "usedIn": [
+          "region.workshop.dispatch-plaza"
+        ],
+        "role": "npc-character",
+        "estimatedCount": 2,
+        "placementRule": "NPC 外观，按角色朝向站立",
+        "required": true
+      },
+      {
+        "assetId": "deco.container-01",
+        "name": "圆桶容器",
+        "category": "decoration",
+        "usedIn": [
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office"
+        ],
+        "role": "interior-furniture",
+        "estimatedCount": 2,
+        "placementRule": "沿墙/工位摆放，保留 1.2m 通行带",
+        "required": true
+      },
+      {
+        "assetId": "deco.plant-01",
+        "name": "盆栽",
+        "category": "decoration",
+        "usedIn": [
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office"
+        ],
+        "role": "interior-furniture",
+        "estimatedCount": 2,
+        "placementRule": "沿墙/工位摆放，保留 1.2m 通行带",
+        "required": true
+      },
+      {
+        "assetId": "deco.prop-01",
+        "name": "方尖碑摆件",
+        "category": "decoration",
+        "usedIn": [
+          "region.workshop.main-workshop",
+          "region.workshop.material-yard",
+          "region.workshop.assembly-line",
+          "region.workshop.control-tower",
+          "region.workshop.clock-gate"
+        ],
+        "role": "interactable",
+        "estimatedCount": 5,
+        "placementRule": "交互物构件",
+        "required": true
+      },
+      {
+        "assetId": "env.door-01",
+        "name": "圆拱门",
+        "category": "environment",
+        "usedIn": [
+          "building.clock-kiosk"
+        ],
+        "role": "kiosk-parts",
+        "estimatedCount": 1,
+        "placementRule": "程序化岗亭构件",
+        "required": true
+      },
+      {
+        "assetId": "env.door-02",
+        "name": "方角门",
+        "category": "environment",
+        "usedIn": [
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office"
+        ],
+        "role": "interior-furniture",
+        "estimatedCount": 2,
+        "placementRule": "沿墙/工位摆放，保留 1.2m 通行带",
+        "required": true
+      },
+      {
+        "assetId": "env.pillar-01",
+        "name": "标准方柱",
+        "category": "environment",
+        "usedIn": [
+          "region.workshop.clock-gate"
+        ],
+        "role": "interactable",
+        "estimatedCount": 1,
+        "placementRule": "交互物构件",
+        "required": true
+      },
+      {
+        "assetId": "env.wall-01",
+        "name": "标准墙体 2×2.4 m",
+        "category": "environment",
+        "usedIn": [
+          "building.clock-kiosk"
+        ],
+        "role": "kiosk-parts",
+        "estimatedCount": 1,
+        "placementRule": "程序化岗亭构件",
+        "required": true
+      },
+      {
+        "assetId": "env.wall-low-01",
+        "name": "半高墙 1.2 m",
+        "category": "environment",
+        "usedIn": [
+          "building.clock-kiosk"
+        ],
+        "role": "kiosk-parts",
+        "estimatedCount": 1,
+        "placementRule": "程序化岗亭构件",
+        "required": true
+      },
+      {
+        "assetId": "eq-conveyor",
+        "name": "传送带",
+        "category": "equipment",
+        "usedIn": [
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office"
+        ],
+        "role": "interior-furniture",
+        "estimatedCount": 2,
+        "placementRule": "沿墙/工位摆放，保留 1.2m 通行带",
+        "required": true
+      },
+      {
+        "assetId": "eq-gear",
+        "name": "大齿轮",
+        "category": "equipment",
+        "usedIn": [
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office"
+        ],
+        "role": "interior-furniture",
+        "estimatedCount": 2,
+        "placementRule": "沿墙/工位摆放，保留 1.2m 通行带",
+        "required": true
+      },
+      {
+        "assetId": "eq.control-console-01",
+        "name": "控制台",
+        "category": "equipment",
+        "usedIn": [
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office"
+        ],
+        "role": "interior-furniture",
+        "estimatedCount": 2,
+        "placementRule": "沿墙/工位摆放，保留 1.2m 通行带",
+        "required": true
+      },
+      {
+        "assetId": "eq.display-screen-01",
+        "name": "壁挂显示屏",
+        "category": "equipment",
+        "usedIn": [
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office",
+          "region.workshop.main-workshop",
+          "region.workshop.material-yard",
+          "region.workshop.assembly-line",
+          "region.workshop.control-tower",
+          "region.workshop.clock-gate"
+        ],
+        "role": "interactable",
+        "estimatedCount": 7,
+        "placementRule": "交互物构件",
+        "required": true
+      },
+      {
+        "assetId": "eq.industrial-machine-01",
+        "name": "观察窗工业机",
+        "category": "equipment",
+        "usedIn": [
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office"
+        ],
+        "role": "interior-furniture",
+        "estimatedCount": 2,
+        "placementRule": "沿墙/工位摆放，保留 1.2m 通行带",
+        "required": true
+      },
+      {
+        "assetId": "eq.industrial-machine-02",
+        "name": "管线接口机",
+        "category": "equipment",
+        "usedIn": [
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office"
+        ],
+        "role": "interior-furniture",
+        "estimatedCount": 2,
+        "placementRule": "沿墙/工位摆放，保留 1.2m 通行带",
+        "required": true
+      },
+      {
+        "assetId": "eq.industrial-machine-03",
+        "name": "方形料斗",
+        "category": "equipment",
+        "usedIn": [
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office"
+        ],
+        "role": "interior-furniture",
+        "estimatedCount": 2,
+        "placementRule": "沿墙/工位摆放，保留 1.2m 通行带",
+        "required": true
+      },
+      {
+        "assetId": "eq.storage-equipment-02",
+        "name": "周转箱",
+        "category": "equipment",
+        "usedIn": [
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office"
+        ],
+        "role": "interior-furniture",
+        "estimatedCount": 4,
+        "placementRule": "沿墙/工位摆放，保留 1.2m 通行带",
+        "required": true
+      },
+      {
+        "assetId": "furn.storage-cart-01",
+        "name": "储物手推车",
+        "category": "furniture",
+        "usedIn": [
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office"
+        ],
+        "role": "interior-furniture",
+        "estimatedCount": 2,
+        "placementRule": "沿墙/工位摆放，保留 1.2m 通行带",
+        "required": true
+      },
+      {
+        "assetId": "furn.workbench-01",
+        "name": "工坊工作台",
+        "category": "furniture",
+        "usedIn": [
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office"
+        ],
+        "role": "interior-furniture",
+        "estimatedCount": 2,
+        "placementRule": "沿墙/工位摆放，保留 1.2m 通行带",
+        "required": true
+      },
+      {
+        "assetId": "int.holographic-projector-01",
+        "name": "全息投影台",
+        "category": "interactive",
+        "usedIn": [
+          "region.workshop.clock-gate"
+        ],
+        "role": "interactable",
+        "estimatedCount": 1,
+        "placementRule": "交互物构件",
+        "required": true
+      },
+      {
+        "assetId": "int.interactive-pedestal-01",
+        "name": "交互基座",
+        "category": "interactive",
+        "usedIn": [
+          "region.workshop.main-workshop",
+          "region.workshop.material-yard",
+          "region.workshop.assembly-line",
+          "region.workshop.control-tower",
+          "region.workshop.clock-gate"
+        ],
+        "role": "interactable",
+        "estimatedCount": 5,
+        "placementRule": "交互物构件",
+        "required": true
+      },
+      {
+        "assetId": "nat-bush",
+        "name": "灌木",
+        "category": "nature",
+        "usedIn": [
+          "region.workshop.main-workshop",
+          "region.workshop.material-yard"
+        ],
+        "role": "scenery",
+        "estimatedCount": 2,
+        "placementRule": "避开道路与建筑入口，成组摆放",
+        "required": true
+      },
+      {
+        "assetId": "nat-fence",
+        "name": "木栅栏 2 m",
+        "category": "nature",
+        "usedIn": [
+          "region.workshop.clock-gate"
+        ],
+        "role": "scenery",
+        "estimatedCount": 2,
+        "placementRule": "避开道路与建筑入口，成组摆放",
+        "required": true
+      },
+      {
+        "assetId": "nat-grass-tuft",
+        "name": "草丛",
+        "category": "nature",
+        "usedIn": [
+          "region.workshop.main-workshop",
+          "region.workshop.material-yard",
+          "region.workshop.clock-gate",
+          "region.workshop.dispatch-plaza"
+        ],
+        "role": "scenery",
+        "estimatedCount": 4,
+        "placementRule": "避开道路与建筑入口，成组摆放",
+        "required": true
+      },
+      {
+        "assetId": "nat-log",
+        "name": "倒木",
+        "category": "nature",
+        "usedIn": [
+          "region.workshop.assembly-line"
+        ],
+        "role": "scenery",
+        "estimatedCount": 2,
+        "placementRule": "避开道路与建筑入口，成组摆放",
+        "required": true
+      },
+      {
+        "assetId": "nat-rock-a",
+        "name": "大岩石 A",
+        "category": "nature",
+        "usedIn": [
+          "region.workshop.dispatch-plaza"
+        ],
+        "role": "scenery",
+        "estimatedCount": 1,
+        "placementRule": "避开道路与建筑入口，成组摆放",
+        "required": true
+      },
+      {
+        "assetId": "nat-rock-b",
+        "name": "大岩石 B",
+        "category": "nature",
+        "usedIn": [
+          "region.workshop.dispatch-plaza"
+        ],
+        "role": "scenery",
+        "estimatedCount": 1,
+        "placementRule": "避开道路与建筑入口，成组摆放",
+        "required": true
+      },
+      {
+        "assetId": "nat-rock-small",
+        "name": "小石块",
+        "category": "nature",
+        "usedIn": [
+          "region.workshop.assembly-line"
+        ],
+        "role": "scenery",
+        "estimatedCount": 2,
+        "placementRule": "避开道路与建筑入口，成组摆放",
+        "required": true
+      },
+      {
+        "assetId": "nat-stone-tall",
+        "name": "立石",
+        "category": "nature",
+        "usedIn": [
+          "region.workshop.main-workshop",
+          "region.workshop.material-yard"
+        ],
+        "role": "scenery",
+        "estimatedCount": 2,
+        "placementRule": "避开道路与建筑入口，成组摆放",
+        "required": true
+      },
+      {
+        "assetId": "nat-tree-small",
+        "name": "小树",
+        "category": "nature",
+        "usedIn": [
+          "region.workshop.clock-gate"
+        ],
+        "role": "scenery",
+        "estimatedCount": 2,
+        "placementRule": "避开道路与建筑入口，成组摆放",
+        "required": true
+      }
+    ],
+    "missingAssets": [],
+    "learningMappings": [
+      {
+        "slotId": "slot.workshop.a",
+        "objectiveId": "goal.eng.1",
+        "objectiveIds": [
+          "goal.eng.1",
+          "goal.eng.2"
+        ],
+        "objectiveSummary": "工序装配槽：承载「机械装配工序」相关的procedure型知识点。",
+        "knowledgePointIds": [
+          "kp.eng.assembly",
+          "kp.eng.wiring"
+        ],
+        "questIds": [
+          "quest.workshop.arrival",
+          "quest.workshop.calibration"
+        ],
+        "activityIds": [
+          "act.workshop.slot-a"
+        ],
+        "regionIds": [
+          "region.workshop.main-workshop"
+        ],
+        "npcIds": [],
+        "interactableIds": [
+          "int.workshop.slot.slot-a"
+        ],
+        "assessmentId": "assess.goal-eng-1.slot-a",
+        "evidenceId": "ev.goal-eng-1.slot-a",
+        "gameDesignTaskIds": [],
+        "evidenceDescription": "元器件工艺选型·学习活动 的探针记录。",
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        }
+      },
+      {
+        "slotId": "slot.workshop.a",
+        "objectiveId": "goal.eng.2",
+        "objectiveIds": [
+          "goal.eng.1",
+          "goal.eng.2"
+        ],
+        "objectiveSummary": "工序装配槽：承载「机械装配工序」相关的procedure型知识点。",
+        "knowledgePointIds": [
+          "kp.eng.assembly",
+          "kp.eng.wiring"
+        ],
+        "questIds": [
+          "quest.workshop.arrival",
+          "quest.workshop.calibration"
+        ],
+        "activityIds": [
+          "act.workshop.slot-a"
+        ],
+        "regionIds": [
+          "region.workshop.main-workshop"
+        ],
+        "npcIds": [],
+        "interactableIds": [
+          "int.workshop.slot.slot-a"
+        ],
+        "assessmentId": "assess.goal-eng-2.slot-a",
+        "evidenceId": "ev.goal-eng-2.slot-a",
+        "gameDesignTaskIds": [],
+        "evidenceDescription": "元器件工艺选型·学习活动 的探针记录。",
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        }
+      },
+      {
+        "slotId": "slot.workshop.b",
+        "objectiveId": "goal.eng.3",
+        "objectiveIds": [
+          "goal.eng.3"
+        ],
+        "objectiveSummary": "材料质检槽：承载「传感器接线规范」相关的classification型知识点。",
+        "knowledgePointIds": [
+          "kp.eng.selection"
+        ],
+        "questIds": [
+          "quest.workshop.calibration"
+        ],
+        "activityIds": [
+          "act.workshop.slot-b"
+        ],
+        "regionIds": [
+          "region.workshop.material-yard"
+        ],
+        "npcIds": [],
+        "interactableIds": [
+          "int.workshop.slot.slot-b"
+        ],
+        "assessmentId": "assess.goal-eng-3.slot-b",
+        "evidenceId": "ev.goal-eng-3.slot-b",
+        "gameDesignTaskIds": [],
+        "evidenceDescription": "机械装配工序·学习活动 的探针记录。",
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        }
+      },
+      {
+        "slotId": "slot.workshop.c",
+        "objectiveId": "goal.eng.3",
+        "objectiveIds": [
+          "goal.eng.3"
+        ],
+        "objectiveSummary": "节拍流程槽：承载「调试与故障排查流程」相关的process型知识点。",
+        "knowledgePointIds": [
+          "kp.eng.debug"
+        ],
+        "questIds": [
+          "quest.workshop.calibration"
+        ],
+        "activityIds": [
+          "act.workshop.slot-c"
+        ],
+        "regionIds": [
+          "region.workshop.assembly-line"
+        ],
+        "npcIds": [],
+        "interactableIds": [
+          "int.workshop.slot.slot-c"
+        ],
+        "assessmentId": "assess.goal-eng-3.slot-c",
+        "evidenceId": "ev.goal-eng-3.slot-c",
+        "gameDesignTaskIds": [],
+        "evidenceDescription": "传感器接线规范·学习活动 的探针记录。",
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        }
+      },
+      {
+        "slotId": "slot.workshop.climax",
+        "objectiveId": "goal.eng.1",
+        "objectiveIds": [
+          "goal.eng.1"
+        ],
+        "objectiveSummary": "综合校准槽：承载「元器件工艺选型」相关的synthesis型知识点。",
+        "knowledgePointIds": [],
+        "questIds": [
+          "quest.workshop.calibration"
+        ],
+        "activityIds": [
+          "act.workshop.slot-climax"
+        ],
+        "regionIds": [
+          "region.workshop.control-tower"
+        ],
+        "npcIds": [],
+        "interactableIds": [
+          "int.workshop.slot.slot-climax"
+        ],
+        "assessmentId": "assess.goal-eng-1.slot-climax",
+        "evidenceId": "ev.goal-eng-1.slot-climax",
+        "gameDesignTaskIds": [],
+        "evidenceDescription": "调试与故障排查流程·学习活动 的探针记录。",
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        }
+      }
+    ],
+    "knowledgePointCoverage": [
+      {
+        "knowledgePointId": "kp.eng.assembly",
+        "activityIds": [
+          "act.workshop.slot-a"
+        ],
+        "regionIds": [
+          "region.workshop.main-workshop"
+        ],
+        "assessmentId": "assess.goal-eng-1.slot-a",
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        }
+      },
+      {
+        "knowledgePointId": "kp.eng.wiring",
+        "activityIds": [
+          "act.workshop.slot-a"
+        ],
+        "regionIds": [
+          "region.workshop.main-workshop"
+        ],
+        "assessmentId": "assess.goal-eng-1.slot-a",
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        }
+      },
+      {
+        "knowledgePointId": "kp.eng.selection",
+        "activityIds": [
+          "act.workshop.slot-b"
+        ],
+        "regionIds": [
+          "region.workshop.material-yard"
+        ],
+        "assessmentId": "assess.goal-eng-3.slot-b",
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        }
+      },
+      {
+        "knowledgePointId": "kp.eng.debug",
+        "activityIds": [
+          "act.workshop.slot-c"
+        ],
+        "regionIds": [
+          "region.workshop.assembly-line"
+        ],
+        "assessmentId": "assess.goal-eng-3.slot-c",
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        }
+      }
+    ],
+    "assessmentPlan": [
+      {
+        "assessmentId": "assess.goal-eng-1.slot-a",
+        "objectiveId": "goal.eng.1",
+        "evidenceId": "ev.goal-eng-1.slot-a",
+        "validator": "template.slot-probe",
+        "required": true,
+        "passCriteria": [
+          "完成「元器件工艺选型·学习活动」探针并达到通过标准。"
+        ],
+        "feedback": {
+          "success": "知识槽已点亮，证据已入库。",
+          "failure": "再对照知识点完成探针判定。",
+          "partial": "部分正确，补全后重新提交。"
+        },
+        "weight": 25,
+        "scoring": {
+          "maxScore": 100,
+          "passingScore": 60,
+          "attempts": 3
+        },
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        },
+        "sourceAssessmentId": "ab.goal.eng.1"
+      },
+      {
+        "assessmentId": "assess.goal-eng-2.slot-a",
+        "objectiveId": "goal.eng.2",
+        "evidenceId": "ev.goal-eng-2.slot-a",
+        "validator": "template.slot-probe",
+        "required": true,
+        "passCriteria": [
+          "完成「元器件工艺选型·学习活动」探针并达到通过标准。"
+        ],
+        "feedback": {
+          "success": "知识槽已点亮，证据已入库。",
+          "failure": "再对照知识点完成探针判定。",
+          "partial": "部分正确，补全后重新提交。"
+        },
+        "weight": 25,
+        "scoring": {
+          "maxScore": 100,
+          "passingScore": 60,
+          "attempts": 3
+        },
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        },
+        "sourceAssessmentId": "ab.goal.eng.2"
+      },
+      {
+        "assessmentId": "assess.goal-eng-3.slot-b",
+        "objectiveId": "goal.eng.3",
+        "evidenceId": "ev.goal-eng-3.slot-b",
+        "validator": "template.slot-probe",
+        "required": true,
+        "passCriteria": [
+          "完成「机械装配工序·学习活动」探针并达到通过标准。"
+        ],
+        "feedback": {
+          "success": "知识槽已点亮，证据已入库。",
+          "failure": "再对照知识点完成探针判定。",
+          "partial": "部分正确，补全后重新提交。"
+        },
+        "weight": 25,
+        "scoring": {
+          "maxScore": 100,
+          "passingScore": 60,
+          "attempts": 3
+        },
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        },
+        "sourceAssessmentId": "ab.goal.eng.3"
+      },
+      {
+        "assessmentId": "assess.goal-eng-3.slot-c",
+        "objectiveId": "goal.eng.3",
+        "evidenceId": "ev.goal-eng-3.slot-c",
+        "validator": "template.slot-probe",
+        "required": true,
+        "passCriteria": [
+          "完成「传感器接线规范·学习活动」探针并达到通过标准。"
+        ],
+        "feedback": {
+          "success": "知识槽已点亮，证据已入库。",
+          "failure": "再对照知识点完成探针判定。",
+          "partial": "部分正确，补全后重新提交。"
+        },
+        "weight": 25,
+        "scoring": {
+          "maxScore": 100,
+          "passingScore": 60,
+          "attempts": 3
+        },
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        },
+        "sourceAssessmentId": "ab.goal.eng.3"
+      },
+      {
+        "assessmentId": "assess.goal-eng-1.slot-climax",
+        "objectiveId": "goal.eng.1",
+        "evidenceId": "ev.goal-eng-1.slot-climax",
+        "validator": "template.slot-probe",
+        "required": true,
+        "passCriteria": [
+          "完成「调试与故障排查流程·学习活动」探针并达到通过标准。"
+        ],
+        "feedback": {
+          "success": "知识槽已点亮，证据已入库。",
+          "failure": "再对照知识点完成探针判定。",
+          "partial": "部分正确，补全后重新提交。"
+        },
+        "weight": 25,
+        "scoring": {
+          "maxScore": 100,
+          "passingScore": 60,
+          "attempts": 3
+        },
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        },
+        "sourceAssessmentId": "ab.goal.eng.1"
+      }
+    ],
+    "telemetry": [
+      {
+        "event": "world.enter",
+        "payload": [
+          "worldId",
+          "sessionId",
+          "timestamp"
+        ]
+      },
+      {
+        "event": "region.enter",
+        "payload": [
+          "regionId",
+          "fromRegionId",
+          "timestamp"
+        ]
+      },
+      {
+        "event": "npc.talk",
+        "payload": [
+          "npcId",
+          "dialogueNode",
+          "timestamp"
+        ]
+      },
+      {
+        "event": "slot.activate",
+        "payload": [
+          "slotId",
+          "slotKind",
+          "correct",
+          "attempt",
+          "timestamp"
+        ]
+      },
+      {
+        "event": "portal.enter",
+        "payload": [
+          "portalId",
+          "fromScene",
+          "toScene",
+          "timestamp"
+        ]
+      },
+      {
+        "event": "template.calibrated",
+        "payload": [
+          "templateId",
+          "activeSlotCount",
+          "timestamp"
+        ]
+      }
+    ],
+    "performanceBudget": {
+      "renderer": "gl_compatibility",
+      "platform": "web",
+      "targetFps": 60,
+      "minFps": 30,
+      "resolution": {
+        "design": "1280×720",
+        "max": "1920×1080"
+      },
+      "drawCalls": {
+        "outdoorMax": 160,
+        "interiorMax": 100,
+        "visibleMax": 220
+      },
+      "triangles": {
+        "visibleMax": 150000,
+        "totalSceneMax": 350000
+      },
+      "textures": {
+        "maxSize": 1024,
+        "memoryMB": 40
+      },
+      "memory": {
+        "totalMB": 220,
+        "glbMB": 40
+      },
+      "shadows": {
+        "enabled": true,
+        "mapSize": 1024,
+        "maxDistance": 40,
+        "casters": [
+          "directional-key"
+        ],
+        "smallProps": false,
+        "npcBlobShadow": true
+      },
+      "antiAliasing": {
+        "msaa": "disabled",
+        "screenSpace": "fxaa"
+      },
+      "postProcessing": {
+        "ssao": false,
+        "ssr": false,
+        "volumetricFog": false,
+        "bloom": "low",
+        "dof": "fake-depth-only"
+      },
+      "loading": {
+        "preload": [
+          "region.workshop.clock-gate",
+          "region.workshop.dispatch-plaza"
+        ],
+        "threaded": [
+          "interior.workshop.workshop-floor",
+          "interior.workshop.material-office"
+        ],
+        "unloadOnExit": true
+      },
+      "instancing": {
+        "multiMesh": [
+          "nat-rock-a",
+          "nat-rock-b",
+          "nat-grass-tuft",
+          "nat-tree-small",
+          "nat-fence",
+          "nat-log",
+          "nat-rock-small",
+          "nat-stone-tall"
+        ],
+        "mergeStatic": true
+      },
+      "ui": {
+        "label3d": "only interactables/NPC names",
+        "maxVisibleLabels": 12
+      }
+    },
+    "artDirection": {
+      "styleName": "Polished Stylized Isometric 2.5D",
+      "qualityTier": "Balanced Quality",
+      "camera": {
+        "projection": "orthogonal",
+        "azimuthDeg": 45,
+        "elevationDeg": 35.264,
+        "orthoSize": 24,
+        "followPlayer": true,
+        "rotate": false,
+        "offset": [
+          16,
+          16.8,
+          16
+        ],
+        "lookAtOffset": [
+          0,
+          0.8,
+          0
+        ],
+        "near": 0.1,
+        "far": 220
+      },
+      "palette": {
+        "skyTop": "#7A7168",
+        "skyHorizon": "#E4D6BE",
+        "ground": "#B8A88E",
+        "path": "#D8C8A8",
+        "structure": "#DCCDB6",
+        "accent": "#2F7F78",
+        "gold": "#C9762C",
+        "regionDefault": "#CBB99A"
+      },
+      "lighting": {
+        "key": "warm 0xFFF0D6, intensity 2.9, from (5,9,6)",
+        "fill": "cool 0xBFE4DD, intensity 0.55",
+        "rim": "#C9762C intensity 0.5",
+        "background": "#E4D6BE",
+        "ground": "#B8A88E",
+        "shadows": "PCFSoft, opacity 0.26"
+      },
+      "materials": {
+        "defaultMetallic": 0,
+        "defaultRoughness": 0.78,
+        "metalMetallic": 0.35,
+        "metalRoughness": 0.48,
+        "glassAlpha": 0.66,
+        "textureMaxSize": 1024
+      },
+      "iconography": {
+        "procedure": "工序装配槽 · procedure/structure/process",
+        "classification": "材料质检槽 · memory/structure/parameter",
+        "process": "节拍流程槽 · process/procedure/relation",
+        "synthesis": "综合校准槽 · any"
+      }
+    },
+    "buildNotes": {
+      "godotVersion": "4.x",
+      "renderer": "gl_compatibility",
+      "webExport": true,
+      "sceneTree": {
+        "res://scenes/template/TemplateWorld.tscn": "数据驱动模板世界根场景",
+        "res://scripts/template/TemplateWorld.gd": "读取 WorldSpec 并构建户外/建筑/室内/NPC/交互",
+        "res://data/templates/index.json": "模板清单",
+        "res://data/templates/tpl.workshop.json": "本模板的运行时 WorldSpec"
+      },
+      "implementationOrder": [
+        "1. 读取 WorldSpec 并构建地形、区域台地与道路。",
+        "2. 按 prefab 资产构建建筑与碰撞，入口放置传送门。",
+        "3. 构建室内房间、家具、NPC 与出口传送门。",
+        "4. 放置知识槽控制台、地图碑与终审终端。",
+        "5. 验证基础循环：对话 → 地图 → 进入建筑 → 激活三槽 → 终审。"
+      ],
+      "acceptanceTests": [
+        "从出生点沿主路可走到中央枢纽与终审区域，全程无卡点。",
+        "两座可进入建筑均可进入与返回，返回位置正确。",
+        "至少 5 名 NPC 可对话，至少 4 个知识槽可交互。",
+        "三处教学知识槽全部激活后，终审终端才可激活。",
+        "Web 1280×720 下基础循环可完成。"
+      ]
+    },
+    "provenance": {
+      "designedAt": "2026-12-06",
+      "designer": "Template System — base world builder",
+      "inputs": [
+        {
+          "type": "Template Definition",
+          "path": "architecture/world-templates/tools/workshop.mjs",
+          "id": "tpl.workshop",
+          "date": "2026-12-06",
+          "note": "模板空间与槽位定义"
+        },
+        {
+          "type": "Asset Index",
+          "path": "architecture/asset-database/asset-index.json",
+          "id": "asset-index",
+          "date": "2026-12-06",
+          "note": "138 个可用 GLB"
+        }
+      ],
+      "missingInputs": [],
+      "warnings": [
+        "基础世界不绑定具体课程；知识槽保持 empty，等待知识绑定器填充。"
+      ]
+    },
+    "reconciliation": [],
+    "extensions": {
+      "template": {
+        "templateId": "tpl.workshop",
+        "prefix": "workshop",
+        "version": "1.0.0",
+        "subjectAreas": [
+          "engineering",
+          "vocational-technical",
+          "arts-design",
+          "interdisciplinary"
+        ],
+        "grammar": "grammar.industrial-district",
+        "biome": "biome.industrial-basin",
+        "playableLoop": [
+          "与引导员对话",
+          "查看地图碑",
+          "进入至少一座建筑",
+          "点亮三处教学知识槽",
+          "在终审终端完成模板校准"
+        ],
+        "baseWorld": true,
+        "courseContentBound": false
+      },
+      "knowledgeSlots": [
+        {
+          "key": "slot-a",
+          "slotId": "slot.workshop.a",
+          "label": "工序装配槽",
+          "kind": "procedure",
+          "accepts": [
+            "procedure",
+            "structure",
+            "process"
+          ],
+          "purpose": "承载「机械装配工序」相关的procedure型知识点。",
+          "regionId": "region.workshop.main-workshop",
+          "position": [
+            -30,
+            0,
+            26
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.workshop.slot.slot-a",
+          "status": "empty",
+          "probe": {
+            "prompt": "主工坊最适合训练什么？",
+            "options": [
+              "按工序卡拆装并检查",
+              "背诵文学流派",
+              "观察星体运动"
+            ],
+            "answer": 0,
+            "success": "工序装配槽已点亮：这里接受有顺序、有工具的操作。",
+            "failure": "主工坊的核心是工序、工具与安全。"
+          },
+          "extensions": {
+            "templateId": "tpl.workshop",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-b",
+          "slotId": "slot.workshop.b",
+          "label": "材料质检槽",
+          "kind": "classification",
+          "accepts": [
+            "memory",
+            "structure",
+            "parameter"
+          ],
+          "purpose": "承载「传感器接线规范」相关的classification型知识点。",
+          "regionId": "region.workshop.material-yard",
+          "position": [
+            30,
+            0,
+            26
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.workshop.slot.slot-b",
+          "status": "empty",
+          "probe": {
+            "prompt": "材料仓最先要做哪件事？",
+            "options": [
+              "按规格分类并检验",
+              "排练合唱",
+              "进行公开辩论"
+            ],
+            "answer": 0,
+            "success": "材料质检槽已点亮：这里接受可分类、可检验的知识。",
+            "failure": "材料仓的关键是规格、分类与质检。"
+          },
+          "extensions": {
+            "templateId": "tpl.workshop",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-c",
+          "slotId": "slot.workshop.c",
+          "label": "节拍流程槽",
+          "kind": "process",
+          "accepts": [
+            "process",
+            "procedure",
+            "relation"
+          ],
+          "purpose": "承载「调试与故障排查流程」相关的process型知识点。",
+          "regionId": "region.workshop.assembly-line",
+          "position": [
+            0,
+            0,
+            -8
+          ],
+          "capacity": 2,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.workshop.slot.slot-c",
+          "status": "empty",
+          "probe": {
+            "prompt": "装配线最适合观察什么？",
+            "options": [
+              "节拍、瓶颈与异常",
+              "历史年代与人物",
+              "语法与修辞"
+            ],
+            "answer": 0,
+            "success": "节拍流程槽已点亮：这里接受可观察、可优化的流程。",
+            "failure": "装配线观察的是节拍、瓶颈与异常。"
+          },
+          "extensions": {
+            "templateId": "tpl.workshop",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        },
+        {
+          "key": "slot-climax",
+          "slotId": "slot.workshop.climax",
+          "label": "综合校准槽",
+          "kind": "synthesis",
+          "accepts": [
+            "any"
+          ],
+          "purpose": "承载「元器件工艺选型」相关的synthesis型知识点。",
+          "regionId": "region.workshop.control-tower",
+          "position": [
+            0,
+            0,
+            -27
+          ],
+          "capacity": 1,
+          "interactionKind": "inspect-activate",
+          "consoleInteractableId": "int.workshop.slot.slot-climax",
+          "status": "empty",
+          "probe": {
+            "prompt": "总控塔在什么条件下接收试运行记录？",
+            "options": [
+              "三处工序槽全部点亮",
+              "与仓姐对话一次",
+              "进入主工坊即可"
+            ],
+            "answer": 0,
+            "success": "模板校准完成：工序工坊镇已准备好接入第一门职业课程。",
+            "failure": "总控塔只认完整的工序校准链。"
+          },
+          "extensions": {
+            "templateId": "tpl.workshop",
+            "bindingSchema": "knowledge-binding/1.0",
+            "acceptsRepresentations": [
+              "text",
+              "diagram",
+              "formula",
+              "timeline",
+              "code",
+              "case"
+            ],
+            "patchPolicy": "expand-region-first"
+          }
+        }
+      ],
+      "scenery": [
+        {
+          "asset": "nat-rock-a",
+          "x": -16,
+          "z": 34,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-rock-b",
+          "x": 16,
+          "z": 34,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-grass-tuft",
+          "x": -20,
+          "z": 26,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-grass-tuft",
+          "x": 20,
+          "z": 26,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-tree-small",
+          "x": -46,
+          "z": 30,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-tree-small",
+          "x": 46,
+          "z": 30,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-fence",
+          "x": -12,
+          "z": 40,
+          "yaw": 90,
+          "scale": 1
+        },
+        {
+          "asset": "nat-fence",
+          "x": 12,
+          "z": 40,
+          "yaw": 90,
+          "scale": 1
+        },
+        {
+          "asset": "nat-log",
+          "x": -22,
+          "z": -8,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-log",
+          "x": 22,
+          "z": -8,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-rock-small",
+          "x": -18,
+          "z": 6,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-rock-small",
+          "x": 18,
+          "z": 6,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-stone-tall",
+          "x": -24,
+          "z": 14,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-stone-tall",
+          "x": 24,
+          "z": 14,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-bush",
+          "x": -46,
+          "z": 0,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-bush",
+          "x": 46,
+          "z": 0,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-grass-tuft",
+          "x": 0,
+          "z": 38,
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "asset": "nat-grass-tuft",
+          "x": 0,
+          "z": 18,
+          "yaw": 0,
+          "scale": 1
+        }
+      ],
+      "decor": [
+        {
+          "kind": "box",
+          "pos": [
+            -14,
+            0.5,
+            4
+          ],
+          "size": [
+            2.4,
+            1,
+            1
+          ],
+          "color": "#7A7168",
+          "rotY": 0,
+          "emissive": null
+        },
+        {
+          "kind": "box",
+          "pos": [
+            0,
+            0.5,
+            4
+          ],
+          "size": [
+            2.4,
+            1,
+            1
+          ],
+          "color": "#7A7168",
+          "rotY": 0,
+          "emissive": null
+        },
+        {
+          "kind": "box",
+          "pos": [
+            14,
+            0.5,
+            4
+          ],
+          "size": [
+            2.4,
+            1,
+            1
+          ],
+          "color": "#7A7168",
+          "rotY": 0,
+          "emissive": null
+        },
+        {
+          "kind": "cylinder",
+          "pos": [
+            0,
+            2.4,
+            -34
+          ],
+          "size": [
+            1.2,
+            4.8
+          ],
+          "color": "#7A7168",
+          "rotY": 0,
+          "emissive": null
+        },
+        {
+          "kind": "box_emissive",
+          "pos": [
+            0,
+            0.1,
+            -18
+          ],
+          "size": [
+            16,
+            0.05,
+            0.25
+          ],
+          "color": "#C9762C",
+          "rotY": 0,
+          "emissive": "#C9762C"
+        }
+      ],
+      "map": {
+        "regions": [
+          {
+            "id": "terrain.workshop.clock-gate",
+            "name": "打卡门",
+            "type": "story"
+          },
+          {
+            "id": "terrain.workshop.dispatch-plaza",
+            "name": "调度广场",
+            "type": "hub"
+          },
+          {
+            "id": "terrain.workshop.main-workshop",
+            "name": "主工坊区",
+            "type": "teaching"
+          },
+          {
+            "id": "terrain.workshop.material-yard",
+            "name": "材料仓区",
+            "type": "teaching"
+          },
+          {
+            "id": "terrain.workshop.assembly-line",
+            "name": "装配线",
+            "type": "teaching"
+          },
+          {
+            "id": "terrain.workshop.control-tower",
+            "name": "总控塔",
+            "type": "climax"
+          },
+          {
+            "id": "terrain.workshop.new-line-pad",
+            "name": "新产线预留地",
+            "type": "extension"
+          }
+        ],
+        "palette": {
+          "skyTop": "#7A7168",
+          "skyHorizon": "#E4D6BE",
+          "ground": "#B8A88E",
+          "path": "#D8C8A8",
+          "structure": "#DCCDB6",
+          "accent": "#2F7F78",
+          "gold": "#C9762C",
+          "regionDefault": "#CBB99A"
+        },
+        "hubRegionId": "region.workshop.dispatch-plaza",
+        "extensionRegionId": "region.workshop.new-line-pad"
+      },
+      "extensionPolicy": {
+        "padRegionId": "region.workshop.new-line-pad",
+        "allowedPatchOps": [
+          "add-region",
+          "add-building",
+          "expand-interior",
+          "add-knowledge-slot",
+          "add-npc"
+        ],
+        "maxNewRegions": 3,
+        "maxNewBuildings": 2,
+        "maxNewSlotsPerRegion": 2,
+        "requireAdjacency": true
+      }
+    },
+    "courseId": "course.engineering.mechatronics",
+    "chapterId": "chap.eng.mech.assembly",
+    "coverageReport": {
+      "total": 4,
+      "bound": 4,
+      "pendingExpansion": 0,
+      "optionalSkipped": 0,
+      "excluded": 0,
+      "complete": true,
+      "entries": [
+        {
+          "knowledgePointId": "kp.eng.assembly",
+          "title": "机械装配工序",
+          "kind": "procedure",
+          "status": "bound",
+          "slotId": "slot.workshop.a",
+          "activityId": "act.workshop.slot-a",
+          "objectiveId": "goal.eng.1",
+          "assessmentId": "assess.goal-eng-1.slot-a",
+          "evidenceId": "ev.goal-eng-1.slot-a",
+          "chapterId": "chap.eng.mech.assembly"
+        },
+        {
+          "knowledgePointId": "kp.eng.wiring",
+          "title": "传感器接线规范",
+          "kind": "procedure",
+          "status": "bound",
+          "slotId": "slot.workshop.a",
+          "activityId": "act.workshop.slot-a",
+          "objectiveId": "goal.eng.1",
+          "assessmentId": "assess.goal-eng-1.slot-a",
+          "evidenceId": "ev.goal-eng-1.slot-a",
+          "chapterId": "chap.eng.mech.assembly"
+        },
+        {
+          "knowledgePointId": "kp.eng.debug",
+          "title": "调试与故障排查流程",
+          "kind": "procedure",
+          "status": "bound",
+          "slotId": "slot.workshop.c",
+          "activityId": "act.workshop.slot-c",
+          "objectiveId": "goal.eng.3",
+          "assessmentId": "assess.goal-eng-3.slot-c",
+          "evidenceId": "ev.goal-eng-3.slot-c",
+          "chapterId": "chap.eng.mech.assembly"
+        },
+        {
+          "knowledgePointId": "kp.eng.selection",
+          "title": "元器件工艺选型",
+          "kind": "concept",
+          "status": "bound",
+          "slotId": "slot.workshop.b",
+          "activityId": "act.workshop.slot-b",
+          "objectiveId": "goal.eng.3",
+          "assessmentId": "assess.goal-eng-3.slot-b",
+          "evidenceId": "ev.goal-eng-3.slot-b",
+          "chapterId": "chap.eng.mech.assembly"
+        }
+      ]
+    },
+    "revision": 0,
+    "chapters": [
+      {
+        "chapterId": "chap.eng.mech.assembly",
+        "title": "机电装配工序实践·工序工坊镇",
+        "status": "released",
+        "isBase": true,
+        "order": 0,
+        "addedInRevision": 0
+      }
+    ],
+    "expansion": {
+      "mode": "single-file",
+      "baseRevision": 0,
+      "patchIds": [],
+      "policy": "append-only"
+    },
+    "compatibility": {
+      "minRuntimeSchema": "world-spec/1.0"
+    },
+    "dialogues": []
+  },
+  "assetManifest": {
+    "manifestVersion": "runtime-asset-manifest/1.0",
+    "generatedAt": "2026-12-06T06:24:31.208Z",
+    "sourceIndex": "architecture/ai-learning-loop/build/_dev-mechatronics/asset-manifest.json",
+    "styleProfile": {},
+    "counts": {
+      "assets": 35,
+      "referenced": 35,
+      "unreferencedInSource": 0
+    },
+    "assets": [
+      {
+        "id": "arch.research-center-01",
+        "slug": "arch-research-center-01",
+        "name": "研究中心 Research Center",
+        "category": "building",
+        "group": "",
+        "slot": "",
+        "purpose": "建筑外壳预制体（开放地图外部体量，室内为独立场景）",
+        "tags": [
+          "研究中心",
+          "研究院",
+          "research center",
+          "institute",
+          "prefab",
+          "shell",
+          "observatory",
+          "研究中心 Research Center",
+          "Research",
+          "Center",
+          "research-center"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/building-kit-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/arch-research-center-01.glb",
+          "preview": "previews/arch-research-center-01.png",
+          "thumbnail": "thumbnails/arch-research-center-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            14.1,
+            8.4,
+            10.523
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "研究中心",
+          "研究院",
+          "research center",
+          "institute",
+          "prefab",
+          "shell",
+          "observatory",
+          "研究中心 Research Center",
+          "Research",
+          "Center",
+          "research-center"
+        ],
+        "compositionSlots": [
+          "site.building"
+        ],
+        "performance": {
+          "triangleTier": "very-high",
+          "triangleCount": 7314,
+          "drawCallEstimate": 11,
+          "materialCount": 4,
+          "textureMemoryKB": 1600,
+          "webCostClass": "very-heavy",
+          "recommendedLod": "required"
+        }
+      },
+      {
+        "id": "arch.tower-01",
+        "slug": "arch-tower-01",
+        "name": "钟塔 Tower",
+        "category": "building",
+        "group": "",
+        "slot": "",
+        "purpose": "建筑外壳预制体（开放地图外部体量，室内为独立场景）",
+        "tags": [
+          "钟塔",
+          "塔楼",
+          "地标",
+          "clock tower",
+          "tower",
+          "landmark",
+          "prefab",
+          "shell",
+          "钟塔 Tower"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/building-kit-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/arch-tower-01.glb",
+          "preview": "previews/arch-tower-01.png",
+          "thumbnail": "thumbnails/arch-tower-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            6.1,
+            8.46,
+            6.522
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "钟塔",
+          "塔楼",
+          "地标",
+          "clock tower",
+          "tower",
+          "landmark",
+          "prefab",
+          "shell",
+          "钟塔 Tower"
+        ],
+        "compositionSlots": [
+          "site.landmark"
+        ],
+        "performance": {
+          "triangleTier": "very-high",
+          "triangleCount": 8094,
+          "drawCallEstimate": 8,
+          "materialCount": 4,
+          "textureMemoryKB": 1600,
+          "webCostClass": "very-heavy",
+          "recommendedLod": "required"
+        }
+      },
+      {
+        "id": "arch.workshop-01",
+        "slug": "arch-workshop-01",
+        "name": "工坊 Workshop",
+        "category": "building",
+        "group": "",
+        "slot": "",
+        "purpose": "建筑外壳预制体（开放地图外部体量，室内为独立场景）",
+        "tags": [
+          "工坊",
+          "车间",
+          "workshop",
+          "maker space",
+          "factory",
+          "prefab",
+          "shell",
+          "工坊 Workshop"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/building-kit-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/arch-workshop-01.glb",
+          "preview": "previews/arch-workshop-01.png",
+          "thumbnail": "thumbnails/arch-workshop-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            12,
+            3.66,
+            6.522
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "工坊",
+          "车间",
+          "workshop",
+          "maker space",
+          "factory",
+          "prefab",
+          "shell",
+          "工坊 Workshop"
+        ],
+        "compositionSlots": [
+          "site.building"
+        ],
+        "performance": {
+          "triangleTier": "high",
+          "triangleCount": 1698,
+          "drawCallEstimate": 9,
+          "materialCount": 4,
+          "textureMemoryKB": 1600,
+          "webCostClass": "heavy",
+          "recommendedLod": "recommended"
+        }
+      },
+      {
+        "id": "char.npc-01",
+        "slug": "char-npc-01",
+        "name": "通用NPC Generic NPC",
+        "category": "character",
+        "group": "",
+        "slot": "",
+        "purpose": "可对话 NPC 角色（骨骼 + 10 段动画）",
+        "tags": [
+          "通用NPC",
+          "路人",
+          "generic npc",
+          "npc",
+          "humanoid",
+          "crowd",
+          "通用NPC Generic NPC",
+          "Generic"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/animated-characters-protagonists-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/char-npc-01.glb",
+          "preview": "previews/char-npc-01.png",
+          "thumbnail": "thumbnails/char-npc-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            1.752,
+            1.76,
+            0.322
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "通用NPC",
+          "路人",
+          "generic npc",
+          "npc",
+          "humanoid",
+          "crowd",
+          "通用NPC Generic NPC",
+          "Generic"
+        ],
+        "compositionSlots": [
+          "npc.generic"
+        ],
+        "performance": {
+          "triangleTier": "high",
+          "triangleCount": 1772,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 4096,
+          "webCostClass": "heavy",
+          "recommendedLod": "recommended"
+        }
+      },
+      {
+        "id": "char.shopkeeper-01",
+        "slug": "char-shopkeeper-01",
+        "name": "店主 Shopkeeper",
+        "category": "character",
+        "group": "",
+        "slot": "",
+        "purpose": "可对话 NPC 角色（骨骼 + 10 段动画）",
+        "tags": [
+          "店主",
+          "商人",
+          "shopkeeper",
+          "vendor",
+          "merchant",
+          "npc",
+          "humanoid",
+          "店主 Shopkeeper"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/animated-characters-protagonists-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/char-shopkeeper-01.glb",
+          "preview": "previews/char-shopkeeper-01.png",
+          "thumbnail": "thumbnails/char-shopkeeper-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            1.792,
+            1.8,
+            0.329
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "店主",
+          "商人",
+          "shopkeeper",
+          "vendor",
+          "merchant",
+          "npc",
+          "humanoid",
+          "店主 Shopkeeper"
+        ],
+        "compositionSlots": [
+          "npc.shopkeeper"
+        ],
+        "performance": {
+          "triangleTier": "high",
+          "triangleCount": 1772,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 4096,
+          "webCostClass": "heavy",
+          "recommendedLod": "recommended"
+        }
+      },
+      {
+        "id": "char.teacher-01",
+        "slug": "char-teacher-01",
+        "name": "教师 Teacher",
+        "category": "character",
+        "group": "",
+        "slot": "",
+        "purpose": "可对话 NPC 角色（骨骼 + 10 段动画）",
+        "tags": [
+          "教师",
+          "老师",
+          "teacher",
+          "instructor",
+          "npc",
+          "lecturer",
+          "humanoid",
+          "教师 Teacher"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/animated-characters-protagonists-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/char-teacher-01.glb",
+          "preview": "previews/char-teacher-01.png",
+          "thumbnail": "thumbnails/char-teacher-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            1.653,
+            1.72,
+            0.479
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "教师",
+          "老师",
+          "teacher",
+          "instructor",
+          "npc",
+          "lecturer",
+          "humanoid",
+          "教师 Teacher"
+        ],
+        "compositionSlots": [
+          "npc.teacher"
+        ],
+        "performance": {
+          "triangleTier": "high",
+          "triangleCount": 1604,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 4096,
+          "webCostClass": "heavy",
+          "recommendedLod": "recommended"
+        }
+      },
+      {
+        "id": "deco.container-01",
+        "slug": "deco-container-01",
+        "name": "圆桶容器",
+        "category": "decoration",
+        "group": "D",
+        "slot": "Containers",
+        "purpose": "带箍圆桶，可作储物或场景陈设。",
+        "tags": [
+          "圆桶",
+          "容器",
+          "桶",
+          "barrel",
+          "container",
+          "drum",
+          "圆桶容器"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/deco-container-01.glb",
+          "preview": "previews/deco-container-01.png",
+          "thumbnail": "thumbnails/deco-container-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            0.6,
+            0.7,
+            0.6
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "圆桶",
+          "容器",
+          "桶",
+          "barrel",
+          "container",
+          "drum",
+          "圆桶容器"
+        ],
+        "compositionSlots": [
+          "decor.container"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 116,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "deco.plant-01",
+        "slug": "deco-plant-01",
+        "name": "盆栽",
+        "category": "decoration",
+        "group": "D",
+        "slot": "Plants",
+        "purpose": "直立式盆栽，为室内增加绿意与尺度参照。",
+        "tags": [
+          "盆栽",
+          "植物",
+          "绿植",
+          "potted plant",
+          "plant",
+          "greenery"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/deco-plant-01.glb",
+          "preview": "previews/deco-plant-01.png",
+          "thumbnail": "thumbnails/deco-plant-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            0.382,
+            1.177,
+            0.435
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "盆栽",
+          "植物",
+          "绿植",
+          "potted plant",
+          "plant",
+          "greenery"
+        ],
+        "compositionSlots": [
+          "decor.plant"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 60,
+          "drawCallEstimate": 3,
+          "materialCount": 3,
+          "textureMemoryKB": 0,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "deco.prop-01",
+        "slug": "deco-prop-01",
+        "name": "方尖碑摆件",
+        "category": "decoration",
+        "group": "D",
+        "slot": "Decorative Props",
+        "purpose": "方尖碑式装饰摆件，适合门厅与纪念角。",
+        "tags": [
+          "方尖碑",
+          "摆件",
+          "纪念物",
+          "obelisk",
+          "ornament",
+          "monument",
+          "方尖碑摆件"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/deco-prop-01.glb",
+          "preview": "previews/deco-prop-01.png",
+          "thumbnail": "thumbnails/deco-prop-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            0.368,
+            1.05,
+            0.368
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "方尖碑",
+          "摆件",
+          "纪念物",
+          "obelisk",
+          "ornament",
+          "monument",
+          "方尖碑摆件"
+        ],
+        "compositionSlots": [
+          "decor.ornament"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 38,
+          "drawCallEstimate": 2,
+          "materialCount": 2,
+          "textureMemoryKB": 0,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "env.door-01",
+        "slug": "env-door-01",
+        "name": "圆拱门",
+        "category": "structure",
+        "group": "A",
+        "slot": "Doors",
+        "purpose": "带圆拱顶的门扇，适合工坊与实验室入口。",
+        "tags": [
+          "圆拱门",
+          "门扇",
+          "拱形门",
+          "arched door",
+          "door",
+          "entrance",
+          "static"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/env-door-01.glb",
+          "preview": "previews/env-door-01.png",
+          "thumbnail": "thumbnails/env-door-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            0.925,
+            2.1,
+            0.25
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": -90,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "圆拱门",
+          "门扇",
+          "拱形门",
+          "arched door",
+          "door",
+          "entrance",
+          "static"
+        ],
+        "compositionSlots": [
+          "shell.door"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 172,
+          "drawCallEstimate": 2,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "env.door-02",
+        "slug": "env-door-02",
+        "name": "方角门",
+        "category": "structure",
+        "group": "A",
+        "slot": "Doors",
+        "purpose": "方角门扇，与标准门洞墙配合使用。",
+        "tags": [
+          "方角门",
+          "门扇",
+          "方门",
+          "square door",
+          "door",
+          "entrance",
+          "static"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/env-door-02.glb",
+          "preview": "previews/env-door-02.png",
+          "thumbnail": "thumbnails/env-door-02.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            0.925,
+            2.1,
+            0.25
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": -90,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "方角门",
+          "门扇",
+          "方门",
+          "square door",
+          "door",
+          "entrance",
+          "static"
+        ],
+        "compositionSlots": [
+          "shell.door"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 188,
+          "drawCallEstimate": 2,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "env.pillar-01",
+        "slug": "env-pillar-01",
+        "name": "标准方柱",
+        "category": "structure",
+        "group": "A",
+        "slot": "Pillars",
+        "purpose": "0.5 米直径、2.4 米高圆柱，用于结构支撑。",
+        "tags": [
+          "方柱",
+          "柱",
+          "结构柱",
+          "pillar",
+          "column",
+          "structural",
+          "标准方柱"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/env-pillar-01.glb",
+          "preview": "previews/env-pillar-01.png",
+          "thumbnail": "thumbnails/env-pillar-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            0.5,
+            2.4,
+            0.5
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "方柱",
+          "柱",
+          "结构柱",
+          "pillar",
+          "column",
+          "structural",
+          "标准方柱"
+        ],
+        "compositionSlots": [
+          "shell.pillar"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 38,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "env.wall-01",
+        "slug": "env-wall-01",
+        "name": "标准墙体 2×2.4 m",
+        "category": "structure",
+        "group": "A",
+        "slot": "Walls",
+        "purpose": "2 米宽、2.4 米高的模块化墙体，室内隔断基础件。",
+        "tags": [
+          "墙",
+          "墙体",
+          "2x2.4",
+          "wall",
+          "modular",
+          "partition",
+          "标准墙体 2x2.4 m",
+          "标准墙体",
+          "m"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/env-wall-01.glb",
+          "preview": "previews/env-wall-01.png",
+          "thumbnail": "thumbnails/env-wall-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            2,
+            2.4,
+            0.1
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": -90,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "墙",
+          "墙体",
+          "2x2.4",
+          "wall",
+          "modular",
+          "partition",
+          "标准墙体 2x2.4 m",
+          "标准墙体",
+          "m"
+        ],
+        "compositionSlots": [
+          "shell.wall"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 10,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "env.wall-low-01",
+        "slug": "env-wall-low-01",
+        "name": "半高墙 1.2 m",
+        "category": "structure",
+        "group": "A",
+        "slot": "Walls",
+        "purpose": "1.2 米高矮墙，用于分区而不遮挡视线。",
+        "tags": [
+          "半高墙",
+          "矮墙",
+          "隔断",
+          "low wall",
+          "half wall",
+          "1.2m",
+          "半高墙 1.2 m",
+          "1.2",
+          "m",
+          "low-wall"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/env-wall-low-01.glb",
+          "preview": "previews/env-wall-low-01.png",
+          "thumbnail": "thumbnails/env-wall-low-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            2,
+            1.2,
+            0.1
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": -90,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "半高墙",
+          "矮墙",
+          "隔断",
+          "low wall",
+          "half wall",
+          "1.2m",
+          "半高墙 1.2 m",
+          "1.2",
+          "m",
+          "low-wall"
+        ],
+        "compositionSlots": [
+          "shell.wall.low"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 10,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "eq-conveyor",
+        "slug": "eq-conveyor",
+        "name": "传送带",
+        "category": "equipment",
+        "group": "",
+        "slot": "",
+        "purpose": "实验传送带",
+        "tags": [
+          "传送带",
+          "输送",
+          "conveyor",
+          "belt",
+          "material flow"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/factory-kit-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/eq-conveyor.glb",
+          "preview": "previews/eq-conveyor.png",
+          "thumbnail": "thumbnails/eq-conveyor.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            2.4,
+            0.96,
+            2.4
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "传送带",
+          "输送",
+          "conveyor",
+          "belt",
+          "material flow"
+        ],
+        "compositionSlots": [
+          "lab.conveyor"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 244,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "eq-gear",
+        "slug": "eq-gear",
+        "name": "大齿轮",
+        "category": "equipment",
+        "group": "",
+        "slot": "",
+        "purpose": "机械原理展示齿轮",
+        "tags": [
+          "齿轮",
+          "大齿轮",
+          "机械传动",
+          "gear",
+          "cog",
+          "mechanical",
+          "mechanism"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/factory-kit-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/eq-gear.glb",
+          "preview": "previews/eq-gear.png",
+          "thumbnail": "thumbnails/eq-gear.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            1.2,
+            0.27,
+            1.2
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "齿轮",
+          "大齿轮",
+          "机械传动",
+          "gear",
+          "cog",
+          "mechanical",
+          "mechanism"
+        ],
+        "compositionSlots": [
+          "lab.mechanism"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 160,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "eq.control-console-01",
+        "slug": "eq-control-console-01",
+        "name": "控制台",
+        "category": "equipment",
+        "group": "C",
+        "slot": "Control Console",
+        "purpose": "带大屏与按键的斜面控制台，用于总控与调度。",
+        "tags": [
+          "控制台",
+          "主控台",
+          "console",
+          "control desk",
+          "operation"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/eq-control-console-01.glb",
+          "preview": "previews/eq-control-console-01.png",
+          "thumbnail": "thumbnails/eq-control-console-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            1.024,
+            0.6,
+            1.116
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 5156.6,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "控制台",
+          "主控台",
+          "console",
+          "control desk",
+          "operation"
+        ],
+        "compositionSlots": [
+          "control.console"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 176,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "eq.display-screen-01",
+        "slug": "eq-display-screen-01",
+        "name": "壁挂显示屏",
+        "category": "equipment",
+        "group": "C",
+        "slot": "Display Screen",
+        "purpose": "大尺寸壁挂显示屏，适合任务板与数据看板。",
+        "tags": [
+          "显示屏",
+          "屏幕",
+          "壁挂",
+          "display screen",
+          "screen",
+          "wall mounted",
+          "briefing",
+          "壁挂显示屏"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/eq-display-screen-01.glb",
+          "preview": "previews/eq-display-screen-01.png",
+          "thumbnail": "thumbnails/eq-display-screen-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            1.2,
+            0.991,
+            0.657
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 180,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "显示屏",
+          "屏幕",
+          "壁挂",
+          "display screen",
+          "screen",
+          "wall mounted",
+          "briefing",
+          "壁挂显示屏"
+        ],
+        "compositionSlots": [
+          "display.wall"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 162,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "eq.industrial-machine-01",
+        "slug": "eq-industrial-machine-01",
+        "name": "观察窗工业机",
+        "category": "equipment",
+        "group": "C",
+        "slot": "Industrial Machine",
+        "purpose": "带观察窗的工业设备，可作加工与检测主机。",
+        "tags": [
+          "工业机",
+          "观察窗",
+          "机器",
+          "industrial machine",
+          "machine",
+          "observation window",
+          "观察窗工业机",
+          "industrial-machine"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/eq-industrial-machine-01.glb",
+          "preview": "previews/eq-industrial-machine-01.png",
+          "thumbnail": "thumbnails/eq-industrial-machine-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            1.5,
+            1.29,
+            1.2
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": -90,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "工业机",
+          "观察窗",
+          "机器",
+          "industrial machine",
+          "machine",
+          "observation window",
+          "观察窗工业机",
+          "industrial-machine"
+        ],
+        "compositionSlots": [
+          "lab.machine"
+        ],
+        "performance": {
+          "triangleTier": "medium",
+          "triangleCount": 428,
+          "drawCallEstimate": 2,
+          "materialCount": 2,
+          "textureMemoryKB": 1024,
+          "webCostClass": "medium",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "eq.industrial-machine-02",
+        "slug": "eq-industrial-machine-02",
+        "name": "管线接口机",
+        "category": "equipment",
+        "group": "C",
+        "slot": "Industrial Machine",
+        "purpose": "带管线接口的工业机，适合产线节点。",
+        "tags": [
+          "管线",
+          "接口机",
+          "工业机",
+          "pipe manifold",
+          "industrial machine",
+          "utility",
+          "管线接口机",
+          "industrial-machine"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/eq-industrial-machine-02.glb",
+          "preview": "previews/eq-industrial-machine-02.png",
+          "thumbnail": "thumbnails/eq-industrial-machine-02.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            1.5,
+            1.293,
+            1.2
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": -90,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "管线",
+          "接口机",
+          "工业机",
+          "pipe manifold",
+          "industrial machine",
+          "utility",
+          "管线接口机",
+          "industrial-machine"
+        ],
+        "compositionSlots": [
+          "lab.utility"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 294,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "eq.industrial-machine-03",
+        "slug": "eq-industrial-machine-03",
+        "name": "方形料斗",
+        "category": "equipment",
+        "group": "C",
+        "slot": "Industrial Machine",
+        "purpose": "大型方形料斗，用于上料与仓储环节。",
+        "tags": [
+          "料斗",
+          "方形料斗",
+          "供料",
+          "hopper",
+          "feeder",
+          "bulk"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/eq-industrial-machine-03.glb",
+          "preview": "previews/eq-industrial-machine-03.png",
+          "thumbnail": "thumbnails/eq-industrial-machine-03.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            1.117,
+            1,
+            1.117
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": -90,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "料斗",
+          "方形料斗",
+          "供料",
+          "hopper",
+          "feeder",
+          "bulk"
+        ],
+        "compositionSlots": [
+          "lab.hopper"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 104,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "eq.storage-equipment-02",
+        "slug": "eq-storage-equipment-02",
+        "name": "周转箱",
+        "category": "equipment",
+        "group": "C",
+        "slot": "Storage Equipment",
+        "purpose": "带束带的工业周转箱，适合物料暂存。",
+        "tags": [
+          "周转箱",
+          "储物箱",
+          "料箱",
+          "crate",
+          "storage bin",
+          "tote",
+          "storage"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/eq-storage-equipment-02.glb",
+          "preview": "previews/eq-storage-equipment-02.png",
+          "thumbnail": "thumbnails/eq-storage-equipment-02.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            0.595,
+            0.55,
+            1
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "周转箱",
+          "储物箱",
+          "料箱",
+          "crate",
+          "storage bin",
+          "tote",
+          "storage"
+        ],
+        "compositionSlots": [
+          "storage.crate"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 70,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "furn.storage-cart-01",
+        "slug": "furn-storage-cart-01",
+        "name": "储物手推车",
+        "category": "furniture",
+        "group": "B",
+        "slot": "Storage Cart",
+        "purpose": "带货箱的手推车，用于物料周转与收纳。",
+        "tags": [
+          "推车",
+          "手推车",
+          "储物车",
+          "cart",
+          "trolley",
+          "mobile storage",
+          "储物手推车"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/furn-storage-cart-01.glb",
+          "preview": "previews/furn-storage-cart-01.png",
+          "thumbnail": "thumbnails/furn-storage-cart-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            0.784,
+            1.148,
+            0.773
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "推车",
+          "手推车",
+          "储物车",
+          "cart",
+          "trolley",
+          "mobile storage",
+          "储物手推车"
+        ],
+        "compositionSlots": [
+          "storage.cart"
+        ],
+        "performance": {
+          "triangleTier": "medium",
+          "triangleCount": 334,
+          "drawCallEstimate": 2,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "medium",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "furn.workbench-01",
+        "slug": "furn-workbench-01",
+        "name": "工坊工作台",
+        "category": "furniture",
+        "group": "B",
+        "slot": "Workbench",
+        "purpose": "带背板和工具细节的木质工作台，工坊核心操作位。",
+        "tags": [
+          "工作台",
+          "实验台",
+          "操作台",
+          "workbench",
+          "lab bench",
+          "standing desk",
+          "1.07m",
+          "工坊工作台"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/furn-workbench-01.glb",
+          "preview": "previews/furn-workbench-01.png",
+          "thumbnail": "thumbnails/furn-workbench-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            1.213,
+            1.072,
+            1.129
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "工作台",
+          "实验台",
+          "操作台",
+          "workbench",
+          "lab bench",
+          "standing desk",
+          "1.07m",
+          "工坊工作台"
+        ],
+        "compositionSlots": [
+          "lab.workbench"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 226,
+          "drawCallEstimate": 5,
+          "materialCount": 4,
+          "textureMemoryKB": 0,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "int.holographic-projector-01",
+        "slug": "int-holographic-projector-01",
+        "name": "全息投影台",
+        "category": "interactive",
+        "group": "E",
+        "slot": "Holographic Projector",
+        "purpose": "投射行星全息影像的投影台，用于讲解与提示。",
+        "tags": [
+          "全息投影",
+          "投影台",
+          "全息",
+          "holographic projector",
+          "hologram",
+          "display",
+          "全息投影台",
+          "projector"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/int-holographic-projector-01.glb",
+          "preview": "previews/int-holographic-projector-01.png",
+          "thumbnail": "thumbnails/int-holographic-projector-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            0.8,
+            0.64,
+            0.8
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "全息投影",
+          "投影台",
+          "全息",
+          "holographic projector",
+          "hologram",
+          "display",
+          "全息投影台",
+          "projector"
+        ],
+        "compositionSlots": [
+          "interaction.hologram"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 140,
+          "drawCallEstimate": 3,
+          "materialCount": 1,
+          "textureMemoryKB": 1024,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "int.interactive-pedestal-01",
+        "slug": "int-interactive-pedestal-01",
+        "name": "交互基座",
+        "category": "interactive",
+        "group": "E",
+        "slot": "Interactive Pedestal",
+        "purpose": "古典石质基座，用于承载可交互展品与核心道具。",
+        "tags": [
+          "交互基座",
+          "基座",
+          "操作台",
+          "interactive pedestal",
+          "pedestal",
+          "console base"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/kenney-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/int-interactive-pedestal-01.glb",
+          "preview": "previews/int-interactive-pedestal-01.png",
+          "thumbnail": "thumbnails/int-interactive-pedestal-01.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            0.697,
+            0.926,
+            0.697
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "交互基座",
+          "基座",
+          "操作台",
+          "interactive pedestal",
+          "pedestal",
+          "console base"
+        ],
+        "compositionSlots": [
+          "interaction.pedestal"
+        ],
+        "performance": {
+          "triangleTier": "medium",
+          "triangleCount": 1182,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 0,
+          "webCostClass": "medium",
+          "recommendedLod": "optional"
+        }
+      },
+      {
+        "id": "nat-bush",
+        "slug": "nat-bush",
+        "name": "灌木",
+        "category": "nature",
+        "group": "",
+        "slot": "",
+        "purpose": "中灌木",
+        "tags": [
+          "灌木",
+          "绿篱",
+          "bush",
+          "shrub",
+          "hedge",
+          "vegetation"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/nature-kit-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/nat-bush.glb",
+          "preview": "previews/nat-bush.png",
+          "thumbnail": "thumbnails/nat-bush.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            1.199,
+            0.717,
+            1.199
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "灌木",
+          "绿篱",
+          "bush",
+          "shrub",
+          "hedge",
+          "vegetation"
+        ],
+        "compositionSlots": [
+          "terrain.bush"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 104,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 0,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "nat-fence",
+        "slug": "nat-fence",
+        "name": "木栅栏 2 m",
+        "category": "nature",
+        "group": "",
+        "slot": "",
+        "purpose": "边界木栅栏",
+        "tags": [
+          "栅栏",
+          "围栏",
+          "栅栏门",
+          "fence",
+          "gate",
+          "boundary",
+          "木栅栏 2 m",
+          "木栅栏",
+          "2",
+          "m"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/nature-kit-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/nat-fence.glb",
+          "preview": "previews/nat-fence.png",
+          "thumbnail": "thumbnails/nat-fence.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            2,
+            0.69,
+            0.14
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "栅栏",
+          "围栏",
+          "栅栏门",
+          "fence",
+          "gate",
+          "boundary",
+          "木栅栏 2 m",
+          "木栅栏",
+          "2",
+          "m"
+        ],
+        "compositionSlots": [
+          "terrain.fence"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 64,
+          "drawCallEstimate": 2,
+          "materialCount": 2,
+          "textureMemoryKB": 0,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "nat-grass-tuft",
+        "slug": "nat-grass-tuft",
+        "name": "草丛",
+        "category": "nature",
+        "group": "",
+        "slot": "",
+        "purpose": "高草丛",
+        "tags": [
+          "草丛",
+          "矮草",
+          "草簇",
+          "grass tuft",
+          "grass",
+          "detail"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/nature-kit-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/nat-grass-tuft.glb",
+          "preview": "previews/nat-grass-tuft.png",
+          "thumbnail": "thumbnails/nat-grass-tuft.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            0.9,
+            0.559,
+            0.898
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "not-required",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "草丛",
+          "矮草",
+          "草簇",
+          "grass tuft",
+          "grass",
+          "detail"
+        ],
+        "compositionSlots": [
+          "terrain.grass.detail"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 224,
+          "drawCallEstimate": 1,
+          "materialCount": 1,
+          "textureMemoryKB": 0,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "nat-log",
+        "slug": "nat-log",
+        "name": "倒木",
+        "category": "nature",
+        "group": "",
+        "slot": "",
+        "purpose": "倒伏树干",
+        "tags": [
+          "倒木",
+          "树桩",
+          "枯木",
+          "fallen log",
+          "stump",
+          "deadwood",
+          "log"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/nature-kit-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/nat-log.glb",
+          "preview": "previews/nat-log.png",
+          "thumbnail": "thumbnails/nat-log.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            2.2,
+            1.628,
+            6.675
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "倒木",
+          "树桩",
+          "枯木",
+          "fallen log",
+          "stump",
+          "deadwood",
+          "log"
+        ],
+        "compositionSlots": [
+          "terrain.deadwood"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 200,
+          "drawCallEstimate": 2,
+          "materialCount": 2,
+          "textureMemoryKB": 0,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "nat-rock-a",
+        "slug": "nat-rock-a",
+        "name": "大岩石 A",
+        "category": "nature",
+        "group": "",
+        "slot": "",
+        "purpose": "主景大岩石",
+        "tags": [
+          "岩石",
+          "大岩石",
+          "rock",
+          "boulder",
+          "nature",
+          "大岩石 A",
+          "A"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/nature-kit-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/nat-rock-a.glb",
+          "preview": "previews/nat-rock-a.png",
+          "thumbnail": "thumbnails/nat-rock-a.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            1.392,
+            0.461,
+            1.801
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "岩石",
+          "大岩石",
+          "rock",
+          "boulder",
+          "nature",
+          "大岩石 A",
+          "A"
+        ],
+        "compositionSlots": [
+          "terrain.rock.large"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 80,
+          "drawCallEstimate": 2,
+          "materialCount": 2,
+          "textureMemoryKB": 0,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "nat-rock-b",
+        "slug": "nat-rock-b",
+        "name": "大岩石 B",
+        "category": "nature",
+        "group": "",
+        "slot": "",
+        "purpose": "次景大岩石",
+        "tags": [
+          "岩石",
+          "大岩石",
+          "rock",
+          "boulder",
+          "nature",
+          "大岩石 B",
+          "B"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/nature-kit-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/nat-rock-b.glb",
+          "preview": "previews/nat-rock-b.png",
+          "thumbnail": "thumbnails/nat-rock-b.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            1.601,
+            0.483,
+            1.527
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "岩石",
+          "大岩石",
+          "rock",
+          "boulder",
+          "nature",
+          "大岩石 B",
+          "B"
+        ],
+        "compositionSlots": [
+          "terrain.rock.large"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 72,
+          "drawCallEstimate": 2,
+          "materialCount": 2,
+          "textureMemoryKB": 0,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "nat-rock-small",
+        "slug": "nat-rock-small",
+        "name": "小石块",
+        "category": "nature",
+        "group": "",
+        "slot": "",
+        "purpose": "地面碎石",
+        "tags": [
+          "小石块",
+          "碎石",
+          "rock",
+          "stone",
+          "small rock"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/nature-kit-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/nat-rock-small.glb",
+          "preview": "previews/nat-rock-small.png",
+          "thumbnail": "thumbnails/nat-rock-small.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            0.35,
+            0.185,
+            0.35
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "not-required",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "小石块",
+          "碎石",
+          "rock",
+          "stone",
+          "small rock"
+        ],
+        "compositionSlots": [
+          "terrain.rock.small"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 16,
+          "drawCallEstimate": 2,
+          "materialCount": 2,
+          "textureMemoryKB": 0,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "nat-stone-tall",
+        "slug": "nat-stone-tall",
+        "name": "立石",
+        "category": "nature",
+        "group": "",
+        "slot": "",
+        "purpose": "竖立景观石",
+        "tags": [
+          "立石",
+          "石柱",
+          "standing stone",
+          "monolith",
+          "landmark",
+          "rock"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/nature-kit-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/nat-stone-tall.glb",
+          "preview": "previews/nat-stone-tall.png",
+          "thumbnail": "thumbnails/nat-stone-tall.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            6.753,
+            1.802,
+            5.67
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "立石",
+          "石柱",
+          "standing stone",
+          "monolith",
+          "landmark",
+          "rock"
+        ],
+        "compositionSlots": [
+          "terrain.stone.tall"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 64,
+          "drawCallEstimate": 2,
+          "materialCount": 2,
+          "textureMemoryKB": 0,
+          "webCostClass": "light",
+          "recommendedLod": "not-needed"
+        }
+      },
+      {
+        "id": "nat-tree-small",
+        "slug": "nat-tree-small",
+        "name": "小树",
+        "category": "nature",
+        "group": "",
+        "slot": "",
+        "purpose": "幼树/小乔木",
+        "tags": [
+          "树",
+          "乔木",
+          "橡树",
+          "松树",
+          "tree",
+          "oak",
+          "pine",
+          "canopy",
+          "vegetation",
+          "小树"
+        ],
+        "license": {
+          "spdx": "CC0-1.0",
+          "name": "Creative Commons Zero 1.0 Universal",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attributionRequired": false,
+          "file": "licenses/kenney/nature-kit-LICENSE.txt"
+        },
+        "files": {
+          "glb": "models/nat-tree-small.glb",
+          "preview": "previews/nat-tree-small.png",
+          "thumbnail": "thumbnails/nat-tree-small.jpg"
+        },
+        "dimensions": {
+          "unit": "m",
+          "size": [
+            0.703,
+            2.2,
+            0.812
+          ]
+        },
+        "runtime": {
+          "scale": 1,
+          "yawDeg": 0,
+          "collision": "proxy-valid",
+          "upAxis": "Y",
+          "forwardAxis": "+Z"
+        },
+        "semanticTags": [
+          "树",
+          "乔木",
+          "橡树",
+          "松树",
+          "tree",
+          "oak",
+          "pine",
+          "canopy",
+          "vegetation",
+          "小树"
+        ],
+        "compositionSlots": [
+          "terrain.tree"
+        ],
+        "performance": {
+          "triangleTier": "low",
+          "triangleCount": 62,
+          "drawCallEstimate": 2,
+          "materialCount": 2,
+          "textureMemoryKB": 0,
+          "webCostClass": "light",
+          "recommendedLod": "recommended"
+        }
+      }
+    ]
+  },
+  "entryScene": {
+    "sceneKey": "region.workshop.clock-gate",
+    "spawnId": "spawn.player.start",
+    "position": [
+      0,
+      0,
+      46
+    ],
+    "facing": [
+      0,
+      0,
+      -1
+    ]
+  },
+  "interiorSceneMap": {
+    "interior.workshop.workshop-floor": "generic.interior",
+    "interior.workshop.material-office": "generic.interior"
+  },
+  "sceneKeys": [
+    "generic.interior",
+    "region.workshop.clock-gate"
+  ],
+  "generatedAt": "2026-12-06T06:24:31.210Z",
+  "specHash": "17d967751de3bf69c6539c4492eb3875fafb25619012c4861a4d5344a046804e",
+  "appliedPatches": [],
+  "sourceRefs": {
+    "generatorVersion": "compile-bundle/0.1.0",
+    "assetIndexVersion": "",
+    "specFile": "world-spec.json"
+  },
+  "extensions": {
+    "runtime": {
+      "mode": "generic"
+    },
+    "learning-mappings": [
+      {
+        "slotId": "slot.workshop.a",
+        "objectiveId": "goal.eng.1",
+        "objectiveIds": [
+          "goal.eng.1",
+          "goal.eng.2"
+        ],
+        "objectiveSummary": "工序装配槽：承载「机械装配工序」相关的procedure型知识点。",
+        "knowledgePointIds": [
+          "kp.eng.assembly",
+          "kp.eng.wiring"
+        ],
+        "questIds": [
+          "quest.workshop.arrival",
+          "quest.workshop.calibration"
+        ],
+        "activityIds": [
+          "act.workshop.slot-a"
+        ],
+        "regionIds": [
+          "region.workshop.main-workshop"
+        ],
+        "npcIds": [],
+        "interactableIds": [
+          "int.workshop.slot.slot-a"
+        ],
+        "assessmentId": "assess.goal-eng-1.slot-a",
+        "evidenceId": "ev.goal-eng-1.slot-a",
+        "gameDesignTaskIds": [],
+        "evidenceDescription": "元器件工艺选型·学习活动 的探针记录。",
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        }
+      },
+      {
+        "slotId": "slot.workshop.a",
+        "objectiveId": "goal.eng.2",
+        "objectiveIds": [
+          "goal.eng.1",
+          "goal.eng.2"
+        ],
+        "objectiveSummary": "工序装配槽：承载「机械装配工序」相关的procedure型知识点。",
+        "knowledgePointIds": [
+          "kp.eng.assembly",
+          "kp.eng.wiring"
+        ],
+        "questIds": [
+          "quest.workshop.arrival",
+          "quest.workshop.calibration"
+        ],
+        "activityIds": [
+          "act.workshop.slot-a"
+        ],
+        "regionIds": [
+          "region.workshop.main-workshop"
+        ],
+        "npcIds": [],
+        "interactableIds": [
+          "int.workshop.slot.slot-a"
+        ],
+        "assessmentId": "assess.goal-eng-2.slot-a",
+        "evidenceId": "ev.goal-eng-2.slot-a",
+        "gameDesignTaskIds": [],
+        "evidenceDescription": "元器件工艺选型·学习活动 的探针记录。",
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        }
+      },
+      {
+        "slotId": "slot.workshop.b",
+        "objectiveId": "goal.eng.3",
+        "objectiveIds": [
+          "goal.eng.3"
+        ],
+        "objectiveSummary": "材料质检槽：承载「传感器接线规范」相关的classification型知识点。",
+        "knowledgePointIds": [
+          "kp.eng.selection"
+        ],
+        "questIds": [
+          "quest.workshop.calibration"
+        ],
+        "activityIds": [
+          "act.workshop.slot-b"
+        ],
+        "regionIds": [
+          "region.workshop.material-yard"
+        ],
+        "npcIds": [],
+        "interactableIds": [
+          "int.workshop.slot.slot-b"
+        ],
+        "assessmentId": "assess.goal-eng-3.slot-b",
+        "evidenceId": "ev.goal-eng-3.slot-b",
+        "gameDesignTaskIds": [],
+        "evidenceDescription": "机械装配工序·学习活动 的探针记录。",
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        }
+      },
+      {
+        "slotId": "slot.workshop.c",
+        "objectiveId": "goal.eng.3",
+        "objectiveIds": [
+          "goal.eng.3"
+        ],
+        "objectiveSummary": "节拍流程槽：承载「调试与故障排查流程」相关的process型知识点。",
+        "knowledgePointIds": [
+          "kp.eng.debug"
+        ],
+        "questIds": [
+          "quest.workshop.calibration"
+        ],
+        "activityIds": [
+          "act.workshop.slot-c"
+        ],
+        "regionIds": [
+          "region.workshop.assembly-line"
+        ],
+        "npcIds": [],
+        "interactableIds": [
+          "int.workshop.slot.slot-c"
+        ],
+        "assessmentId": "assess.goal-eng-3.slot-c",
+        "evidenceId": "ev.goal-eng-3.slot-c",
+        "gameDesignTaskIds": [],
+        "evidenceDescription": "传感器接线规范·学习活动 的探针记录。",
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        }
+      },
+      {
+        "slotId": "slot.workshop.climax",
+        "objectiveId": "goal.eng.1",
+        "objectiveIds": [
+          "goal.eng.1"
+        ],
+        "objectiveSummary": "综合校准槽：承载「元器件工艺选型」相关的synthesis型知识点。",
+        "knowledgePointIds": [],
+        "questIds": [
+          "quest.workshop.calibration"
+        ],
+        "activityIds": [
+          "act.workshop.slot-climax"
+        ],
+        "regionIds": [
+          "region.workshop.control-tower"
+        ],
+        "npcIds": [],
+        "interactableIds": [
+          "int.workshop.slot.slot-climax"
+        ],
+        "assessmentId": "assess.goal-eng-1.slot-climax",
+        "evidenceId": "ev.goal-eng-1.slot-climax",
+        "gameDesignTaskIds": [],
+        "evidenceDescription": "调试与故障排查流程·学习活动 的探针记录。",
+        "chapterId": "chap.eng.mech.assembly",
+        "revision": {
+          "introducedIn": 0,
+          "stability": "stable"
+        }
+      }
+    ],
+    "knowledge-coverage": {
+      "total": 4,
+      "bound": 4,
+      "pendingExpansion": 0,
+      "optionalSkipped": 0,
+      "excluded": 0,
+      "complete": true,
+      "entries": [
+        {
+          "knowledgePointId": "kp.eng.assembly",
+          "title": "机械装配工序",
+          "kind": "procedure",
+          "status": "bound",
+          "slotId": "slot.workshop.a",
+          "activityId": "act.workshop.slot-a",
+          "objectiveId": "goal.eng.1",
+          "assessmentId": "assess.goal-eng-1.slot-a",
+          "evidenceId": "ev.goal-eng-1.slot-a",
+          "chapterId": "chap.eng.mech.assembly"
+        },
+        {
+          "knowledgePointId": "kp.eng.wiring",
+          "title": "传感器接线规范",
+          "kind": "procedure",
+          "status": "bound",
+          "slotId": "slot.workshop.a",
+          "activityId": "act.workshop.slot-a",
+          "objectiveId": "goal.eng.1",
+          "assessmentId": "assess.goal-eng-1.slot-a",
+          "evidenceId": "ev.goal-eng-1.slot-a",
+          "chapterId": "chap.eng.mech.assembly"
+        },
+        {
+          "knowledgePointId": "kp.eng.debug",
+          "title": "调试与故障排查流程",
+          "kind": "procedure",
+          "status": "bound",
+          "slotId": "slot.workshop.c",
+          "activityId": "act.workshop.slot-c",
+          "objectiveId": "goal.eng.3",
+          "assessmentId": "assess.goal-eng-3.slot-c",
+          "evidenceId": "ev.goal-eng-3.slot-c",
+          "chapterId": "chap.eng.mech.assembly"
+        },
+        {
+          "knowledgePointId": "kp.eng.selection",
+          "title": "元器件工艺选型",
+          "kind": "concept",
+          "status": "bound",
+          "slotId": "slot.workshop.b",
+          "activityId": "act.workshop.slot-b",
+          "objectiveId": "goal.eng.3",
+          "assessmentId": "assess.goal-eng-3.slot-b",
+          "evidenceId": "ev.goal-eng-3.slot-b",
+          "chapterId": "chap.eng.mech.assembly"
+        }
+      ]
+    }
+  }
+}

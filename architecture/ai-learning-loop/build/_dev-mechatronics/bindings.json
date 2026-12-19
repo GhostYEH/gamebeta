@@ -1,0 +1,132 @@
+{
+  "templateId": "tpl.workshop",
+  "worldId": "world.engineering.mechatronics",
+  "chapterId": "chap.eng.mech.assembly",
+  "courseId": "course.engineering.mechatronics",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 4,
+    "boundPoints": 4,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.workshop.new-line-pad",
+    "placed": 0
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.workshop.a",
+      "regionId": "region.workshop.main-workshop",
+      "interactableId": "int.workshop.slot.slot-a",
+      "activityId": "act.workshop.slot-a",
+      "objectiveId": "goal.eng.1",
+      "objectiveIds": [
+        "goal.eng.1",
+        "goal.eng.2"
+      ],
+      "assessmentId": "assess.goal-eng-1.slot-a",
+      "evidenceId": "ev.goal-eng-1.slot-a",
+      "knowledgePointIds": [
+        "kp.eng.assembly",
+        "kp.eng.wiring"
+      ],
+      "sourceKpIds": [
+        "kp.eng.assembly",
+        "kp.eng.wiring"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "procedure",
+        "structure",
+        "process"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.workshop.b",
+      "regionId": "region.workshop.material-yard",
+      "interactableId": "int.workshop.slot.slot-b",
+      "activityId": "act.workshop.slot-b",
+      "objectiveId": "goal.eng.3",
+      "objectiveIds": [
+        "goal.eng.3"
+      ],
+      "assessmentId": "assess.goal-eng-3.slot-b",
+      "evidenceId": "ev.goal-eng-3.slot-b",
+      "knowledgePointIds": [
+        "kp.eng.selection"
+      ],
+      "sourceKpIds": [
+        "kp.eng.selection"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "structure",
+        "parameter"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.workshop.c",
+      "regionId": "region.workshop.assembly-line",
+      "interactableId": "int.workshop.slot.slot-c",
+      "activityId": "act.workshop.slot-c",
+      "objectiveId": "goal.eng.3",
+      "objectiveIds": [
+        "goal.eng.3"
+      ],
+      "assessmentId": "assess.goal-eng-3.slot-c",
+      "evidenceId": "ev.goal-eng-3.slot-c",
+      "knowledgePointIds": [
+        "kp.eng.debug"
+      ],
+      "sourceKpIds": [
+        "kp.eng.debug"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "process",
+        "procedure",
+        "relation"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.workshop.climax",
+      "regionId": "region.workshop.control-tower",
+      "interactableId": "int.workshop.slot.slot-climax",
+      "activityId": "act.workshop.slot-climax",
+      "objectiveId": "goal.eng.1",
+      "objectiveIds": [
+        "goal.eng.1"
+      ],
+      "assessmentId": "assess.goal-eng-1.slot-climax",
+      "evidenceId": "ev.goal-eng-1.slot-climax",
+      "knowledgePointIds": [],
+      "sourceKpIds": [],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 5,
+    "assessments": 5,
+    "coverage": 4
+  }
+}

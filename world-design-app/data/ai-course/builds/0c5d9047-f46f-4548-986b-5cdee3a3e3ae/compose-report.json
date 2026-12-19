@@ -1,0 +1,330 @@
+{
+  "ok": true,
+  "worldId": "world.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+  "courseId": "course.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+  "chapterId": "chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+  "templateId": "tpl.historic",
+  "mode": "new",
+  "geometry": {
+    "geometryInvariant": true,
+    "comparedFieldCount": 3054,
+    "differences": []
+  },
+  "teaching": {
+    "agents": [
+      {
+        "id": "director",
+        "label": "课程导演",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2342
+      },
+      {
+        "id": "teacher",
+        "label": "主讲教师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 5567
+      },
+      {
+        "id": "check",
+        "label": "随堂测验员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2469
+      },
+      {
+        "id": "visual",
+        "label": "演示设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 5126
+      },
+      {
+        "id": "game",
+        "label": "游戏设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3199
+      },
+      {
+        "id": "stations",
+        "label": "地图任务设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3646,
+        "expected": 3,
+        "accepted": 3
+      },
+      {
+        "id": "narrator",
+        "label": "对话导师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3274,
+        "expected": 3,
+        "accepted": 3
+      },
+      {
+        "id": "lab",
+        "label": "探究设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 9970
+      },
+      {
+        "id": "work",
+        "label": "成果任务设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1975
+      },
+      {
+        "id": "coach",
+        "label": "迁移教练",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3314
+      },
+      {
+        "id": "expedition",
+        "label": "群岛向导",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1891
+      },
+      {
+        "id": "review",
+        "label": "课堂审校员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 1349
+      },
+      {
+        "id": "work-audit",
+        "label": "独立解题员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 5446
+      },
+      {
+        "id": "activity",
+        "label": "课堂玩法编排 · 推理接龙",
+        "status": "local",
+        "attempts": 0
+      }
+    ],
+    "studio": {
+      "frames": 5,
+      "quizzes": 2,
+      "lab": "两份史料能否互相证明的三种对照",
+      "cards": 4
+    },
+    "lessonCount": 2,
+    "source": "model",
+    "mainLesson": {
+      "title": "两份史料能否互相证明",
+      "practice": "classification",
+      "model": null
+    },
+    "experiments": []
+  },
+  "mapDesign": {
+    "source": "world-shell",
+    "fixed": true,
+    "shellId": "shell.hewang",
+    "shellHash": "b11dae6c9441880df2412fb1898a15f1fda008f37c37c2e4876f726ebc27e45b",
+    "roadKit": "islands",
+    "paths": 37,
+    "roadTiles": 0,
+    "route": "先在历史人文岛 · 文化展馆与「馆长·简」按 E 对话。去研究档案馆看看。把每条线索分到你认为合适的一栏，想想为什么。回来跟我说说你的发现吧。",
+    "sites": [
+      {
+        "role": "entry",
+        "name": "引导员·阿禾"
+      },
+      {
+        "role": "practice",
+        "name": "历史人文岛 · 研究档案馆"
+      },
+      {
+        "role": "review",
+        "name": "历史人文岛 · 历史遗迹"
+      }
+    ],
+    "itinerary": [
+      {
+        "lessonId": "lesson.generated",
+        "questId": "quest.historic.arrival",
+        "title": "两份史料能否互相证明",
+        "teacher": "馆长·简",
+        "npcId": "npc.anchor.history.curator",
+        "facilityId": "facility.25.archive",
+        "mission": "核对推理依据",
+        "question": "两份都写着同一天的事，你说它们是各自记的，还是后一份照着前一份写的？",
+        "start": "历史人文岛 · 文化展馆",
+        "location": "历史人文岛 · 研究档案馆",
+        "activityId": "act.historic.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "knowledgePointIds": [
+          "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+          "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+        ]
+      },
+      {
+        "lessonId": "lesson.study.001",
+        "questId": "quest.discovery.1",
+        "title": "另一条线索 · 相关性：两份史料是否指向同一事件或同一事实要素",
+        "teacher": "考古学家·砾",
+        "npcId": "npc.anchor.history.archaeologist",
+        "facilityId": "facility.23.ruins",
+        "mission": "核对推理依据",
+        "question": "两份材料谈的是同一件事吗？时间、地点、主体都核对过没有？",
+        "start": "历史人文岛 · 历史遗迹",
+        "location": "历史人文岛 · 历史遗迹",
+        "activityId": "act.discovery.1",
+        "evidenceId": "ev.discovery.1",
+        "knowledgePointIds": [
+          "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2"
+        ]
+      }
+    ]
+  },
+  "templateSourceSha256": {
+    "before": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "after": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "unchanged": true
+  },
+  "manifestStep": "exporter",
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+        "title": "史料的独立性：两份材料是否互相证明的前提",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+        "regionId": "island.history",
+        "interactableId": "int.facility.25.archive"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+        "title": "相关性：两份史料是否指向同一事件或同一事实要素",
+        "kind": "relation",
+        "status": "bound",
+        "slotId": "slot.historic.climax",
+        "activityId": "act.discovery.1",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-climax",
+        "evidenceId": "ev.discovery.1",
+        "chapterId": "chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+        "regionId": "island.history",
+        "interactableId": "int.facility.23.ruins"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3",
+        "title": "独立印证不等于定论：一致之外还要排除共同错误",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+        "regionId": "island.history",
+        "interactableId": "int.facility.25.archive"
+      }
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "errorsList": []
+  },
+  "stages": [
+    {
+      "name": "template-select",
+      "status": "done",
+      "ms": 6,
+      "cached": false
+    },
+    {
+      "name": "game-design",
+      "status": "done",
+      "ms": 6,
+      "cached": false
+    },
+    {
+      "name": "specialize",
+      "status": "done",
+      "ms": 6,
+      "cached": false
+    },
+    {
+      "name": "bind-knowledge",
+      "status": "done",
+      "ms": 2,
+      "cached": false
+    },
+    {
+      "name": "map-design",
+      "status": "done",
+      "ms": 16,
+      "cached": false
+    },
+    {
+      "name": "asset-manifest",
+      "status": "done",
+      "ms": 251,
+      "cached": false
+    },
+    {
+      "name": "compile-bundle",
+      "status": "done",
+      "ms": 119,
+      "cached": false
+    },
+    {
+      "name": "validate",
+      "status": "done",
+      "ms": 85,
+      "cached": false
+    }
+  ],
+  "llmUsed": false,
+  "tokenEntries": [
+    {
+      "generationStage": "map-design",
+      "status": "deterministic",
+      "inputTokens": "unavailable",
+      "outputTokens": "unavailable"
+    }
+  ]
+}

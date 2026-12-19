@@ -1,0 +1,276 @@
+{
+  "templateId": "tpl.laboratory",
+  "worldId": "world.pendulum-period-trial",
+  "chapterId": "chap.course-pendulum-period-trial.1",
+  "courseId": "course.pendulum-period-trial",
+  "capacity": {
+    "knowledgeSlots": 5,
+    "slotCapacity": 2,
+    "totalCapacity": 9,
+    "requiredSlots": 4,
+    "requiredPoints": 8,
+    "boundPoints": 8,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [
+      "slot.lab.exp-5"
+    ],
+    "addedActivities": [
+      "act.lab.exp-5"
+    ],
+    "addedInteractables": [
+      "int.lab.slot.exp-5"
+    ],
+    "addedRegion": false,
+    "regionId": "region.lab.spare-pad",
+    "placed": 1
+  },
+  "coverage": {
+    "total": 8,
+    "bound": 8,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-pendulum-period-trial.t1",
+        "title": "单摆周期的定义",
+        "kind": "procedure",
+        "status": "bound",
+        "slotId": "slot.lab.b",
+        "activityId": "act.lab.slot-b",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-b",
+        "evidenceId": "ev.goal-1.slot-b",
+        "chapterId": "chap.course-pendulum-period-trial.2"
+      },
+      {
+        "knowledgePointId": "kp.course-pendulum-period-trial.t2",
+        "title": "摆长的测量",
+        "kind": "procedure",
+        "status": "bound",
+        "slotId": "slot.lab.b",
+        "activityId": "act.lab.slot-b",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-b",
+        "evidenceId": "ev.goal-1.slot-b",
+        "chapterId": "chap.course-pendulum-period-trial.2"
+      },
+      {
+        "knowledgePointId": "kp.course-pendulum-period-trial.t3",
+        "title": "对照实验的变量",
+        "kind": "procedure",
+        "status": "bound",
+        "slotId": "slot.lab.c",
+        "activityId": "act.lab.slot-c",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-c",
+        "evidenceId": "ev.goal-1.slot-c",
+        "chapterId": "chap.course-pendulum-period-trial.2"
+      },
+      {
+        "knowledgePointId": "kp.course-pendulum-period-trial.t4",
+        "title": "多次往返计时",
+        "kind": "procedure",
+        "status": "bound",
+        "slotId": "slot.lab.c",
+        "activityId": "act.lab.slot-c",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-c",
+        "evidenceId": "ev.goal-1.slot-c",
+        "chapterId": "chap.course-pendulum-period-trial.3"
+      },
+      {
+        "knowledgePointId": "kp.course-pendulum-period-trial.t5",
+        "title": "摆长与周期的关系",
+        "kind": "relation",
+        "status": "bound",
+        "slotId": "slot.lab.a",
+        "activityId": "act.lab.slot-a",
+        "objectiveId": "goal.2",
+        "assessmentId": "assess.goal-2.slot-a",
+        "evidenceId": "ev.goal-2.slot-a",
+        "chapterId": "chap.course-pendulum-period-trial.3"
+      },
+      {
+        "knowledgePointId": "kp.course-pendulum-period-trial.t6",
+        "title": "记录与比较测量结果",
+        "kind": "procedure",
+        "status": "bound",
+        "slotId": "slot.lab.climax",
+        "activityId": "act.lab.slot-climax",
+        "objectiveId": "goal.2",
+        "assessmentId": "assess.goal-2.slot-climax",
+        "evidenceId": "ev.goal-2.slot-climax",
+        "chapterId": "chap.course-pendulum-period-trial.3"
+      },
+      {
+        "knowledgePointId": "kp.course-pendulum-period-trial.t7",
+        "title": "质量对照",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.lab.exp-5",
+        "activityId": "act.lab.exp-5",
+        "objectiveId": "goal.3",
+        "assessmentId": "assess.goal-3.exp-5",
+        "evidenceId": "ev.goal-3.exp-5",
+        "chapterId": "chap.course-pendulum-period-trial.4"
+      },
+      {
+        "knowledgePointId": "kp.course-pendulum-period-trial.t8",
+        "title": "识别混淆变量",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.lab.a",
+        "activityId": "act.lab.slot-a",
+        "objectiveId": "goal.2",
+        "assessmentId": "assess.goal-2.slot-a",
+        "evidenceId": "ev.goal-2.slot-a",
+        "chapterId": "chap.course-pendulum-period-trial.4"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.lab.a",
+      "regionId": "region.lab.mechanics-yard",
+      "interactableId": "int.lab.slot.slot-a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "goal.2",
+      "objectiveIds": [
+        "goal.2"
+      ],
+      "assessmentId": "assess.goal-2.slot-a",
+      "evidenceId": "ev.goal-2.slot-a",
+      "knowledgePointIds": [
+        "kp.course-pendulum-period-trial.t5",
+        "kp.course-pendulum-period-trial.t8"
+      ],
+      "sourceKpIds": [
+        "kp.course-pendulum-period-trial.t5",
+        "kp.course-pendulum-period-trial.t8"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "parameter",
+        "relation",
+        "process"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.lab.b",
+      "regionId": "region.lab.analysis-yard",
+      "interactableId": "int.lab.slot.slot-b",
+      "activityId": "act.lab.slot-b",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "knowledgePointIds": [
+        "kp.course-pendulum-period-trial.t1",
+        "kp.course-pendulum-period-trial.t2"
+      ],
+      "sourceKpIds": [
+        "kp.course-pendulum-period-trial.t1",
+        "kp.course-pendulum-period-trial.t2"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "procedure",
+        "parameter",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.lab.c",
+      "regionId": "region.lab.test-track",
+      "interactableId": "int.lab.slot.slot-c",
+      "activityId": "act.lab.slot-c",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1",
+        "goal.2"
+      ],
+      "assessmentId": "assess.goal-1.slot-c",
+      "evidenceId": "ev.goal-1.slot-c",
+      "knowledgePointIds": [
+        "kp.course-pendulum-period-trial.t3",
+        "kp.course-pendulum-period-trial.t4"
+      ],
+      "sourceKpIds": [
+        "kp.course-pendulum-period-trial.t3",
+        "kp.course-pendulum-period-trial.t4"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "procedure",
+        "process",
+        "metacognition"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.lab.climax",
+      "regionId": "region.lab.force-core",
+      "interactableId": "int.lab.slot.slot-climax",
+      "activityId": "act.lab.slot-climax",
+      "objectiveId": "goal.2",
+      "objectiveIds": [
+        "goal.2"
+      ],
+      "assessmentId": "assess.goal-2.slot-climax",
+      "evidenceId": "ev.goal-2.slot-climax",
+      "knowledgePointIds": [
+        "kp.course-pendulum-period-trial.t6"
+      ],
+      "sourceKpIds": [
+        "kp.course-pendulum-period-trial.t6"
+      ],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    },
+    {
+      "slotKey": "exp-5",
+      "slotId": "slot.lab.exp-5",
+      "regionId": "region.lab.spare-pad",
+      "interactableId": "int.lab.slot.exp-5",
+      "activityId": "act.lab.exp-5",
+      "objectiveId": "goal.3",
+      "objectiveIds": [
+        "goal.3"
+      ],
+      "assessmentId": "assess.goal-3.exp-5",
+      "evidenceId": "ev.goal-3.exp-5",
+      "knowledgePointIds": [
+        "kp.course-pendulum-period-trial.t7"
+      ],
+      "sourceKpIds": [
+        "kp.course-pendulum-period-trial.t7"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "structure",
+        "concept"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 5,
+    "mappings": 6,
+    "assessments": 6,
+    "coverage": 8
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.rank-basin",
+    "worldId": "world.rank-basin",
+    "createdAt": "2026-12-06T12:28:33+08:00",
+    "updatedAt": "2026-12-06T04:45:08.158Z",
+    "runtime": "node/v22.23.2",
+    "storeVersion": "1.0",
+    "checksum": "sha256:4f983ddfd897402899616531bafdf57abd7e7dafa24db725dc3719ae4f918ad0"
+  },
+  "state": {
+    "activities": {},
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-06T12:28:33+08:00",
+    "evidence": {},
+    "flags": {},
+    "learning": {
+      "knowledgePoints": {},
+      "objectives": [],
+      "summary": {}
+    },
+    "player": {
+      "facing": [],
+      "inventory": [],
+      "position": [
+        -18.2721328735352,
+        -4613.72900390625,
+        15.7276725769043
+      ],
+      "scene": "region.arrival-dock"
+    },
+    "quests": {
+      "quest.00.dock-briefing": {
+        "objectiveStates": {
+          "inspect_map": {
+            "status": "learning"
+          },
+          "talk_alan": {
+            "status": "learning"
+          }
+        },
+        "status": "available"
+      },
+      "quest.01.pivot-record": {
+        "objectiveStates": {
+          "matrix": {
+            "status": "learning"
+          },
+          "rowop": {
+            "status": "learning"
+          },
+          "submit": {
+            "status": "learning"
+          }
+        },
+        "status": "locked"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.rank-basin",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-06T04:45:08.158Z",
+    "worldId": "world.rank-basin",
+    "worldRevision": 0,
+    "worldVersion": "1.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.rank-basin",
+      "saveId": "save-world.rank-basin",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.rank-basin",
+      "worldVersion": "1.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-06T12:28:33+08:00",
+    "updatedAt": "2026-12-06T04:45:08.158Z",
+    "player": {
+      "sceneId": "region.arrival-dock",
+      "spawnPointId": null,
+      "position": [
+        -18.2721328735352,
+        -4613.72900390625,
+        15.7276725769043
+      ],
+      "facing": [],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.00.dock-briefing",
+        "status": "available",
+        "objectives": {
+          "inspect_map": false,
+          "talk_alan": false
+        },
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.01.pivot-record",
+        "status": "locked",
+        "objectives": {
+          "matrix": false,
+          "rowop": false,
+          "submit": false
+        },
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {},
+    "assessments": {},
+    "evidenceRefs": [],
+    "flags": {},
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-06T04:45:08.158Z"
+    }
+  }
+}

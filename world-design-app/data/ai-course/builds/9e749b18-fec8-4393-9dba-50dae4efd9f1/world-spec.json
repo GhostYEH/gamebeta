@@ -1,0 +1,3375 @@
+{
+  "schemaVersion": "world-spec/1.0",
+  "worldId": "world.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+  "worldVersion": "1.0.0",
+  "title": "日记、回忆录与档案互证 · 学习世界",
+  "englishTitle": "Old Quarter Archive · 历史研究中如何用亲历日记、回忆录和原始档案交叉核实事件",
+  "language": "zh-CN",
+  "worldTheme": "历史研究中如何用亲历日记、回忆录和原始档案交叉核实事件（历史）：来源分级与外部考订、内容互证与反证、处理主观性与记忆偏差",
+  "worldPremise": "家里长辈的回忆与一张旧收据日期不一致时，历史研究者会怎样判断？",
+  "worldIdentity": "承接「历史研究中如何用亲历日记、回忆录和原始档案交叉核实事件」课程的研习世界，把核心知识点推进为可观察证据。",
+  "mainStory": "向课程导师报到，进入「历史档案馆」完成实践，回到导师处说明结果。",
+  "playerRole": "通用学习者",
+  "mainConflict": "能用时间、地点、人物、数字对照表，对日记、回忆录、档案三类材料作来源分级，并说明一处矛盾的处理方案。",
+  "learningMotivation": "掌握 来源分级与外部考订、内容互证与反证、处理主观性与记忆偏差。",
+  "tone": "温暖、旧石、略带叙事感。",
+  "targetAudience": "历史、法律、文学、商科与人文课程；适合案例、证据、立场与时间线型知识点。",
+  "coordinateSystem": {
+    "engine": "Godot 4",
+    "renderer": "gl_compatibility",
+    "units": "meter",
+    "upAxis": "Y",
+    "forwardAxis": "+Z",
+    "handedness": "right-handed (Godot)",
+    "origin": "地图设计网格中心",
+    "axes": {
+      "x": "+X 东，-X 西",
+      "z": "+Z 南，-Z 北",
+      "y": "+Y 上"
+    },
+    "assetConvention": "asset forward +Z, origin center-bottom, minY=0"
+  },
+  "worldScale": {
+    "bounds": {
+      "x": [
+        -25,
+        25
+      ],
+      "z": [
+        -10,
+        12
+      ],
+      "y": [
+        0,
+        12
+      ]
+    },
+    "size": {
+      "x": 50,
+      "z": 22,
+      "y": 12
+    },
+    "playableAreaSqM": 1100,
+    "outdoorRegionCount": 3,
+    "interiorCount": 1,
+    "buildingCount": 3,
+    "targetPlaytimeMinutes": 20,
+    "walkSpeed": 4.5,
+    "runSpeed": 6.2,
+    "fastTravel": false,
+    "rationale": "从教学导入沿步道进入案例场所，再到另一端集中对照材料。"
+  },
+  "mapTopology": {
+    "type": "linked-sites",
+    "description": "从教学导入沿步道进入案例场所，再到另一端集中对照材料。",
+    "mainAxis": "课程导览亭 → 历史档案馆 → 结论讨论区",
+    "branches": [
+      "课程导览亭 · 历史档案馆",
+      "历史档案馆 · 结论讨论区"
+    ],
+    "loops": [],
+    "gates": [
+      "portal.course.practice.entry"
+    ],
+    "whyNotBigger": "把步行距离集中在本节所用的学习场所之间。"
+  },
+  "regions": [
+    {
+      "regionId": "region.course.entry",
+      "name": "课程导览亭",
+      "type": "story",
+      "bounds": {
+        "x": [
+          -24,
+          -6
+        ],
+        "z": [
+          -9,
+          9
+        ],
+        "y": [
+          0,
+          12
+        ]
+      },
+      "polygon": [
+        [
+          -24,
+          -9
+        ],
+        [
+          -24,
+          9
+        ],
+        [
+          -6,
+          9
+        ],
+        [
+          -6,
+          -9
+        ]
+      ],
+      "elevation": 0,
+      "mapColor": "#c4c9ae",
+      "mapLabel": [
+        -15,
+        0
+      ],
+      "teachingPurpose": "课程导入与结果讲评",
+      "buildings": [
+        "building.course.entry"
+      ],
+      "npcs": [
+        "npc.gatekeeper"
+      ],
+      "interactables": [
+        "int.historic.quest-board",
+        "int.historic.map-stele"
+      ],
+      "quests": [
+        "quest.historic.arrival"
+      ],
+      "landmarks": [],
+      "connections": [
+        {
+          "to": "region.course.practice",
+          "via": "path.course.entry-practice",
+          "type": "walk"
+        }
+      ]
+    },
+    {
+      "regionId": "region.course.practice",
+      "name": "历史档案馆",
+      "type": "laboratory",
+      "bounds": {
+        "x": [
+          -9,
+          9
+        ],
+        "z": [
+          -9,
+          9
+        ],
+        "y": [
+          0,
+          12
+        ]
+      },
+      "polygon": [
+        [
+          -9,
+          -9
+        ],
+        [
+          -9,
+          9
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          -9
+        ]
+      ],
+      "elevation": 0,
+      "mapColor": "#9cbcb1",
+      "mapLabel": [
+        0,
+        0
+      ],
+      "teachingPurpose": "完成课程实践",
+      "buildings": [
+        "building.course.practice"
+      ],
+      "npcs": [
+        "npc.archivist",
+        "npc.merchant"
+      ],
+      "interactables": [],
+      "quests": [],
+      "landmarks": [],
+      "connections": [
+        {
+          "to": "region.course.entry",
+          "via": "path.course.entry-practice",
+          "type": "walk"
+        },
+        {
+          "to": "region.course.review",
+          "via": "path.course.practice-review",
+          "type": "walk"
+        },
+        {
+          "type": "portal",
+          "via": "portal.course.practice.entry",
+          "to": "interior.course.practice"
+        }
+      ]
+    },
+    {
+      "regionId": "region.course.review",
+      "name": "结论讨论区",
+      "type": "teaching",
+      "bounds": {
+        "x": [
+          6,
+          24
+        ],
+        "z": [
+          -9,
+          9
+        ],
+        "y": [
+          0,
+          12
+        ]
+      },
+      "polygon": [
+        [
+          6,
+          -9
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          24,
+          9
+        ],
+        [
+          24,
+          -9
+        ]
+      ],
+      "elevation": 0,
+      "mapColor": "#c4c9ae",
+      "mapLabel": [
+        15,
+        0
+      ],
+      "teachingPurpose": "查阅补充材料与讨论",
+      "buildings": [
+        "building.course.review"
+      ],
+      "npcs": [
+        "npc.storyteller",
+        "npc.councilor"
+      ],
+      "interactables": [
+        "int.historic.extension-marker",
+        "int.historic.slot.slot-b",
+        "int.historic.slot.slot-c",
+        "int.historic.slot.slot-climax"
+      ],
+      "quests": [],
+      "landmarks": [],
+      "connections": [
+        {
+          "to": "region.course.practice",
+          "via": "path.course.practice-review",
+          "type": "walk"
+        }
+      ]
+    }
+  ],
+  "terrain": {
+    "base": {
+      "id": "terrain.base",
+      "name": "学习园区",
+      "y": 0,
+      "material": "grass",
+      "color": "#9eae77"
+    },
+    "layers": []
+  },
+  "paths": [
+    {
+      "pathId": "path.course.entry-practice",
+      "name": "课程导览亭 · 历史档案馆",
+      "kind": "main",
+      "width": 2.5,
+      "points": [
+        [
+          -10,
+          0
+        ],
+        [
+          -7.5,
+          0
+        ],
+        [
+          -7.5,
+          2.5
+        ],
+        [
+          -7.5,
+          5
+        ],
+        [
+          -5,
+          5
+        ],
+        [
+          -2.5,
+          5
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7.5
+        ]
+      ],
+      "from": "region.course.entry",
+      "to": "region.course.practice",
+      "surface": "stone-path"
+    },
+    {
+      "pathId": "path.course.practice-review",
+      "name": "历史档案馆 · 结论讨论区",
+      "kind": "secondary",
+      "width": 2.5,
+      "points": [
+        [
+          0,
+          7.5
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          2.5,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          7.5,
+          5
+        ],
+        [
+          7.5,
+          2.5
+        ],
+        [
+          7.5,
+          0
+        ]
+      ],
+      "from": "region.course.practice",
+      "to": "region.course.review",
+      "surface": "stone-path"
+    }
+  ],
+  "buildings": [
+    {
+      "buildingId": "building.course.entry",
+      "name": "课程导览亭",
+      "type": "service",
+      "height": 4.5,
+      "footprint": {
+        "x": [
+          -18,
+          -12
+        ],
+        "z": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          0,
+          4.5
+        ]
+      },
+      "floors": 1,
+      "entrances": [
+        {
+          "id": "building.course.entry.door",
+          "position": [
+            -12,
+            0.05,
+            0
+          ],
+          "facing": "east",
+          "width": 2.2
+        }
+      ],
+      "interiorId": null,
+      "assetRefs": [
+        "arch.house-01"
+      ],
+      "extensions": {
+        "prefabAssetId": "arch.house-01",
+        "orientationDeg": 90
+      }
+    },
+    {
+      "buildingId": "building.course.practice",
+      "name": "历史档案馆",
+      "type": "enterable",
+      "height": 6.5,
+      "footprint": {
+        "x": [
+          -5.5,
+          5.5
+        ],
+        "z": [
+          -3.5,
+          3.5
+        ],
+        "y": [
+          0,
+          6.5
+        ]
+      },
+      "floors": 1,
+      "entrances": [
+        {
+          "id": "building.course.practice.door",
+          "position": [
+            0,
+            0.05,
+            3.5
+          ],
+          "facing": "south",
+          "width": 2.2
+        }
+      ],
+      "interiorId": "interior.course.practice",
+      "assetRefs": [
+        "arch.library-01"
+      ],
+      "extensions": {
+        "prefabAssetId": "arch.library-01",
+        "orientationDeg": 0
+      }
+    },
+    {
+      "buildingId": "building.course.review",
+      "name": "结论讨论区",
+      "type": "service",
+      "height": 5.5,
+      "footprint": {
+        "x": [
+          11,
+          19
+        ],
+        "z": [
+          -4.5,
+          4.5
+        ],
+        "y": [
+          0,
+          5.5
+        ]
+      },
+      "floors": 1,
+      "entrances": [
+        {
+          "id": "building.course.review.door",
+          "position": [
+            11,
+            0.05,
+            0
+          ],
+          "facing": "west",
+          "width": 2.2
+        }
+      ],
+      "interiorId": null,
+      "assetRefs": [
+        "arch.research-center-01"
+      ],
+      "extensions": {
+        "prefabAssetId": "arch.research-center-01",
+        "orientationDeg": 270
+      }
+    }
+  ],
+  "interiors": [
+    {
+      "interiorId": "interior.course.practice",
+      "name": "历史档案馆",
+      "parentBuilding": "building.course.practice",
+      "bounds": {
+        "x": [
+          -7.699999999999999,
+          7.699999999999999
+        ],
+        "z": [
+          -6.5,
+          6.5
+        ],
+        "y": [
+          0,
+          4.2
+        ]
+      },
+      "spawn": [
+        0,
+        0.08,
+        4.1
+      ],
+      "exitPortal": "portal.course.practice.exit",
+      "npcs": [],
+      "interactables": [
+        "int.historic.slot.slot-a"
+      ],
+      "quests": [],
+      "layoutObjects": [
+        {
+          "id": "obj.course.practice.1",
+          "kind": "furniture",
+          "assetId": "furn.bookshelf-01",
+          "position": [
+            -3.9,
+            -2.7
+          ]
+        },
+        {
+          "id": "obj.course.practice.2",
+          "kind": "furniture",
+          "assetId": "furn.display-case-01",
+          "position": [
+            3.8,
+            -2.65
+          ]
+        },
+        {
+          "id": "obj.course.practice.3",
+          "kind": "furniture",
+          "assetId": "furn.desk-01",
+          "position": [
+            0,
+            -4.75
+          ]
+        }
+      ]
+    }
+  ],
+  "landmarks": [],
+  "npcs": [
+    {
+      "npcId": "npc.gatekeeper",
+      "name": "课程导师",
+      "title": "日记、回忆录与档案互证",
+      "role": "引导员",
+      "sceneId": "region.course.entry",
+      "position": [
+        -10,
+        0.08,
+        2.65
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "appearance": {
+        "bodyColor": "#6E5A3E",
+        "accentColor": "#C6923A",
+        "silhouette": "worker"
+      },
+      "dialogueTopics": [
+        "能用时间、地点、人物、数字对照表，对日记、回忆录、档案三类材料作来源分级，并说明一处矛盾的处理方案。"
+      ],
+      "barks": [
+        "家里长辈的回忆与一张旧收据日期不一致时，历史研究者会怎样判断？"
+      ],
+      "questIds": [
+        "quest.historic.arrival"
+      ],
+      "extensions": {
+        "characterAssetId": "char.npc-01",
+        "intro": "欢迎进入「历史研究中如何用亲历日记、回忆录和原始档案交叉核实事件」课程世界。本章主题：来源分级与外部考订。"
+      },
+      "location": {
+        "scene": "region.course.entry",
+        "position": [
+          -10,
+          0.08,
+          2.65
+        ]
+      }
+    },
+    {
+      "npcId": "npc.storyteller",
+      "name": "学科顾问·历史研究",
+      "title": "学科顾问",
+      "role": "学科顾问",
+      "sceneId": "region.course.review",
+      "position": [
+        8.8,
+        0.08,
+        2.8
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "appearance": {
+        "bodyColor": "#7A5A3A",
+        "accentColor": "#DEA552",
+        "silhouette": "guide"
+      },
+      "dialogueTopics": [
+        "来源分级与外部考订",
+        "内容互证与反证",
+        "第1章 主题讲解与应用"
+      ],
+      "barks": [
+        "先理清「来源分级与外部考订」，再去对应展区完成探针。",
+        "本章围绕 来源分级与外部考订、内容互证与反证、处理主观性与记忆偏差 展开。"
+      ],
+      "questIds": [],
+      "extensions": {
+        "characterAssetId": "char.teacher-01",
+        "intro": "欢迎进入「历史研究中如何用亲历日记、回忆录和原始档案交叉核实事件」课程世界。本章主题：来源分级与外部考订。"
+      },
+      "location": {
+        "scene": "region.course.review",
+        "position": [
+          8.8,
+          0.08,
+          2.8
+        ]
+      }
+    },
+    {
+      "npcId": "npc.archivist",
+      "name": "实践助手·历史研究",
+      "title": "实践助手",
+      "role": "实践助手",
+      "sceneId": "region.course.practice",
+      "position": [
+        -3.5,
+        0.08,
+        6.2
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "appearance": {
+        "bodyColor": "#4B6E8A",
+        "accentColor": "#C6923A",
+        "silhouette": "scholar"
+      },
+      "dialogueTopics": [
+        "来源分级与外部考订",
+        "内容互证与反证",
+        "第1章 主题讲解与应用"
+      ],
+      "barks": [
+        "先理清「来源分级与外部考订」，再去对应展区完成探针。",
+        "本章围绕 来源分级与外部考订、内容互证与反证、处理主观性与记忆偏差 展开。"
+      ],
+      "questIds": [],
+      "extensions": {
+        "characterAssetId": "char.researcher-01",
+        "intro": "欢迎进入「历史研究中如何用亲历日记、回忆录和原始档案交叉核实事件」课程世界。本章主题：来源分级与外部考订。"
+      },
+      "location": {
+        "scene": "region.course.practice",
+        "position": [
+          -3.5,
+          0.08,
+          6.2
+        ]
+      }
+    },
+    {
+      "npcId": "npc.councilor",
+      "name": "讨论对手·历史研究",
+      "title": "讨论对手",
+      "role": "讨论对手",
+      "sceneId": "region.course.review",
+      "position": [
+        8.8,
+        0.08,
+        4.699999999999999
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "appearance": {
+        "bodyColor": "#6E5A4E",
+        "accentColor": "#DEA552",
+        "silhouette": "scholar"
+      },
+      "dialogueTopics": [
+        "来源分级与外部考订",
+        "内容互证与反证",
+        "第1章 主题讲解与应用"
+      ],
+      "barks": [
+        "先理清「来源分级与外部考订」，再去对应展区完成探针。",
+        "本章围绕 来源分级与外部考订、内容互证与反证、处理主观性与记忆偏差 展开。"
+      ],
+      "questIds": [],
+      "extensions": {
+        "characterAssetId": "char.teacher-01",
+        "intro": "欢迎进入「历史研究中如何用亲历日记、回忆录和原始档案交叉核实事件」课程世界。本章主题：来源分级与外部考订。"
+      },
+      "location": {
+        "scene": "region.course.review",
+        "position": [
+          8.8,
+          0.08,
+          4.699999999999999
+        ]
+      }
+    },
+    {
+      "npcId": "npc.merchant",
+      "name": "终审员·历史研究",
+      "title": "终审员",
+      "role": "终审员",
+      "sceneId": "region.course.practice",
+      "position": [
+        -4.8999999999999995,
+        0.08,
+        6.2
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ],
+      "appearance": {
+        "bodyColor": "#7A5A3A",
+        "accentColor": "#C6923A",
+        "silhouette": "guide"
+      },
+      "dialogueTopics": [
+        "来源分级与外部考订",
+        "内容互证与反证",
+        "第1章 主题讲解与应用"
+      ],
+      "barks": [
+        "先理清「来源分级与外部考订」，再去对应展区完成探针。",
+        "本章围绕 来源分级与外部考订、内容互证与反证、处理主观性与记忆偏差 展开。"
+      ],
+      "questIds": [],
+      "extensions": {
+        "characterAssetId": "char.shopkeeper-01",
+        "intro": "欢迎进入「历史研究中如何用亲历日记、回忆录和原始档案交叉核实事件」课程世界。本章主题：来源分级与外部考订。"
+      },
+      "location": {
+        "scene": "region.course.practice",
+        "position": [
+          -4.8999999999999995,
+          0.08,
+          6.2
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "questId": "quest.historic.arrival",
+      "title": "日记、回忆录与档案互证",
+      "type": "main",
+      "giver": "npc.gatekeeper",
+      "regionId": "region.course.entry",
+      "prerequisites": [],
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "activityIds": [
+        "act.historic.slot-a"
+      ],
+      "evidenceIds": [],
+      "completion": "完成现场实践并提交学习记录。",
+      "rewards": {
+        "unlockRegions": [],
+        "unlockQuests": [],
+        "items": [
+          "item.template-badge"
+        ]
+      },
+      "mapBadge": [
+        -10,
+        2.65
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "activityId": "act.historic.map",
+      "title": "来源分级与外部考订·学习活动",
+      "type": "dialogue",
+      "mode": "exploration",
+      "regionId": "region.course.entry",
+      "npcId": "npc.gatekeeper",
+      "interactableId": "int.historic.map-stele",
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "dialogue",
+        "actions": [
+          "talk",
+          "inspect-map",
+          "enter-building"
+        ],
+        "validator": "template.orientation"
+      },
+      "assessmentId": null,
+      "note": "对应目标：能识别「来源分级与外部考订」、「内容互证与反证」的定义与关键特征；结合原文定位说明判定依据；知识点：来源分级与外部考订。",
+      "purpose": "围绕「来源分级与外部考订」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「来源分级与外部考订」的课堂答题记录。",
+      "learningEvidence": "提交能说明「来源分级与外部考订」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.extension",
+      "title": "内容互证与反证·学习活动",
+      "type": "inspection",
+      "mode": "exploration",
+      "regionId": "region.course.review",
+      "interactableId": "int.historic.extension-marker",
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "inspection",
+        "actions": [
+          "inspect"
+        ],
+        "validator": "template.extension-marker"
+      },
+      "assessmentId": null,
+      "note": "对应目标：能识别「处理主观性与记忆偏差」的定义与关键特征；结合原文定位说明判定依据；知识点：内容互证与反证。",
+      "purpose": "围绕「内容互证与反证」展开：在本环节中观察核验与证据登记，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「来源分级与外部考订」的课堂答题记录。",
+      "learningEvidence": "提交能说明「来源分级与外部考订」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.npc.greeter",
+      "title": "处理主观性与记忆偏差·学习活动",
+      "type": "dialogue",
+      "mode": "exploration",
+      "regionId": "region.course.entry",
+      "npcId": "npc.gatekeeper",
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "dialogue",
+        "actions": [
+          "talk",
+          "ask-topic"
+        ],
+        "validator": "dialogue.flags"
+      },
+      "assessmentId": null,
+      "note": "对应目标：能识别「来源分级与外部考订」、「内容互证与反证」的定义与关键特征；结合原文定位说明判定依据；知识点：处理主观性与记忆偏差。",
+      "purpose": "围绕「处理主观性与记忆偏差」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「来源分级与外部考订」的课堂答题记录。",
+      "learningEvidence": "提交能说明「来源分级与外部考订」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.npc.guide",
+      "title": "来源分级与外部考订·学习活动",
+      "type": "dialogue",
+      "mode": "exploration",
+      "regionId": "region.course.review",
+      "npcId": "npc.storyteller",
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "dialogue",
+        "actions": [
+          "talk",
+          "ask-topic"
+        ],
+        "validator": "dialogue.flags"
+      },
+      "assessmentId": null,
+      "note": "对应目标：能识别「处理主观性与记忆偏差」的定义与关键特征；结合原文定位说明判定依据；知识点：来源分级与外部考订。",
+      "purpose": "围绕「来源分级与外部考订」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「来源分级与外部考订」的课堂答题记录。",
+      "learningEvidence": "提交能说明「来源分级与外部考订」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.npc.archivist",
+      "title": "内容互证与反证·学习活动",
+      "type": "dialogue",
+      "mode": "exploration",
+      "regionId": "region.course.practice",
+      "npcId": "npc.archivist",
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "dialogue",
+        "actions": [
+          "talk",
+          "ask-topic"
+        ],
+        "validator": "dialogue.flags"
+      },
+      "assessmentId": null,
+      "note": "对应目标：能识别「来源分级与外部考订」、「内容互证与反证」的定义与关键特征；结合原文定位说明判定依据；知识点：内容互证与反证。",
+      "purpose": "围绕「内容互证与反证」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「来源分级与外部考订」的课堂答题记录。",
+      "learningEvidence": "提交能说明「来源分级与外部考订」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.npc.councilor",
+      "title": "处理主观性与记忆偏差·学习活动",
+      "type": "dialogue",
+      "mode": "exploration",
+      "regionId": "region.course.review",
+      "npcId": "npc.councilor",
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "dialogue",
+        "actions": [
+          "talk",
+          "ask-topic"
+        ],
+        "validator": "dialogue.flags"
+      },
+      "assessmentId": null,
+      "note": "对应目标：能识别「处理主观性与记忆偏差」的定义与关键特征；结合原文定位说明判定依据；知识点：处理主观性与记忆偏差。",
+      "purpose": "围绕「处理主观性与记忆偏差」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「来源分级与外部考订」的课堂答题记录。",
+      "learningEvidence": "提交能说明「来源分级与外部考订」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.npc.merchant",
+      "title": "来源分级与外部考订·学习活动",
+      "type": "dialogue",
+      "mode": "exploration",
+      "regionId": "region.course.practice",
+      "npcId": "npc.merchant",
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "dialogue",
+        "actions": [
+          "talk",
+          "ask-topic"
+        ],
+        "validator": "dialogue.flags"
+      },
+      "assessmentId": null,
+      "note": "对应目标：能识别「来源分级与外部考订」、「内容互证与反证」的定义与关键特征；结合原文定位说明判定依据；知识点：来源分级与外部考订。",
+      "purpose": "围绕「来源分级与外部考订」展开：在本环节中对话问询与要点记录，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「来源分级与外部考订」的课堂答题记录。",
+      "learningEvidence": "提交能说明「来源分级与外部考订」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.slot-a",
+      "title": "缩微胶片阅读机",
+      "type": "classification",
+      "mode": "exploration",
+      "regionId": "interior.course.practice",
+      "interactableId": "int.historic.slot.slot-a",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t1",
+        "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t2"
+      ],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": true,
+      "interaction": {
+        "type": "classification",
+        "validator": "sort",
+        "params": {
+          "prompt": "现场任务：把下列材料卡按“可作当时记录”与“需按事后追述处理”分类。",
+          "categories": [
+            {
+              "id": "category-1",
+              "label": "可作当时记录"
+            },
+            {
+              "id": "category-2",
+              "label": "需按事后追述处理"
+            }
+          ],
+          "cards": [
+            {
+              "id": "card-1",
+              "label": "事件当天作者日记原稿，记有日期、地点和在场人"
+            },
+            {
+              "id": "card-2",
+              "label": "事件二十年后出版的回忆录，主要凭记忆追述"
+            },
+            {
+              "id": "card-3",
+              "label": "事件后一周形成的机关会议记录原始稿，保存链清楚"
+            }
+          ],
+          "answer": {
+            "card-1": "category-1",
+            "card-2": "category-2",
+            "card-3": "category-1"
+          },
+          "feedback": "纠错提示：分类看写作时间、版本与保存链、形成目的；事后追述并非不能用，而是要标明记忆重构风险并寻找旁证。"
+        }
+      },
+      "assessmentId": "assess.goal-1.slot-a",
+      "note": "对应目标：能识别「处理主观性与记忆偏差」的定义与关键特征；结合原文定位说明判定依据；知识点：内容互证与反证。",
+      "purpose": "现场任务：把下列材料卡按“可作当时记录”与“需按事后追述处理”分类。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "能够说清「来源分级与外部考订、内容互证与反证」的关键特征与判别依据，并提交达到理解层级的可核对记录。",
+      "learningEvidence": "形成「来源分级与外部考订、内容互证与反证」对应的观察记录、判断理由与证据条目。"
+    },
+    {
+      "activityId": "act.historic.slot-b",
+      "title": "处理主观性与记忆偏差·学习活动",
+      "type": "inspection",
+      "mode": "exploration",
+      "regionId": "region.course.review",
+      "interactableId": "int.historic.slot.slot-b",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "inspection",
+        "actions": [
+          "inspect",
+          "activate-slot"
+        ],
+        "validator": "template.slot-probe"
+      },
+      "assessmentId": "assess.goal-1.slot-b",
+      "note": "对应目标：能识别「来源分级与外部考订」、「内容互证与反证」的定义与关键特征；结合原文定位说明判定依据；知识点：处理主观性与记忆偏差。",
+      "purpose": "围绕「处理主观性与记忆偏差」展开：在本环节中观察核验与证据登记，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「来源分级与外部考订」的课堂答题记录。",
+      "learningEvidence": "提交能说明「来源分级与外部考订」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.slot-c",
+      "title": "来源分级与外部考订·学习活动",
+      "type": "inspection",
+      "mode": "exploration",
+      "regionId": "region.course.review",
+      "interactableId": "int.historic.slot.slot-c",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "inspection",
+        "actions": [
+          "inspect",
+          "activate-slot"
+        ],
+        "validator": "template.slot-probe"
+      },
+      "assessmentId": "assess.goal-1.slot-c",
+      "note": "对应目标：能识别「处理主观性与记忆偏差」的定义与关键特征；结合原文定位说明判定依据；知识点：来源分级与外部考订。",
+      "purpose": "围绕「来源分级与外部考订」展开：在本环节中观察核验与证据登记，说清关键判别依据并提交可核对证据。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "提交能说明「来源分级与外部考订」的课堂答题记录。",
+      "learningEvidence": "提交能说明「来源分级与外部考订」的课堂答题记录。"
+    },
+    {
+      "activityId": "act.historic.slot-climax",
+      "title": "内容互证与反证·学习活动",
+      "type": "inspection",
+      "mode": "exploration",
+      "regionId": "region.course.review",
+      "interactableId": "int.historic.slot.slot-climax",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t3"
+      ],
+      "gameDesignTaskIds": [
+        "task.1"
+      ],
+      "required": false,
+      "interaction": {
+        "type": "inspection",
+        "actions": [
+          "inspect",
+          "activate-slot"
+        ],
+        "validator": "template.slot-probe"
+      },
+      "assessmentId": "assess.goal-1.slot-climax",
+      "note": "对应目标：能识别「来源分级与外部考订」、「内容互证与反证」的定义与关键特征；结合原文定位说明判定依据；知识点：内容互证与反证。",
+      "purpose": "围绕「处理主观性与记忆偏差」展开探究：按理解层级要求，在对应展区完成观察、判别与证据记录。",
+      "playerAction": "observe、inspect、select",
+      "completionCriteria": "能够说清「处理主观性与记忆偏差」的关键特征与判别依据，并提交达到理解层级的可核对记录。",
+      "learningEvidence": "形成「处理主观性与记忆偏差」对应的观察记录、判断理由与证据条目。"
+    }
+  ],
+  "interactables": [
+    {
+      "interactableId": "int.historic.quest-board",
+      "name": "来源分级与外部考订quest-board",
+      "kind": "quest-board",
+      "location": {
+        "scene": "region.course.entry",
+        "position": [
+          -10.6,
+          0.08,
+          -2.4
+        ]
+      },
+      "assetRefs": [
+        "eq.display-screen-01",
+        "env.pillar-01"
+      ],
+      "interaction": "inspect",
+      "activityId": "act.historic.map",
+      "state": "available",
+      "extensions": {
+        "purpose": "接入「来源分级与外部考订」的知识探针与证据提交。"
+      }
+    },
+    {
+      "interactableId": "int.historic.map-stele",
+      "name": "内容互证与反证map-stele",
+      "kind": "map-stele",
+      "location": {
+        "scene": "region.course.entry",
+        "position": [
+          -10.6,
+          0.08,
+          -4.15
+        ]
+      },
+      "assetRefs": [
+        "int.holographic-projector-01",
+        "env.pillar-01"
+      ],
+      "interaction": "inspect",
+      "activityId": "act.historic.map",
+      "state": "available",
+      "extensions": {
+        "purpose": "接入「内容互证与反证」的知识探针与证据提交。"
+      }
+    },
+    {
+      "interactableId": "int.historic.extension-marker",
+      "name": "处理主观性与记忆偏差extension-marker",
+      "kind": "extension-marker",
+      "location": {
+        "scene": "region.course.review",
+        "position": [
+          8.6,
+          0.08,
+          -2.9
+        ]
+      },
+      "assetRefs": [
+        "env.pillar-01",
+        "deco.prop-01"
+      ],
+      "interaction": "inspect",
+      "activityId": "act.historic.extension",
+      "state": "available",
+      "extensions": {
+        "purpose": "接入「处理主观性与记忆偏差」的知识探针与证据提交。"
+      }
+    },
+    {
+      "interactableId": "int.historic.slot.slot-a",
+      "name": "缩微胶片阅读机",
+      "kind": "knowledge-slot-console",
+      "location": {
+        "scene": "interior.course.practice",
+        "position": [
+          0,
+          0.08,
+          -0.9
+        ]
+      },
+      "assetRefs": [
+        "int.interactive-pedestal-01",
+        "eq.display-screen-01"
+      ],
+      "interaction": "inspect",
+      "activityId": "act.historic.slot-a",
+      "state": "available",
+      "extensions": {
+        "slotId": "slot.historic.a",
+        "unlockRule": "always",
+        "purpose": "接入「来源分级与外部考订」的知识探针与证据提交。"
+      }
+    },
+    {
+      "interactableId": "int.historic.slot.slot-b",
+      "name": "内容互证与反证knowledge-slot-console",
+      "kind": "knowledge-slot-console",
+      "location": {
+        "scene": "region.course.review",
+        "position": [
+          8.6,
+          0.08,
+          -4.45
+        ]
+      },
+      "assetRefs": [
+        "int.interactive-pedestal-01",
+        "eq.display-screen-01"
+      ],
+      "interaction": "inspect",
+      "activityId": "act.historic.slot-b",
+      "state": "available",
+      "extensions": {
+        "slotId": "slot.historic.b",
+        "probe": {
+          "prompt": "议事厅街区最适合承载什么？",
+          "options": [
+            "提出主张并接受反驳",
+            "存放散装水泥",
+            "进行跑步训练"
+          ],
+          "answer": 0,
+          "success": "立场论辩槽已点亮：这里接受可被追问的主张。",
+          "failure": "议事厅接受主张、前提与反驳。"
+        },
+        "unlockRule": "always",
+        "purpose": "接入「内容互证与反证」的知识探针与证据提交。"
+      }
+    },
+    {
+      "interactableId": "int.historic.slot.slot-c",
+      "name": "处理主观性与记忆偏差knowledge-slot-console",
+      "kind": "knowledge-slot-console",
+      "location": {
+        "scene": "region.course.review",
+        "position": [
+          8.6,
+          0.08,
+          -6
+        ]
+      },
+      "assetRefs": [
+        "int.interactive-pedestal-01",
+        "eq.display-screen-01"
+      ],
+      "interaction": "inspect",
+      "activityId": "act.historic.slot-c",
+      "state": "available",
+      "extensions": {
+        "slotId": "slot.historic.c",
+        "probe": {
+          "prompt": "市集巷最适合哪种学习活动？",
+          "options": [
+            "在具体案例中做情境决策",
+            "测量材料硬度",
+            "练习焊接"
+          ],
+          "answer": 0,
+          "success": "案例叙事槽已点亮：这里接受有角色、有情境的知识。",
+          "failure": "市集巷承载案例、角色与情境决策。"
+        },
+        "unlockRule": "always",
+        "purpose": "接入「处理主观性与记忆偏差」的知识探针与证据提交。"
+      }
+    },
+    {
+      "interactableId": "int.historic.slot.slot-climax",
+      "name": "处理主观性与记忆偏差研习台",
+      "kind": "knowledge-slot-console",
+      "location": {
+        "scene": "region.course.review",
+        "position": [
+          6.5,
+          0.08,
+          -2.9
+        ]
+      },
+      "assetRefs": [
+        "int.interactive-pedestal-01",
+        "eq.display-screen-01"
+      ],
+      "interaction": "inspect",
+      "activityId": "act.historic.slot-climax",
+      "state": "locked",
+      "extensions": {
+        "slotId": "slot.historic.climax",
+        "probe": {
+          "prompt": "以下材料最直接对应哪个概念？\n辨析作者立场、利害、避讳和事后重构，比较不同立场材料，保留异说并说明证据强弱，形成可复核的证据链。",
+          "options": [
+            "处理主观性与记忆偏差",
+            "来源分级与外部考订",
+            "内容互证与反证"
+          ],
+          "answer": 0,
+          "success": "这段材料在讲「处理主观性与记忆偏差」。",
+          "failure": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+        },
+        "unlockRule": "all-3-slots-active",
+        "purpose": "接入「来源分级与外部考订」的知识探针与证据提交。"
+      }
+    }
+  ],
+  "spawnPoints": {
+    "spawn.player.start": {
+      "scene": "region.course.entry",
+      "position": [
+        -9,
+        0.08,
+        3.9
+      ],
+      "facing": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "spawn.player.respawn": {
+      "scene": "region.course.entry",
+      "position": [
+        -9,
+        0.08,
+        3.9
+      ],
+      "facing": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "spawn.course.inside": {
+      "scene": "interior.course.practice",
+      "position": [
+        0,
+        0.08,
+        4.1
+      ],
+      "facing": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "spawn.course.return": {
+      "scene": "region.course.practice",
+      "position": [
+        0,
+        0.08,
+        8.1
+      ],
+      "facing": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "portals": [
+    {
+      "portalId": "portal.course.practice.entry",
+      "name": "历史档案馆",
+      "from": {
+        "scene": "region.course.practice",
+        "position": [
+          0,
+          0.08,
+          7.5
+        ],
+        "facing": "south"
+      },
+      "to": {
+        "scene": "interior.course.practice",
+        "spawn": "spawn.course.inside",
+        "position": [
+          0,
+          0.08,
+          4.1
+        ]
+      },
+      "trigger": "interact",
+      "interactionText": "进入历史档案馆",
+      "fadeSeconds": 0.24,
+      "exitPortalId": "portal.course.practice.exit"
+    },
+    {
+      "portalId": "portal.course.practice.exit",
+      "name": "返回室外",
+      "from": {
+        "scene": "interior.course.practice",
+        "position": [
+          0,
+          0.08,
+          5.8
+        ],
+        "facing": "south"
+      },
+      "to": {
+        "scene": "region.course.practice",
+        "spawn": "spawn.course.return",
+        "position": [
+          0,
+          0.08,
+          8.1
+        ]
+      },
+      "trigger": "interact",
+      "interactionText": "返回室外",
+      "fadeSeconds": 0.24,
+      "exitPortalId": "portal.course.practice.entry"
+    }
+  ],
+  "navigation": {
+    "outdoor": {
+      "navId": "nav.course.outdoor",
+      "scene": "res://scenes/template/TemplateWorld.tscn",
+      "bounds": {
+        "x": [
+          -25,
+          25
+        ],
+        "z": [
+          -10,
+          12
+        ]
+      },
+      "cellSize": 0.25,
+      "cellHeight": 0.2,
+      "agentRadius": 0.45,
+      "agentHeight": 1.8,
+      "stepHeight": 0.35,
+      "maxSlopeDeg": 30,
+      "walkable": [
+        "terrain.base",
+        "path.course.entry-practice",
+        "path.course.practice-review"
+      ],
+      "blocked": [
+        "building.course.entry",
+        "building.course.practice",
+        "building.course.review"
+      ],
+      "bridges": [],
+      "bakeMode": "runtime-grid"
+    },
+    "interiors": [
+      {
+        "navId": "nav.course.practice",
+        "scene": "interior.course.practice",
+        "bounds": {
+          "x": [
+            -7.699999999999999,
+            7.699999999999999
+          ],
+          "z": [
+            -6.5,
+            6.5
+          ],
+          "y": [
+            0,
+            4.2
+          ]
+        },
+        "bakeMode": "runtime-grid"
+      }
+    ]
+  },
+  "assetReferences": [
+    {
+      "assetId": "arch.house-01",
+      "name": "arch.house-01",
+      "category": "environment",
+      "role": "building-prefab",
+      "usedIn": [
+        "building.course.entry"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "arch.library-01",
+      "name": "arch.library-01",
+      "category": "environment",
+      "role": "building-prefab",
+      "usedIn": [
+        "building.course.practice"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "arch.research-center-01",
+      "name": "arch.research-center-01",
+      "category": "environment",
+      "role": "building-prefab",
+      "usedIn": [
+        "building.course.review"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "nat.path-straight",
+      "name": "nat.path-straight",
+      "category": "environment",
+      "role": "road-kit",
+      "usedIn": [
+        "region.course.entry",
+        "region.course.practice"
+      ],
+      "estimatedCount": 8,
+      "required": true
+    },
+    {
+      "assetId": "nat.path-corner",
+      "name": "nat.path-corner",
+      "category": "environment",
+      "role": "road-kit",
+      "usedIn": [
+        "region.course.entry",
+        "region.course.practice"
+      ],
+      "estimatedCount": 4,
+      "required": true
+    },
+    {
+      "assetId": "nat.path-cross",
+      "name": "nat.path-cross",
+      "category": "environment",
+      "role": "road-kit",
+      "usedIn": [
+        "region.course.practice"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "furn.bookshelf-01",
+      "name": "furn.bookshelf-01",
+      "category": "environment",
+      "role": "room-furniture",
+      "usedIn": [
+        "interior.course.practice"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "furn.display-case-01",
+      "name": "furn.display-case-01",
+      "category": "environment",
+      "role": "room-furniture",
+      "usedIn": [
+        "interior.course.practice"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "furn.desk-01",
+      "name": "furn.desk-01",
+      "category": "environment",
+      "role": "room-furniture",
+      "usedIn": [
+        "interior.course.practice"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "eq.display-screen-01",
+      "name": "eq.display-screen-01",
+      "category": "environment",
+      "role": "interactable",
+      "usedIn": [
+        "region.course.entry",
+        "interior.course.practice",
+        "region.course.review"
+      ],
+      "estimatedCount": 5,
+      "required": true
+    },
+    {
+      "assetId": "env.pillar-01",
+      "name": "env.pillar-01",
+      "category": "environment",
+      "role": "interactable",
+      "usedIn": [
+        "region.course.entry",
+        "region.course.review"
+      ],
+      "estimatedCount": 3,
+      "required": true
+    },
+    {
+      "assetId": "int.holographic-projector-01",
+      "name": "int.holographic-projector-01",
+      "category": "environment",
+      "role": "interactable",
+      "usedIn": [
+        "region.course.entry"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "deco.prop-01",
+      "name": "deco.prop-01",
+      "category": "environment",
+      "role": "interactable",
+      "usedIn": [
+        "region.course.review"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "int.interactive-pedestal-01",
+      "name": "int.interactive-pedestal-01",
+      "category": "environment",
+      "role": "interactable",
+      "usedIn": [
+        "interior.course.practice",
+        "region.course.review"
+      ],
+      "estimatedCount": 4,
+      "required": true
+    },
+    {
+      "assetId": "char.npc-01",
+      "name": "char.npc-01",
+      "category": "environment",
+      "role": "character",
+      "usedIn": [
+        "region.course.entry"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "char.teacher-01",
+      "name": "char.teacher-01",
+      "category": "environment",
+      "role": "character",
+      "usedIn": [
+        "region.course.review"
+      ],
+      "estimatedCount": 2,
+      "required": true
+    },
+    {
+      "assetId": "char.researcher-01",
+      "name": "char.researcher-01",
+      "category": "environment",
+      "role": "character",
+      "usedIn": [
+        "region.course.practice"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "char.shopkeeper-01",
+      "name": "char.shopkeeper-01",
+      "category": "environment",
+      "role": "character",
+      "usedIn": [
+        "region.course.practice"
+      ],
+      "estimatedCount": 1,
+      "required": true
+    },
+    {
+      "assetId": "furn-bench",
+      "name": "furn-bench",
+      "category": "environment",
+      "role": "landscape",
+      "usedIn": [
+        "region.course.entry",
+        "region.course.practice",
+        "region.course.review"
+      ],
+      "estimatedCount": 3,
+      "required": true
+    },
+    {
+      "assetId": "nat-stone-tall",
+      "name": "nat-stone-tall",
+      "category": "environment",
+      "role": "landscape",
+      "usedIn": [
+        "region.course.entry",
+        "region.course.practice",
+        "region.course.review"
+      ],
+      "estimatedCount": 3,
+      "required": true
+    },
+    {
+      "assetId": "nat-tree-broad",
+      "name": "nat-tree-broad",
+      "category": "environment",
+      "role": "landscape",
+      "usedIn": [
+        "region.course.entry",
+        "region.course.practice",
+        "region.course.review"
+      ],
+      "estimatedCount": 3,
+      "required": true
+    }
+  ],
+  "missingAssets": [],
+  "learningMappings": [
+    {
+      "slotId": "slot.historic.a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "objectiveSummary": "能用时间、地点、人物、数字对照表，对日记、回忆录、档案三类材料作来源分级，并说明一处矛盾的处理方案。",
+      "knowledgePointIds": [
+        "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t1",
+        "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t2"
+      ],
+      "questIds": [
+        "quest.historic.arrival"
+      ],
+      "activityIds": [
+        "act.historic.slot-a"
+      ],
+      "regionIds": [
+        "interior.course.practice"
+      ],
+      "npcIds": [],
+      "interactableIds": [
+        "int.historic.slot.slot-a"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.goal-1.slot-a",
+      "gameDesignTaskIds": [],
+      "evidenceDescription": "内容互证与反证·学习活动 的探针记录。",
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "slotId": "slot.historic.b",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "objectiveSummary": "立场论辩槽：承载「内容互证与反证」相关的debate型知识点。",
+      "knowledgePointIds": [],
+      "questIds": [],
+      "activityIds": [
+        "act.historic.slot-b"
+      ],
+      "regionIds": [
+        "region.course.review"
+      ],
+      "npcIds": [],
+      "interactableIds": [
+        "int.historic.slot.slot-b"
+      ],
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "gameDesignTaskIds": [],
+      "evidenceDescription": "处理主观性与记忆偏差·学习活动 的探针记录。",
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "slotId": "slot.historic.c",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "objectiveSummary": "案例叙事槽：承载「处理主观性与记忆偏差」相关的narrative型知识点。",
+      "knowledgePointIds": [],
+      "questIds": [],
+      "activityIds": [
+        "act.historic.slot-c"
+      ],
+      "regionIds": [
+        "region.course.review"
+      ],
+      "npcIds": [],
+      "interactableIds": [
+        "int.historic.slot.slot-c"
+      ],
+      "assessmentId": "assess.goal-1.slot-c",
+      "evidenceId": "ev.goal-1.slot-c",
+      "gameDesignTaskIds": [],
+      "evidenceDescription": "来源分级与外部考订·学习活动 的探针记录。",
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "slotId": "slot.historic.climax",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "objectiveSummary": "综合校准槽：承载「来源分级与外部考订」相关的synthesis型知识点。",
+      "knowledgePointIds": [
+        "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t3"
+      ],
+      "questIds": [],
+      "activityIds": [
+        "act.historic.slot-climax"
+      ],
+      "regionIds": [
+        "region.course.review"
+      ],
+      "npcIds": [],
+      "interactableIds": [
+        "int.historic.slot.slot-climax"
+      ],
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.goal-1.slot-climax",
+      "gameDesignTaskIds": [],
+      "evidenceDescription": "内容互证与反证·学习活动 的探针记录。",
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "knowledgePointCoverage": [
+    {
+      "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t1",
+      "activityIds": [
+        "act.historic.slot-a"
+      ],
+      "regionIds": [
+        "interior.course.practice"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t2",
+      "activityIds": [
+        "act.historic.slot-a"
+      ],
+      "regionIds": [
+        "interior.course.practice"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    },
+    {
+      "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t3",
+      "activityIds": [
+        "act.historic.slot-climax"
+      ],
+      "regionIds": [
+        "region.course.review"
+      ],
+      "assessmentId": "assess.goal-1.slot-climax",
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      }
+    }
+  ],
+  "assessmentPlan": [
+    {
+      "assessmentId": "assess.goal-1.slot-a",
+      "objectiveId": "goal.1",
+      "evidenceId": "ev.goal-1.slot-a",
+      "validator": "template.slot-probe",
+      "required": true,
+      "passCriteria": [
+        "完成「内容互证与反证·学习活动」探针并达到通过标准。"
+      ],
+      "feedback": {
+        "success": "知识槽已点亮，证据已入库。",
+        "failure": "再对照知识点完成探针判定。",
+        "partial": "部分正确，补全后重新提交。"
+      },
+      "weight": 25,
+      "scoring": {
+        "maxScore": 100,
+        "passingScore": 60,
+        "attempts": 3
+      },
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      },
+      "sourceAssessmentId": "ab.goal.1"
+    },
+    {
+      "assessmentId": "assess.goal-1.slot-b",
+      "objectiveId": "goal.1",
+      "evidenceId": "ev.goal-1.slot-b",
+      "validator": "template.slot-probe",
+      "required": true,
+      "passCriteria": [
+        "完成「处理主观性与记忆偏差·学习活动」探针并达到通过标准。"
+      ],
+      "feedback": {
+        "success": "知识槽已点亮，证据已入库。",
+        "failure": "再对照知识点完成探针判定。",
+        "partial": "部分正确，补全后重新提交。"
+      },
+      "weight": 25,
+      "scoring": {
+        "maxScore": 100,
+        "passingScore": 60,
+        "attempts": 3
+      },
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      },
+      "sourceAssessmentId": "ab.goal.1"
+    },
+    {
+      "assessmentId": "assess.goal-1.slot-c",
+      "objectiveId": "goal.1",
+      "evidenceId": "ev.goal-1.slot-c",
+      "validator": "template.slot-probe",
+      "required": true,
+      "passCriteria": [
+        "完成「来源分级与外部考订·学习活动」探针并达到通过标准。"
+      ],
+      "feedback": {
+        "success": "知识槽已点亮，证据已入库。",
+        "failure": "再对照知识点完成探针判定。",
+        "partial": "部分正确，补全后重新提交。"
+      },
+      "weight": 25,
+      "scoring": {
+        "maxScore": 100,
+        "passingScore": 60,
+        "attempts": 3
+      },
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      },
+      "sourceAssessmentId": "ab.goal.1"
+    },
+    {
+      "assessmentId": "assess.goal-1.slot-climax",
+      "objectiveId": "goal.1",
+      "evidenceId": "ev.goal-1.slot-climax",
+      "validator": "template.slot-probe",
+      "required": true,
+      "passCriteria": [
+        "完成「内容互证与反证·学习活动」探针并达到通过标准。"
+      ],
+      "feedback": {
+        "success": "知识槽已点亮，证据已入库。",
+        "failure": "再对照知识点完成探针判定。",
+        "partial": "部分正确，补全后重新提交。"
+      },
+      "weight": 25,
+      "scoring": {
+        "maxScore": 100,
+        "passingScore": 60,
+        "attempts": 3
+      },
+      "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "revision": {
+        "introducedIn": 0,
+        "stability": "stable"
+      },
+      "sourceAssessmentId": "ab.goal.1"
+    }
+  ],
+  "telemetry": [
+    {
+      "event": "world.enter",
+      "payload": [
+        "worldId",
+        "sessionId",
+        "timestamp"
+      ]
+    },
+    {
+      "event": "region.enter",
+      "payload": [
+        "regionId",
+        "fromRegionId",
+        "timestamp"
+      ]
+    },
+    {
+      "event": "npc.talk",
+      "payload": [
+        "npcId",
+        "dialogueNode",
+        "timestamp"
+      ]
+    },
+    {
+      "event": "slot.activate",
+      "payload": [
+        "slotId",
+        "slotKind",
+        "correct",
+        "attempt",
+        "timestamp"
+      ]
+    },
+    {
+      "event": "portal.enter",
+      "payload": [
+        "portalId",
+        "fromScene",
+        "toScene",
+        "timestamp"
+      ]
+    },
+    {
+      "event": "template.calibrated",
+      "payload": [
+        "templateId",
+        "activeSlotCount",
+        "timestamp"
+      ]
+    }
+  ],
+  "performanceBudget": {
+    "renderer": "gl_compatibility",
+    "platform": "web",
+    "targetFps": 60,
+    "minFps": 30,
+    "resolution": {
+      "design": "1280×720",
+      "max": "1920×1080"
+    },
+    "drawCalls": {
+      "outdoorMax": 160,
+      "interiorMax": 100,
+      "visibleMax": 220
+    },
+    "triangles": {
+      "visibleMax": 150000,
+      "totalSceneMax": 350000
+    },
+    "textures": {
+      "maxSize": 1024,
+      "memoryMB": 40
+    },
+    "memory": {
+      "totalMB": 220,
+      "glbMB": 40
+    },
+    "shadows": {
+      "enabled": true,
+      "mapSize": 1024,
+      "maxDistance": 40,
+      "casters": [
+        "directional-key"
+      ],
+      "smallProps": false,
+      "npcBlobShadow": true
+    },
+    "antiAliasing": {
+      "msaa": "disabled",
+      "screenSpace": "fxaa"
+    },
+    "postProcessing": {
+      "ssao": false,
+      "ssr": false,
+      "volumetricFog": false,
+      "bloom": "low",
+      "dof": "fake-depth-only"
+    },
+    "loading": {
+      "preload": [
+        "region.course.entry"
+      ],
+      "threaded": [
+        "interior.course.practice"
+      ],
+      "unloadOnExit": true
+    },
+    "instancing": {
+      "multiMesh": [
+        "nat-tree-oak",
+        "nat-tree-broad",
+        "nat-tree-small",
+        "nat-bush-large",
+        "nat-bush",
+        "nat-rock-a",
+        "nat-rock-b",
+        "nat-flower-red"
+      ],
+      "mergeStatic": true
+    },
+    "ui": {
+      "label3d": "only interactables/NPC names",
+      "maxVisibleLabels": 12
+    }
+  },
+  "artDirection": {
+    "styleName": "Polished Stylized Isometric 2.5D",
+    "qualityTier": "Balanced Quality",
+    "camera": {
+      "projection": "orthogonal",
+      "azimuthDeg": 45,
+      "elevationDeg": 35.264,
+      "orthoSize": 24,
+      "followPlayer": true,
+      "rotate": false,
+      "offset": [
+        16,
+        16.8,
+        16
+      ],
+      "lookAtOffset": [
+        0,
+        0.8,
+        0
+      ],
+      "near": 0.1,
+      "far": 220
+    },
+    "palette": {
+      "skyTop": "#8A7A6A",
+      "skyHorizon": "#F0DFC4",
+      "ground": "#C8B08E",
+      "path": "#DCC6A6",
+      "structure": "#E8D6BA",
+      "accent": "#8C5A2C",
+      "gold": "#C6923A",
+      "regionDefault": "#D6C2A0"
+    },
+    "lighting": {
+      "key": "warm 0xFFF0D6, intensity 2.9, from (5,9,6)",
+      "fill": "cool 0xBFE4DD, intensity 0.55",
+      "rim": "#C6923A intensity 0.5",
+      "background": "#F0DFC4",
+      "ground": "#C8B08E",
+      "shadows": "PCFSoft, opacity 0.26"
+    },
+    "materials": {
+      "defaultMetallic": 0,
+      "defaultRoughness": 0.78,
+      "metalMetallic": 0.35,
+      "metalRoughness": 0.48,
+      "glassAlpha": 0.66,
+      "textureMaxSize": 1024
+    },
+    "iconography": {
+      "archive": "证据档案槽 · memory/argument/structure",
+      "debate": "立场论辩槽 · argument/affect/metacognition",
+      "narrative": "案例叙事槽 · memory/argument/affect/process",
+      "synthesis": "综合校准槽 · any"
+    }
+  },
+  "buildNotes": {
+    "godotVersion": "4.x",
+    "renderer": "gl_compatibility",
+    "webExport": true,
+    "sceneTree": {
+      "res://scenes/template/TemplateWorld.tscn": "数据驱动模板世界根场景",
+      "res://scripts/template/TemplateWorld.gd": "读取 WorldSpec 并构建户外/建筑/室内/NPC/交互",
+      "res://data/templates/index.json": "模板清单",
+      "res://data/templates/tpl.historic.json": "本模板的运行时 WorldSpec"
+    },
+    "implementationOrder": [
+      "1. 读取 WorldSpec 并构建地形、区域台地与道路。",
+      "2. 按 prefab 资产构建建筑与碰撞，入口放置传送门。",
+      "3. 构建室内房间、家具、NPC 与出口传送门。",
+      "4. 放置知识槽控制台、地图碑与终审终端。",
+      "5. 验证基础循环：对话 → 地图 → 进入建筑 → 激活三槽 → 终审。"
+    ],
+    "acceptanceTests": [
+      "从出生点沿主路可走到中央枢纽与终审区域，全程无卡点。",
+      "两座可进入建筑均可进入与返回，返回位置正确。",
+      "至少 5 名 NPC 可对话，至少 4 个知识槽可交互。",
+      "三处教学知识槽全部激活后，终审终端才可激活。",
+      "Web 1280×720 下基础循环可完成。"
+    ]
+  },
+  "provenance": {
+    "designedAt": "2026-12-06",
+    "designer": "Template System — base world builder",
+    "inputs": [
+      {
+        "type": "Template Definition",
+        "path": "architecture/world-templates/tools/historic.mjs",
+        "id": "tpl.historic",
+        "date": "2026-12-06",
+        "note": "模板空间与槽位定义"
+      },
+      {
+        "type": "Asset Index",
+        "path": "architecture/asset-database/asset-index.json",
+        "id": "asset-index",
+        "date": "2026-12-06",
+        "note": "138 个可用 GLB"
+      }
+    ],
+    "missingInputs": [],
+    "warnings": [
+      "基础世界不绑定具体课程；知识槽保持 empty，等待知识绑定器填充。"
+    ]
+  },
+  "reconciliation": [],
+  "extensions": {
+    "template": {
+      "templateId": "tpl.historic",
+      "prefix": "historic",
+      "version": "1.0.0",
+      "subjectAreas": [
+        "humanities-history",
+        "law-politics",
+        "language-literature",
+        "business-economics",
+        "education-psychology"
+      ],
+      "grammar": "grammar.historic-city",
+      "biome": "biome.historic-quarter",
+      "playableLoop": [
+        "与引导员对话",
+        "查看地图碑",
+        "进入至少一座建筑",
+        "点亮三处教学知识槽",
+        "在终审终端完成模板校准"
+      ],
+      "baseWorld": true,
+      "courseContentBound": false
+    },
+    "knowledgeSlots": [
+      {
+        "key": "slot-a",
+        "slotId": "slot.historic.a",
+        "label": "缩微胶片阅读机",
+        "kind": "archive",
+        "accepts": [
+          "memory",
+          "argument",
+          "structure"
+        ],
+        "purpose": "现场任务：把下列材料卡按“可作当时记录”与“需按事后追述处理”分类。",
+        "regionId": "interior.course.practice",
+        "position": [
+          0,
+          0.08,
+          -0.9
+        ],
+        "capacity": 2,
+        "interactionKind": "inspect-activate",
+        "consoleInteractableId": "int.historic.slot.slot-a",
+        "status": "empty",
+        "extensions": {
+          "templateId": "tpl.historic",
+          "bindingSchema": "knowledge-binding/1.0",
+          "acceptsRepresentations": [
+            "text",
+            "diagram",
+            "formula",
+            "timeline",
+            "code",
+            "case"
+          ],
+          "patchPolicy": "expand-region-first"
+        }
+      },
+      {
+        "key": "slot-b",
+        "slotId": "slot.historic.b",
+        "label": "立场论辩槽",
+        "kind": "debate",
+        "accepts": [
+          "argument",
+          "affect",
+          "metacognition"
+        ],
+        "purpose": "承载「内容互证与反证」相关的debate型知识点。",
+        "regionId": "region.course.review",
+        "position": [
+          8.6,
+          0.08,
+          -4.45
+        ],
+        "capacity": 2,
+        "interactionKind": "inspect-activate",
+        "consoleInteractableId": "int.historic.slot.slot-b",
+        "status": "empty",
+        "probe": {
+          "prompt": "议事厅街区最适合承载什么？",
+          "options": [
+            "提出主张并接受反驳",
+            "存放散装水泥",
+            "进行跑步训练"
+          ],
+          "answer": 0,
+          "success": "立场论辩槽已点亮：这里接受可被追问的主张。",
+          "failure": "议事厅接受主张、前提与反驳。"
+        },
+        "extensions": {
+          "templateId": "tpl.historic",
+          "bindingSchema": "knowledge-binding/1.0",
+          "acceptsRepresentations": [
+            "text",
+            "diagram",
+            "formula",
+            "timeline",
+            "code",
+            "case"
+          ],
+          "patchPolicy": "expand-region-first"
+        }
+      },
+      {
+        "key": "slot-c",
+        "slotId": "slot.historic.c",
+        "label": "案例叙事槽",
+        "kind": "narrative",
+        "accepts": [
+          "memory",
+          "argument",
+          "affect",
+          "process"
+        ],
+        "purpose": "承载「处理主观性与记忆偏差」相关的narrative型知识点。",
+        "regionId": "region.course.review",
+        "position": [
+          8.6,
+          0.08,
+          -6
+        ],
+        "capacity": 2,
+        "interactionKind": "inspect-activate",
+        "consoleInteractableId": "int.historic.slot.slot-c",
+        "status": "empty",
+        "probe": {
+          "prompt": "市集巷最适合哪种学习活动？",
+          "options": [
+            "在具体案例中做情境决策",
+            "测量材料硬度",
+            "练习焊接"
+          ],
+          "answer": 0,
+          "success": "案例叙事槽已点亮：这里接受有角色、有情境的知识。",
+          "failure": "市集巷承载案例、角色与情境决策。"
+        },
+        "extensions": {
+          "templateId": "tpl.historic",
+          "bindingSchema": "knowledge-binding/1.0",
+          "acceptsRepresentations": [
+            "text",
+            "diagram",
+            "formula",
+            "timeline",
+            "code",
+            "case"
+          ],
+          "patchPolicy": "expand-region-first"
+        }
+      },
+      {
+        "key": "slot-climax",
+        "slotId": "slot.historic.climax",
+        "label": "综合校准槽",
+        "kind": "synthesis",
+        "accepts": [
+          "any"
+        ],
+        "purpose": "承载「来源分级与外部考订」相关的synthesis型知识点。",
+        "regionId": "region.course.review",
+        "position": [
+          6.5,
+          0.08,
+          -2.9
+        ],
+        "capacity": 1,
+        "interactionKind": "inspect-activate",
+        "consoleInteractableId": "int.historic.slot.slot-climax",
+        "status": "empty",
+        "probe": {
+          "prompt": "以下材料最直接对应哪个概念？\n辨析作者立场、利害、避讳和事后重构，比较不同立场材料，保留异说并说明证据强弱，形成可复核的证据链。",
+          "options": [
+            "处理主观性与记忆偏差",
+            "来源分级与外部考订",
+            "内容互证与反证"
+          ],
+          "answer": 0,
+          "success": "这段材料在讲「处理主观性与记忆偏差」。",
+          "failure": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+        },
+        "extensions": {
+          "templateId": "tpl.historic",
+          "bindingSchema": "knowledge-binding/1.0",
+          "acceptsRepresentations": [
+            "text",
+            "diagram",
+            "formula",
+            "timeline",
+            "code",
+            "case"
+          ],
+          "patchPolicy": "expand-region-first"
+        }
+      }
+    ],
+    "scenery": [
+      {
+        "asset": "furn-bench",
+        "x": -10.1,
+        "z": -5.2,
+        "yaw": 90,
+        "scale": 1.2,
+        "regionId": "region.course.entry",
+        "coursePlaced": true
+      },
+      {
+        "asset": "nat-stone-tall",
+        "x": -12.3,
+        "z": 5.2,
+        "yaw": 90,
+        "scale": 1.1,
+        "regionId": "region.course.entry",
+        "coursePlaced": true
+      },
+      {
+        "asset": "nat-tree-broad",
+        "x": -16,
+        "z": -6.7,
+        "yaw": 90,
+        "scale": 1.35,
+        "regionId": "region.course.entry",
+        "coursePlaced": true
+      },
+      {
+        "asset": "furn-bench",
+        "x": 5.2,
+        "z": 7.4,
+        "yaw": 0,
+        "scale": 1.2,
+        "regionId": "region.course.practice",
+        "coursePlaced": true
+      },
+      {
+        "asset": "nat-stone-tall",
+        "x": -5.2,
+        "z": 5.2,
+        "yaw": 0,
+        "scale": 1.1,
+        "regionId": "region.course.practice",
+        "coursePlaced": true
+      },
+      {
+        "asset": "nat-tree-broad",
+        "x": 6.7,
+        "z": 1.5,
+        "yaw": 0,
+        "scale": 1.35,
+        "regionId": "region.course.practice",
+        "coursePlaced": true
+      },
+      {
+        "asset": "furn-bench",
+        "x": 7.6,
+        "z": 5.2,
+        "yaw": 270,
+        "scale": 1.2,
+        "regionId": "region.course.review",
+        "coursePlaced": true
+      },
+      {
+        "asset": "nat-stone-tall",
+        "x": 9.8,
+        "z": -5.2,
+        "yaw": 270,
+        "scale": 1.1,
+        "regionId": "region.course.review",
+        "coursePlaced": true
+      },
+      {
+        "asset": "nat-tree-broad",
+        "x": 13.5,
+        "z": 6.7,
+        "yaw": 270,
+        "scale": 1.35,
+        "regionId": "region.course.review",
+        "coursePlaced": true
+      }
+    ],
+    "map": {
+      "regions": [
+        {
+          "id": "region.course.entry",
+          "name": "课程导览亭",
+          "type": "story"
+        },
+        {
+          "id": "region.course.practice",
+          "name": "历史档案馆",
+          "type": "laboratory"
+        },
+        {
+          "id": "region.course.review",
+          "name": "结论讨论区",
+          "type": "teaching"
+        }
+      ],
+      "palette": {
+        "skyTop": "#8A7A6A",
+        "skyHorizon": "#F0DFC4",
+        "ground": "#C8B08E",
+        "path": "#DCC6A6",
+        "structure": "#E8D6BA",
+        "accent": "#8C5A2C",
+        "gold": "#C6923A",
+        "regionDefault": "#D6C2A0"
+      },
+      "hubRegionId": "region.historic.bell-plaza",
+      "extensionRegionId": "region.historic.outer-quarter"
+    },
+    "extensionPolicy": {
+      "padRegionId": "region.historic.outer-quarter",
+      "allowedPatchOps": [
+        "add-region",
+        "add-building",
+        "expand-interior",
+        "add-knowledge-slot",
+        "add-npc"
+      ],
+      "maxNewRegions": 3,
+      "maxNewBuildings": 2,
+      "maxNewSlotsPerRegion": 2,
+      "requireAdjacency": true
+    },
+    "teaching": {
+      "lessons": [
+        {
+          "schemaVersion": "teaching-lesson/1.0",
+          "lessonId": "lesson.generated",
+          "worldId": "world.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+          "npcId": "npc.gatekeeper",
+          "title": "日记、回忆录与档案互证",
+          "questId": "quest.historic.arrival",
+          "estimatedMinutes": 20,
+          "knowledgePoint": {
+            "id": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t1",
+            "title": "来源分级与外部考订"
+          },
+          "steps": [
+            {
+              "stepId": "introduction",
+              "kind": "introduction",
+              "title": "提出问题",
+              "pages": [
+                "家里长辈的回忆与一张旧收据日期不一致时，历史研究者会怎样判断？"
+              ],
+              "objectives": [
+                "能用时间、地点、人物、数字对照表，对日记、回忆录、档案三类材料作来源分级，并说明一处矛盾的处理方案。"
+              ],
+              "speaker": "课程导师"
+            },
+            {
+              "stepId": "concept",
+              "kind": "concept",
+              "title": "理解原理",
+              "pages": [
+                "原理：日记、回忆录属私记，档案属公文书；先核作者身份、写作时间、版本、保存链和形成目的，区分当时记录与事后追述。",
+                "适用条件：当三类材料可围绕同一时间、地点、人物、数字等可核事实对照时，建立证据表；矛盾处查旁证、找原始件，不凭孤证定论，并保留异说、标明证据强弱。"
+              ],
+              "speaker": "课程导师"
+            },
+            {
+              "stepId": "worked-example",
+              "kind": "worked_example",
+              "title": "看一个例子",
+              "pages": [
+                "示例情境：研究某校1952年迁址。步骤1：把校长日记中的日期、地点、参与人录入对照表，并确认日记写于迁址当日。步骤2：查档案中的会议记录原始稿，核对决定迁址的日期与参会人。步骤3：读多年后校友回忆录，发现其日期不同，先标注为事后追述，再查同日校刊、报纸或交通票据等旁证。步骤4：若档案与日记一致而回忆录不同，不简单否定回忆录，说明其记忆重构可能，保留异说并注明证据链强弱。"
+              ],
+              "speaker": "课程导师"
+            },
+            {
+              "stepId": "knowledge-check",
+              "kind": "knowledge_check",
+              "title": "检查理解",
+              "prompt": "新情境：研究某厂搬迁，厂长日记写于搬迁当天，档案会议记录日期不同，二十年后回忆录又说另一日期。最合适的处理是？",
+              "activityId": "act.generated.check",
+              "speaker": "课程导师"
+            },
+            {
+              "stepId": "application",
+              "kind": "application",
+              "title": "在现场应用",
+              "activityId": "act.historic.slot-a",
+              "guidance": "沿路到「历史档案馆」，在入口按 E，再操作「缩微胶片阅读机」。",
+              "speaker": "课程导师"
+            },
+            {
+              "stepId": "summary",
+              "kind": "summary",
+              "title": "解释结果",
+              "points": [
+                "日记、回忆录和档案要结合作者身份、写作时间、版本与形成目的分级考订。",
+                "用可核事实建立对照表互证，遇矛盾查旁证和原始件，保留异说并说明证据强弱。"
+              ],
+              "speaker": "课程导师"
+            }
+          ],
+          "activities": [
+            {
+              "activityId": "act.historic.slot-a",
+              "title": "缩微胶片阅读机",
+              "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t1",
+              "interaction": {
+                "type": "classification",
+                "validator": "sort",
+                "params": {
+                  "prompt": "现场任务：把下列材料卡按“可作当时记录”与“需按事后追述处理”分类。",
+                  "categories": [
+                    {
+                      "id": "category-1",
+                      "label": "可作当时记录"
+                    },
+                    {
+                      "id": "category-2",
+                      "label": "需按事后追述处理"
+                    }
+                  ],
+                  "cards": [
+                    {
+                      "id": "card-1",
+                      "label": "事件当天作者日记原稿，记有日期、地点和在场人"
+                    },
+                    {
+                      "id": "card-2",
+                      "label": "事件二十年后出版的回忆录，主要凭记忆追述"
+                    },
+                    {
+                      "id": "card-3",
+                      "label": "事件后一周形成的机关会议记录原始稿，保存链清楚"
+                    }
+                  ],
+                  "answer": {
+                    "card-1": "category-1",
+                    "card-2": "category-2",
+                    "card-3": "category-1"
+                  },
+                  "feedback": "纠错提示：分类看写作时间、版本与保存链、形成目的；事后追述并非不能用，而是要标明记忆重构风险并寻找旁证。"
+                }
+              },
+              "evidence": {
+                "evidenceId": "ev.generated.practice"
+              }
+            },
+            {
+              "activityId": "act.generated.check",
+              "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t1",
+              "interaction": {
+                "type": "choice",
+                "validator": "choice",
+                "params": {
+                  "options": [
+                    {
+                      "id": "1",
+                      "text": "建立时间、地点、人物对照表，查旁证和原始件，保留异说并说明证据强弱",
+                      "correct": true,
+                      "diagnosis": "正确：三类材料都要先考订来源与形成时间，再互证和反证。",
+                      "remedy": "正确：三类材料都要先考订来源与形成时间，再互证和反证。"
+                    },
+                    {
+                      "id": "2",
+                      "text": "回忆录是亲历者所写，应优先采信",
+                      "correct": false,
+                      "diagnosis": "错误：回忆录多属事后追述，需辨析记忆偏差、立场与重构。",
+                      "remedy": "错误：回忆录多属事后追述，需辨析记忆偏差、立场与重构。"
+                    },
+                    {
+                      "id": "3",
+                      "text": "档案是公文书，必然最可靠，直接以档案定论",
+                      "correct": false,
+                      "diagnosis": "错误：档案也需核版本、保存链和形成目的，不能因公文书身份跳过考订。",
+                      "remedy": "错误：档案也需核版本、保存链和形成目的，不能因公文书身份跳过考订。"
+                    }
+                  ],
+                  "success": "正确：三类材料都要先考订来源与形成时间，再互证和反证。"
+                }
+              },
+              "evidence": {
+                "evidenceId": "ev.generated.check"
+              }
+            }
+          ],
+          "stationBinding": {
+            "interactableId": "int.historic.slot.slot-a",
+            "stationName": "缩微胶片阅读机",
+            "lessonActivityId": "act.historic.slot-a",
+            "worldActivityId": "act.historic.slot-a"
+          },
+          "provenance": {
+            "source": "model",
+            "llmGenerated": true
+          }
+        },
+        {
+          "schemaVersion": "teaching-lesson/1.0",
+          "lessonId": "lesson.material.npc.storyteller",
+          "worldId": "world.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+          "npcId": "npc.storyteller",
+          "title": "内容互证与反证",
+          "knowledgePoint": {
+            "id": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t2",
+            "title": "内容互证与反证"
+          },
+          "steps": [
+            {
+              "stepId": "introduction",
+              "kind": "introduction",
+              "title": "开场",
+              "pages": [
+                "今天讨论「内容互证与反证」。"
+              ]
+            },
+            {
+              "stepId": "concept",
+              "kind": "concept",
+              "title": "概念",
+              "pages": [
+                "以时间、地点、人物、数字等可核事实建立对照表，让日记、回忆录、档案相互印证；对矛盾处查旁证、找原始件，不单凭孤证定论。",
+                "辨析作者立场、利害、避讳和事后重构，比较不同立场材料，保留异说并说明证据强弱，形成可复核的证据链。"
+              ]
+            },
+            {
+              "stepId": "knowledge-check",
+              "kind": "knowledge_check",
+              "title": "检查",
+              "prompt": "以下材料最直接对应哪个概念？\n以时间、地点、人物、数字等可核事实建立对照表，让日记、回忆录、档案相互印证；对矛盾处查旁证、找原始件，不单凭孤证定论。",
+              "activityId": "act.material.npc.storyteller.check",
+              "hints": [
+                "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+              ]
+            },
+            {
+              "stepId": "summary",
+              "kind": "summary",
+              "title": "总结",
+              "points": [
+                "以时间、地点、人物、数字等可核事实建立对照表，让日记、回忆录、档案相互印证；对矛盾处查旁证、找原始件，不单凭孤证定论。",
+                "辨析作者立场、利害、避讳和事后重构，比较不同立场材料，保留异说并说明证据强弱，形成可复核的证据链。"
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "activityId": "act.material.npc.storyteller.check",
+              "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t2",
+              "interaction": {
+                "type": "choice",
+                "validator": "choice",
+                "params": {
+                  "options": [
+                    {
+                      "id": "0",
+                      "text": "处理主观性与记忆偏差",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "1",
+                      "text": "来源分级与外部考订",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "2",
+                      "text": "内容互证与反证",
+                      "correct": true,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    }
+                  ],
+                  "success": "这段材料在讲「内容互证与反证」。"
+                }
+              },
+              "evidence": {
+                "evidenceId": "ev.act.material.npc.storyteller.check"
+              }
+            }
+          ],
+          "provenance": {
+            "source": "course-material",
+            "llmGenerated": true
+          }
+        },
+        {
+          "schemaVersion": "teaching-lesson/1.0",
+          "lessonId": "lesson.material.npc.archivist",
+          "worldId": "world.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+          "npcId": "npc.archivist",
+          "title": "处理主观性与记忆偏差",
+          "knowledgePoint": {
+            "id": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t3",
+            "title": "处理主观性与记忆偏差"
+          },
+          "steps": [
+            {
+              "stepId": "introduction",
+              "kind": "introduction",
+              "title": "开场",
+              "pages": [
+                "今天讨论「处理主观性与记忆偏差」。"
+              ]
+            },
+            {
+              "stepId": "concept",
+              "kind": "concept",
+              "title": "概念",
+              "pages": [
+                "辨析作者立场、利害、避讳和事后重构，比较不同立场材料，保留异说并说明证据强弱，形成可复核的证据链。"
+              ]
+            },
+            {
+              "stepId": "knowledge-check",
+              "kind": "knowledge_check",
+              "title": "检查",
+              "prompt": "以下材料最直接对应哪个概念？\n辨析作者立场、利害、避讳和事后重构，比较不同立场材料，保留异说并说明证据强弱，形成可复核的证据链。",
+              "activityId": "act.material.npc.archivist.check",
+              "hints": [
+                "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+              ]
+            },
+            {
+              "stepId": "summary",
+              "kind": "summary",
+              "title": "总结",
+              "points": [
+                "辨析作者立场、利害、避讳和事后重构，比较不同立场材料，保留异说并说明证据强弱，形成可复核的证据链。"
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "activityId": "act.material.npc.archivist.check",
+              "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t3",
+              "interaction": {
+                "type": "choice",
+                "validator": "choice",
+                "params": {
+                  "options": [
+                    {
+                      "id": "0",
+                      "text": "处理主观性与记忆偏差",
+                      "correct": true,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "1",
+                      "text": "来源分级与外部考订",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "2",
+                      "text": "内容互证与反证",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    }
+                  ],
+                  "success": "这段材料在讲「处理主观性与记忆偏差」。"
+                }
+              },
+              "evidence": {
+                "evidenceId": "ev.act.material.npc.archivist.check"
+              }
+            }
+          ],
+          "provenance": {
+            "source": "course-material",
+            "llmGenerated": true
+          }
+        },
+        {
+          "schemaVersion": "teaching-lesson/1.0",
+          "lessonId": "lesson.material.npc.councilor",
+          "worldId": "world.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+          "npcId": "npc.councilor",
+          "title": "来源分级与外部考订",
+          "knowledgePoint": {
+            "id": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t1",
+            "title": "来源分级与外部考订"
+          },
+          "steps": [
+            {
+              "stepId": "introduction",
+              "kind": "introduction",
+              "title": "开场",
+              "pages": [
+                "今天讨论「来源分级与外部考订」。"
+              ]
+            },
+            {
+              "stepId": "concept",
+              "kind": "concept",
+              "title": "概念",
+              "pages": [
+                "日记、回忆录属私记，档案属公文书；核作者身份、写作时间、版本、保存链和形成目的，区分当时记录与事后追述。",
+                "以时间、地点、人物、数字等可核事实建立对照表，让日记、回忆录、档案相互印证；对矛盾处查旁证、找原始件，不单凭孤证定论。"
+              ]
+            },
+            {
+              "stepId": "knowledge-check",
+              "kind": "knowledge_check",
+              "title": "检查",
+              "prompt": "以下材料最直接对应哪个概念？\n日记、回忆录属私记，档案属公文书；核作者身份、写作时间、版本、保存链和形成目的，区分当时记录与事后追述。",
+              "activityId": "act.material.npc.councilor.check",
+              "hints": [
+                "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+              ]
+            },
+            {
+              "stepId": "summary",
+              "kind": "summary",
+              "title": "总结",
+              "points": [
+                "日记、回忆录属私记，档案属公文书；核作者身份、写作时间、版本、保存链和形成目的，区分当时记录与事后追述。",
+                "以时间、地点、人物、数字等可核事实建立对照表，让日记、回忆录、档案相互印证；对矛盾处查旁证、找原始件，不单凭孤证定论。"
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "activityId": "act.material.npc.councilor.check",
+              "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t1",
+              "interaction": {
+                "type": "choice",
+                "validator": "choice",
+                "params": {
+                  "options": [
+                    {
+                      "id": "0",
+                      "text": "处理主观性与记忆偏差",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "1",
+                      "text": "来源分级与外部考订",
+                      "correct": true,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "2",
+                      "text": "内容互证与反证",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    }
+                  ],
+                  "success": "这段材料在讲「来源分级与外部考订」。"
+                }
+              },
+              "evidence": {
+                "evidenceId": "ev.act.material.npc.councilor.check"
+              }
+            }
+          ],
+          "provenance": {
+            "source": "course-material",
+            "llmGenerated": true
+          }
+        },
+        {
+          "schemaVersion": "teaching-lesson/1.0",
+          "lessonId": "lesson.material.npc.merchant",
+          "worldId": "world.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+          "npcId": "npc.merchant",
+          "title": "内容互证与反证",
+          "knowledgePoint": {
+            "id": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t2",
+            "title": "内容互证与反证"
+          },
+          "steps": [
+            {
+              "stepId": "introduction",
+              "kind": "introduction",
+              "title": "开场",
+              "pages": [
+                "今天讨论「内容互证与反证」。"
+              ]
+            },
+            {
+              "stepId": "concept",
+              "kind": "concept",
+              "title": "概念",
+              "pages": [
+                "以时间、地点、人物、数字等可核事实建立对照表，让日记、回忆录、档案相互印证；对矛盾处查旁证、找原始件，不单凭孤证定论。",
+                "辨析作者立场、利害、避讳和事后重构，比较不同立场材料，保留异说并说明证据强弱，形成可复核的证据链。"
+              ]
+            },
+            {
+              "stepId": "knowledge-check",
+              "kind": "knowledge_check",
+              "title": "检查",
+              "prompt": "以下材料最直接对应哪个概念？\n以时间、地点、人物、数字等可核事实建立对照表，让日记、回忆录、档案相互印证；对矛盾处查旁证、找原始件，不单凭孤证定论。",
+              "activityId": "act.material.npc.merchant.check",
+              "hints": [
+                "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+              ]
+            },
+            {
+              "stepId": "summary",
+              "kind": "summary",
+              "title": "总结",
+              "points": [
+                "以时间、地点、人物、数字等可核事实建立对照表，让日记、回忆录、档案相互印证；对矛盾处查旁证、找原始件，不单凭孤证定论。",
+                "辨析作者立场、利害、避讳和事后重构，比较不同立场材料，保留异说并说明证据强弱，形成可复核的证据链。"
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "activityId": "act.material.npc.merchant.check",
+              "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t2",
+              "interaction": {
+                "type": "choice",
+                "validator": "choice",
+                "params": {
+                  "options": [
+                    {
+                      "id": "0",
+                      "text": "处理主观性与记忆偏差",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "1",
+                      "text": "来源分级与外部考订",
+                      "correct": false,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    },
+                    {
+                      "id": "2",
+                      "text": "内容互证与反证",
+                      "correct": true,
+                      "diagnosis": "对照讲解中的定义，找出材料所描述的对象、行为或条件。"
+                    }
+                  ],
+                  "success": "这段材料在讲「内容互证与反证」。"
+                }
+              },
+              "evidence": {
+                "evidenceId": "ev.act.material.npc.merchant.check"
+              }
+            }
+          ],
+          "provenance": {
+            "source": "course-material",
+            "llmGenerated": true
+          }
+        }
+      ]
+    },
+    "layoutRoadTiles": [
+      {
+        "assetId": "nat.path-straight",
+        "position": [
+          -10,
+          0.038,
+          0
+        ],
+        "yaw": 90,
+        "span": 2.5
+      },
+      {
+        "assetId": "nat.path-corner",
+        "position": [
+          -7.5,
+          0.038,
+          0
+        ],
+        "yaw": 270,
+        "span": 2.5
+      },
+      {
+        "assetId": "nat.path-straight",
+        "position": [
+          -7.5,
+          0.038,
+          2.5
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "nat.path-corner",
+        "position": [
+          -7.5,
+          0.038,
+          5
+        ],
+        "yaw": 90,
+        "span": 2.5
+      },
+      {
+        "assetId": "nat.path-straight",
+        "position": [
+          -5,
+          0.038,
+          5
+        ],
+        "yaw": 90,
+        "span": 2.5
+      },
+      {
+        "assetId": "nat.path-straight",
+        "position": [
+          -2.5,
+          0.038,
+          5
+        ],
+        "yaw": 90,
+        "span": 2.5
+      },
+      {
+        "assetId": "nat.path-cross",
+        "position": [
+          0,
+          0.038,
+          5
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "nat.path-straight",
+        "position": [
+          0,
+          0.038,
+          7.5
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "nat.path-straight",
+        "position": [
+          2.5,
+          0.038,
+          5
+        ],
+        "yaw": 90,
+        "span": 2.5
+      },
+      {
+        "assetId": "nat.path-straight",
+        "position": [
+          5,
+          0.038,
+          5
+        ],
+        "yaw": 90,
+        "span": 2.5
+      },
+      {
+        "assetId": "nat.path-corner",
+        "position": [
+          7.5,
+          0.038,
+          5
+        ],
+        "yaw": 180,
+        "span": 2.5
+      },
+      {
+        "assetId": "nat.path-straight",
+        "position": [
+          7.5,
+          0.038,
+          2.5
+        ],
+        "yaw": 0,
+        "span": 2.5
+      },
+      {
+        "assetId": "nat.path-corner",
+        "position": [
+          7.5,
+          0.038,
+          0
+        ],
+        "yaw": 0,
+        "span": 2.5
+      }
+    ],
+    "mapDesign": {
+      "source": "layout-rules",
+      "version": "course-map/1.0",
+      "roadKit": "garden",
+      "rationale": "从教学导入沿步道进入案例场所，再到另一端集中对照材料。",
+      "fallbackReason": "模型服务响应超时",
+      "sites": [
+        {
+          "role": "entry",
+          "kit": "pavilion",
+          "entrance": "east",
+          "grid": [
+            -1,
+            0
+          ],
+          "name": "课程导览亭"
+        },
+        {
+          "role": "practice",
+          "kit": "archive",
+          "entrance": "south",
+          "grid": [
+            0,
+            0
+          ],
+          "name": "历史档案馆"
+        },
+        {
+          "role": "review",
+          "kit": "studio",
+          "entrance": "west",
+          "grid": [
+            1,
+            0
+          ],
+          "name": "结论讨论区"
+        }
+      ],
+      "links": [
+        [
+          "entry",
+          "practice"
+        ],
+        [
+          "practice",
+          "review"
+        ]
+      ],
+      "buildings": 3,
+      "paths": 2,
+      "roadTiles": 13
+    }
+  },
+  "courseId": "course.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+  "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+  "coverageReport": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t1",
+        "title": "来源分级与外部考订",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t2",
+        "title": "内容互证与反证",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.a",
+        "activityId": "act.historic.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.t3",
+        "title": "处理主观性与记忆偏差",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.historic.climax",
+        "activityId": "act.historic.slot-climax",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-climax",
+        "evidenceId": "ev.goal-1.slot-climax",
+        "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1"
+      }
+    ]
+  }
+}

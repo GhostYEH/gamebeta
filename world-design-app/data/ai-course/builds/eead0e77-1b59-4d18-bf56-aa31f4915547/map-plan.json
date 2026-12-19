@@ -1,0 +1,71 @@
+{
+  "source": "world-shell",
+  "fixed": true,
+  "shellId": "shell.hewang",
+  "shellHash": "cf0f8ac494122a6280ae48743a622db4a93bb712fdeb3b98a9c81169fa0d607b",
+  "roadKit": "islands",
+  "paths": 37,
+  "roadTiles": 0,
+  "route": "先在世界之门旁与「引导员·阿禾」按 E 对话。按 M 查找「工坊制造岛 · 工程工作台」，到设施前按 E 操作。完成后回到引导员·阿禾处总结。",
+  "sites": [
+    {
+      "role": "entry",
+      "name": "引导员·阿禾"
+    },
+    {
+      "role": "practice",
+      "name": "工坊制造岛 · 工程工作台"
+    },
+    {
+      "role": "review",
+      "name": "知识之树岛 · 知识之树"
+    },
+    {
+      "role": "review",
+      "name": "工坊制造岛 · 交互工坊"
+    }
+  ],
+  "itinerary": [
+    {
+      "lessonId": "lesson.generated",
+      "questId": "quest.nexus.arrival",
+      "title": "二分查找的边界与不变量",
+      "teacher": "引导员·阿禾",
+      "start": "世界之门旁",
+      "location": "工坊制造岛 · 工程工作台",
+      "activityId": "act.nexus.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "knowledgePointIds": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t1",
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t2"
+      ]
+    },
+    {
+      "lessonId": "lesson.discovery.001",
+      "questId": "quest.discovery.1",
+      "title": "研习任务 · 循环不变量与边界收缩正确性",
+      "teacher": "守树人·卷",
+      "start": "知识之树岛 · 知识之树",
+      "location": "知识之树岛 · 知识之树",
+      "activityId": "act.discovery.1",
+      "evidenceId": "ev.discovery.1",
+      "knowledgePointIds": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t5"
+      ]
+    },
+    {
+      "lessonId": "lesson.discovery.002",
+      "questId": "quest.discovery.2",
+      "title": "研习任务 · 左闭右闭区间的更新规则",
+      "teacher": "创客·巧",
+      "start": "工坊制造岛 · 交互工坊",
+      "location": "工坊制造岛 · 交互工坊",
+      "activityId": "act.discovery.2",
+      "evidenceId": "ev.discovery.2",
+      "knowledgePointIds": [
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t3",
+        "kp.course-topic-eead0e77-1b59-4d18-bf56-aa31f4915547.t4"
+      ]
+    }
+  ]
+}

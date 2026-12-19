@@ -1,0 +1,315 @@
+{
+  "schemaVersion": "course-spec/1.0",
+  "courseId": "course.linear-algebra",
+  "courseName": "线性代数基础（8790 自测-2）",
+  "subject": "数学",
+  "subjectArea": "mathematics",
+  "educationLevel": "general",
+  "description": "第一章 向量与线性组合；第二章 矩阵与线性变换；第三章 线性方程组与秩",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "chapterId": "chap.course-linear-algebra.1",
+      "index": 1,
+      "title": "第一章 向量与线性组合",
+      "summary": "",
+      "topics": [
+        "向量及其运算",
+        "线性相关性"
+      ],
+      "learningObjectives": [
+        {
+          "objectiveId": "goal.course-linear-algebra.c1.1",
+          "statement": "能写出给定向量的一个线性组合；线性组合与张成空间的含义",
+          "cognitiveLevel": "remember",
+          "sourceReferences": [
+            {
+              "documentId": "doc.1",
+              "locator": "第三章 线性方程组与秩 / 学习目标 · 第43行",
+              "quote": "理解线性组合与张成空间的含义，能写出给定向量的一个线性组合。"
+            }
+          ]
+        },
+        {
+          "objectiveId": "goal.course-linear-algebra.c1.2",
+          "statement": "能区分线性相关与线性无关；并依据定义判断一组向量是否相关",
+          "cognitiveLevel": "analyze",
+          "sourceReferences": [
+            {
+              "documentId": "doc.1",
+              "locator": "第三章 线性方程组与秩 / 学习目标 · 第44行",
+              "quote": "能区分线性相关与线性无关，并依据定义判断一组向量是否相关。"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [],
+      "difficulty": null,
+      "assessmentRequirements": [],
+      "sourceReferences": []
+    },
+    {
+      "chapterId": "chap.course-linear-algebra.2",
+      "index": 2,
+      "title": "第二章 矩阵与线性变换",
+      "summary": "",
+      "topics": [
+        "矩阵乘法",
+        "线性变换"
+      ],
+      "learningObjectives": [
+        {
+          "objectiveId": "goal.course-linear-algebra.c2.1",
+          "statement": "能说明线性变换与变换矩阵的对应关系；矩阵乘法的行乘列规则",
+          "cognitiveLevel": "understand",
+          "sourceReferences": [
+            {
+              "documentId": "doc.1",
+              "locator": "第三章 线性方程组与秩 / 学习目标 · 第45行",
+              "quote": "掌握矩阵乘法的行乘列规则，能说明线性变换与变换矩阵的对应关系。"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [],
+      "difficulty": null,
+      "assessmentRequirements": [],
+      "sourceReferences": []
+    },
+    {
+      "chapterId": "chap.course-linear-algebra.3",
+      "index": 3,
+      "title": "第三章 线性方程组与秩",
+      "summary": "",
+      "topics": [
+        "高斯消元",
+        "主元与秩"
+      ],
+      "learningObjectives": [
+        {
+          "objectiveId": "goal.course-linear-algebra.c3.1",
+          "statement": "能识别「高斯消元」、「主元与秩」的定义与关键特征；结合原文定位说明判定依据",
+          "cognitiveLevel": "understand",
+          "sourceReferences": [
+            {
+              "documentId": "doc.1",
+              "locator": "第三章 线性方程组与秩 / 3.1 高斯消元 · 第34行",
+              "quote": "高斯消元：通过交换、倍乘、倍加三类初等行变换把方程组化为行阶梯形。"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [
+        "已掌握实数运算与代数式化简。",
+        "了解平面直角坐标系中向量的几何表示。"
+      ],
+      "difficulty": null,
+      "assessmentRequirements": [
+        "写出给定向量组的两个不同线性组合。",
+        "判断给定向量组是线性相关还是线性无关，并写出判断依据。",
+        "对给定矩阵执行高斯消元，圈出全部主元并报告矩阵的秩。"
+      ],
+      "sourceReferences": []
+    }
+  ],
+  "topics": [
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t1",
+      "title": "向量及其运算",
+      "chapterId": "chap.course-linear-algebra.1",
+      "cognitiveLevel": "understand",
+      "kind": "procedure",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第一章 向量与线性组合 / 1.1 向量及其运算 · 第9行",
+          "quote": "向量加法：两个向量按对应分量相加，结果仍是同维向量。"
+        },
+        {
+          "documentId": "doc.1",
+          "locator": "第一章 向量与线性组合 / 1.1 向量及其运算 · 第10行",
+          "quote": "数乘向量：一个实数与向量相乘，按分量缩放向量的长度与方向。"
+        },
+        {
+          "documentId": "doc.1",
+          "locator": "第一章 向量与线性组合 / 1.1 向量及其运算 · 第11行",
+          "quote": "线性组合是指若干向量分别乘以系数后相加得到的表达式。"
+        },
+        {
+          "documentId": "doc.1",
+          "locator": "第一章 向量与线性组合 / 1.1 向量及其运算 · 第12行",
+          "quote": "张成空间：由一组向量的全部线性组合构成的集合，称为这组向量的张成空间。"
+        }
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t2",
+      "title": "线性相关性",
+      "chapterId": "chap.course-linear-algebra.1",
+      "cognitiveLevel": "understand",
+      "kind": "relation",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第一章 向量与线性组合 / 1.2 线性相关性 · 第16行",
+          "quote": "线性相关是指存在不全为零的系数，使一组向量的线性组合等于零向量。"
+        },
+        {
+          "documentId": "doc.1",
+          "locator": "第一章 向量与线性组合 / 1.2 线性相关性 · 第17行",
+          "quote": "线性无关：若只有系数全为零时线性组合才等于零向量，则称这组向量线性无关。"
+        }
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t3",
+      "title": "矩阵乘法",
+      "chapterId": "chap.course-linear-algebra.2",
+      "cognitiveLevel": "understand",
+      "kind": "procedure",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第二章 矩阵与线性变换 / 2.1 矩阵乘法 · 第23行",
+          "quote": "矩阵乘法按行乘列规则计算，乘积矩阵的每个元素来自左矩阵行向量与右矩阵列向量的内积。"
+        }
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t4",
+      "title": "线性变换",
+      "chapterId": "chap.course-linear-algebra.2",
+      "cognitiveLevel": "understand",
+      "kind": "process",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第二章 矩阵与线性变换 / 2.2 线性变换 · 第27行",
+          "quote": "线性变换是指保持向量加法与数乘运算的映射。"
+        },
+        {
+          "documentId": "doc.1",
+          "locator": "第二章 矩阵与线性变换 / 2.2 线性变换 · 第28行",
+          "quote": "变换矩阵：一个线性变换在给定基下对应的矩阵，称为该变换的矩阵表示。"
+        }
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t5",
+      "title": "高斯消元",
+      "chapterId": "chap.course-linear-algebra.3",
+      "cognitiveLevel": "understand",
+      "kind": "procedure",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第三章 线性方程组与秩 / 3.1 高斯消元 · 第34行",
+          "quote": "高斯消元：通过交换、倍乘、倍加三类初等行变换把方程组化为行阶梯形。"
+        }
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-linear-algebra.t6",
+      "title": "主元与秩",
+      "chapterId": "chap.course-linear-algebra.3",
+      "cognitiveLevel": "understand",
+      "kind": "concept",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第三章 线性方程组与秩 / 3.2 主元与秩 · 第38行",
+          "quote": "主元：行阶梯形中每一个非零行的首个非零元素。"
+        },
+        {
+          "documentId": "doc.1",
+          "locator": "第三章 线性方程组与秩 / 3.2 主元与秩 · 第39行",
+          "quote": "秩：矩阵中线性无关的行向量个数，等于主元的个数。"
+        }
+      ]
+    }
+  ],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.course-linear-algebra.c1.1",
+      "statement": "能写出给定向量的一个线性组合；线性组合与张成空间的含义",
+      "cognitiveLevel": "remember",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第三章 线性方程组与秩 / 学习目标 · 第43行",
+          "quote": "理解线性组合与张成空间的含义，能写出给定向量的一个线性组合。"
+        }
+      ]
+    },
+    {
+      "objectiveId": "goal.course-linear-algebra.c1.2",
+      "statement": "能区分线性相关与线性无关；并依据定义判断一组向量是否相关",
+      "cognitiveLevel": "analyze",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第三章 线性方程组与秩 / 学习目标 · 第44行",
+          "quote": "能区分线性相关与线性无关，并依据定义判断一组向量是否相关。"
+        }
+      ]
+    },
+    {
+      "objectiveId": "goal.course-linear-algebra.c2.1",
+      "statement": "能说明线性变换与变换矩阵的对应关系；矩阵乘法的行乘列规则",
+      "cognitiveLevel": "understand",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第三章 线性方程组与秩 / 学习目标 · 第45行",
+          "quote": "掌握矩阵乘法的行乘列规则，能说明线性变换与变换矩阵的对应关系。"
+        }
+      ]
+    },
+    {
+      "objectiveId": "goal.course-linear-algebra.c3.1",
+      "statement": "能识别「高斯消元」、「主元与秩」的定义与关键特征；结合原文定位说明判定依据",
+      "cognitiveLevel": "understand",
+      "sourceReferences": [
+        {
+          "documentId": "doc.1",
+          "locator": "第三章 线性方程组与秩 / 3.1 高斯消元 · 第34行",
+          "quote": "高斯消元：通过交换、倍乘、倍加三类初等行变换把方程组化为行阶梯形。"
+        }
+      ]
+    }
+  ],
+  "prerequisites": [
+    "已掌握实数运算与代数式化简。",
+    "了解平面直角坐标系中向量的几何表示。"
+  ],
+  "difficulty": null,
+  "assessmentRequirements": [
+    "写出给定向量组的两个不同线性组合。",
+    "判断给定向量组是线性相关还是线性无关，并写出判断依据。",
+    "对给定矩阵执行高斯消元，圈出全部主元并报告矩阵的秩。"
+  ],
+  "sourceReferences": [],
+  "missingInformation": [
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    }
+  ],
+  "parseMetadata": {
+    "inputMode": "file",
+    "documents": [
+      {
+        "documentId": "doc.1",
+        "path": "G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\b5e4dba3-6d96-46e7-a7bb-e01b3cb62dd0\\linear-algebra.md",
+        "format": "md",
+        "chars": 833,
+        "extraction": "native",
+        "qualityWarning": null
+      }
+    ],
+    "deterministic": true,
+    "llmUsed": false,
+    "llmStatus": "deterministic",
+    "warnings": []
+  }
+}

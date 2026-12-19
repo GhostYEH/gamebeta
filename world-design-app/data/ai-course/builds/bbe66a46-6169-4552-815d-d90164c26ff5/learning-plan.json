@@ -1,0 +1,253 @@
+{
+  "planVersion": 2,
+  "title": "摆长如何影响单摆周期",
+  "subject": "物理学",
+  "subjectArea": "natural-science",
+  "bigIdea": "第1章 主题讲解与应用",
+  "essentialQuestions": [
+    "能识别「单摆周期公式中摆长的位置」、「摆长影响周期的实验探究方法」的定义与关键特征；结合原文定位说明判定依据",
+    "能识别「摆长与周期关系的适用条件」的定义与关键特征；结合原文定位说明判定依据",
+    "「第1章 主题讲解与应用」的核心概念如何理解与应用？"
+  ],
+  "primaryMethodId": "method.workshop-style",
+  "methodRationale": "以讲解与工作坊结合的方式，从原文定义出发组织概念识别与课堂练习。",
+  "difficulty": 3,
+  "learningScope": {
+    "includes": [
+      "第1章 主题讲解与应用",
+      "单摆周期公式中摆长的位置",
+      "摆长影响周期的实验探究方法",
+      "摆长与周期关系的适用条件"
+    ],
+    "excludes": []
+  },
+  "prerequisiteGaps": [],
+  "knowledgePoints": [
+    {
+      "id": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1",
+      "title": "单摆周期公式中摆长的位置",
+      "type": "parameter",
+      "difficulty": 3,
+      "why": "单摆周期公式 T=2π√(L/g) 表明周期与摆长的平方根成正比。摆长 L 指悬点到摆球质心的距离，而非仅绳长。摆长越长，周期越大，且这种关系是非线性的。",
+      "prerequisites": [],
+      "evidence": "学生能在课堂任务中复述「单摆周期公式中摆长的位置」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "单摆周期公式中摆长的位置",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t2",
+          "type": "part-of",
+          "description": "摆长影响周期的实验探究方法 与 单摆周期公式中摆长的位置 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "单摆周期公式 T=2π√(L/g) 表明周期与摆长的平方根成正比。摆长 L 指悬点到摆球质心的距离，而非仅绳长。摆长越长，周期越大，且这种关系是非线性的。"
+      ],
+      "content": {
+        "coreClaim": "单摆周期公式 T=2π√(L/g) 表明周期与摆长的平方根成正比。摆长 L 指悬点到摆球质心的距离，而非仅绳长。摆长越长，周期越大，且这种关系是非线性的。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "单摆周期公式 T=2π√(L/g) 表明周期与摆长的平方根成正比。摆长 L 指悬点到摆球质心的距离，而非仅绳长。摆长越长，周期越大，且这种关系是非线性的。"
+      }
+    },
+    {
+      "id": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t2",
+      "title": "摆长影响周期的实验探究方法",
+      "type": "procedure",
+      "difficulty": 3,
+      "why": "用控制变量法，保持摆球质量和振幅较小不变，改变摆长并测量多次全振动总时间求平均周期。以 T² 为纵轴、L 为横轴作图，若得直线则验证 T²∝L，斜率可求重力加速度。",
+      "prerequisites": [
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1"
+      ],
+      "evidence": "学生能在课堂任务中复述「摆长影响周期的实验探究方法」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "摆长影响周期的实验探究方法",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t3",
+          "type": "part-of",
+          "description": "摆长与周期关系的适用条件 与 摆长影响周期的实验探究方法 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "用控制变量法，保持摆球质量和振幅较小不变，改变摆长并测量多次全振动总时间求平均周期。以 T² 为纵轴、L 为横轴作图，若得直线则验证 T²∝L，斜率可求重力加速度。"
+      ],
+      "content": {
+        "coreClaim": "用控制变量法，保持摆球质量和振幅较小不变，改变摆长并测量多次全振动总时间求平均周期。以 T² 为纵轴、L 为横轴作图，若得直线则验证 T²∝L，斜率可求重力加速度。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "用控制变量法，保持摆球质量和振幅较小不变，改变摆长并测量多次全振动总时间求平均周期。以 T² 为纵轴、L 为横轴作图，若得直线则验证 T²∝L，斜率可求重力加速度。"
+      }
+    },
+    {
+      "id": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t3",
+      "title": "摆长与周期关系的适用条件",
+      "type": "relation",
+      "difficulty": 3,
+      "why": "T=2π√(L/g) 仅在摆角很小（一般小于5°）、忽略空气阻力、摆球视为质点且悬线质量可忽略时成立。摆长过短时测量误差增大，摆长过长则装置不便，需合理选择范围。",
+      "prerequisites": [
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t2"
+      ],
+      "evidence": "学生能在课堂任务中复述「摆长与周期关系的适用条件」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "摆长与周期关系的适用条件",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [],
+      "sourceRefs": [
+        "T=2π√(L/g) 仅在摆角很小（一般小于5°）、忽略空气阻力、摆球视为质点且悬线质量可忽略时成立。摆长过短时测量误差增大，摆长过长则装置不便，需合理选择范围。"
+      ],
+      "content": {
+        "coreClaim": "T=2π√(L/g) 仅在摆角很小（一般小于5°）、忽略空气阻力、摆球视为质点且悬线质量可忽略时成立。摆长过短时测量误差增大，摆长过长则装置不便，需合理选择范围。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "T=2π√(L/g) 仅在摆角很小（一般小于5°）、忽略空气阻力、摆球视为质点且悬线质量可忽略时成立。摆长过短时测量误差增大，摆长过长则装置不便，需合理选择范围。"
+      }
+    }
+  ],
+  "goals": [
+    {
+      "id": "goal.1",
+      "objective": "对照教材原文，识别「单摆周期公式中摆长的位置」、「摆长影响周期的实验探究方法」、「摆长与周期关系的适用条件」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1",
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t2",
+        "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t3"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「单摆周期公式中摆长的位置」、「摆长影响周期的实验探究方法」、「摆长与周期关系的适用条件」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「单摆周期公式中摆长的位置」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.1.m1",
+          "statement": "把「单摆周期公式中摆长的位置」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「单摆周期公式中摆长的位置」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1"
+        },
+        {
+          "id": "goal.1.m2",
+          "statement": "混淆「单摆周期公式中摆长的位置」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「单摆周期公式中摆长的位置」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 单摆周期公式中摆长的位置 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 单摆周期公式中摆长的位置 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.1.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    }
+  ],
+  "lessonFlow": [
+    {
+      "id": "beat.1",
+      "phase": "launch",
+      "minutes": 4,
+      "title": "主题引入",
+      "teacherMove": "呈现课程主题与本章问题，激活已有认识。",
+      "studentMove": "阅读原文段落，写下对核心概念的初步理解。",
+      "artifact": "概念猜测卡",
+      "checkpoint": "能说出本章要解决的核心问题。",
+      "goalIds": [
+        "goal.1"
+      ]
+    },
+    {
+      "id": "beat.2",
+      "phase": "practice",
+      "minutes": 7,
+      "title": "概念识别与练习",
+      "teacherMove": "对照原文定义示范识别要点，组织课堂练习。",
+      "studentMove": "按定义逐项核对知识点并完成练习记录。",
+      "artifact": "课堂练习记录单",
+      "checkpoint": "知识点判定与原文依据一致。",
+      "goalIds": [
+        "goal.1"
+      ]
+    },
+    {
+      "id": "beat.3",
+      "phase": "feedback",
+      "minutes": 4,
+      "title": "反馈核对",
+      "teacherMove": "抽取典型作答，对照原文定义讲评。",
+      "studentMove": "根据反馈修正判断，标注遗漏的限定条件。",
+      "artifact": "订正记录",
+      "checkpoint": "误解点被识别并纠正。",
+      "goalIds": [
+        "goal.1"
+      ]
+    },
+    {
+      "id": "beat.4",
+      "phase": "transfer",
+      "minutes": 5,
+      "title": "迁移应用",
+      "teacherMove": "给出新的同类情境任务。",
+      "studentMove": "独立迁移知识点，说明适用条件与边界。",
+      "artifact": "迁移任务单",
+      "checkpoint": "能在新情境中正确应用知识点。",
+      "goalIds": [
+        "goal.1"
+      ]
+    }
+  ],
+  "timeBudget": {
+    "intro": 4,
+    "practice": 7,
+    "feedback": 4,
+    "transfer": 5
+  },
+  "warnings": [
+    "误解、世界化三件套、证据量规等脚手架字段由确定性适配层补全，需人工复核；事实性内容仅来自输入资料。"
+  ]
+}

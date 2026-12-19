@@ -1,0 +1,213 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save.test.migrate.001",
+    "worldId": "world.photosynthesis-001",
+    "createdAt": "2026-12-06T10:00:00+08:00",
+    "updatedAt": "2026-12-06T04:31:34.553Z",
+    "runtime": "node/v22.23.2",
+    "storeVersion": "1.0",
+    "checksum": "sha256:3c246e5c6de97e28b166d7de345fb97017a9b6f15910c61a3cf8d1dfcefebc49"
+  },
+  "state": {
+    "schemaVersion": "world-state/1.0",
+    "worldId": "world.photosynthesis-001",
+    "worldVersion": "2.0.0",
+    "worldRevision": 2,
+    "stateVersion": "1.0.0",
+    "saveId": "save.test.migrate.001",
+    "createdAt": "2026-12-06T10:00:00+08:00",
+    "updatedAt": "2026-12-06T04:31:34.553Z",
+    "player": {
+      "scene": "region.sunlit-garden",
+      "position": [
+        7,
+        0,
+        9
+      ],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 420
+    },
+    "quests": {
+      "quest.01.light-reaction": {
+        "status": "active",
+        "objectiveStates": {
+          "goal.1": {
+            "status": "active",
+            "progress": 0.5
+          }
+        },
+        "attempts": 1
+      }
+    },
+    "regions": {
+      "region.sunlit-garden": {
+        "unlocked": true,
+        "visited": true,
+        "visitCount": 1
+      }
+    },
+    "activities": {
+      "act.01.photon-sort": {
+        "status": "in-progress",
+        "attempts": 1,
+        "bestScore": 60,
+        "evidenceIds": []
+      }
+    },
+    "assessments": {
+      "assess.photon-sort": {
+        "status": "in-progress",
+        "score": 60,
+        "maxScore": 100,
+        "attempts": 1,
+        "evidenceIds": []
+      }
+    },
+    "evidence": {
+      "ev.photon-sort": {
+        "collected": false,
+        "valid": false
+      }
+    },
+    "flags": {
+      "flag.light-path": true
+    },
+    "learning": {
+      "courseId": "course.biology",
+      "chapterId": "chap.photosynthesis",
+      "objectives": [
+        {
+          "objectiveId": "goal.1",
+          "status": "learning",
+          "mastery": 0.4,
+          "evidenceIds": [],
+          "attempts": 1
+        }
+      ],
+      "knowledgePoints": {
+        "kp.light-reaction": {
+          "knowledgePointId": "kp.light-reaction",
+          "status": "learning",
+          "mastery": 0.5,
+          "attempts": 1,
+          "evidenceIds": []
+        }
+      },
+      "summary": {
+        "objectivesTotal": 1,
+        "objectivesPassed": 0,
+        "knowledgePointsTotal": 1,
+        "knowledgePointsMastered": 0,
+        "overallMastery": 0.4,
+        "timeOnTaskSeconds": 420
+      }
+    },
+    "appliedPatches": [
+      {
+        "patchId": "patch.migration.rev-0-to-2",
+        "revision": 2,
+        "appliedAt": "2026-12-06T04:31:34.553Z"
+      }
+    ]
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.photosynthesis-001",
+      "saveId": "save.test.migrate.001",
+      "courseId": "course.biology",
+      "chapterId": "chap.photosynthesis"
+    },
+    "world": {
+      "worldId": "world.photosynthesis-001",
+      "worldVersion": "2.0.0",
+      "worldRevision": 2,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 2,
+    "createdAt": "2026-12-06T10:00:00+08:00",
+    "updatedAt": "2026-12-06T04:31:34.553Z",
+    "player": {
+      "sceneId": "region.sunlit-garden",
+      "spawnPointId": null,
+      "position": [
+        7,
+        0,
+        9
+      ],
+      "facing": null,
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 420,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.01.light-reaction",
+        "status": "active",
+        "objectives": {
+          "goal.1": false
+        },
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 1
+      }
+    ],
+    "regions": {
+      "region.sunlit-garden": {
+        "unlocked": true,
+        "visited": true,
+        "visitCount": 1
+      }
+    },
+    "activities": {
+      "act.01.photon-sort": {
+        "status": "in-progress",
+        "attempts": 1,
+        "bestScore": 60,
+        "evidenceIds": []
+      }
+    },
+    "assessments": {
+      "assess.photon-sort": {
+        "status": "in-progress",
+        "score": 60,
+        "maxScore": 100,
+        "attempts": 1,
+        "evidenceIds": []
+      }
+    },
+    "evidenceRefs": [],
+    "flags": {
+      "flag.light-path": true
+    },
+    "learningLinks": {
+      "courseId": "course.biology",
+      "chapterId": "chap.photosynthesis",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [
+        "kp.light-reaction"
+      ],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [
+      {
+        "patchId": "patch.migration.rev-0-to-2",
+        "revision": 2,
+        "appliedAt": "2026-12-06T04:31:34.553Z"
+      }
+    ],
+    "stats": {
+      "playTimeSeconds": 420,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-06T04:31:34.553Z"
+    }
+  }
+}

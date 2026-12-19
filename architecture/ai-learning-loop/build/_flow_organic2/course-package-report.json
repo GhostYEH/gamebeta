@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "issues": [],
+  "warnings": [],
+  "counts": {
+    "steps": 7,
+    "kinds": 7,
+    "activities": 2,
+    "objectives": 4,
+    "formulas": 0
+  }
+}

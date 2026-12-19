@@ -1,0 +1,84 @@
+{
+  "templateId": "tpl.historic",
+  "worldId": "world.template.historic",
+  "chapterId": "chap.historic.base",
+  "courseId": "course.historic",
+  "knowledgeSource": "world-design-app/data/learning-design-tests/newton-laws/design.json",
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.historic.a",
+      "regionId": "region.historic.archive-quarter",
+      "interactableId": "int.historic.slot.slot-a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "obj.act.historic.slot-a",
+      "assessmentId": "assess.obj-act-historic-slot-a",
+      "evidenceId": "ev.obj-act-historic-slot-a",
+      "knowledgePointIds": [
+        "kp.force-motion-relation"
+      ],
+      "sourceKpIds": [
+        "kp.force-motion-relation"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.historic.b",
+      "regionId": "region.historic.council-quarter",
+      "interactableId": "int.historic.slot.slot-b",
+      "activityId": "act.historic.slot-b",
+      "objectiveId": "obj.act.historic.slot-b",
+      "assessmentId": "assess.obj-act-historic-slot-b",
+      "evidenceId": "ev.obj-act-historic-slot-b",
+      "knowledgePointIds": [
+        "kp.net-force-fbd"
+      ],
+      "sourceKpIds": [
+        "kp.net-force-fbd"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.historic.c",
+      "regionId": "region.historic.market-lane",
+      "interactableId": "int.historic.slot.slot-c",
+      "activityId": "act.historic.slot-c",
+      "objectiveId": "obj.act.historic.slot-c",
+      "assessmentId": "assess.obj-act-historic-slot-c",
+      "evidenceId": "ev.obj-act-historic-slot-c",
+      "knowledgePointIds": [
+        "kp.newton-second-law"
+      ],
+      "sourceKpIds": [
+        "kp.newton-second-law"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.historic.climax",
+      "regionId": "region.historic.old-tower",
+      "interactableId": "int.historic.slot.slot-climax",
+      "activityId": "act.historic.slot-climax",
+      "objectiveId": "obj.act.historic.slot-climax",
+      "assessmentId": "assess.obj-act-historic-slot-climax",
+      "evidenceId": "ev.obj-act-historic-slot-climax",
+      "knowledgePointIds": [
+        "kp.interaction-pairs",
+        "kp.third-law",
+        "kp.system-modeling"
+      ],
+      "sourceKpIds": [
+        "kp.interaction-pairs",
+        "kp.third-law",
+        "kp.system-modeling"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 4,
+    "assessments": 4,
+    "coverage": 6,
+    "objectivesGenerated": 6
+  }
+}

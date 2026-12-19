@@ -1,0 +1,65 @@
+[
+  {
+    "id": "director",
+    "label": "课程导演",
+    "status": "done",
+    "attempts": 1,
+    "ms": 1582
+  },
+  {
+    "id": "teacher",
+    "label": "主讲教师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 7370
+  },
+  {
+    "id": "visual",
+    "label": "演示设计师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 3083
+  },
+  {
+    "id": "check",
+    "label": "随堂测验员",
+    "status": "done",
+    "attempts": 1,
+    "ms": 1687
+  },
+  {
+    "id": "game",
+    "label": "游戏设计师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 5715
+  },
+  {
+    "id": "stations",
+    "label": "地图任务设计师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 3704
+  },
+  {
+    "id": "lab",
+    "label": "探究设计师",
+    "status": "done",
+    "attempts": 2,
+    "ms": 3892
+  },
+  {
+    "id": "coach",
+    "label": "迁移教练",
+    "status": "done",
+    "attempts": 1,
+    "ms": 3202
+  },
+  {
+    "id": "review",
+    "label": "课堂审校员",
+    "status": "done",
+    "attempts": 1,
+    "ms": 1780
+  }
+]

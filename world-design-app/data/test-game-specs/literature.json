@@ -1,0 +1,222 @@
+{
+  "specVersion": "0.1",
+  "islandId": "island.mansion",
+  "title": "黛玉入府礼制图",
+  "durationMinutes": 4,
+  "audience": "k12-senior",
+  "language": "zh-CN",
+  "learningObjectives": [
+    "玩家能在简化平面图上区分宁荣二府与荣国府外院、内院，并说明前五回只呈现局部府第格局。",
+    "玩家能按黛玉访客身份复述关键站点，说明这条路线不是普通参观，而是礼制秩序的展开。",
+    "玩家能用门的选择、换乘、垂花门或座次中的一处证据，推断人物身份、亲疏关系与内外边界。",
+    "玩家能识别无法确定的位置或过度推断，并用文本证据修正自己的空间判断。"
+  ],
+  "knowledgePointIds": [
+    "kp.space.ningronglayout",
+    "kp.space.daiyuroute",
+    "kp.space.thresholdpower"
+  ],
+  "coreLoop": {
+    "verb": "route",
+    "goal": "沿黛玉初入荣国府的可判错路线，踩下府门、门槛与院落站点，拼出一张能解释尊卑亲疏的礼制地图。",
+    "success": "关键门第、内外院边界和院落站点分别亮起并连成一张可复述的局部礼制图；玩家证明自己能用门的选择、换乘、垂花门和座次证据解释访客身份、亲疏关系与内外秩序。",
+    "failure": "若跳过门槛、按平面远近抄近路或混淆宁荣二府，错站会变暗，门第轮廓错位，世界提示核对文本中的门的选择、内外院边界与“先尊长、再分房长辈”的礼制线索；玩家需退回最近一处变暗的边界重新判断。",
+    "retry": "重试时保留已验证的宁荣参照和文本证据标记；清除错误连线、越界站点和不当座次判断，从最近一次失效的门槛或院落边界前重新前进。"
+  },
+  "scene": {
+    "grammar": "district",
+    "biome": "historical",
+    "camera": "斜俯视，岛屿全貌可见",
+    "palette": [
+      "#2f4f5b",
+      "#a8322d",
+      "#d7a44b",
+      "#e6d8b8",
+      "#3b2b2b"
+    ],
+    "materials": [
+      "主结构材质：石青灰砖与深木梁架的程序化块面，形成沉稳的府第骨架",
+      "强调材质：朱红门扇与暖金包边的发光描线，标示正门、座次与关键路径",
+      "危险/边界材质：半透明宣纸屏与冷灰门槛线，提示内外、尊卑和不可越界处"
+    ],
+    "beats": 6,
+    "props": [
+      "宁国府临街牌楼",
+      "荣国府正门与西角门",
+      "角门内换乘处",
+      "垂花门",
+      "贾母院正厅",
+      "贾政院落与荣禧堂"
+    ],
+    "ambientEntities": [
+      {
+        "id": "ent.daiyu.routecard",
+        "label": "黛玉访客路线卡",
+        "role": "ui-anchor"
+      },
+      {
+        "id": "ent.chuantang.aisle",
+        "label": "穿堂与甬路",
+        "role": "terrain"
+      },
+      {
+        "id": "ent.seating.lamps",
+        "label": "座次灯阵",
+        "role": "light"
+      },
+      {
+        "id": "ent.jiashe.court",
+        "label": "贾赦院落",
+        "role": "landmark"
+      },
+      {
+        "id": "ent.screen.notice",
+        "label": "屏风与通报牌",
+        "role": "prop"
+      },
+      {
+        "id": "ent.daiyu.visitor",
+        "label": "黛玉访客影",
+        "role": "npc"
+      }
+    ]
+  },
+  "entities": [
+    {
+      "id": "ent.ningguo.front",
+      "label": "宁国府临街牌楼",
+      "role": "landmark",
+      "interaction": "highlight"
+    },
+    {
+      "id": "ent.rongguo.gates",
+      "label": "荣国府正门与西角门",
+      "role": "gate",
+      "interaction": "compare"
+    },
+    {
+      "id": "ent.litter.transfer",
+      "label": "角门内换乘处",
+      "role": "boundary",
+      "interaction": "inspect"
+    },
+    {
+      "id": "ent.chuihua.gate",
+      "label": "垂花门",
+      "role": "gate",
+      "interaction": "measure"
+    },
+    {
+      "id": "ent.jiamu.court",
+      "label": "贾母院正厅",
+      "role": "landmark",
+      "interaction": "observe"
+    },
+    {
+      "id": "ent.jiazheng.court",
+      "label": "贾政院落与荣禧堂",
+      "role": "landmark",
+      "interaction": "inspect"
+    }
+  ],
+  "assessment": {
+    "id": "as.route.retell",
+    "type": "performance-task",
+    "prompt": "按黛玉入府顺序复述西边角门、轿夫换乘处、垂花门、穿堂、贾母院与长辈院落等关键站点，并选一处空间细节解释礼法规矩或人物地位。",
+    "successCriteria": [
+      "关键站点顺序与文本相符",
+      "能说明一处空间细节如何表现尊卑、亲疏或内外",
+      "不把路线说成单纯参观路线"
+    ],
+    "feedback": {
+      "success": "关键门第、内外院边界和院落站点分别亮起并连成一张可复述的局部礼制图；玩家证明自己能用门的选择、换乘、垂花门和座次证据解释访客身份、亲疏关系与内外秩序。",
+      "failure": "若跳过门槛、按平面远近抄近路或混淆宁荣二府，错站会变暗，门第轮廓错位，世界提示核对文本中的门的选择、内外院边界与“先尊长、再分房长辈”的礼制线索；玩家需退回最近一处变暗的边界重新判断。"
+    },
+    "gate": true
+  },
+  "telemetry": [
+    "attempts",
+    "route-step",
+    "wrong-node",
+    "completion-time"
+  ],
+  "rustCore": {
+    "module": "world_core",
+    "tickHz": 30,
+    "entry": "world_core.wasm"
+  },
+  "accessibility": {
+    "keyboard": true,
+    "colorContrast": true,
+    "reducedMotion": false,
+    "textAlternatives": true
+  },
+  "mechanic": {
+    "type": "route",
+    "instruction": "每经过一处门、界或院落，先判断它改变的是空间分区、访客身份还是可见尊长；只有当前地点的文本证据能解释下一步为何发生，才可前进。不要按地图远近取捷径，也不要把尚未成为前五回空间主体的园林空间当作府内节点。",
+    "nodes": [
+      {
+        "entityId": "ent.ningguo.front",
+        "position": [
+          -5.4,
+          0,
+          1.7
+        ],
+        "color": "#d7a44b"
+      },
+      {
+        "entityId": "ent.rongguo.gates",
+        "position": [
+          -3.24,
+          0,
+          -1.5
+        ],
+        "color": "#e6d8b8"
+      },
+      {
+        "entityId": "ent.litter.transfer",
+        "position": [
+          -1.08,
+          0,
+          1.7
+        ],
+        "color": "#d7a44b"
+      },
+      {
+        "entityId": "ent.chuihua.gate",
+        "position": [
+          1.08,
+          0,
+          -1.5
+        ],
+        "color": "#e6d8b8"
+      },
+      {
+        "entityId": "ent.jiamu.court",
+        "position": [
+          3.24,
+          0,
+          1.7
+        ],
+        "color": "#d7a44b"
+      },
+      {
+        "entityId": "ent.jiazheng.court",
+        "position": [
+          5.4,
+          0,
+          -1.5
+        ],
+        "color": "#e6d8b8"
+      }
+    ],
+    "correctOrder": [
+      "ent.ningguo.front",
+      "ent.rongguo.gates",
+      "ent.litter.transfer",
+      "ent.chuihua.gate",
+      "ent.jiamu.court",
+      "ent.jiazheng.court"
+    ]
+  }
+}

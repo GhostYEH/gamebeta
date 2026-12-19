@@ -1,0 +1,182 @@
+[
+ {
+  "id": "Wood051",
+  "label": "暖木地板",
+  "tags": [
+   "wood",
+   "floor",
+   "warm"
+  ],
+  "resolution": "1024x1024",
+  "maps": {
+   "color": "Wood051_1K-JPG_Color.jpg",
+   "roughness": "Wood051_1K-JPG_Roughness.jpg",
+   "normalGL": "Wood051_1K-JPG_NormalGL.jpg"
+  },
+  "swatch": "swatch.jpg",
+  "source": "https://ambientcg.com/view?id=Wood051",
+  "license": "CC0-1.0",
+  "author": "ambientCG (Lennart Demes)",
+  "sha256": {
+   "color": "f3c6c5456457e8d05c1fee4d2f186f41d0aea2b8a06859b69ce2934e11aa8798",
+   "roughness": "b5736b940d721b49922cb14eebd52fd34f134b7ef99331ecf28565ce40358098",
+   "normalGL": "9078dc50c43b55831ae322460fc96b62df68c7a148400bd7755ab2788fec1708"
+  },
+  "bytes": {
+   "color": 871537,
+   "roughness": 680793,
+   "normalGL": 1583401
+  },
+  "labelEn": "Warm Wood"
+ },
+ {
+  "id": "MetalPlates006",
+  "label": "花纹金属板",
+  "tags": [
+   "metal",
+   "industrial",
+   "plate"
+  ],
+  "resolution": "1024x1024",
+  "maps": {
+   "color": "MetalPlates006_1K-JPG_Color.jpg",
+   "roughness": "MetalPlates006_1K-JPG_Roughness.jpg",
+   "normalGL": "MetalPlates006_1K-JPG_NormalGL.jpg"
+  },
+  "swatch": "swatch.jpg",
+  "source": "https://ambientcg.com/view?id=MetalPlates006",
+  "license": "CC0-1.0",
+  "author": "ambientCG (Lennart Demes)",
+  "sha256": {
+   "color": "08478c9e8ae9fe42c9f1378fd5259f4839cd31788a4716a523853324ef40e714",
+   "roughness": "032a9011dd812b2b2bf653b9b2d173d7474c7ffe021a2e127c2e14d204b56abb",
+   "normalGL": "1e1f2e483b70e0f54f0816b47bcc1a1e137d73abf9a82e0aeabad996acb9cf5c"
+  },
+  "bytes": {
+   "color": 587858,
+   "roughness": 484105,
+   "normalGL": 1215357
+  },
+  "labelEn": "Patterned Metal"
+ },
+ {
+  "id": "Concrete034",
+  "label": "细砂混凝土",
+  "tags": [
+   "concrete",
+   "wall",
+   "neutral"
+  ],
+  "resolution": "1024x1024",
+  "maps": {
+   "color": "Concrete034_1K-JPG_Color.jpg",
+   "roughness": "Concrete034_1K-JPG_Roughness.jpg",
+   "normalGL": "Concrete034_1K-JPG_NormalGL.jpg"
+  },
+  "swatch": "swatch.jpg",
+  "source": "https://ambientcg.com/view?id=Concrete034",
+  "license": "CC0-1.0",
+  "author": "ambientCG (Lennart Demes)",
+  "sha256": {
+   "color": "8ceb9186d990b31fce785e06fdc6974c160f1d27c43f6160266f164deba713aa",
+   "roughness": "a4a9e39857a19afd23a778e5abf44fcdf6bd7f93918f1cf6878b41933e553511",
+   "normalGL": "e509eb9dfa978e780fbebfd2acacc2ce158b5b7ced722ddc0759039dd51e18ca"
+  },
+  "bytes": {
+   "color": 269501,
+   "roughness": 217708,
+   "normalGL": 821681
+  },
+  "labelEn": "Fine Concrete"
+ },
+ {
+  "id": "PavingStones070",
+  "label": "石板铺地",
+  "tags": [
+   "stone",
+   "floor",
+   "outdoor"
+  ],
+  "resolution": "1024x1024",
+  "maps": {
+   "color": "PavingStones070_1K-JPG_Color.jpg",
+   "roughness": "PavingStones070_1K-JPG_Roughness.jpg",
+   "normalGL": "PavingStones070_1K-JPG_NormalGL.jpg"
+  },
+  "swatch": "swatch.jpg",
+  "source": "https://ambientcg.com/view?id=PavingStones070",
+  "license": "CC0-1.0",
+  "author": "ambientCG (Lennart Demes)",
+  "sha256": {
+   "color": "4dd55b7eaf648810c88f3c3ea96028bb9c99b3c448b3800416f9f2af1a84a57d",
+   "roughness": "1a974eeeb2419985da74ae53b0ae1706d7ad0220ab52cee2e2ae00f1f32affc7",
+   "normalGL": "7ee144389951d74b5f8bf0a31d712382b662bf161c29644392465d069ff57912"
+  },
+  "bytes": {
+   "color": 1758823,
+   "roughness": 566776,
+   "normalGL": 2096361
+  },
+  "labelEn": "Stone Pavement"
+ },
+ {
+  "id": "Fabric087",
+  "label": "织物软包",
+  "tags": [
+   "fabric",
+   "soft",
+   "upholstery"
+  ],
+  "resolution": "1024x1024",
+  "maps": {
+   "color": "Fabric087_1K-JPG_Color.jpg",
+   "roughness": "Fabric087_1K-JPG_Roughness.jpg",
+   "normalGL": "Fabric087_1K-JPG_NormalGL.jpg"
+  },
+  "swatch": "swatch.jpg",
+  "source": "https://ambientcg.com/view?id=Fabric087",
+  "license": "CC0-1.0",
+  "author": "ambientCG (Lennart Demes)",
+  "sha256": {
+   "color": "a46d1722bdad71b1664f78f61fdb76d778316179f701c713cb70e89e72ab354f",
+   "roughness": "c65e33545c04e738aba205ef392ee41bee3b6ad6b8d01a4ea963d6d9f4ba68b4",
+   "normalGL": "92f6b5b5af4033d19afc5396e878b323fa5ba39ed410475e40c993007900421b"
+  },
+  "bytes": {
+   "color": 1443273,
+   "roughness": 761656,
+   "normalGL": 2151032
+  },
+  "labelEn": "Woven Fabric"
+ },
+ {
+  "id": "Tiles074",
+  "label": "陶土面砖",
+  "tags": [
+   "tile",
+   "wall",
+   "terracotta"
+  ],
+  "resolution": "1024x1024",
+  "maps": {
+   "color": "Tiles074_1K-JPG_Color.jpg",
+   "roughness": "Tiles074_1K-JPG_Roughness.jpg",
+   "normalGL": "Tiles074_1K-JPG_NormalGL.jpg"
+  },
+  "swatch": "swatch.jpg",
+  "source": "https://ambientcg.com/view?id=Tiles074",
+  "license": "CC0-1.0",
+  "author": "ambientCG (Lennart Demes)",
+  "sha256": {
+   "color": "cd7011b8c21e0ef4b8ee979ea2ff1a89c5b07b19f570a6dfc5ad26b3bca24857",
+   "roughness": "8995bd151ebd2a5cc767eb2ca848b9c446b9d47510a0685e5fe7e2226e52e22a",
+   "normalGL": "4d0de18fa8802fefc8d7335c5af264d6b932bf34f2be96d38e99f9573b018399"
+  },
+  "bytes": {
+   "color": 1152913,
+   "roughness": 463120,
+   "normalGL": 227039
+  },
+  "labelEn": "Terracotta Tiles"
+ }
+]

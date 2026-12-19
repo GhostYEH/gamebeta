@@ -1,0 +1,84 @@
+{
+  "templateId": "tpl.nature",
+  "worldId": "world.template.nature",
+  "chapterId": "chap.nature.base",
+  "courseId": "course.nature",
+  "knowledgeSource": "world-design-app/data/learning-design-tests/newton-laws/design.json",
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.nature.a",
+      "regionId": "region.nature.field-station",
+      "interactableId": "int.nature.slot.slot-a",
+      "activityId": "act.nature.slot-a",
+      "objectiveId": "obj.act.nature.slot-a",
+      "assessmentId": "assess.obj-act-nature-slot-a",
+      "evidenceId": "ev.obj-act-nature-slot-a",
+      "knowledgePointIds": [
+        "kp.force-motion-relation"
+      ],
+      "sourceKpIds": [
+        "kp.force-motion-relation"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.nature.b",
+      "regionId": "region.nature.eco-lab",
+      "interactableId": "int.nature.slot.slot-b",
+      "activityId": "act.nature.slot-b",
+      "objectiveId": "obj.act.nature.slot-b",
+      "assessmentId": "assess.obj-act-nature-slot-b",
+      "evidenceId": "ev.obj-act-nature-slot-b",
+      "knowledgePointIds": [
+        "kp.net-force-fbd"
+      ],
+      "sourceKpIds": [
+        "kp.net-force-fbd"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.nature.c",
+      "regionId": "region.nature.wetland",
+      "interactableId": "int.nature.slot.slot-c",
+      "activityId": "act.nature.slot-c",
+      "objectiveId": "obj.act.nature.slot-c",
+      "assessmentId": "assess.obj-act-nature-slot-c",
+      "evidenceId": "ev.obj-act-nature-slot-c",
+      "knowledgePointIds": [
+        "kp.newton-second-law"
+      ],
+      "sourceKpIds": [
+        "kp.newton-second-law"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.nature.climax",
+      "regionId": "region.nature.ridge-tower",
+      "interactableId": "int.nature.slot.slot-climax",
+      "activityId": "act.nature.slot-climax",
+      "objectiveId": "obj.act.nature.slot-climax",
+      "assessmentId": "assess.obj-act-nature-slot-climax",
+      "evidenceId": "ev.obj-act-nature-slot-climax",
+      "knowledgePointIds": [
+        "kp.interaction-pairs",
+        "kp.third-law",
+        "kp.system-modeling"
+      ],
+      "sourceKpIds": [
+        "kp.interaction-pairs",
+        "kp.third-law",
+        "kp.system-modeling"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 4,
+    "assessments": 4,
+    "coverage": 6,
+    "objectivesGenerated": 6
+  }
+}

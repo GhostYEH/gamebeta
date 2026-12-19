@@ -1,0 +1,2015 @@
+{
+  "schemaVersion": "1.0.0",
+  "chapterId": "matrix.linear-transforms",
+  "meta": {
+    "title": "矩阵与线性变换",
+    "subtitle": "从空间直觉到特征结构",
+    "subjectArea": "mathematics",
+    "discipline": "线性代数",
+    "audience": {
+      "level": "undergraduate",
+      "priorKnowledge": [
+        "向量加法与数乘",
+        "平面直角坐标系",
+        "二元一次方程组"
+      ],
+      "context": "大学一年级线性代数，90 分钟课后沉浸式复习"
+    },
+    "language": "zh-CN",
+    "estimatedMinutes": 90,
+    "difficulty": 3,
+    "version": "1.0.0",
+    "status": "approved",
+    "createdAt": "2026-12-04T09:00:00Z",
+    "updatedAt": "2026-12-05T02:00:00Z"
+  },
+  "goals": {
+    "enduringUnderstandings": [
+      "矩阵不是数字表格，而是对空间的一次线性改造。",
+      "行列式衡量的是面积或体积的带符号缩放倍数。",
+      "可逆、秩、零空间、特征值，是同一件事从不同侧面的描述。"
+    ],
+    "essentialQuestions": [
+      "一个矩阵把单位正方形变成了什么形状？",
+      "为什么行列式为零会让变换不可逆？",
+      "什么样的向量在变换后方向不变？"
+    ],
+    "transferTargets": [
+      {
+        "id": "matrix.transfer.graphics",
+        "statement": "能把 3D 图形学中的模型矩阵解释为旋转、缩放、平移的组合。",
+        "distance": "mid",
+        "evidence": "在图形学场景中选出正确的变换矩阵并解释其几何效果。"
+      },
+      {
+        "id": "matrix.transfer.data",
+        "statement": "能用秩和零空间判断线性方程组解的结构。",
+        "distance": "near",
+        "evidence": "给定方程组，判断无解、唯一解或无穷多解并说明理由。"
+      }
+    ],
+    "learningObjectives": [
+      {
+        "id": "matrix.obj.represent",
+        "statement": "能把 2×2 矩阵与它对单位正方形的变换对应起来。",
+        "bloom": "apply",
+        "transferDistance": "near",
+        "knowledgePointIds": [
+          "matrix.kp.vector-space",
+          "matrix.kp.linear-map",
+          "matrix.kp.matrix-representation"
+        ],
+        "evidenceIds": [
+          "matrix.ev.represent"
+        ]
+      },
+      {
+        "id": "matrix.obj.determinant",
+        "statement": "能计算行列式并解释其面积含义。",
+        "bloom": "apply",
+        "transferDistance": "near",
+        "knowledgePointIds": [
+          "matrix.kp.determinant"
+        ],
+        "evidenceIds": [
+          "matrix.ev.determinant"
+        ]
+      },
+      {
+        "id": "matrix.obj.inverse",
+        "statement": "能判断可逆性并求 2×2 逆矩阵。",
+        "bloom": "apply",
+        "transferDistance": "near",
+        "knowledgePointIds": [
+          "matrix.kp.inverse"
+        ],
+        "evidenceIds": [
+          "matrix.ev.inverse"
+        ]
+      },
+      {
+        "id": "matrix.obj.rank",
+        "statement": "能用秩和零空间判断线性方程组解的结构。",
+        "bloom": "analyze",
+        "transferDistance": "mid",
+        "knowledgePointIds": [
+          "matrix.kp.rank",
+          "matrix.kp.null-space"
+        ],
+        "evidenceIds": [
+          "matrix.ev.rank",
+          "matrix.ev.null"
+        ]
+      },
+      {
+        "id": "matrix.obj.eigen",
+        "statement": "能求特征值并解释特征向量的几何意义。",
+        "bloom": "analyze",
+        "transferDistance": "mid",
+        "knowledgePointIds": [
+          "matrix.kp.eigen"
+        ],
+        "evidenceIds": [
+          "matrix.ev.eigen"
+        ]
+      },
+      {
+        "id": "matrix.obj.transfer",
+        "statement": "能把矩阵变换迁移到图形学或方程组场景。",
+        "bloom": "analyze",
+        "transferDistance": "far",
+        "knowledgePointIds": [
+          "matrix.kp.matrix-representation",
+          "matrix.kp.determinant",
+          "matrix.kp.rank",
+          "matrix.kp.eigen"
+        ],
+        "evidenceIds": [
+          "matrix.ev.transfer"
+        ]
+      }
+    ]
+  },
+  "knowledge": {
+    "points": [
+      {
+        "id": "matrix.kp.vector-space",
+        "title": "向量、基与坐标",
+        "type": "structure",
+        "bloom": "understand",
+        "difficulty": 2,
+        "importance": "core",
+        "thresholdConcept": false,
+        "estimatedMinutes": 8,
+        "prerequisites": [],
+        "misconceptions": [
+          {
+            "id": "matrix.mis.vector-is-point",
+            "statement": "向量就是一个点。",
+            "correction": "向量是有方向和大小的量，坐标只是它在某组基下的表示。",
+            "diagnosticPrompt": "同一个向量在两组不同基下的坐标相同吗？"
+          }
+        ],
+        "evidence": [
+          {
+            "id": "matrix.ev.vector",
+            "type": "explain",
+            "prompt": "用自己的话说明“基”的作用。",
+            "successCriteria": [
+              "能说出基是坐标系的参照",
+              "能举例说明换基后坐标变化"
+            ]
+          }
+        ],
+        "realWorldAnchors": [
+          "地图上的东南西北",
+          "游戏角色的局部坐标与世界坐标"
+        ],
+        "representation": "spatial",
+        "worldAffordance": {
+          "spatializable": true,
+          "preferredGrammar": "laboratory",
+          "interactionPrimitives": [
+            "observe",
+            "inspect",
+            "measure"
+          ],
+          "rationale": "基向量可以直接做成可拖拽的箭头，坐标随之变化。"
+        }
+      },
+      {
+        "id": "matrix.kp.linear-map",
+        "title": "线性映射的两条性质",
+        "type": "structure",
+        "bloom": "understand",
+        "difficulty": 3,
+        "importance": "core",
+        "thresholdConcept": true,
+        "estimatedMinutes": 10,
+        "prerequisites": [
+          "matrix.kp.vector-space"
+        ],
+        "misconceptions": [
+          {
+            "id": "matrix.mis.matrix-is-numbers",
+            "statement": "矩阵只是一张数字表格。",
+            "correction": "矩阵是线性映射在给定基下的表示。",
+            "diagnosticPrompt": "为什么一个 2×2 矩阵就能确定整个平面上所有点的去向？"
+          }
+        ],
+        "evidence": [
+          {
+            "id": "matrix.ev.linear-map",
+            "type": "explain",
+            "prompt": "用自己的话解释线性映射必须满足哪两条性质。",
+            "successCriteria": [
+              "加法保持",
+              "数乘保持"
+            ]
+          }
+        ],
+        "realWorldAnchors": [
+          "图像旋转",
+          "声音均衡器的频段缩放"
+        ],
+        "representation": "spatial",
+        "worldAffordance": {
+          "spatializable": true,
+          "preferredGrammar": "laboratory",
+          "interactionPrimitives": [
+            "set-parameter",
+            "trace",
+            "predict"
+          ],
+          "rationale": "拖动一个点，观察它和它的像是否保持加法与数乘关系。"
+        }
+      },
+      {
+        "id": "matrix.kp.matrix-representation",
+        "title": "矩阵的列就是基向量的新位置",
+        "type": "relation",
+        "bloom": "apply",
+        "difficulty": 3,
+        "importance": "core",
+        "thresholdConcept": true,
+        "estimatedMinutes": 12,
+        "prerequisites": [
+          "matrix.kp.linear-map"
+        ],
+        "misconceptions": [
+          {
+            "id": "matrix.mis.multiply-order",
+            "statement": "矩阵乘法可以随意交换顺序。",
+            "correction": "矩阵乘法对应变换的复合，顺序一般不能交换。",
+            "diagnosticPrompt": "先旋转再缩放，和先缩放再旋转，结果一样吗？"
+          }
+        ],
+        "evidence": [
+          {
+            "id": "matrix.ev.represent",
+            "type": "build",
+            "prompt": "给定一个 2×2 矩阵，拖拽单位正方形的四个顶点，画出变换后的图形。",
+            "successCriteria": [
+              "四个顶点位置正确",
+              "能说出两个基向量去了哪里"
+            ]
+          }
+        ],
+        "realWorldAnchors": [
+          "CSS transform 矩阵",
+          "机器人关节变换"
+        ],
+        "representation": "spatial",
+        "worldAffordance": {
+          "spatializable": true,
+          "preferredGrammar": "laboratory",
+          "interactionPrimitives": [
+            "build",
+            "set-parameter",
+            "compare"
+          ],
+          "rationale": "把矩阵的列直接画成两个箭头，学习者拖着正方形看变形。"
+        }
+      },
+      {
+        "id": "matrix.kp.determinant",
+        "title": "行列式：面积缩放与方向翻转",
+        "type": "parameter",
+        "bloom": "apply",
+        "difficulty": 3,
+        "importance": "core",
+        "thresholdConcept": true,
+        "estimatedMinutes": 12,
+        "prerequisites": [
+          "matrix.kp.matrix-representation"
+        ],
+        "misconceptions": [
+          {
+            "id": "matrix.mis.det-is-sum",
+            "statement": "行列式等于矩阵所有元素之和。",
+            "correction": "行列式是面积或体积的带符号缩放倍数。",
+            "diagnosticPrompt": "计算 [[2,0],[0,3]] 的行列式，并说明单位正方形面积变成多少。"
+          },
+          {
+            "id": "matrix.mis.det-negative-area",
+            "statement": "行列式为负说明面积是负的。",
+            "correction": "负号表示方向翻转，面积取绝对值。",
+            "diagnosticPrompt": "一个行列式为 -4 的变换，单位正方形面积变成多少？朝向如何变化？"
+          }
+        ],
+        "evidence": [
+          {
+            "id": "matrix.ev.determinant",
+            "type": "solve",
+            "prompt": "计算 det([[2,1],[0,3]]) 并说明面积倍率。",
+            "successCriteria": [
+              "数值正确",
+              "面积解释正确"
+            ]
+          }
+        ],
+        "realWorldAnchors": [
+          "图像缩放倍率",
+          "坐标变换的雅可比行列式"
+        ],
+        "representation": "quantitative",
+        "worldAffordance": {
+          "spatializable": true,
+          "preferredGrammar": "laboratory",
+          "interactionPrimitives": [
+            "measure",
+            "set-parameter",
+            "predict"
+          ],
+          "rationale": "地面铺面积网格，学习者拉动变换手柄，直接读出面积倍率。"
+        }
+      },
+      {
+        "id": "matrix.kp.inverse",
+        "title": "逆矩阵与可逆性",
+        "type": "relation",
+        "bloom": "apply",
+        "difficulty": 4,
+        "importance": "core",
+        "thresholdConcept": true,
+        "estimatedMinutes": 10,
+        "prerequisites": [
+          "matrix.kp.determinant"
+        ],
+        "misconceptions": [
+          {
+            "id": "matrix.mis.inverse-always",
+            "statement": "每个矩阵都有逆矩阵。",
+            "correction": "行列式为 0 的矩阵不可逆，它把空间压扁了。",
+            "diagnosticPrompt": "[[1,2],[2,4]] 有逆矩阵吗？为什么？"
+          }
+        ],
+        "evidence": [
+          {
+            "id": "matrix.ev.inverse",
+            "type": "solve",
+            "prompt": "求 [[2,0],[0,3]] 的逆，并验证乘积为单位阵。",
+            "successCriteria": [
+              "逆矩阵正确",
+              "验证乘积为单位阵"
+            ]
+          }
+        ],
+        "realWorldAnchors": [
+          "解密：加密变换的逆",
+          "图形学中的逆变换"
+        ],
+        "representation": "procedural",
+        "worldAffordance": {
+          "spatializable": true,
+          "preferredGrammar": "laboratory",
+          "interactionPrimitives": [
+            "assemble",
+            "connect",
+            "quiz-gate"
+          ],
+          "rationale": "逆变换是实验室里的‘倒带机’工位，学习者把变换后的形状装回去。"
+        }
+      },
+      {
+        "id": "matrix.kp.rank",
+        "title": "秩：变换后剩下的维数",
+        "type": "relation",
+        "bloom": "analyze",
+        "difficulty": 4,
+        "importance": "core",
+        "thresholdConcept": true,
+        "estimatedMinutes": 12,
+        "prerequisites": [
+          "matrix.kp.matrix-representation"
+        ],
+        "misconceptions": [
+          {
+            "id": "matrix.mis.rank-is-size",
+            "statement": "秩等于矩阵的行数。",
+            "correction": "秩是线性无关的行或列的最大数目，可能小于行数。",
+            "diagnosticPrompt": "一个 3×3 矩阵的秩可能是 2 吗？举一个例子。"
+          }
+        ],
+        "evidence": [
+          {
+            "id": "matrix.ev.rank",
+            "type": "explain",
+            "prompt": "解释为什么 3×3 矩阵的秩最多为 3，并举例秩为 2 的情形。",
+            "successCriteria": [
+              "定义正确",
+              "例子正确"
+            ]
+          }
+        ],
+        "realWorldAnchors": [
+          "数据压缩：低秩近似",
+          "推荐系统中的隐因子"
+        ],
+        "representation": "spatial",
+        "worldAffordance": {
+          "spatializable": true,
+          "preferredGrammar": "laboratory",
+          "interactionPrimitives": [
+            "compare",
+            "sort",
+            "trace"
+          ],
+          "rationale": "用一面‘维度悬崖’表示被压掉的维度，掉下去就少一维。"
+        }
+      },
+      {
+        "id": "matrix.kp.null-space",
+        "title": "零空间：被压成零的方向",
+        "type": "structure",
+        "bloom": "analyze",
+        "difficulty": 4,
+        "importance": "supporting",
+        "thresholdConcept": true,
+        "estimatedMinutes": 10,
+        "prerequisites": [
+          "matrix.kp.rank"
+        ],
+        "misconceptions": [
+          {
+            "id": "matrix.mis.null-is-empty",
+            "statement": "零空间总是只有零向量。",
+            "correction": "奇异矩阵的零空间含有非零向量。",
+            "diagnosticPrompt": "[[1,2],[2,4]] 的零空间包含哪些向量？"
+          }
+        ],
+        "evidence": [
+          {
+            "id": "matrix.ev.null",
+            "type": "explain",
+            "prompt": "举例说明一个矩阵的零空间不止零向量。",
+            "successCriteria": [
+              "例子正确",
+              "维数正确"
+            ]
+          }
+        ],
+        "realWorldAnchors": [
+          "方程组的多解结构",
+          "机器人的冗余自由度"
+        ],
+        "representation": "spatial",
+        "worldAffordance": {
+          "spatializable": true,
+          "preferredGrammar": "laboratory",
+          "interactionPrimitives": [
+            "inspect",
+            "route",
+            "predict"
+          ],
+          "rationale": "广场中央有一口‘零空间深井’，所有被压成零的方向都落进去。"
+        }
+      },
+      {
+        "id": "matrix.kp.eigen",
+        "title": "特征值与特征向量：不变的方向",
+        "type": "relation",
+        "bloom": "analyze",
+        "difficulty": 5,
+        "importance": "core",
+        "thresholdConcept": true,
+        "estimatedMinutes": 14,
+        "prerequisites": [
+          "matrix.kp.determinant",
+          "matrix.kp.null-space"
+        ],
+        "misconceptions": [
+          {
+            "id": "matrix.mis.eigen-is-any",
+            "statement": "任何向量都是特征向量。",
+            "correction": "只有变换后方向不变（或反向）的向量才是特征向量。",
+            "diagnosticPrompt": "旋转 90° 的矩阵有实特征向量吗？为什么？"
+          }
+        ],
+        "evidence": [
+          {
+            "id": "matrix.ev.eigen",
+            "type": "solve",
+            "prompt": "求 [[2,1],[0,3]] 的特征值，并指出对应的特征向量方向。",
+            "successCriteria": [
+              "特征值正确",
+              "特征向量方向正确"
+            ]
+          }
+        ],
+        "realWorldAnchors": [
+          "PageRank 的主特征向量",
+          "振动模态分析"
+        ],
+        "representation": "spatial",
+        "worldAffordance": {
+          "spatializable": true,
+          "preferredGrammar": "observatory",
+          "interactionPrimitives": [
+            "orbit",
+            "measure",
+            "predict"
+          ],
+          "rationale": "从观测台俯视整座城，只有几条轴线在变换后保持方向。"
+        }
+      }
+    ],
+    "graph": {
+      "edges": [
+        {
+          "from": "matrix.kp.vector-space",
+          "to": "matrix.kp.linear-map",
+          "relation": "prerequisite",
+          "strength": "hard"
+        },
+        {
+          "from": "matrix.kp.linear-map",
+          "to": "matrix.kp.matrix-representation",
+          "relation": "prerequisite",
+          "strength": "hard"
+        },
+        {
+          "from": "matrix.kp.matrix-representation",
+          "to": "matrix.kp.determinant",
+          "relation": "prerequisite",
+          "strength": "hard"
+        },
+        {
+          "from": "matrix.kp.determinant",
+          "to": "matrix.kp.inverse",
+          "relation": "prerequisite",
+          "strength": "hard"
+        },
+        {
+          "from": "matrix.kp.matrix-representation",
+          "to": "matrix.kp.rank",
+          "relation": "prerequisite",
+          "strength": "hard"
+        },
+        {
+          "from": "matrix.kp.rank",
+          "to": "matrix.kp.null-space",
+          "relation": "prerequisite",
+          "strength": "hard"
+        },
+        {
+          "from": "matrix.kp.determinant",
+          "to": "matrix.kp.eigen",
+          "relation": "prerequisite",
+          "strength": "hard"
+        },
+        {
+          "from": "matrix.kp.null-space",
+          "to": "matrix.kp.eigen",
+          "relation": "prerequisite",
+          "strength": "soft"
+        },
+        {
+          "from": "matrix.kp.determinant",
+          "to": "matrix.kp.rank",
+          "relation": "contrasts-with",
+          "strength": "soft",
+          "note": "行列式判断是否压扁，秩说明压到几维。"
+        },
+        {
+          "from": "matrix.kp.inverse",
+          "to": "matrix.kp.null-space",
+          "relation": "contrasts-with",
+          "strength": "soft",
+          "note": "可逆当且仅当零空间只有零向量。"
+        }
+      ],
+      "acyclic": true
+    }
+  },
+  "pedagogy": {
+    "primaryMethod": "deep-interactive",
+    "secondaryMethods": [
+      "understanding-by-design",
+      "zone-of-proximal-development",
+      "feynman-learning"
+    ],
+    "rationale": "矩阵的难点在空间直觉，而不是计算。用可调参数的实验室让学习者在操作中建立直觉，再用门禁和教回去验证理解。",
+    "assessmentPlan": {
+      "diagnostic": [
+        {
+          "id": "matrix.ab.diagnostic",
+          "type": "diagnostic",
+          "knowledgePointIds": [
+            "matrix.kp.vector-space",
+            "matrix.kp.linear-map"
+          ],
+          "weight": 0.05,
+          "gate": false,
+          "description": "入学诊断：向量坐标、线性映射的两条性质。"
+        }
+      ],
+      "formative": [
+        {
+          "id": "matrix.ab.represent",
+          "type": "performance-task",
+          "knowledgePointIds": [
+            "matrix.kp.matrix-representation"
+          ],
+          "weight": 0.1,
+          "gate": false,
+          "description": "拖动单位正方形，匹配给定矩阵的变换。"
+        },
+        {
+          "id": "matrix.ab.gate-determinant",
+          "type": "gate-check",
+          "knowledgePointIds": [
+            "matrix.kp.determinant"
+          ],
+          "weight": 0.2,
+          "gate": true,
+          "description": "行列式门禁：算对数值并解释面积倍率。"
+        },
+        {
+          "id": "matrix.ab.inverse",
+          "type": "performance-task",
+          "knowledgePointIds": [
+            "matrix.kp.inverse"
+          ],
+          "weight": 0.1,
+          "gate": false,
+          "description": "把变换后的形状用逆变换装回去。"
+        },
+        {
+          "id": "matrix.ab.reflect",
+          "type": "reflection",
+          "knowledgePointIds": [
+            "matrix.kp.determinant",
+            "matrix.kp.inverse",
+            "matrix.kp.rank"
+          ],
+          "weight": 0.05,
+          "gate": false,
+          "description": "用一句话解释：为什么行列式为零时逆不存在？"
+        }
+      ],
+      "summative": [
+        {
+          "id": "matrix.ab.rank",
+          "type": "transfer-task",
+          "knowledgePointIds": [
+            "matrix.kp.rank",
+            "matrix.kp.null-space"
+          ],
+          "weight": 0.2,
+          "gate": true,
+          "description": "给三个方程组，用秩和零空间判断解的结构。"
+        },
+        {
+          "id": "matrix.ab.eigen",
+          "type": "quiz",
+          "knowledgePointIds": [
+            "matrix.kp.eigen"
+          ],
+          "weight": 0.15,
+          "gate": false,
+          "description": "特征值计算与几何解释。"
+        }
+      ],
+      "transfer": [
+        {
+          "id": "matrix.ab.transfer",
+          "type": "transfer-task",
+          "knowledgePointIds": [
+            "matrix.kp.matrix-representation",
+            "matrix.kp.determinant",
+            "matrix.kp.rank",
+            "matrix.kp.eigen"
+          ],
+          "weight": 0.15,
+          "gate": false,
+          "description": "图形学场景：写出旋转加缩放的矩阵，并解释行列式。"
+        }
+      ]
+    }
+  },
+  "worldBible": {
+    "artDirection": {
+      "style": "低多边形几何 + 半透明数据可视化叠加，冷静的实验室气质",
+      "references": [
+        "Journey 的极简沙丘",
+        "3Blue1Brown 线性代数动画"
+      ],
+      "palette": [
+        {
+          "name": "沙白",
+          "hex": "#E8E2D6",
+          "role": "background"
+        },
+        {
+          "name": "岩灰",
+          "hex": "#6B6F76",
+          "role": "structure"
+        },
+        {
+          "name": "沙金",
+          "hex": "#C9A227",
+          "role": "terrain"
+        },
+        {
+          "name": "青蓝",
+          "hex": "#2F6F8F",
+          "role": "signal"
+        },
+        {
+          "name": "赤红",
+          "hex": "#B4432F",
+          "role": "hazard"
+        },
+        {
+          "name": "青绿",
+          "hex": "#3E8E6E",
+          "role": "reward"
+        }
+      ],
+      "lighting": {
+        "key": "暖白方向光，来自西南 45°，强度 2.2",
+        "fill": "冷蓝天光，强度 0.35",
+        "rim": "背后暖色轮廓光，强度 0.5",
+        "ambient": "半球光，天空 #BFD4E6，地面 #8A7A5C，强度 0.45",
+        "mood": "黄昏前的安静"
+      },
+      "scale": {
+        "unit": "meter",
+        "humanHeight": 1.7,
+        "islandRadiusMin": 12,
+        "islandRadiusMax": 40,
+        "worldUnitsPerMeter": 1
+      },
+      "camera": {
+        "mode": "third-person",
+        "fov": 55,
+        "minDistance": 2,
+        "maxDistance": 18,
+        "height": 1.6
+      },
+      "materialRoles": [
+        {
+          "name": "Sandstone",
+          "description": "广场地面与台阶",
+          "baseMaterial": "standard",
+          "roughness": 0.9,
+          "metalness": 0,
+          "emissive": false
+        },
+        {
+          "name": "DarkStone",
+          "description": "门框与结构体",
+          "baseMaterial": "standard",
+          "roughness": 0.75,
+          "metalness": 0.05,
+          "emissive": false
+        },
+        {
+          "name": "SignalGlass",
+          "description": "数据可视化面板",
+          "baseMaterial": "physical",
+          "roughness": 0.2,
+          "metalness": 0.1,
+          "emissive": true
+        },
+        {
+          "name": "HazardMetal",
+          "description": "危险区域边界",
+          "baseMaterial": "standard",
+          "roughness": 0.5,
+          "metalness": 0.6,
+          "emissive": false
+        },
+        {
+          "name": "RewardGold",
+          "description": "奖励与解锁标识",
+          "baseMaterial": "standard",
+          "roughness": 0.35,
+          "metalness": 0.8,
+          "emissive": true
+        },
+        {
+          "name": "Cloth",
+          "description": "NPC 披风与旗帜",
+          "baseMaterial": "lambert",
+          "roughness": 1,
+          "metalness": 0,
+          "emissive": false
+        }
+      ],
+      "postProcessing": {
+        "bloom": true,
+        "vignette": 0.25,
+        "grain": 0.08,
+        "chromaticAberration": false,
+        "motionBlur": false,
+        "toneMapping": "ACESFilmic",
+        "exposure": 1.05
+      }
+    },
+    "narrative": {
+      "premise": "学习者是一名空间测绘师，进入一座由矩阵构成的城，修复被奇异变换撕裂的街区。",
+      "tone": "冷静、神秘、带一点工程浪漫",
+      "protagonistRole": "空间测绘师",
+      "antagonistForce": "熵增的奇异变换，它把可逆的空间压扁成一条线",
+      "rules": [
+        "每个街区对应一个矩阵",
+        "门禁只认证据，不认自述",
+        "故事不解释公式，公式由装置演示"
+      ],
+      "forbidden": [
+        "血腥暴力",
+        "说教式长台词",
+        "用发光圆环代替建模"
+      ],
+      "acts": [
+        {
+          "id": "matrix.act.arrival",
+          "title": "抵达：数字不是表格",
+          "beat": "setup",
+          "goal": "建立矩阵即变换的直觉"
+        },
+        {
+          "id": "matrix.act.squeeze",
+          "title": "压扁：当空间失去一个维度",
+          "beat": "rising-action",
+          "goal": "理解行列式、可逆性、秩与零空间"
+        },
+        {
+          "id": "matrix.act.invariant",
+          "title": "不变：寻找特征方向",
+          "beat": "climax",
+          "goal": "理解特征值与特征向量"
+        }
+      ]
+    },
+    "naming": {
+      "islandPattern": "{意象}-{功能}，如 变换之城",
+      "entityPattern": "{功能}-{形态}，如 面积网格",
+      "gatePattern": "{概念}之门",
+      "language": "zh-CN"
+    },
+    "technical": {
+      "engine": "three.js",
+      "threeVersion": "0.160.0",
+      "moduleFormat": "esm",
+      "targetPlatforms": [
+        "desktop",
+        "tablet",
+        "mobile"
+      ],
+      "dprCap": 2,
+      "renderBudget": {
+        "drawCalls": 450,
+        "triangles": 600000,
+        "geometries": 220,
+        "textures": 80,
+        "textureMemoryMB": 220,
+        "materials": 60,
+        "shadowCastingLights": 1,
+        "shadowMapSize": 2048,
+        "dprCap": 2,
+        "postPasses": 2,
+        "vfxDrawCalls": 30,
+        "dynamicPointLights": 2,
+        "transparentOverdrawLayers": 3
+      },
+      "assetFormats": [
+        "glb",
+        "ktx2",
+        "webp",
+        "ogg"
+      ],
+      "coordinateSystem": "three-y-up-right-handed",
+      "units": "meters",
+      "sceneFormatVersion": "1.0"
+    },
+    "styleAnchors": [
+      {
+        "id": "matrix.anchor.plaza",
+        "path": "assets/refs/plaza.png",
+        "description": "沙白地面与深色门框的强对比，远处有半透明数据柱"
+      },
+      {
+        "id": "matrix.anchor.hud",
+        "path": "assets/refs/hud.png",
+        "description": "细线框 HUD，青蓝色，不遮挡中心视野"
+      }
+    ],
+    "forbidden": [
+      "霓虹赛博朋克",
+      "写实人脸",
+      "超过 8 色的调色板",
+      "高饱和渐变天空"
+    ]
+  },
+  "worldMap": {
+    "islands": [
+      {
+        "id": "matrix.island.transform-city",
+        "title": "变换之城",
+        "briefId": "matrix.brief.transform-city",
+        "grammar": "laboratory",
+        "actId": "matrix.act.arrival",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 22,
+        "biome": "abstract",
+        "knowledgePointIds": [
+          "matrix.kp.vector-space",
+          "matrix.kp.linear-map",
+          "matrix.kp.matrix-representation"
+        ],
+        "difficulty": 2,
+        "estimatedMinutes": 25,
+        "entryGateId": "matrix.gate.entry",
+        "exitGateId": "matrix.gate.determinant",
+        "optional": false,
+        "status": "validated"
+      },
+      {
+        "id": "matrix.island.determinant-plaza",
+        "title": "行列式广场",
+        "briefId": "matrix.brief.determinant-plaza",
+        "grammar": "laboratory",
+        "actId": "matrix.act.squeeze",
+        "position": {
+          "x": 48,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 26,
+        "biome": "abstract",
+        "knowledgePointIds": [
+          "matrix.kp.determinant",
+          "matrix.kp.inverse",
+          "matrix.kp.rank",
+          "matrix.kp.null-space"
+        ],
+        "difficulty": 3,
+        "estimatedMinutes": 40,
+        "entryGateId": "matrix.gate.determinant",
+        "exitGateId": "matrix.gate.eigen",
+        "optional": false,
+        "status": "validated"
+      },
+      {
+        "id": "matrix.island.eigen-avenue",
+        "title": "特征向量大道",
+        "briefId": "matrix.brief.eigen-avenue",
+        "grammar": "observatory",
+        "actId": "matrix.act.invariant",
+        "position": {
+          "x": 96,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 20,
+        "biome": "space",
+        "knowledgePointIds": [
+          "matrix.kp.eigen"
+        ],
+        "difficulty": 5,
+        "estimatedMinutes": 20,
+        "entryGateId": "matrix.gate.eigen",
+        "exitGateId": "matrix.gate.exit",
+        "optional": false,
+        "status": "validated"
+      }
+    ],
+    "paths": [
+      {
+        "id": "matrix.path.city-plaza",
+        "from": "matrix.island.transform-city",
+        "to": "matrix.island.determinant-plaza",
+        "type": "bridge",
+        "bidirectional": false,
+        "travelSeconds": 25,
+        "narrativeCue": "沿着数据光带走向被压扁的广场",
+        "gateId": "matrix.gate.determinant",
+        "prerequisiteKpIds": [
+          "matrix.kp.matrix-representation"
+        ]
+      },
+      {
+        "id": "matrix.path.plaza-eigen",
+        "from": "matrix.island.determinant-plaza",
+        "to": "matrix.island.eigen-avenue",
+        "type": "stairs",
+        "bidirectional": false,
+        "travelSeconds": 30,
+        "narrativeCue": "登上观测台，寻找不动方向",
+        "gateId": "matrix.gate.eigen",
+        "prerequisiteKpIds": [
+          "matrix.kp.determinant",
+          "matrix.kp.rank"
+        ]
+      }
+    ],
+    "gates": [
+      {
+        "id": "matrix.gate.entry",
+        "type": "story",
+        "condition": "持有测绘师徽章",
+        "failureBehavior": "block",
+        "unlockMessage": "城门为你打开"
+      },
+      {
+        "id": "matrix.gate.determinant",
+        "type": "knowledge-check",
+        "condition": "行列式门禁达到 0.7",
+        "assessmentRef": "matrix.ab.gate-determinant",
+        "failureBehavior": "loop-hint",
+        "unlockMessage": "面积之门承认你的测量"
+      },
+      {
+        "id": "matrix.gate.eigen",
+        "type": "mastery",
+        "condition": "秩与零空间迁移任务达到 0.75",
+        "assessmentRef": "matrix.ab.rank",
+        "failureBehavior": "teleport-back",
+        "unlockMessage": "不变方向显现"
+      },
+      {
+        "id": "matrix.gate.exit",
+        "type": "story",
+        "condition": "完成全部三幕",
+        "failureBehavior": "block",
+        "unlockMessage": "测绘完成"
+      }
+    ],
+    "acts": [
+      {
+        "id": "matrix.act.arrival",
+        "title": "抵达：数字不是表格",
+        "beat": "setup",
+        "islandIds": [
+          "matrix.island.transform-city"
+        ],
+        "goal": "建立矩阵即变换的直觉",
+        "entryState": "刚进入世界，只有向量与坐标系的知识",
+        "exitState": "能把矩阵与单位正方形的变形对应起来"
+      },
+      {
+        "id": "matrix.act.squeeze",
+        "title": "压扁：当空间失去一个维度",
+        "beat": "rising-action",
+        "islandIds": [
+          "matrix.island.determinant-plaza"
+        ],
+        "goal": "理解行列式、可逆性、秩与零空间",
+        "entryState": "知道矩阵是变换，但不知道何时不可逆",
+        "exitState": "能用行列式、秩和零空间判断解的结构"
+      },
+      {
+        "id": "matrix.act.invariant",
+        "title": "不变：寻找特征方向",
+        "beat": "climax",
+        "islandIds": [
+          "matrix.island.eigen-avenue"
+        ],
+        "goal": "理解特征值与特征向量",
+        "entryState": "能判断可逆性，但不知道变换的不变方向",
+        "exitState": "能求特征值并解释特征向量的几何意义"
+      }
+    ],
+    "startIslandId": "matrix.island.transform-city",
+    "finaleIslandId": "matrix.island.eigen-avenue",
+    "connectivity": {
+      "validated": true,
+      "checks": [
+        "所有岛屿从起点可达",
+        "门禁图无环",
+        "出口唯一",
+        "路径宽度不小于 3 米"
+      ]
+    }
+  },
+  "islandBriefs": [
+    {
+      "islandId": "matrix.island.transform-city",
+      "chapterId": "matrix.linear-transforms",
+      "title": "变换之城",
+      "oneLine": "用可拖拽的基向量，把矩阵变成看得见的空间改造。",
+      "grammar": "laboratory",
+      "actId": "matrix.act.arrival",
+      "order": 1,
+      "knowledgePointIds": [
+        "matrix.kp.vector-space",
+        "matrix.kp.linear-map",
+        "matrix.kp.matrix-representation"
+      ],
+      "objectiveIds": [
+        "matrix.obj.represent"
+      ],
+      "entryState": "刚进入世界，只有向量与坐标系的知识",
+      "exitState": "能把矩阵与单位正方形的变形对应起来",
+      "storyBeat": {
+        "type": "setup",
+        "goal": "找到城市中心的重力井",
+        "obstacle": "街道被错误的矩阵扭曲",
+        "stakes": "如果找不到基向量，城市会继续折叠",
+        "reveal": "矩阵的列就是基向量的新位置"
+      },
+      "mapSlot": {
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 22,
+        "biome": "abstract",
+        "neighbors": [
+          "matrix.island.determinant-plaza"
+        ]
+      },
+      "allowedPrimitives": [
+        "observe",
+        "inspect",
+        "build",
+        "set-parameter",
+        "compare",
+        "predict",
+        "quiz-gate",
+        "teach-back"
+      ],
+      "requiredAssessments": [
+        {
+          "blueprintId": "matrix.ab.diagnostic",
+          "type": "diagnostic",
+          "gate": false
+        },
+        {
+          "blueprintId": "matrix.ab.represent",
+          "type": "performance-task",
+          "gate": false
+        }
+      ],
+      "sharedAssetRefs": [
+        "matrix.asset.sandstone",
+        "matrix.asset.dark-stone",
+        "matrix.asset.signal-glass",
+        "matrix.asset.guide-npc",
+        "matrix.asset.ambience-lab"
+      ],
+      "budget": {
+        "drawCalls": 380,
+        "triangles": 420000,
+        "geometries": 160,
+        "textures": 50,
+        "textureMemoryMB": 150,
+        "materials": 40,
+        "shadowCastingLights": 1,
+        "shadowMapSize": 2048,
+        "dprCap": 2,
+        "postPasses": 2,
+        "vfxDrawCalls": 20,
+        "dynamicPointLights": 2,
+        "transparentOverdrawLayers": 2
+      },
+      "interfaceContract": {
+        "sceneFormatVersion": "1.0",
+        "entrySocket": "socket.city.entry",
+        "exitSocket": "socket.city.exit",
+        "requiredExports": [
+          "scene-graph",
+          "navigation-mesh",
+          "interaction-manifest",
+          "assessment-manifest",
+          "telemetry-manifest",
+          "asset-manifest",
+          "qa-manifest"
+        ]
+      },
+      "forbidden": [
+        "在岛内新增资产类型",
+        "修改世界坐标原点",
+        "使用写实人脸"
+      ],
+      "qaCaptures": [
+        {
+          "id": "matrix.qa.city.entry",
+          "viewportId": "desktop-1440",
+          "state": "entry",
+          "description": "从入口看整座城与中心重力井"
+        },
+        {
+          "id": "matrix.qa.city.idle",
+          "viewportId": "desktop-1440",
+          "state": "idle",
+          "description": "站立不动时的默认视角"
+        },
+        {
+          "id": "matrix.qa.city.inspect",
+          "viewportId": "desktop-1440",
+          "state": "inspect",
+          "description": "检视基向量箭头"
+        },
+        {
+          "id": "matrix.qa.city.success",
+          "viewportId": "desktop-1440",
+          "state": "interaction-success",
+          "description": "正方形被正确变换后的状态"
+        },
+        {
+          "id": "matrix.qa.city.mobile",
+          "viewportId": "mobile-390",
+          "state": "entry",
+          "description": "移动端入口构图"
+        }
+      ]
+    },
+    {
+      "islandId": "matrix.island.determinant-plaza",
+      "chapterId": "matrix.linear-transforms",
+      "title": "行列式广场",
+      "oneLine": "用面积网格和维度悬崖，把行列式与秩变成可测量的地形。",
+      "grammar": "laboratory",
+      "actId": "matrix.act.squeeze",
+      "order": 2,
+      "knowledgePointIds": [
+        "matrix.kp.determinant",
+        "matrix.kp.inverse",
+        "matrix.kp.rank",
+        "matrix.kp.null-space"
+      ],
+      "objectiveIds": [
+        "matrix.obj.determinant",
+        "matrix.obj.inverse",
+        "matrix.obj.rank"
+      ],
+      "entryState": "知道矩阵是变换，但不知道何时不可逆",
+      "exitState": "能用行列式、秩和零空间判断解的结构",
+      "storyBeat": {
+        "type": "rising-action",
+        "goal": "修复被压扁的广场",
+        "obstacle": "奇异变换不断把街区压成一条线",
+        "stakes": "如果秩继续下降，整座城会坍缩成零维",
+        "reveal": "行列式为零时，零空间里藏着被压掉的方向"
+      },
+      "mapSlot": {
+        "position": {
+          "x": 48,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 26,
+        "biome": "abstract",
+        "neighbors": [
+          "matrix.island.transform-city",
+          "matrix.island.eigen-avenue"
+        ]
+      },
+      "allowedPrimitives": [
+        "measure",
+        "set-parameter",
+        "predict",
+        "connect",
+        "compare",
+        "route",
+        "quiz-gate",
+        "teach-back",
+        "observe",
+        "inspect"
+      ],
+      "requiredAssessments": [
+        {
+          "blueprintId": "matrix.ab.gate-determinant",
+          "type": "gate-check",
+          "gate": true
+        },
+        {
+          "blueprintId": "matrix.ab.inverse",
+          "type": "performance-task",
+          "gate": false
+        },
+        {
+          "blueprintId": "matrix.ab.rank",
+          "type": "transfer-task",
+          "gate": true
+        },
+        {
+          "blueprintId": "matrix.ab.reflect",
+          "type": "reflection",
+          "gate": false
+        }
+      ],
+      "sharedAssetRefs": [
+        "matrix.asset.sandstone",
+        "matrix.asset.dark-stone",
+        "matrix.asset.signal-glass",
+        "matrix.asset.area-grid",
+        "matrix.asset.determinant-gate",
+        "matrix.asset.inverse-switch",
+        "matrix.asset.rank-cliff",
+        "matrix.asset.null-pit",
+        "matrix.asset.guide-npc"
+      ],
+      "budget": {
+        "drawCalls": 450,
+        "triangles": 600000,
+        "geometries": 220,
+        "textures": 80,
+        "textureMemoryMB": 220,
+        "materials": 60,
+        "shadowCastingLights": 1,
+        "shadowMapSize": 2048,
+        "dprCap": 2,
+        "postPasses": 2,
+        "vfxDrawCalls": 30,
+        "dynamicPointLights": 2,
+        "transparentOverdrawLayers": 3
+      },
+      "interfaceContract": {
+        "sceneFormatVersion": "1.0",
+        "entrySocket": "socket.plaza.entry",
+        "exitSocket": "socket.plaza.exit",
+        "requiredExports": [
+          "scene-graph",
+          "navigation-mesh",
+          "interaction-manifest",
+          "assessment-manifest",
+          "telemetry-manifest",
+          "asset-manifest",
+          "qa-manifest"
+        ]
+      },
+      "forbidden": [
+        "把门禁做成纯弹窗答题",
+        "跳过着色器编译检查",
+        "在广场中央放置遮挡视线的广告牌"
+      ],
+      "qaCaptures": [
+        {
+          "id": "matrix.qa.plaza.entry",
+          "viewportId": "desktop-1440",
+          "state": "entry",
+          "description": "从桥上看面积网格与行列式门"
+        },
+        {
+          "id": "matrix.qa.plaza.idle",
+          "viewportId": "desktop-1440",
+          "state": "idle",
+          "description": "广场中心默认视角"
+        },
+        {
+          "id": "matrix.qa.plaza.inspect",
+          "viewportId": "desktop-1440",
+          "state": "inspect",
+          "description": "检视缩放装置"
+        },
+        {
+          "id": "matrix.qa.plaza.start",
+          "viewportId": "desktop-1440",
+          "state": "interaction-start",
+          "description": "拉动缩放手柄的瞬间"
+        },
+        {
+          "id": "matrix.qa.plaza.success",
+          "viewportId": "desktop-1440",
+          "state": "interaction-success",
+          "description": "面积网格正确显示倍率"
+        },
+        {
+          "id": "matrix.qa.plaza.failure",
+          "viewportId": "desktop-1440",
+          "state": "interaction-failure",
+          "description": "奇异变换把广场压成一条线"
+        },
+        {
+          "id": "matrix.qa.plaza.gate-open",
+          "viewportId": "desktop-1440",
+          "state": "gate-open",
+          "description": "行列式门打开"
+        },
+        {
+          "id": "matrix.qa.plaza.gate-closed",
+          "viewportId": "desktop-1440",
+          "state": "gate-closed",
+          "description": "未通过时门保持关闭"
+        },
+        {
+          "id": "matrix.qa.plaza.exit",
+          "viewportId": "desktop-1440",
+          "state": "exit",
+          "description": "通往观测台的台阶"
+        },
+        {
+          "id": "matrix.qa.plaza.reduced",
+          "viewportId": "desktop-1440",
+          "state": "reduced-motion",
+          "description": "减少动态模式下的静态反馈"
+        },
+        {
+          "id": "matrix.qa.plaza.mobile",
+          "viewportId": "mobile-390",
+          "state": "entry",
+          "description": "移动端入口构图"
+        }
+      ]
+    },
+    {
+      "islandId": "matrix.island.eigen-avenue",
+      "chapterId": "matrix.linear-transforms",
+      "title": "特征向量大道",
+      "oneLine": "从观测台俯视全城，找出变换后方向不变的那几条轴线。",
+      "grammar": "observatory",
+      "actId": "matrix.act.invariant",
+      "order": 3,
+      "knowledgePointIds": [
+        "matrix.kp.eigen"
+      ],
+      "objectiveIds": [
+        "matrix.obj.eigen",
+        "matrix.obj.transfer"
+      ],
+      "entryState": "能判断可逆性，但不知道变换的不变方向",
+      "exitState": "能求特征值并解释特征向量的几何意义",
+      "storyBeat": {
+        "type": "climax",
+        "goal": "校准观测台，找出不变方向",
+        "obstacle": "大多数方向在变换后都偏转了",
+        "stakes": "找不到不变方向，城市就无法稳定",
+        "reveal": "特征向量是变换的骨架，特征值是它在该方向上的伸缩"
+      },
+      "mapSlot": {
+        "position": {
+          "x": 96,
+          "y": 0,
+          "z": 0
+        },
+        "radius": 20,
+        "biome": "space",
+        "neighbors": [
+          "matrix.island.determinant-plaza"
+        ]
+      },
+      "allowedPrimitives": [
+        "orbit",
+        "measure",
+        "predict",
+        "compare",
+        "quiz-gate",
+        "reflect",
+        "teach-back",
+        "observe"
+      ],
+      "requiredAssessments": [
+        {
+          "blueprintId": "matrix.ab.eigen",
+          "type": "quiz",
+          "gate": false
+        },
+        {
+          "blueprintId": "matrix.ab.transfer",
+          "type": "transfer-task",
+          "gate": false
+        }
+      ],
+      "sharedAssetRefs": [
+        "matrix.asset.sandstone",
+        "matrix.asset.signal-glass",
+        "matrix.asset.sky-gradient",
+        "matrix.asset.guide-npc"
+      ],
+      "budget": {
+        "drawCalls": 320,
+        "triangles": 380000,
+        "geometries": 140,
+        "textures": 40,
+        "textureMemoryMB": 120,
+        "materials": 32,
+        "shadowCastingLights": 1,
+        "shadowMapSize": 1024,
+        "dprCap": 2,
+        "postPasses": 2,
+        "vfxDrawCalls": 18,
+        "dynamicPointLights": 1,
+        "transparentOverdrawLayers": 2
+      },
+      "interfaceContract": {
+        "sceneFormatVersion": "1.0",
+        "entrySocket": "socket.eigen.entry",
+        "exitSocket": "socket.eigen.exit",
+        "requiredExports": [
+          "scene-graph",
+          "navigation-mesh",
+          "interaction-manifest",
+          "assessment-manifest",
+          "telemetry-manifest",
+          "asset-manifest",
+          "qa-manifest"
+        ]
+      },
+      "forbidden": [
+        "用粒子遮住特征向量",
+        "把观测台做成封闭室内",
+        "使用超过 3 层的透明叠加"
+      ],
+      "qaCaptures": [
+        {
+          "id": "matrix.qa.eigen.entry",
+          "viewportId": "desktop-1440",
+          "state": "entry",
+          "description": "登上观测台的第一视角"
+        },
+        {
+          "id": "matrix.qa.eigen.success",
+          "viewportId": "desktop-1440",
+          "state": "interaction-success",
+          "description": "特征方向被高亮"
+        },
+        {
+          "id": "matrix.qa.eigen.mobile",
+          "viewportId": "mobile-390",
+          "state": "entry",
+          "description": "移动端观测台构图"
+        }
+      ]
+    }
+  ],
+  "assetRegistry": {
+    "dedupePolicy": "reuse-key",
+    "assets": [
+      {
+        "id": "matrix.asset.sandstone",
+        "type": "texture",
+        "description": "沙白色粗糙石材，用于广场地面",
+        "reuseKey": "stone/sandstone-light",
+        "status": "ready",
+        "priority": "critical",
+        "path": "assets/textures/sandstone.ktx2",
+        "license": "CC0",
+        "provenance": "procedural",
+        "budgetKB": 2048,
+        "variants": [
+          "2k",
+          "1k"
+        ],
+        "tags": [
+          "ground",
+          "stone"
+        ]
+      },
+      {
+        "id": "matrix.asset.dark-stone",
+        "type": "texture",
+        "description": "深灰结构石材，用于门框与台阶",
+        "reuseKey": "stone/dark-structure",
+        "status": "ready",
+        "priority": "high",
+        "path": "assets/textures/dark-stone.ktx2",
+        "license": "CC0",
+        "provenance": "procedural",
+        "budgetKB": 2048,
+        "variants": [
+          "2k",
+          "1k"
+        ],
+        "tags": [
+          "structure",
+          "stone"
+        ]
+      },
+      {
+        "id": "matrix.asset.signal-glass",
+        "type": "texture",
+        "description": "半透明青蓝数据面板贴图",
+        "reuseKey": "ui/signal-glass",
+        "status": "ready",
+        "priority": "high",
+        "path": "assets/textures/signal-glass.webp",
+        "license": "CC0",
+        "provenance": "procedural",
+        "budgetKB": 512,
+        "variants": [
+          "1k"
+        ],
+        "tags": [
+          "ui",
+          "signal"
+        ]
+      },
+      {
+        "id": "matrix.asset.area-grid",
+        "type": "procedural-geometry",
+        "description": "可参数化的面积网格，格子随行列式缩放",
+        "reuseKey": "geo/area-grid",
+        "status": "ready",
+        "priority": "critical",
+        "path": "assets/geo/area-grid.glb",
+        "license": "internal",
+        "provenance": "generated",
+        "budgetKB": 256,
+        "variants": [
+          "desktop",
+          "mobile"
+        ],
+        "tags": [
+          "determinant",
+          "grid"
+        ]
+      },
+      {
+        "id": "matrix.asset.determinant-gate",
+        "type": "model-3d",
+        "description": "行列式之门，门楣上有 2×2 矩阵刻纹",
+        "reuseKey": "model/determinant-gate",
+        "status": "ready",
+        "priority": "critical",
+        "path": "assets/models/determinant-gate.glb",
+        "license": "internal",
+        "provenance": "generated",
+        "budgetKB": 4096,
+        "variants": [
+          "desktop",
+          "mobile"
+        ],
+        "tags": [
+          "gate",
+          "landmark"
+        ]
+      },
+      {
+        "id": "matrix.asset.inverse-switch",
+        "type": "model-3d",
+        "description": "逆矩阵倒带机，带可转动的双环",
+        "reuseKey": "model/inverse-switch",
+        "status": "ready",
+        "priority": "high",
+        "path": "assets/models/inverse-switch.glb",
+        "license": "internal",
+        "provenance": "generated",
+        "budgetKB": 3072,
+        "variants": [
+          "desktop",
+          "mobile"
+        ],
+        "tags": [
+          "interactable",
+          "inverse"
+        ]
+      },
+      {
+        "id": "matrix.asset.rank-cliff",
+        "type": "model-3d",
+        "description": "维度悬崖，剖面显示被压掉的维度",
+        "reuseKey": "model/rank-cliff",
+        "status": "ready",
+        "priority": "high",
+        "path": "assets/models/rank-cliff.glb",
+        "license": "internal",
+        "provenance": "generated",
+        "budgetKB": 6144,
+        "variants": [
+          "desktop",
+          "mobile"
+        ],
+        "tags": [
+          "rank",
+          "terrain"
+        ]
+      },
+      {
+        "id": "matrix.asset.null-pit",
+        "type": "procedural-geometry",
+        "description": "零空间深井，内部有缓慢旋转的零向量环",
+        "reuseKey": "geo/null-pit",
+        "status": "ready",
+        "priority": "normal",
+        "path": "assets/geo/null-pit.glb",
+        "license": "internal",
+        "provenance": "generated",
+        "budgetKB": 1024,
+        "variants": [
+          "desktop"
+        ],
+        "tags": [
+          "null-space",
+          "hazard"
+        ]
+      },
+      {
+        "id": "matrix.asset.guide-npc",
+        "type": "model-3d",
+        "description": "测绘师向导，低多边形，披风可用 Cloth 材质换色",
+        "reuseKey": "model/guide-npc",
+        "status": "ready",
+        "priority": "critical",
+        "path": "assets/models/guide-npc.glb",
+        "license": "internal",
+        "provenance": "generated",
+        "budgetKB": 5120,
+        "variants": [
+          "desktop",
+          "mobile"
+        ],
+        "tags": [
+          "npc",
+          "guide"
+        ]
+      },
+      {
+        "id": "matrix.asset.ambience-lab",
+        "type": "audio-ambience",
+        "description": "低频实验室环境音，带轻微数据脉冲",
+        "reuseKey": "audio/ambience-lab",
+        "status": "ready",
+        "priority": "normal",
+        "path": "assets/audio/ambience-lab.ogg",
+        "license": "CC0",
+        "provenance": "generated",
+        "budgetKB": 3072,
+        "variants": [
+          "loop-60s"
+        ],
+        "tags": [
+          "audio",
+          "ambience"
+        ]
+      },
+      {
+        "id": "matrix.asset.sfx-measure",
+        "type": "audio-sfx",
+        "description": "测量确认的短促金属音",
+        "reuseKey": "audio/sfx-measure",
+        "status": "ready",
+        "priority": "normal",
+        "path": "assets/audio/sfx-measure.ogg",
+        "license": "CC0",
+        "provenance": "generated",
+        "budgetKB": 128,
+        "variants": [
+          "short"
+        ],
+        "tags": [
+          "audio",
+          "sfx"
+        ]
+      },
+      {
+        "id": "matrix.asset.sky-gradient",
+        "type": "skybox",
+        "description": "黄昏渐变天空，沙白到青蓝",
+        "reuseKey": "sky/dusk-gradient",
+        "status": "ready",
+        "priority": "high",
+        "path": "assets/sky/dusk-gradient.ktx2",
+        "license": "CC0",
+        "provenance": "procedural",
+        "budgetKB": 4096,
+        "variants": [
+          "2k"
+        ],
+        "tags": [
+          "sky",
+          "background"
+        ]
+      }
+    ]
+  },
+  "budgets": {
+    "desktop": {
+      "drawCalls": 900,
+      "triangles": 1200000,
+      "geometries": 400,
+      "textures": 140,
+      "textureMemoryMB": 380,
+      "materials": 110,
+      "shadowCastingLights": 2,
+      "shadowMapSize": 2048,
+      "dprCap": 2,
+      "postPasses": 3,
+      "vfxDrawCalls": 60,
+      "dynamicPointLights": 4,
+      "transparentOverdrawLayers": 4
+    },
+    "mobile": {
+      "drawCalls": 350,
+      "triangles": 400000,
+      "geometries": 220,
+      "textures": 80,
+      "textureMemoryMB": 180,
+      "materials": 60,
+      "shadowCastingLights": 1,
+      "shadowMapSize": 1024,
+      "dprCap": 2,
+      "postPasses": 2,
+      "vfxDrawCalls": 24,
+      "dynamicPointLights": 2,
+      "transparentOverdrawLayers": 3
+    },
+    "perIsland": {
+      "drawCalls": 450,
+      "triangles": 600000,
+      "geometries": 220,
+      "textures": 80,
+      "textureMemoryMB": 220,
+      "materials": 60,
+      "shadowCastingLights": 1,
+      "shadowMapSize": 2048,
+      "dprCap": 2,
+      "postPasses": 2,
+      "vfxDrawCalls": 30,
+      "dynamicPointLights": 2,
+      "transparentOverdrawLayers": 3
+    },
+    "maxTotalGenerationMinutes": 120,
+    "maxAssetCount": 60
+  },
+  "qaPlan": {
+    "viewports": [
+      {
+        "id": "desktop-1440",
+        "width": 1440,
+        "height": 900,
+        "dpr": 2,
+        "platform": "desktop"
+      },
+      {
+        "id": "mobile-390",
+        "width": 390,
+        "height": 844,
+        "dpr": 2,
+        "platform": "mobile"
+      }
+    ],
+    "captures": [
+      {
+        "id": "matrix.qa.chapter.entry",
+        "viewportId": "desktop-1440",
+        "state": "entry",
+        "description": "章节开场：站在变换之城入口"
+      },
+      {
+        "id": "matrix.qa.chapter.idle",
+        "viewportId": "desktop-1440",
+        "state": "idle",
+        "description": "默认视角下的城市天际线"
+      },
+      {
+        "id": "matrix.qa.chapter.inspect",
+        "viewportId": "desktop-1440",
+        "state": "inspect",
+        "description": "检视基向量与面积网格"
+      },
+      {
+        "id": "matrix.qa.chapter.start",
+        "viewportId": "desktop-1440",
+        "state": "interaction-start",
+        "description": "开始拉动缩放手柄"
+      },
+      {
+        "id": "matrix.qa.chapter.success",
+        "viewportId": "desktop-1440",
+        "state": "interaction-success",
+        "description": "行列式门开启"
+      },
+      {
+        "id": "matrix.qa.chapter.failure",
+        "viewportId": "desktop-1440",
+        "state": "interaction-failure",
+        "description": "奇异变换导致广场压扁"
+      },
+      {
+        "id": "matrix.qa.chapter.gate-open",
+        "viewportId": "desktop-1440",
+        "state": "gate-open",
+        "description": "通过门禁后的通道"
+      },
+      {
+        "id": "matrix.qa.chapter.gate-closed",
+        "viewportId": "desktop-1440",
+        "state": "gate-closed",
+        "description": "未通过时的门禁反馈"
+      },
+      {
+        "id": "matrix.qa.chapter.exit",
+        "viewportId": "desktop-1440",
+        "state": "exit",
+        "description": "章节出口回望全城"
+      },
+      {
+        "id": "matrix.qa.chapter.reduced",
+        "viewportId": "desktop-1440",
+        "state": "reduced-motion",
+        "description": "减少动态模式的替代反馈"
+      },
+      {
+        "id": "matrix.qa.chapter.mobile",
+        "viewportId": "mobile-390",
+        "state": "entry",
+        "description": "移动端章节入口"
+      }
+    ],
+    "metrics": [
+      "fps",
+      "draw-calls",
+      "triangles",
+      "texture-memory",
+      "load-time",
+      "contrast-ratio",
+      "touch-target-size"
+    ],
+    "thresholds": {
+      "fps": 50,
+      "loadTimeSeconds": 8,
+      "contrastRatio": 4.5,
+      "touchTargetPx": 44,
+      "drawCalls": 900,
+      "triangles": 1200000
+    }
+  },
+  "approvals": [
+    {
+      "gate": "G1-outline",
+      "status": "approved",
+      "approvedBy": "课程负责人",
+      "approvedAt": "2026-12-04T10:00:00Z",
+      "version": "1.0.0",
+      "notes": "目标与知识点图谱通过"
+    },
+    {
+      "gate": "G2-map",
+      "status": "approved",
+      "approvedBy": "教学设计",
+      "approvedAt": "2026-12-04T11:00:00Z",
+      "version": "1.0.0",
+      "notes": "三岛结构通过，岛屿数量与 90 分钟匹配"
+    },
+    {
+      "gate": "G3-blockout",
+      "status": "approved",
+      "approvedBy": "关卡设计",
+      "approvedAt": "2026-12-04T15:00:00Z",
+      "version": "1.0.0",
+      "notes": "动线与可达性通过"
+    },
+    {
+      "gate": "G4-island-acceptance",
+      "status": "approved",
+      "approvedBy": "关卡设计",
+      "approvedAt": "2026-12-05T01:00:00Z",
+      "version": "1.0.0",
+      "notes": "三岛 WorldSpec 全部通过校验"
+    },
+    {
+      "gate": "G5-integration",
+      "status": "pending",
+      "approvedBy": "整合负责人",
+      "approvedAt": "2026-12-05T02:00:00Z",
+      "version": "1.0.0",
+      "notes": "等待整合检查"
+    },
+    {
+      "gate": "G6-release",
+      "status": "pending",
+      "approvedBy": "发布负责人",
+      "approvedAt": "2026-12-05T02:00:00Z",
+      "version": "1.0.0",
+      "notes": "等待人审"
+    }
+  ],
+  "provenance": {
+    "sources": [
+      {
+        "id": "matrix.src.textbook",
+        "title": "线性代数及其应用（第五版）",
+        "url": "https://example.com/linear-algebra",
+        "accessedAt": "2026-12-04T09:00:00Z"
+      },
+      {
+        "id": "matrix.src.3b1b",
+        "title": "Essence of Linear Algebra",
+        "url": "https://www.3blue1brown.com/topics/linear-algebra",
+        "accessedAt": "2026-12-04T09:10:00Z"
+      }
+    ],
+    "generatedBy": "world-design-pipeline 1.0",
+    "reviewedBy": [
+      "课程负责人",
+      "教学设计"
+    ],
+    "confidence": "high",
+    "assumptions": [
+      "学习者已掌握二元一次方程组",
+      "学习者能读写 2×2 矩阵"
+    ],
+    "changeLog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-04T09:00:00Z",
+        "summary": "初版：三岛结构、八个知识点、六个目标"
+      },
+      {
+        "version": "1.0.1",
+        "date": "2026-12-05T02:00:00Z",
+        "summary": "修正行列式门禁的评估引用与 QA 截图清单"
+      }
+    ]
+  }
+}

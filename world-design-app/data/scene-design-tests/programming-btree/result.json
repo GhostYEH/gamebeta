@@ -1,0 +1,28 @@
+{
+  "sceneDesignId": "sd-a063c383ba4a",
+  "grammar": "studio",
+  "biome": "interior",
+  "focal": "diagram-board",
+  "focalTitle": "阶4 B+树索引剖面：分隔键、记录指针与叶链表",
+  "generationMode": "llm",
+  "model": "deepseek-v4.1-flash",
+  "quality": "pass",
+  "validation": "pass",
+  "counts": {
+    "entities": 17,
+    "interactive": 7,
+    "props": 3,
+    "ambientEntities": 3,
+    "assets": 17
+  },
+  "blockout": "allowed-after-blockout",
+  "route": [
+    "scene.obj.task-1.target.1",
+    "scene.obj.task-2.target.1",
+    "scene.obj.task-2.target.2",
+    "scene.obj.task-3.target.1",
+    "scene.obj.task-3.target.2",
+    "scene.obj.task-4.target.1"
+  ],
+  "elapsedMs": 88466
+}

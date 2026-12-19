@@ -1,0 +1,112 @@
+{
+  "ok": true,
+  "worldId": "world.organic-chemistry",
+  "chapterId": "chap.organic.ch2",
+  "baseRevision": 0,
+  "targetRevision": 1,
+  "knowledgeSlots": 4,
+  "patchPath": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\chem-patch\\patch.json",
+  "patchSummary": {
+    "operations": 6,
+    "addOperations": 5,
+    "updateOperations": 1,
+    "removedOperations": 0
+  },
+  "applyExitCode": 0,
+  "applyStdout": "[apply-patch] OK world.organic-chemistry rev 0->1 patch=patch.001.organic-chemistry out=G:\\组件测试\\architecture\\ai-learning-loop\\build\\chem-patch\\_dev.applied.rev1.json\n",
+  "applyStderr": "",
+  "retained": {
+    "oldRegions": [
+      "region.lab.meter-gate",
+      "region.lab.vector-plaza",
+      "region.lab.mechanics-yard",
+      "region.lab.analysis-yard",
+      "region.lab.test-track",
+      "region.lab.force-core",
+      "region.lab.spare-pad"
+    ],
+    "oldQuests": [
+      "quest.lab.arrival",
+      "quest.lab.calibration"
+    ],
+    "oldNpcs": [
+      "npc.gatekeeper",
+      "npc.chief",
+      "npc.mechanic",
+      "npc.analyst",
+      "npc.safety"
+    ],
+    "missing": []
+  },
+  "validation": {
+    "ok": true,
+    "worldId": "world.organic-chemistry",
+    "schemaVersion": "world-spec/1.0",
+    "specPath": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\chem-patch\\world-spec.base.json",
+    "schemaDir": "G:\\组件测试\\architecture\\schema",
+    "counts": {
+      "regions": 7,
+      "interiors": 2,
+      "buildings": 4,
+      "paths": 6,
+      "npcs": 5,
+      "quests": 2,
+      "activities": 11,
+      "interactables": 7,
+      "portals": 4,
+      "landmarks": 2,
+      "assetReferences": 31,
+      "missingAssets": 0,
+      "learningMappings": 5,
+      "assessmentPlan": 5
+    },
+    "errors": [],
+    "warnings": []
+  },
+  "standalonePatch": {
+    "exitCode": 2,
+    "note": "冻结校验器非 bundle 模式需要位置 spec；standalone --patch 返回用法提示（exit 2），完整语义校验以带基线快照的结果为准"
+  },
+  "templateSourceSha256": {
+    "before": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "after": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "unchanged": true
+  },
+  "stages": [
+    {
+      "name": "template-select",
+      "status": "done",
+      "ms": 8,
+      "cached": false
+    },
+    {
+      "name": "game-design",
+      "status": "done",
+      "ms": 7,
+      "cached": false
+    }
+  ],
+  "llmUsed": false,
+  "tokenEntries": [
+    {
+      "generationStage": "world-patch",
+      "status": "deterministic",
+      "inputTokens": "unavailable",
+      "outputTokens": "unavailable"
+    }
+  ]
+}

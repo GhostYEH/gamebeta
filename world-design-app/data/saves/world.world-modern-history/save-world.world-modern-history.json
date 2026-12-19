@@ -1,0 +1,131 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.world-modern-history",
+    "worldId": "world.world-modern-history",
+    "createdAt": "2026-12-06T14:47:40+08:00",
+    "updatedAt": "2026-12-06T07:10:08.857Z",
+    "runtime": "node/v22.23.2",
+    "storeVersion": "1.0",
+    "checksum": "sha256:76f4bb03dd7d8403580bc0bd096b7572709e777e707bc38dc7db8324199fe18a"
+  },
+  "state": {
+    "activities": {},
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-06T14:47:40+08:00",
+    "evidence": {},
+    "flags": {
+      "flag.talked": true
+    },
+    "learning": {
+      "knowledgePoints": {},
+      "objectives": [],
+      "summary": {
+        "lessons": {}
+      }
+    },
+    "player": {
+      "facing": [],
+      "inventory": [],
+      "position": [
+        -24.7459506988525,
+        -0.0791600868105888,
+        30.2937545776367
+      ],
+      "scene": "region.historic.south-gate"
+    },
+    "quests": {
+      "quest.historic.arrival": {
+        "objectiveStates": {},
+        "status": "active"
+      },
+      "quest.historic.calibration": {
+        "objectiveStates": {},
+        "status": "available"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.world-modern-history",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-06T07:10:08.857Z",
+    "worldId": "world.world-modern-history",
+    "worldRevision": 0,
+    "worldVersion": "1.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.world-modern-history",
+      "saveId": "save-world.world-modern-history",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.world-modern-history",
+      "worldVersion": "1.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-06T14:47:40+08:00",
+    "updatedAt": "2026-12-06T07:10:08.857Z",
+    "player": {
+      "sceneId": "region.historic.south-gate",
+      "spawnPointId": null,
+      "position": [
+        -24.7459506988525,
+        -0.0791600868105888,
+        30.2937545776367
+      ],
+      "facing": [],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.historic.arrival",
+        "status": "active",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.historic.calibration",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {},
+    "assessments": {},
+    "evidenceRefs": [],
+    "flags": {
+      "flag.talked": true
+    },
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-06T07:10:08.857Z"
+    }
+  }
+}

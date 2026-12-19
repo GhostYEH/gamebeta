@@ -1,0 +1,52 @@
+{
+  "source": "layout-rules",
+  "version": "course-map/1.0",
+  "roadKit": "garden",
+  "rationale": "从教学导入沿步道进入案例场所，再到另一端集中对照材料。",
+  "fallbackReason": "模型服务响应超时",
+  "sites": [
+    {
+      "role": "entry",
+      "kit": "pavilion",
+      "entrance": "east",
+      "grid": [
+        -1,
+        0
+      ],
+      "name": "课程导览亭"
+    },
+    {
+      "role": "practice",
+      "kit": "archive",
+      "entrance": "south",
+      "grid": [
+        0,
+        0
+      ],
+      "name": "历史档案馆"
+    },
+    {
+      "role": "review",
+      "kit": "studio",
+      "entrance": "west",
+      "grid": [
+        1,
+        0
+      ],
+      "name": "结论讨论区"
+    }
+  ],
+  "links": [
+    [
+      "entry",
+      "practice"
+    ],
+    [
+      "practice",
+      "review"
+    ]
+  ],
+  "buildings": 3,
+  "paths": 2,
+  "roadTiles": 13
+}

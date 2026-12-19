@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "worldId": "world.template.nature",
+  "courseId": "course.nature",
+  "chapterId": "chap.nature.base",
+  "revision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "mode": "generic",
+  "specHash": "e49bfebba07e62bf33e72a28493ed51a0e996e2dcb99e178588361f602201898",
+  "addedFields": [
+    "revision",
+    "courseId",
+    "chapterId",
+    "chapters",
+    "expansion",
+    "compatibility",
+    "dialogues"
+  ],
+  "counts": {
+    "regions": 7,
+    "buildings": 4,
+    "interiors": 2,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "interactables": 7,
+    "portals": 4,
+    "assetReferences": 43,
+    "manifestAssets": 43
+  },
+  "unreferencedAssets": 95,
+  "warnings": [],
+  "errors": []
+}

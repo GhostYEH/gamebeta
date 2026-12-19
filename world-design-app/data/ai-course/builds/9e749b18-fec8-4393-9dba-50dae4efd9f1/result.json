@@ -1,0 +1,462 @@
+{
+  "ok": true,
+  "runId": "eb2c3e54-733e-486d-8a9a-7fefbc26268c",
+  "pipelineVersion": "ai-learning-loop/1.4.0",
+  "generatedAt": "2026-12-06T09:40:23.166Z",
+  "startedAt": "2026-12-06T09:39:16.996Z",
+  "elapsedMs": 66123,
+  "cached": false,
+  "cacheKey": "306896d25d4b8d520679c77ac4e827fe5f10b1d59030f82fe45e7fe254d5bf63",
+  "courseId": "course.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+  "courseName": "历史研究中如何用亲历日记、回忆录和原始档案交叉核实事件",
+  "subject": "历史",
+  "subjectArea": "history",
+  "educationLevel": "general",
+  "worldId": "world.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+  "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+  "worldRevision": 0,
+  "generationMode": "ai",
+  "aiUsed": true,
+  "llm": {
+    "status": "done",
+    "used": true,
+    "model": "deepseek-v4.1-flash",
+    "provider": "gateway",
+    "latencyMs": null,
+    "httpStatus": null,
+    "usage": {
+      "inputTokens": 83,
+      "outputTokens": 1095
+    },
+    "errorCode": null
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true
+  },
+  "teaching": {
+    "lessonCount": 5,
+    "source": "model",
+    "mainLesson": {
+      "title": "日记、回忆录与档案互证",
+      "practice": "classification",
+      "model": null
+    },
+    "experiments": []
+  },
+  "mapDesign": {
+    "source": "layout-rules",
+    "version": "course-map/1.0",
+    "roadKit": "garden",
+    "rationale": "从教学导入沿步道进入案例场所，再到另一端集中对照材料。",
+    "fallbackReason": "模型服务响应超时",
+    "sites": [
+      {
+        "role": "entry",
+        "kit": "pavilion",
+        "entrance": "east",
+        "grid": [
+          -1,
+          0
+        ],
+        "name": "课程导览亭"
+      },
+      {
+        "role": "practice",
+        "kit": "archive",
+        "entrance": "south",
+        "grid": [
+          0,
+          0
+        ],
+        "name": "历史档案馆"
+      },
+      {
+        "role": "review",
+        "kit": "studio",
+        "entrance": "west",
+        "grid": [
+          1,
+          0
+        ],
+        "name": "结论讨论区"
+      }
+    ],
+    "links": [
+      [
+        "entry",
+        "practice"
+      ],
+      [
+        "practice",
+        "review"
+      ]
+    ],
+    "buildings": 3,
+    "paths": 2,
+    "roadTiles": 13
+  },
+  "template": "tpl.historic",
+  "templateConfidence": 0.6105,
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 3,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "expansionSuggestions": [],
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1",
+  "bundlePath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\bundle.json",
+  "artifactPaths": {
+    "courseSpec": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\course-spec.json",
+    "learningDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\learning-design.json",
+    "templateSelection": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\template-selection.json",
+    "gameDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\game-design.json",
+    "mapPlan": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\map-plan.json",
+    "bindings": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\bindings.json",
+    "bundle": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\bundle.json",
+    "assetReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\asset-report.json",
+    "qualityReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\quality-report.json",
+    "gateReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\gate-report.json",
+    "coverage": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\coverage.json",
+    "tokenReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\token-report.json",
+    "tokenLedger": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\token-ledger.jsonl"
+  },
+  "counts": {
+    "chapters": 1,
+    "knowledgePoints": 3,
+    "learningObjectives": 2,
+    "regions": 3,
+    "npcs": 5,
+    "quests": 1,
+    "activities": 11,
+    "assets": 21
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "errorsList": []
+  },
+  "assets": {
+    "ok": true,
+    "resolvedRate": 1,
+    "missing": 0,
+    "totalRefs": 62
+  },
+  "quality": {
+    "ok": true,
+    "gateFail": 0,
+    "advisoryFail": 0,
+    "pass": 11,
+    "warn": 2,
+    "fail": 0,
+    "unavailable": null,
+    "score": 0.9231,
+    "visualAuditRequired": true,
+    "programmaticOnly": true,
+    "coverage": {
+      "total": 3,
+      "bound": 3,
+      "pendingExpansion": 0,
+      "optionalSkipped": 0,
+      "excluded": 0,
+      "complete": true
+    },
+    "dualGate": {
+      "programmatic": {
+        "ok": true,
+        "gateFail": 0,
+        "advisoryFail": 0,
+        "pass": 11,
+        "warn": 2,
+        "fail": 0
+      },
+      "visual": {
+        "ok": null,
+        "status": "available",
+        "level": null,
+        "source": {
+          "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+          "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+          "bytes": 50311,
+          "mtime": "2026-12-06T05:09:48.000Z",
+          "machineReadableLevel": false
+        },
+        "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+      },
+      "overall": "programmatic-pass/visual-pending",
+      "statement": "程序化检查与视觉审查是两道独立门禁；programmatic 通过不等于美术通过"
+    },
+    "programmatic": {
+      "ok": true,
+      "gateFail": 0,
+      "advisoryFail": 0,
+      "pass": 11,
+      "warn": 2,
+      "fail": 0
+    },
+    "visualAudit": {
+      "ok": null,
+      "status": "available",
+      "level": null,
+      "source": {
+        "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+        "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+        "bytes": 50311,
+        "mtime": "2026-12-06T05:09:48.000Z",
+        "machineReadableLevel": false
+      },
+      "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+    }
+  },
+  "tokenSummary": {
+    "calls": 9,
+    "inputTokens": 491,
+    "outputTokens": 3654,
+    "cachedTokens": 0,
+    "retryTokens": 0,
+    "estimatedCost": null,
+    "totalLatencyMs": null,
+    "status": "ok",
+    "currency": "CNY",
+    "pricing": "unavailable",
+    "stages": 7,
+    "byStage": {
+      "first-world-generation": {
+        "calls": 9,
+        "inputTokens": 491,
+        "outputTokens": 3654,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-chapter": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-region": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "existing-region-edit": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "re-entry": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "course-switch": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "unmapped": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      }
+    },
+    "byCategory": {
+      "first-world-generation": {
+        "calls": 9,
+        "inputTokens": 491,
+        "outputTokens": 3654,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-chapter": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "new-region": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "existing-region-edit": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "re-entry": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "course-switch": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      },
+      "unmapped": {
+        "calls": 0,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cachedTokens": 0,
+        "retryTokens": 0,
+        "estimatedCost": 0
+      }
+    },
+    "byStatus": {
+      "ok": 2,
+      "blocked": 0,
+      "unavailable": 0,
+      "deterministic": 7
+    },
+    "byMode": {
+      "deterministic": 0,
+      "ai": 9,
+      "hybrid": 0
+    },
+    "costEstimate": {
+      "available": false,
+      "currency": "CNY",
+      "amount": null,
+      "reason": "no-pricing-table"
+    },
+    "blockedCount": 0,
+    "unavailableCount": 0,
+    "deterministicCount": 7
+  },
+  "progressPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\progress.json",
+  "published": true,
+  "publishRecord": {
+    "worldId": "world.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+    "title": "日记、回忆录与档案互证 · 学习世界",
+    "courseId": "course.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1",
+    "chapterId": "chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+    "worldRevision": 0,
+    "mode": "generic",
+    "entryScene": {
+      "sceneKey": "region.course.entry",
+      "spawnId": "spawn.player.start",
+      "position": [
+        -9,
+        0.08,
+        3.9
+      ],
+      "facing": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "manifestCount": 21,
+    "bundlePath": "data/bundle.world.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.json",
+    "publishedAt": "2026-12-06T09:40:23.062Z"
+  },
+  "warnings": [
+    "CourseSpec 标记缺失信息 3 条（未编造补齐）"
+  ],
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 24685,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\topic.txt --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1 --json --use-llm --course-name 历史研究中如何用亲历日记、回忆录和原始档案交叉核实事件 --course-id course.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1 --duration 20 --topic-only --make-playable",
+      "cached": false
+    },
+    {
+      "name": "world-compose",
+      "status": "done",
+      "ms": 40899,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\course-spec.json --learning-design G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\learning-design.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1 --json --world-id world.topic-9e749b18-fec8-4393-9dba-50dae4efd9f1 --playable-lesson G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\playable-lesson.json --map-agent --chapter-id chap.course-topic-9e749b18-fec8-4393-9dba-50dae4efd9f1.1",
+      "cached": false
+    },
+    {
+      "name": "schema-validation",
+      "status": "done",
+      "ms": 80,
+      "exitCode": 0,
+      "command": "node architecture/schema/validate-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\bundle.json --json",
+      "cached": false,
+      "detail": {
+        "ok": true,
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "done",
+      "ms": 92,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/asset/asset-retriever.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\asset-report.json --json",
+      "cached": false
+    },
+    {
+      "name": "quality-control",
+      "status": "done",
+      "ms": 199,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/quality/quality-control.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\quality-report.json --json",
+      "cached": false
+    },
+    {
+      "name": "publish",
+      "status": "done",
+      "ms": 96,
+      "exitCode": 0,
+      "command": "node godot-client/tools/publish-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\bundle.json",
+      "cached": false
+    },
+    {
+      "name": "token-summary",
+      "status": "done",
+      "ms": 72,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/token/token-cost.mjs --ledger G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\token-ledger.jsonl --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\9e749b18-fec8-4393-9dba-50dae4efd9f1\\token-report.json --json",
+      "cached": false
+    }
+  ]
+}

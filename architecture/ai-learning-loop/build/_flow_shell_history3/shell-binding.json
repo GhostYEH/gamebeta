@@ -1,0 +1,10 @@
+{
+  "shellId": "shell.hewang.archipelago",
+  "worldId": "world.shell.hewang",
+  "anchorId": "npc.anchor.history.curator",
+  "facilityId": "facility.24.museum",
+  "interactableId": "int.facility.24.museum",
+  "stationName": "文化展馆（历史事件展示）",
+  "contentSlot": "content.facility.24.museum",
+  "geometryFrozen": true
+}

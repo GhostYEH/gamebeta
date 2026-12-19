@@ -1,0 +1,214 @@
+{
+  "$schema": "https://world-contract.local/schema/world-state-schema.json#/$defs/WorldPatch",
+  "patchId": "patch.001.organic-chemistry",
+  "worldId": "world.organic-chemistry",
+  "chapterId": "chap.organic-chemistry.ch4",
+  "baseRevision": 0,
+  "targetRevision": 1,
+  "schemaVersion": "world-spec/1.0",
+  "description": "新增章节 chap.organic-chemistry.ch4：只追加区域/路径/任务/活动/交互物/评估/映射/检查点；不删除、不弃用、不重置既有区域、任务与玩家进度。",
+  "operations": [
+    {
+      "op": "add",
+      "entityType": "chapter",
+      "entityId": "chap.organic-chemistry.ch4",
+      "value": {
+        "chapterId": "chap.organic-chemistry.ch4",
+        "title": "第四章 含氧化合物",
+        "status": "released",
+        "isBase": false,
+        "order": 2,
+        "addedInRevision": 1,
+        "summary": "第四章 含氧化合物",
+        "learningDesignRef": "ld-465e1d5fb608",
+        "gameDesignRef": "gd-eb62f837d3f7",
+        "unlocks": [
+          "region.patch.organic-chemistry.1",
+          "quest.patch.organic-chemistry.1"
+        ]
+      },
+      "reason": "新增章节，只追加不重置既有章节。"
+    },
+    {
+      "op": "add",
+      "entityType": "region",
+      "entityId": "region.patch.organic-chemistry.1",
+      "value": {
+        "regionId": "region.patch.organic-chemistry.1",
+        "name": "有机化学导论·力场实验场·扩展展区",
+        "type": "teaching",
+        "chapterId": "chap.organic-chemistry.ch4",
+        "bounds": {
+          "x": [
+            -12,
+            12
+          ],
+          "z": [
+            36,
+            50
+          ],
+          "y": [
+            0.2,
+            12
+          ]
+        },
+        "polygon": [
+          [
+            -12,
+            36
+          ],
+          [
+            12,
+            36
+          ],
+          [
+            12,
+            50
+          ],
+          [
+            -12,
+            50
+          ]
+        ],
+        "mapColor": "#CBD4C8",
+        "teachingPurpose": "承载新章节「第四章 含氧化合物」的学习活动。",
+        "gamePurpose": "新章节入口；本期只开放增量交互，不改动既有展区。",
+        "buildings": [],
+        "npcs": [],
+        "interactables": [],
+        "quests": [
+          "quest.patch.organic-chemistry.1"
+        ],
+        "entryCondition": "完成既有章节基础循环后开放。",
+        "exitCondition": "完成新章节入门对话与探针。",
+        "connections": [],
+        "unlockCondition": {
+          "type": "quest-completed",
+          "questId": "quest.lab.calibration"
+        }
+      },
+      "reason": "新章节承载区域，保留原有世界。"
+    },
+    {
+      "op": "add",
+      "entityType": "path",
+      "entityId": "path.patch.organic-chemistry.1",
+      "value": {
+        "pathId": "path.patch.organic-chemistry.1",
+        "name": "章节支路",
+        "kind": "secondary",
+        "width": 4,
+        "surface": "stone",
+        "points": [
+          [
+            14,
+            -6
+          ],
+          [
+            16,
+            -6
+          ],
+          [
+            20,
+            -6
+          ],
+          [
+            24,
+            -6
+          ]
+        ],
+        "from": "region.lab.meter-gate",
+        "to": "region.patch.organic-chemistry.1",
+        "bidirectional": true,
+        "traversal": "walk",
+        "maxSlopeDeg": 8
+      },
+      "reason": "连接新增区域与既有区域。"
+    },
+    {
+      "op": "add",
+      "entityType": "quest",
+      "entityId": "quest.patch.organic-chemistry.1",
+      "value": {
+        "questId": "quest.patch.organic-chemistry.1",
+        "title": "新章节：第四章 含氧化合物",
+        "type": "main",
+        "giver": "npc.gatekeeper",
+        "regionId": "region.patch.organic-chemistry.1",
+        "prerequisites": [
+          "quest.lab.calibration"
+        ],
+        "objectiveIds": [],
+        "activityIds": [],
+        "evidenceIds": [],
+        "completion": "完成新章节全部入门探针并提交证据。",
+        "rewards": {
+          "unlockRegions": [
+            "region.patch.organic-chemistry.1"
+          ],
+          "unlockQuests": [],
+          "items": []
+        }
+      },
+      "reason": "新章节主线任务。"
+    },
+    {
+      "op": "add",
+      "entityType": "spawnPoint",
+      "entityId": "spawn.patch.organic-chemistry.1.entry",
+      "value": {
+        "scene": "region.patch.organic-chemistry.1",
+        "position": [
+          0,
+          0.2,
+          43
+        ],
+        "facing": "south",
+        "spawnType": "checkpoint",
+        "description": "新章节入口检查点。",
+        "chapterId": "chap.organic-chemistry.ch4"
+      },
+      "reason": "新章节检查点。"
+    },
+    {
+      "op": "update",
+      "entityType": "region",
+      "entityId": "region.lab.meter-gate",
+      "value": {
+        "connections": [
+          {
+            "to": "region.lab.vector-plaza",
+            "via": "path.main",
+            "type": "walk"
+          },
+          {
+            "to": "region.patch.organic-chemistry.1",
+            "via": "path.patch.organic-chemistry.1",
+            "type": "walk",
+            "direction": "bidirectional"
+          }
+        ]
+      },
+      "reason": "追加支路连接到既有区域，不改动其既有连接以外的字段。"
+    }
+  ],
+  "provenance": {
+    "generatedBy": "agent.world-composer",
+    "generatorVersion": "ai-learning-loop/0.1.0",
+    "generatedAt": "2026-12-06T06:00:24.458Z",
+    "sourceInputs": [
+      "ld-465e1d5fb608",
+      "gd-eb62f837d3f7"
+    ],
+    "model": "deterministic",
+    "confidence": 0.9,
+    "notes": "确定性生成；只追加增量实体，不重置既有地图与玩家进度。"
+  },
+  "quality": {
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checkedAt": "2026-12-06T06:00:24.458Z",
+    "rulesVersion": "1.0.0"
+  }
+}

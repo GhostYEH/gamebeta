@@ -1,0 +1,821 @@
+{
+  "designVersion": "1.0",
+  "contract": "learning-design",
+  "designId": "ld-4583c4cc9087",
+  "basicInformation": {
+    "subject": "物理学",
+    "subjectArea": "natural-science",
+    "topic": "大学物理：力学基础",
+    "targetAudience": "本科学习者",
+    "audienceCode": "undergraduate",
+    "difficulty": 3,
+    "estimatedDuration": 60,
+    "learningScope": {
+      "includes": [
+        "第一章 运动学",
+        "第二章 牛顿运动定律",
+        "第三章 动量与能量",
+        "位移、速度与加速度",
+        "匀变速直线运动",
+        "惯性与牛顿第一定律",
+        "牛顿第二定律"
+      ],
+      "excludes": []
+    },
+    "language": "zh-CN"
+  },
+  "prerequisiteGaps": [],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.1",
+      "description": "对照教材原文，识别「位移、速度与加速度」、「匀变速直线运动」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "understand",
+      "expectedEvidence": "提交能说明「位移、速度与加速度」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [],
+      "knowledgePointIds": [
+        "kp.course-physics-mechanics.t1",
+        "kp.course-physics-mechanics.t2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ]
+    },
+    {
+      "objectiveId": "goal.2",
+      "description": "对照教材原文，识别「惯性与牛顿第一定律」、「牛顿第二定律」、「作用力与反作用力」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "analyze",
+      "expectedEvidence": "提交能说明「惯性与牛顿第一定律」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [
+        "kp.course-physics-mechanics.t3",
+        "kp.course-physics-mechanics.t4",
+        "kp.course-physics-mechanics.t5"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.2.m1",
+        "goal.2.m2"
+      ]
+    },
+    {
+      "objectiveId": "goal.3",
+      "description": "对照教材原文，识别「动量守恒」、「功与动能」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "apply",
+      "expectedEvidence": "提交课堂记录：根据给定初速度与加速度计算匀变速运动的位移与末速度。",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.2"
+      ],
+      "knowledgePointIds": [
+        "kp.course-physics-mechanics.t6",
+        "kp.course-physics-mechanics.t7"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.3.m1",
+        "goal.3.m2"
+      ]
+    }
+  ],
+  "knowledgeStructure": [
+    {
+      "knowledgePointId": "kp.course-physics-mechanics.t1",
+      "title": "位移、速度与加速度",
+      "explanation": "位移是指质点位置的变化量，由初位置指向末位置的有向线段表示。",
+      "keyConcepts": [
+        "位移、速度与加速度",
+        "第一章 运动学"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-physics-mechanics.t2",
+          "type": "part-of",
+          "description": "匀变速直线运动 与 位移、速度与加速度 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「位移、速度与加速度」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "位移是指质点位置的变化量，由初位置指向末位置的有向线段表示。",
+        "速度是指位移对时间的变化率，描述质点位置变化的快慢与方向。",
+        "加速度是指速度对时间的变化率，描述速度变化的快慢与方向。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-physics-mechanics.t2",
+      "title": "匀变速直线运动",
+      "explanation": "匀变速直线运动：加速度保持恒定的直线运动，速度随时间均匀变化。",
+      "keyConcepts": [
+        "匀变速直线运动",
+        "第一章 运动学"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-physics-mechanics.t1"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-physics-mechanics.t3",
+          "type": "part-of",
+          "description": "惯性与牛顿第一定律 与 匀变速直线运动 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「匀变速直线运动」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "匀变速直线运动：加速度保持恒定的直线运动，速度随时间均匀变化。",
+        "运动学公式：v = v0 + at，x = v0 t + 1/2 a t²。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-physics-mechanics.t3",
+      "title": "惯性与牛顿第一定律",
+      "explanation": "惯性是指物体保持原有运动状态不变的性质，质量是惯性大小的量度。",
+      "keyConcepts": [
+        "惯性与牛顿第一定律",
+        "第二章 牛顿运动定律"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-physics-mechanics.t2"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-physics-mechanics.t4",
+          "type": "part-of",
+          "description": "牛顿第二定律 与 惯性与牛顿第一定律 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「惯性与牛顿第一定律」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "惯性是指物体保持原有运动状态不变的性质，质量是惯性大小的量度。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-physics-mechanics.t4",
+      "title": "牛顿第二定律",
+      "explanation": "牛顿第二定律：物体加速度的大小与所受合外力成正比，与质量成反比，方向与合外力一致。",
+      "keyConcepts": [
+        "牛顿第二定律",
+        "第二章 牛顿运动定律"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-physics-mechanics.t3"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-physics-mechanics.t5",
+          "type": "part-of",
+          "description": "作用力与反作用力 与 牛顿第二定律 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「牛顿第二定律」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "牛顿第二定律：物体加速度的大小与所受合外力成正比，与质量成反比，方向与合外力一致。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-physics-mechanics.t5",
+      "title": "作用力与反作用力",
+      "explanation": "牛顿第三定律：两个物体之间的作用力与反作用力大小相等、方向相反，作用在不同物体上。",
+      "keyConcepts": [
+        "作用力与反作用力",
+        "第二章 牛顿运动定律"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-physics-mechanics.t4"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-physics-mechanics.t6",
+          "type": "part-of",
+          "description": "动量守恒 与 作用力与反作用力 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "relation",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「作用力与反作用力」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "牛顿第三定律：两个物体之间的作用力与反作用力大小相等、方向相反，作用在不同物体上。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-physics-mechanics.t6",
+      "title": "动量守恒",
+      "explanation": "动量是指物体质量与速度的乘积，是矢量。",
+      "keyConcepts": [
+        "动量守恒",
+        "第三章 动量与能量"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-physics-mechanics.t5"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-physics-mechanics.t7",
+          "type": "part-of",
+          "description": "功与动能 与 动量守恒 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "relation",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「动量守恒」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "动量是指物体质量与速度的乘积，是矢量。",
+        "动量守恒定律：在不受外力或合外力为零的系统中，系统总动量保持不变。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-physics-mechanics.t7",
+      "title": "功与动能",
+      "explanation": "动能是指物体由于运动而具有的能量，等于 1/2 m v²。",
+      "keyConcepts": [
+        "功与动能",
+        "第三章 动量与能量"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-physics-mechanics.t6"
+      ],
+      "relationships": [],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「功与动能」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "动能是指物体由于运动而具有的能量，等于 1/2 m v²。",
+        "功是指力沿位移方向的分量与位移大小的乘积，是能量转化的量度。"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconceptionId": "goal.1.m1",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-physics-mechanics.t1",
+      "description": "把「位移、速度与加速度」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「位移、速度与加速度」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.1.m2",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-physics-mechanics.t1",
+      "description": "混淆「位移、速度与加速度」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「位移、速度与加速度」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    },
+    {
+      "misconceptionId": "goal.2.m1",
+      "objectiveId": "goal.2",
+      "relatedKnowledgePoint": "kp.course-physics-mechanics.t3",
+      "description": "把「惯性与牛顿第一定律」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「惯性与牛顿第一定律」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.2.m2",
+      "objectiveId": "goal.2",
+      "relatedKnowledgePoint": "kp.course-physics-mechanics.t3",
+      "description": "混淆「惯性与牛顿第一定律」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「惯性与牛顿第一定律」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    },
+    {
+      "misconceptionId": "goal.3.m1",
+      "objectiveId": "goal.3",
+      "relatedKnowledgePoint": "kp.course-physics-mechanics.t6",
+      "description": "把「动量守恒」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「动量守恒」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.3.m2",
+      "objectiveId": "goal.3",
+      "relatedKnowledgePoint": "kp.course-physics-mechanics.t6",
+      "description": "混淆「动量守恒」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「动量守恒」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    }
+  ],
+  "teachingContent": {
+    "conceptExplanations": [
+      {
+        "knowledgePointId": "kp.course-physics-mechanics.t1",
+        "text": "位移是指质点位置的变化量，由初位置指向末位置的有向线段表示。"
+      },
+      {
+        "knowledgePointId": "kp.course-physics-mechanics.t2",
+        "text": "匀变速直线运动：加速度保持恒定的直线运动，速度随时间均匀变化。"
+      },
+      {
+        "knowledgePointId": "kp.course-physics-mechanics.t3",
+        "text": "惯性是指物体保持原有运动状态不变的性质，质量是惯性大小的量度。"
+      },
+      {
+        "knowledgePointId": "kp.course-physics-mechanics.t4",
+        "text": "牛顿第二定律：物体加速度的大小与所受合外力成正比，与质量成反比，方向与合外力一致。"
+      },
+      {
+        "knowledgePointId": "kp.course-physics-mechanics.t5",
+        "text": "牛顿第三定律：两个物体之间的作用力与反作用力大小相等、方向相反，作用在不同物体上。"
+      },
+      {
+        "knowledgePointId": "kp.course-physics-mechanics.t6",
+        "text": "动量是指物体质量与速度的乘积，是矢量。"
+      },
+      {
+        "knowledgePointId": "kp.course-physics-mechanics.t7",
+        "text": "动能是指物体由于运动而具有的能量，等于 1/2 m v²。"
+      }
+    ],
+    "formulasAndRules": [],
+    "workedExamples": [
+      {
+        "knowledgePointId": "kp.course-physics-mechanics.t1",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-physics-mechanics.t2",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-physics-mechanics.t3",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-physics-mechanics.t4",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-physics-mechanics.t5",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-physics-mechanics.t6",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-physics-mechanics.t7",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      }
+    ],
+    "connections": [
+      {
+        "fromKnowledgePointId": "kp.course-physics-mechanics.t1",
+        "toKnowledgePointId": "kp.course-physics-mechanics.t2",
+        "type": "part-of",
+        "description": "匀变速直线运动 与 位移、速度与加速度 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-physics-mechanics.t1",
+        "toKnowledgePointId": "kp.course-physics-mechanics.t2",
+        "type": "prerequisite",
+        "description": "先修知识：位移、速度与加速度"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-physics-mechanics.t2",
+        "toKnowledgePointId": "kp.course-physics-mechanics.t3",
+        "type": "part-of",
+        "description": "惯性与牛顿第一定律 与 匀变速直线运动 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-physics-mechanics.t2",
+        "toKnowledgePointId": "kp.course-physics-mechanics.t3",
+        "type": "prerequisite",
+        "description": "先修知识：匀变速直线运动"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-physics-mechanics.t3",
+        "toKnowledgePointId": "kp.course-physics-mechanics.t4",
+        "type": "part-of",
+        "description": "牛顿第二定律 与 惯性与牛顿第一定律 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-physics-mechanics.t3",
+        "toKnowledgePointId": "kp.course-physics-mechanics.t4",
+        "type": "prerequisite",
+        "description": "先修知识：惯性与牛顿第一定律"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-physics-mechanics.t4",
+        "toKnowledgePointId": "kp.course-physics-mechanics.t5",
+        "type": "part-of",
+        "description": "作用力与反作用力 与 牛顿第二定律 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-physics-mechanics.t4",
+        "toKnowledgePointId": "kp.course-physics-mechanics.t5",
+        "type": "prerequisite",
+        "description": "先修知识：牛顿第二定律"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-physics-mechanics.t5",
+        "toKnowledgePointId": "kp.course-physics-mechanics.t6",
+        "type": "part-of",
+        "description": "动量守恒 与 作用力与反作用力 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-physics-mechanics.t5",
+        "toKnowledgePointId": "kp.course-physics-mechanics.t6",
+        "type": "prerequisite",
+        "description": "先修知识：作用力与反作用力"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-physics-mechanics.t6",
+        "toKnowledgePointId": "kp.course-physics-mechanics.t7",
+        "type": "part-of",
+        "description": "功与动能 与 动量守恒 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-physics-mechanics.t6",
+        "toKnowledgePointId": "kp.course-physics-mechanics.t7",
+        "type": "prerequisite",
+        "description": "先修知识：动量守恒"
+      }
+    ],
+    "keyTips": [
+      {
+        "objectiveId": "goal.1",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.1",
+        "text": "对照定义句中的关键词逐项核对。"
+      },
+      {
+        "objectiveId": "goal.2",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.2",
+        "text": "对照定义句中的关键词逐项核对。"
+      },
+      {
+        "objectiveId": "goal.3",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.3",
+        "text": "对照定义句中的关键词逐项核对。"
+      }
+    ]
+  },
+  "assessmentDesign": [
+    {
+      "assessmentId": "ab.goal.1",
+      "objectiveId": "goal.1",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「位移、速度与加速度」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 位移、速度与加速度 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-physics-mechanics.t1",
+        "kp.course-physics-mechanics.t2"
+      ],
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    },
+    {
+      "assessmentId": "ab.goal.2",
+      "objectiveId": "goal.2",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「惯性与牛顿第一定律」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 惯性与牛顿第一定律 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-physics-mechanics.t3",
+        "kp.course-physics-mechanics.t4",
+        "kp.course-physics-mechanics.t5"
+      ],
+      "misconceptionIds": [
+        "goal.2.m1",
+        "goal.2.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    },
+    {
+      "assessmentId": "ab.goal.3",
+      "objectiveId": "goal.3",
+      "assessmentType": "quiz",
+      "expectedResult": "提交课堂记录：根据给定初速度与加速度计算匀变速运动的位移与末速度。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 动量守恒 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-physics-mechanics.t6",
+        "kp.course-physics-mechanics.t7"
+      ],
+      "misconceptionIds": [
+        "goal.3.m1",
+        "goal.3.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    }
+  ],
+  "quality": {
+    "status": "fail",
+    "errors": [
+      {
+        "code": "explanation-short",
+        "message": "kp.course-physics-mechanics.t6 的解释过短",
+        "ref": "kp.course-physics-mechanics.t6"
+      }
+    ],
+    "warnings": [],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "designId=ld-4583c4cc9087"
+      },
+      {
+        "id": "ids.unique",
+        "status": "pass",
+        "detail": "7 个知识点、3 个目标"
+      },
+      {
+        "id": "refs.integrity",
+        "status": "pass",
+        "detail": "引用完整"
+      },
+      {
+        "id": "prerequisites.dag",
+        "status": "pass",
+        "detail": "先修关系无环且顺序合理"
+      },
+      {
+        "id": "objectives.prerequisites",
+        "status": "pass",
+        "detail": "目标先修顺序合理"
+      },
+      {
+        "id": "objectives.verifiable",
+        "status": "pass",
+        "detail": "3 个目标均含可观察动作与证据要求"
+      },
+      {
+        "id": "knowledge.fields",
+        "status": "pass",
+        "detail": "关键概念与掌握证据已检查"
+      },
+      {
+        "id": "knowledge.connected",
+        "status": "pass",
+        "detail": "7 个节点、18 条边、1 个连通分量"
+      },
+      {
+        "id": "knowledge.duplicates",
+        "status": "pass",
+        "detail": "重复对：0"
+      },
+      {
+        "id": "knowledge.count",
+        "status": "pass",
+        "detail": "7 个知识点，平均 8.6 分钟/个"
+      },
+      {
+        "id": "knowledge.depth-fit",
+        "status": "pass",
+        "detail": "平均 3 / 最高 3，上限 5"
+      },
+      {
+        "id": "misconceptions.quality",
+        "status": "pass",
+        "detail": "6 条误解"
+      },
+      {
+        "id": "assessment.aligned",
+        "status": "pass",
+        "detail": "3 个考核与 3 个目标一一对应"
+      },
+      {
+        "id": "teaching.complete",
+        "status": "fail",
+        "detail": "7 条概念解释、7 组示例、12 条联系"
+      },
+      {
+        "id": "subject.consistency",
+        "status": "pass",
+        "detail": "本学科方法命中 3 个知识点；最强外部学科 null 主题词命中 0 个"
+      },
+      {
+        "id": "formulas.fit",
+        "status": "pass",
+        "detail": "0 条公式通过结构检查"
+      },
+      {
+        "id": "source.grounding",
+        "status": "pass",
+        "detail": "7/7 个知识点可追溯到原文"
+      },
+      {
+        "id": "scope.present",
+        "status": "pass",
+        "detail": "包含 7 项，排除 0 项"
+      },
+      {
+        "id": "prerequisite.gaps",
+        "status": "pass",
+        "detail": "未发现外部先修缺口"
+      },
+      {
+        "id": "audience.fit",
+        "status": "pass",
+        "detail": "本科学习者 / 60 分钟"
+      },
+      {
+        "id": "compatibility.plan-v2",
+        "status": "pass",
+        "detail": "7 个知识点、3 个目标与 V2 完全一致"
+      }
+    ],
+    "stats": {
+      "subjectFamily": "physics",
+      "knowledgePoints": 7,
+      "objectives": 3,
+      "misconceptions": 6,
+      "assessments": 3,
+      "formulas": 0,
+      "rules": 0,
+      "relationships": 6,
+      "prerequisiteEdges": 6,
+      "connections": 12,
+      "sourceRefs": 12,
+      "sourceCoverage": 1,
+      "graphComponents": 1,
+      "duplicatePairs": 0,
+      "difficultyMean": 3,
+      "difficultyMax": 3
+    }
+  },
+  "provenance": {
+    "sourceMode": "material",
+    "sourceChars": 870,
+    "generatedAt": "2026-12-08T10:14:46.139Z",
+    "model": "plan-projection",
+    "planVersion": 2,
+    "projection": "native",
+    "derivedFields": []
+  },
+  "compatibility": {
+    "planVersion": 2,
+    "planSchema": "learning-plan-v2",
+    "idSchemes": {
+      "knowledgePoint": "kp.*",
+      "objective": "goal.N",
+      "assessment": "ab.goal.N",
+      "misconception": "goal.N.mK"
+    }
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "title": "CPU 内部构成与运算器—控制器协作",
+  "subtitle": "在一座可操作的微型计算机世界里，追踪一条指令如何被取出、译码、执行并写回。",
+  "subjectArea": "computer-science",
+  "audience": "undergraduate",
+  "estimatedMinutes": 90,
+  "bigIdea": "CPU 的本质是由数据通路与控制通路共同构成的时序机器：控制器决定何时打开哪些通路，运算器在这些通路上完成计算与地址处理。",
+  "essentialQuestions": [
+    "如果控制器只是发出信号，它如何知道自己该在哪一拍发出哪一个信号？",
+    "运算器算得很快，但若没有寄存器、总线与控制时序配合，结果怎样真正变成程序状态的一部分？"
+  ],
+  "knowledgePoints": [
+    {
+      "id": "kp.cpu.overview",
+      "title": "CPU 的功能版图",
+      "type": "structure",
+      "difficulty": 2,
+      "why": "先建立运算器、控制器、寄存器组、内部总线和时钟之间的关系，后续才能理解一条指令如何驱动这些部件协作。",
+      "prerequisites": [],
+      "evidence": "能在空白框图中标出主要部件，并说明取指、译码、执行、访存、写回分别依赖哪些部件。"
+    },
+    {
+      "id": "kp.cpu.performance",
+      "title": "时钟、CPI 与性能直觉",
+      "type": "parameter",
+      "difficulty": 2,
+      "why": "把内部结构和可观察性能连接起来，理解为什么同一程序在不同微架构上速度不同。",
+      "prerequisites": [
+        "kp.cpu.overview"
+      ],
+      "evidence": "能用指令数、CPI 和时钟周期解释一条程序变快或变慢的可能原因，而不把主频当作唯一指标。"
+    },
+    {
+      "id": "kp.cpu.fetch",
+      "title": "取指周期与程序计数器",
+      "type": "process",
+      "difficulty": 3,
+      "why": "指令执行必须从取指开始，PC、地址寄存器、指令寄存器和时钟节拍构成循环的起点。",
+      "prerequisites": [
+        "kp.cpu.overview"
+      ],
+      "evidence": "能按节拍演示 PC 指向指令、取出指令、更新 PC，并解释顺序执行和跳转时 PC 的不同变化。"
+    },
+    {
+      "id": "kp.cpu.decode",
+      "title": "译码：从操作码到微操作序列",
+      "type": "relation",
+      "difficulty": 3,
+      "why": "译码把程序员可见的指令翻译成控制器可执行的动作计划，是控制器与运算器协作的接口。",
+      "prerequisites": [
+        "kp.cpu.fetch"
+      ],
+      "evidence": "给出一条简化指令，能指出操作码、源操作数、目的操作数，并列出需要的主要微操作。"
+    },
+    {
+      "id": "kp.cpu.memory",
+      "title": "CPU 与主存的数据交换",
+      "type": "process",
+      "difficulty": 3,
+      "why": "取指和读写数据都要跨越 CPU 边界，地址与数据的分离决定了访存过程的基本节奏。",
+      "prerequisites": [
+        "kp.cpu.fetch"
+      ],
+      "evidence": "能用 MAR/MDR 或等价的地址—数据寄存器模型说明一次读操作和一次写操作中各信号的先后关系。"
+    },
+    {
+      "id": "kp.cpu.alu",
+      "title": "运算器：ALU、寄存器与状态标志",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "运算器不是孤立的加法器；它由 ALU、通用寄存器、移位部件和状态标志共同组成。",
+      "prerequisites": [
+        "kp.cpu.overview"
+      ],
+      "evidence": "能画出一条算术指令的数据流：操作数从寄存器进入 ALU，结果写回寄存器，并说明零标志、进位或溢出标志可能如何更新。"
+    },
+    {
+      "id": "kp.cpu.execute",
+      "title": "执行阶段：计算、地址形成与写回",
+      "type": "process",
+      "difficulty": 4,
+      "why": "执行阶段把译码产生的微操作落到真实数据上，是运算能力转化为程序行为的关键。",
+      "prerequisites": [
+        "kp.cpu.alu",
+        "kp.cpu.decode"
+      ],
+      "evidence": "能在简化数据通路上执行加法或装载类指令，说明 ALU 结果何时用于数据、何时用于地址。"
+    },
+    {
+      "id": "kp.cpu.control",
+      "title": "控制器：硬布线与微程序",
+      "type": "relation",
+      "difficulty": 4,
+      "why": "控制器把当前指令、节拍和状态标志映射为控制信号，解释同一个数据通路为什么能执行不同指令。",
+      "prerequisites": [
+        "kp.cpu.decode"
+      ],
+      "evidence": "能比较硬布线控制与微程序控制的基本思想，并根据指令与节拍选择一组合理的控制信号。"
+    },
+    {
+      "id": "kp.cpu.datapath",
+      "title": "数据通路与控制通路的闭环",
+      "type": "relation",
+      "difficulty": 4,
+      "why": "真正的协作发生在数据通路的开关选择上：控制器发信号，数据才沿正确路径流动并写回。",
+      "prerequisites": [
+        "kp.cpu.alu",
+        "kp.cpu.control"
+      ],
+      "evidence": "能跟踪一条指令从取指到写回的完整闭环，指出每个阶段控制谁、数据去哪里、状态如何反馈给下一步。"
+    }
+  ],
+  "islands": [
+    {
+      "id": "island.overview",
+      "title": "硅城总览台",
+      "grammar": "laboratory",
+      "knowledgePointIds": [
+        "kp.cpu.overview",
+        "kp.cpu.performance"
+      ],
+      "position": {
+        "x": 25,
+        "y": 25
+      },
+      "radius": 12,
+      "biome": "abstract",
+      "oneLine": "拨动透明总线模型，先认出 CPU 的部件版图与性能旋钮。",
+      "storyBeat": "玩家进入时，城市骨架按节拍亮起；旋转性能旋钮会把主频、CPI 和指令数的变化投影到街区速度上，离岛时获得一张可填写的 CPU 空白框图。"
+    },
+    {
+      "id": "island.fetch",
+      "title": "节拍车站",
+      "grammar": "laboratory",
+      "knowledgePointIds": [
+        "kp.cpu.fetch",
+        "kp.cpu.decode",
+        "kp.cpu.memory"
+      ],
+      "position": {
+        "x": 55,
+        "y": 20
+      },
+      "radius": 12,
+      "biome": "industrial",
+      "oneLine": "手动推动时钟杆，让一条指令依次经过取指、译码和访存站台。",
+      "storyBeat": "玩家进岛后拿到一张机器指令卡，必须用 PC 推杆、地址与数据交换闸、译码转盘完成一次取指；错拍会导致列车停站，修正后站台揭示操作码如何变成微操作清单。"
+    },
+    {
+      "id": "island.alu",
+      "title": "运算工坊",
+      "grammar": "laboratory",
+      "knowledgePointIds": [
+        "kp.cpu.alu",
+        "kp.cpu.execute"
+      ],
+      "position": {
+        "x": 75,
+        "y": 50
+      },
+      "radius": 12,
+      "biome": "industrial",
+      "oneLine": "亲手接通 ALU 的输入选择器和输出写回闸门，让计算结果落到寄存器。",
+      "storyBeat": "玩家进岛时面对一台缺少连线的计算机械臂；选择源寄存器、设置 ALU 功能、观察零标志与溢出灯，再把结果送回目的寄存器，离岛时解开为什么“算出来”不等于“写回去”。"
+    },
+    {
+      "id": "island.control",
+      "title": "控制剧场",
+      "grammar": "studio",
+      "knowledgePointIds": [
+        "kp.cpu.control",
+        "kp.cpu.datapath"
+      ],
+      "position": {
+        "x": 40,
+        "y": 65
+      },
+      "radius": 12,
+      "biome": "abstract",
+      "oneLine": "调度控制器与数据通路的灯光，让每个节拍只打开正确的通路。",
+      "storyBeat": "玩家进入后会看到四座通路门和一张时序谱；通过切换硬布线与微程序模式、按下节拍按钮并检查状态标志反馈，最终让同一条数据通路完成不同指令，离岛时呈现控制器与运算器的协作闭环。"
+    }
+  ],
+  "paths": [
+    {
+      "from": "island.overview",
+      "to": "island.fetch",
+      "type": "bridge",
+      "label": "从总览台走向指令流的第一站",
+      "travelSeconds": 18
+    },
+    {
+      "from": "island.fetch",
+      "to": "island.alu",
+      "type": "cable",
+      "label": "译码后的操作数沿缆线进入运算工坊",
+      "travelSeconds": 22
+    },
+    {
+      "from": "island.fetch",
+      "to": "island.control",
+      "type": "stairs",
+      "label": "登上控制剧场，查看微操作的排班表",
+      "travelSeconds": 24
+    },
+    {
+      "from": "island.alu",
+      "to": "island.control",
+      "type": "bridge",
+      "label": "带着结果与状态标志回到控制闭环",
+      "travelSeconds": 20
+    }
+  ],
+  "acts": [
+    {
+      "id": "act.1",
+      "title": "打开 CPU 地图",
+      "goal": "建立 CPU 主要部件与性能指标的整体图景，知道后续要追踪的对象是什么。",
+      "islandIds": [
+        "island.overview"
+      ]
+    },
+    {
+      "id": "act.2",
+      "title": "跟随一条指令",
+      "goal": "沿着取指、译码、访存和执行路径，观察数据如何被读出、解释、计算与写回。",
+      "islandIds": [
+        "island.fetch",
+        "island.alu"
+      ]
+    },
+    {
+      "id": "act.3",
+      "title": "闭合控制环路",
+      "goal": "把数据通路、控制器和状态反馈连接起来，完成从部件理解到协作机制的迁移。",
+      "islandIds": [
+        "island.control",
+        "island.alu"
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ab.overview.formative",
+      "type": "formative-inline",
+      "knowledgePointIds": [
+        "kp.cpu.overview",
+        "kp.cpu.performance"
+      ],
+      "description": "在硅城总览台完成即时任务：标出运算器、控制器、寄存器组、内部总线和时钟，并用一句话说明每个部件在取指到执行循环中的作用；能正确标出至少五个主要部件并解释两类通路即可通过。",
+      "gate": false
+    },
+    {
+      "id": "ab.fetch.gate",
+      "type": "gate-check",
+      "knowledgePointIds": [
+        "kp.cpu.fetch",
+        "kp.cpu.decode",
+        "kp.cpu.memory"
+      ],
+      "description": "在节拍车站进行门禁：给每条简化指令卡排列取指、译码、访存节拍，指出 PC、指令寄存器和地址或数据寄存器的作用；顺序错误或把数据总线当作控制总线即需重试。",
+      "gate": true
+    },
+    {
+      "id": "ab.alu.formative",
+      "type": "formative-inline",
+      "knowledgePointIds": [
+        "kp.cpu.alu",
+        "kp.cpu.execute"
+      ],
+      "description": "在运算工坊完成即时任务：为一条加法或装载类指令连接源寄存器、ALU 功能选择、结果写回与状态标志观察路径；能说明结果写入发生在正确节拍，并能区分计算结果与地址计算结果即通过。",
+      "gate": false
+    },
+    {
+      "id": "ab.control.gate",
+      "type": "gate-check",
+      "knowledgePointIds": [
+        "kp.cpu.control",
+        "kp.cpu.datapath"
+      ],
+      "description": "在控制剧场进行门禁：根据当前指令和节拍选择一组控制信号，切换硬布线与微程序模式后解释信号来源；若打开相互冲突的总线驱动或遗漏写回信号，则门禁不通过。",
+      "gate": true
+    },
+    {
+      "id": "ab.final.transfer",
+      "type": "transfer-task",
+      "knowledgePointIds": [
+        "kp.cpu.overview",
+        "kp.cpu.performance",
+        "kp.cpu.fetch",
+        "kp.cpu.decode",
+        "kp.cpu.memory",
+        "kp.cpu.alu",
+        "kp.cpu.execute",
+        "kp.cpu.control",
+        "kp.cpu.datapath"
+      ],
+      "description": "最后一幕的迁移任务：给一台教学 CPU 新增一条简化指令，要求画出它需要的取指、译码、执行、访存或写回步骤，标明控制器发出的关键信号、运算器完成的操作、状态标志如何使用，并用时钟、CPI 或指令数预测它可能带来的成本；能自洽地解释整条闭环即通过。",
+      "gate": false
+    }
+  ],
+  "warnings": [
+    "本课程采用简化教学模型描述取指、译码、执行、访存与写回；具体商用 CPU 的阶段划分、寄存器命名和控制实现可能不同。"
+  ]
+}

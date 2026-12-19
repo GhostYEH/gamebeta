@@ -1,0 +1,13 @@
+{
+  "startedAt": "2026-12-06T09:48:56.920Z",
+  "updatedAt": "2026-12-06T09:49:02.451Z",
+  "done": true,
+  "currentStage": null,
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 5522
+    }
+  ]
+}

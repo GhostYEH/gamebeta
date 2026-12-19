@@ -1,0 +1,61 @@
+{
+  "ok": false,
+  "runId": "6032239c-3be3-40a2-bb3d-95272b192026",
+  "pipelineVersion": "ai-learning-loop/2.1.0",
+  "generatedAt": "2026-12-13T11:37:53.828Z",
+  "startedAt": "2026-12-13T11:37:36.186Z",
+  "elapsedMs": 17559,
+  "cached": false,
+  "cacheKey": "bf6e5d8e6e6f50e501ce957ba96a10434dc3607fdce3ee1fb0ba6c7aaa0093a6",
+  "generationMode": "hybrid",
+  "aiUsed": false,
+  "llm": {
+    "status": "done",
+    "used": true,
+    "model": "deepseek-v4.1-flash",
+    "provider": "gateway",
+    "latencyMs": null,
+    "httpStatus": null,
+    "usage": {
+      "inputTokens": 77,
+      "outputTokens": 188
+    },
+    "errorCode": null
+  },
+  "failedStage": "world-compose",
+  "error": {
+    "code": "world_validation_failed",
+    "message": "地图与课程的关联校验失败，未发布此世界。",
+    "reasons": [
+      "ID-001 $.paths[37].pathId ID 重复: path.bridge.central.volcano（首次出现于 [28]）",
+      "ID-001 $.paths[38].pathId ID 重复: path.bridge.central.science（首次出现于 [29]）",
+      "ID-001 $.paths[39].pathId ID 重复: path.bridge.central.workshop（首次出现于 [30]）",
+      "ID-001 $.paths[40].pathId ID 重复: path.bridge.central.nature（首次出现于 [31]）",
+      "ID-001 $.paths[41].pathId ID 重复: path.bridge.central.history（首次出现于 [32]）",
+      "ID-001 $.paths[42].pathId ID 重复: path.bridge.central.knowledge（首次出现于 [33]）",
+      "ID-001 $.paths[43].pathId ID 重复: path.bridge.central.airship（首次出现于 [34]）",
+      "ID-001 $.paths[44].pathId ID 重复: path.bridge.nature.rest（首次出现于 [35]）",
+      "ID-001 $.paths[45].pathId ID 重复: path.bridge.rest.history（首次出现于 [36]）"
+    ]
+  },
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\2b24c332-1309-4f89-bacb-9a83671ea10a",
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 16820,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\2b24c332-1309-4f89-bacb-9a83671ea10a\\topic.txt --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\2b24c332-1309-4f89-bacb-9a83671ea10a --json --use-llm --course-name 初中语文修辞手法：比喻与拟人的区别 --course-id course.topic-2b24c332-1309-4f89-bacb-9a83671ea10a --duration 20 --topic-only --make-playable",
+      "cached": false
+    },
+    {
+      "name": "world-compose",
+      "status": "failed",
+      "ms": 739,
+      "exitCode": 1,
+      "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\2b24c332-1309-4f89-bacb-9a83671ea10a\\course-spec.json --learning-design G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\2b24c332-1309-4f89-bacb-9a83671ea10a\\learning-design.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\2b24c332-1309-4f89-bacb-9a83671ea10a --json --world-id world.topic-2b24c332-1309-4f89-bacb-9a83671ea10a --world-shell shell.hewang --playable-lesson G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\2b24c332-1309-4f89-bacb-9a83671ea10a\\playable-lesson.json --map-agent --chapter-id chap.course-topic-2b24c332-1309-4f89-bacb-9a83671ea10a.1",
+      "cached": false,
+      "error": "ths[38].pathId\",\n        \"message\": \"ID 重复: path.bridge.central.science（首次出现于 [29]）\"\n      },\n      {\n        \"code\": \"ID-001\",\n        \"path\": \"$.paths[39].pathId\",\n        \"message\": \"ID 重复: path.bridge.central.workshop（首次出现于 [30]）\"\n      },\n      {\n        \"code\": \"ID-001\",\n        \"path\": \"$.paths[40].pathId\",\n        \"message\": \"ID 重复: path.bridge.central.nature（首次出现于 [31]）\"\n      },\n      {\n        \"code\": \"ID-001\",\n        \"path\": \"$.paths[41].pathId\",\n        \"message\": \"ID 重复: path.bridge.central.history（首次出现于 [32]）\"\n      },\n      {\n        \"code\": \"ID-001\",\n        \"path\": \"$.paths[42].pathId\",\n        \"message\": \"ID 重复: path.bridge.central.knowledge（首次出现于 [33]）\"\n      },\n      {\n        \"code\": \"ID-001\",\n        \"path\": \"$.paths[43].pathId\",\n        \"message\": \"ID 重复: path.bridge.central.airship（首次出现于 [34]）\"\n      },\n      {\n        \"code\": \"ID-001\",\n        \"path\": \"$.paths[44].pathId\",\n        \"message\": \"ID 重复: path.bridge.nature.rest（首次出现于 [35]）\"\n      },\n      {\n        \"code\": \"ID-001\",\n        \"path\": \"$.paths[45].pathId\",\n        \"message\": \"ID 重复: path.bridge.rest.history（首次出现于 [36]）\"\n      }\n    ]\n  },\n  \"stages\": [\n    {\n      \"name\": \"template-select\",\n      \"status\": \"done\",\n      \"ms\": 18,\n      \"cached\": false\n    },\n    {\n      \"name\": \"game-design\",\n      \"status\": \"done\",\n      \"ms\": 7,\n      \"cached\": false\n    },\n    {\n      \"name\": \"specialize\",\n      \"status\": \"done\",\n      \"ms\": 3,\n      \"cached\": false\n    },\n    {\n      \"name\": \"bind-knowledge\",\n      \"status\": \"done\",\n      \"ms\": 1,\n      \"cached\": false\n    },\n    {\n      \"name\": \"map-design\",\n      \"status\": \"done\",\n      \"ms\": 11,\n      \"cached\": false\n    },\n    {\n      \"name\": \"asset-manifest\",\n      \"status\": \"done\",\n      \"ms\": 367,\n      \"cached\": false\n    },\n    {\n      \"name\": \"compile-bundle\",\n      \"status\": \"done\",\n      \"ms\": 110,\n      \"cached\": false\n    },\n    {\n      \"name\": \"validate\",\n      \"status\": \"done\",\n      \"ms\": 65,\n      \"cached\": false\n    }\n  ]\n}\n"
+    }
+  ]
+}

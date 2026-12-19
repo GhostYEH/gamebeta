@@ -1,0 +1,31 @@
+{
+  "ok": false,
+  "runId": "03f5bb03-751a-4daf-bbbf-811b1a0973c5",
+  "pipelineVersion": "ai-learning-loop/1.1.0",
+  "generatedAt": "2026-12-06T08:29:39.441Z",
+  "startedAt": "2026-12-06T08:29:39.285Z",
+  "elapsedMs": 149,
+  "cached": false,
+  "cacheKey": "310ac06e37b06f6a1c0447537acf779c0eaf5b7d7a49ed77897cc836ec1a0e39",
+  "generationMode": null,
+  "aiUsed": false,
+  "llm": null,
+  "failedStage": "course-parse",
+  "error": {
+    "code": "input_not_usable_for_world_generation",
+    "message": "课程资料未达到生成世界的准入条件（章节/知识点为空，或 Learning Plan V2 未通过校验）",
+    "reasons": [],
+    "hint": "请补充课程大纲/教材内容后重试；系统不会用编造内容补齐缺失知识点。"
+  },
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\ef4092a9-4b87-46b5-822b-47c1efee9f88",
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 149,
+      "exitCode": 0,
+      "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\ef4092a9-4b87-46b5-822b-47c1efee9f88\\pendulum-period-trial.md --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\ef4092a9-4b87-46b5-822b-47c1efee9f88 --json --use-llm --course-name 初中物理：摆长如何影响单摆周期",
+      "cached": false
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "templateId": "tpl.nexus",
+  "worldId": "world.topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b",
+  "chapterId": "chap.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.1",
+  "courseId": "course.topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 2,
+    "requiredPoints": 3,
+    "boundPoints": 3,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.nexus.extension-node",
+    "placed": 0
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t1",
+        "title": "欧姆定律的内容与公式",
+        "kind": "parameter",
+        "status": "bound",
+        "slotId": "slot.nexus.b",
+        "activityId": "act.discovery.1",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-b",
+        "evidenceId": "ev.discovery.1",
+        "chapterId": "chap.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.1",
+        "regionId": "island.knowledge",
+        "interactableId": "int.facility.35.knowledge-tree"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t2",
+        "title": "电压不变时电流与电阻成反比",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nexus.a",
+        "activityId": "act.nexus.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.1",
+        "regionId": "island.science",
+        "interactableId": "int.facility.10.physics-bench"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t3",
+        "title": "电阻是导体本身的性质",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nexus.a",
+        "activityId": "act.nexus.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.1",
+        "regionId": "island.science",
+        "interactableId": "int.facility.10.physics-bench"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.nexus.a",
+      "regionId": "island.science",
+      "interactableId": "int.facility.10.physics-bench",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "knowledgePointIds": [
+        "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t2",
+        "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t3"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t2",
+        "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t3"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "structure",
+        "relation",
+        "argument"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.nexus.b",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.discovery.1",
+      "knowledgePointIds": [
+        "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t1"
+      ],
+      "sourceKpIds": [
+        "kp.course-topic-a80819d5-84a7-459e-9bc0-9e84f1b2071b.t1"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "process",
+        "procedure",
+        "parameter"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 2,
+    "mappings": 2,
+    "assessments": 2,
+    "coverage": 3
+  }
+}

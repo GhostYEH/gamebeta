@@ -1,0 +1,23 @@
+{
+  "startedAt": "2026-12-13T08:45:28.727Z",
+  "updatedAt": "2026-12-13T08:45:46.745Z",
+  "done": false,
+  "currentStage": "schema-validation",
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 17419
+    },
+    {
+      "name": "world-compose",
+      "status": "failed",
+      "ms": 546
+    },
+    {
+      "name": "schema-validation",
+      "status": "running",
+      "ms": 0
+    }
+  ]
+}

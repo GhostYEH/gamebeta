@@ -1,0 +1,459 @@
+{
+  "id": "776805e0-c8f8-4362-8103-54f720d57a6c",
+  "status": "done",
+  "stage": null,
+  "progress": {
+    "done": 7,
+    "total": 7
+  },
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 116
+    },
+    {
+      "name": "world-compose",
+      "status": "done",
+      "ms": 507
+    },
+    {
+      "name": "schema-validation",
+      "status": "done",
+      "ms": 74
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "done",
+      "ms": 79
+    },
+    {
+      "name": "quality-control",
+      "status": "done",
+      "ms": 173
+    },
+    {
+      "name": "publish",
+      "status": "done",
+      "ms": 93
+    },
+    {
+      "name": "token-summary",
+      "status": "done",
+      "ms": 65
+    }
+  ],
+  "result": {
+    "ok": true,
+    "runId": "ef805a6e-73f7-4ddf-98d1-c661a2b84959",
+    "pipelineVersion": "ai-learning-loop/1.2.0",
+    "generatedAt": "2026-12-06T08:52:21.806Z",
+    "startedAt": "2026-12-06T08:52:20.658Z",
+    "elapsedMs": 1107,
+    "cached": false,
+    "cacheKey": "3e6756b399354a75bf488e73fc6f40f995704f85f3ac597516126e25ea9bc0f0",
+    "courseId": "course.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+    "courseName": "摆长如何影响单摆周期",
+    "subject": "物理学",
+    "subjectArea": "physics",
+    "educationLevel": "general",
+    "worldId": "world.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+    "chapterId": "chap.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.1",
+    "worldRevision": 0,
+    "generationMode": "deterministic",
+    "aiUsed": false,
+    "llm": {
+      "status": "deterministic",
+      "used": false,
+      "model": null,
+      "provider": null,
+      "latencyMs": null,
+      "httpStatus": null,
+      "usage": null,
+      "errorCode": null
+    },
+    "coverage": {
+      "total": 3,
+      "bound": 3,
+      "pendingExpansion": 0,
+      "optionalSkipped": 0,
+      "excluded": 0,
+      "complete": true
+    },
+    "teaching": {
+      "lessonCount": 5,
+      "experiments": [
+        "单摆对照实验"
+      ]
+    },
+    "template": "tpl.laboratory",
+    "templateConfidence": 0.7301,
+    "capacity": {
+      "knowledgeSlots": 4,
+      "slotCapacity": 2,
+      "totalCapacity": 7,
+      "requiredSlots": 2,
+      "requiredPoints": 3,
+      "overflowPoints": 0
+    },
+    "overflow": false,
+    "expansionSuggestions": [],
+    "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c",
+    "bundlePath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\bundle.json",
+    "artifactPaths": {
+      "courseSpec": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\course-spec.json",
+      "learningDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\learning-design.json",
+      "templateSelection": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\template-selection.json",
+      "gameDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\game-design.json",
+      "bindings": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\bindings.json",
+      "bundle": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\bundle.json",
+      "assetReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\asset-report.json",
+      "qualityReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\quality-report.json",
+      "gateReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\gate-report.json",
+      "coverage": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\coverage.json",
+      "tokenReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\token-report.json",
+      "tokenLedger": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\token-ledger.jsonl"
+    },
+    "counts": {
+      "chapters": 1,
+      "knowledgePoints": 3,
+      "learningObjectives": 2,
+      "regions": 7,
+      "npcs": 5,
+      "quests": 2,
+      "activities": 11,
+      "assets": 31
+    },
+    "validation": {
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "errorsList": []
+    },
+    "assets": {
+      "ok": true,
+      "resolvedRate": 1,
+      "missing": 0,
+      "totalRefs": 113
+    },
+    "quality": {
+      "ok": true,
+      "gateFail": 0,
+      "advisoryFail": 0,
+      "pass": 10,
+      "warn": 3,
+      "fail": 0,
+      "unavailable": null,
+      "score": 0.8846,
+      "visualAuditRequired": true,
+      "programmaticOnly": true,
+      "coverage": {
+        "total": 3,
+        "bound": 3,
+        "pendingExpansion": 0,
+        "optionalSkipped": 0,
+        "excluded": 0,
+        "complete": true
+      },
+      "dualGate": {
+        "programmatic": {
+          "ok": true,
+          "gateFail": 0,
+          "advisoryFail": 0,
+          "pass": 10,
+          "warn": 3,
+          "fail": 0
+        },
+        "visual": {
+          "ok": null,
+          "status": "available",
+          "level": null,
+          "source": {
+            "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+            "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+            "bytes": 50311,
+            "mtime": "2026-12-06T05:09:48.000Z",
+            "machineReadableLevel": false
+          },
+          "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+        },
+        "overall": "programmatic-pass/visual-pending",
+        "statement": "程序化检查与视觉审查是两道独立门禁；programmatic 通过不等于美术通过"
+      },
+      "programmatic": {
+        "ok": true,
+        "gateFail": 0,
+        "advisoryFail": 0,
+        "pass": 10,
+        "warn": 3,
+        "fail": 0
+      },
+      "visualAudit": {
+        "ok": null,
+        "status": "available",
+        "level": null,
+        "source": {
+          "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+          "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+          "bytes": 50311,
+          "mtime": "2026-12-06T05:09:48.000Z",
+          "machineReadableLevel": false
+        },
+        "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+      }
+    },
+    "tokenSummary": {
+      "calls": 7,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cachedTokens": 0,
+      "retryTokens": 0,
+      "estimatedCost": null,
+      "totalLatencyMs": null,
+      "status": "deterministic",
+      "currency": "CNY",
+      "pricing": "unavailable",
+      "stages": 7,
+      "byStage": {
+        "first-world-generation": {
+          "calls": 7,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-chapter": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-region": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "existing-region-edit": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "re-entry": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "course-switch": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "unmapped": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        }
+      },
+      "byCategory": {
+        "first-world-generation": {
+          "calls": 7,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-chapter": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-region": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "existing-region-edit": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "re-entry": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "course-switch": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "unmapped": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        }
+      },
+      "byStatus": {
+        "ok": 0,
+        "blocked": 0,
+        "unavailable": 0,
+        "deterministic": 7
+      },
+      "byMode": {
+        "deterministic": 7,
+        "ai": 0,
+        "hybrid": 0
+      },
+      "costEstimate": {
+        "available": false,
+        "currency": "CNY",
+        "amount": null,
+        "reason": "no-pricing-table"
+      },
+      "blockedCount": 0,
+      "unavailableCount": 0,
+      "deterministicCount": 7
+    },
+    "progressPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\progress.json",
+    "published": true,
+    "publishRecord": {
+      "worldId": "world.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+      "title": "摆长如何影响单摆周期·力场实验场",
+      "courseId": "course.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+      "chapterId": "chap.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.1",
+      "worldRevision": 0,
+      "mode": "generic",
+      "entryScene": {
+        "sceneKey": "region.lab.meter-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 31,
+      "bundlePath": "data/bundle.world.topic-776805e0-c8f8-4362-8103-54f720d57a6c.json",
+      "publishedAt": "2026-12-06T08:52:21.707Z"
+    },
+    "warnings": [
+      "CourseSpec 标记缺失信息 3 条（未编造补齐）"
+    ],
+    "stages": [
+      {
+        "name": "course-parse",
+        "status": "done",
+        "ms": 116,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\776805e0-c8f8-4362-8103-54f720d57a6c\\topic.txt --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c --json --course-name 摆长如何影响单摆周期 --course-id course.topic-776805e0-c8f8-4362-8103-54f720d57a6c --topic-only",
+        "cached": false
+      },
+      {
+        "name": "world-compose",
+        "status": "done",
+        "ms": 507,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\course-spec.json --learning-design G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\learning-design.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c --json --world-id world.topic-776805e0-c8f8-4362-8103-54f720d57a6c --chapter-id chap.course-topic-776805e0-c8f8-4362-8103-54f720d57a6c.1",
+        "cached": false
+      },
+      {
+        "name": "schema-validation",
+        "status": "done",
+        "ms": 74,
+        "exitCode": 0,
+        "command": "node architecture/schema/validate-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\bundle.json --json",
+        "cached": false,
+        "detail": {
+          "ok": true,
+          "errors": 0,
+          "warnings": 0
+        }
+      },
+      {
+        "name": "asset-retrieval",
+        "status": "done",
+        "ms": 79,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/asset/asset-retriever.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\asset-report.json --json",
+        "cached": false
+      },
+      {
+        "name": "quality-control",
+        "status": "done",
+        "ms": 173,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/quality/quality-control.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\quality-report.json --json",
+        "cached": false
+      },
+      {
+        "name": "publish",
+        "status": "done",
+        "ms": 93,
+        "exitCode": 0,
+        "command": "node godot-client/tools/publish-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\bundle.json",
+        "cached": false
+      },
+      {
+        "name": "token-summary",
+        "status": "done",
+        "ms": 65,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/token/token-cost.mjs --ledger G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\token-ledger.jsonl --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c\\token-report.json --json",
+        "cached": false
+      }
+    ]
+  },
+  "error": null,
+  "failedStage": null,
+  "createdAt": "2026-12-06T08:52:20.497Z",
+  "updatedAt": "2026-12-06T08:52:21.820Z",
+  "mode": "deterministic",
+  "kind": "generate",
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\776805e0-c8f8-4362-8103-54f720d57a6c",
+  "uploadPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\776805e0-c8f8-4362-8103-54f720d57a6c\\topic.txt",
+  "worldId": "world.topic-776805e0-c8f8-4362-8103-54f720d57a6c",
+  "courseName": "摆长如何影响单摆周期",
+  "godotUrl": "/play/index.html?world=world.topic-776805e0-c8f8-4362-8103-54f720d57a6c"
+}

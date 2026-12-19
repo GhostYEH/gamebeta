@@ -1,0 +1,52 @@
+{
+  "total": 3,
+  "bound": 3,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t1",
+      "title": "有序前提与区间定义",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nexus.a",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+      "regionId": "island.workshop",
+      "interactableId": "int.facility.13.engineering-workbench"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t2",
+      "title": "中点比较与折半排除",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nexus.a",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+      "regionId": "island.workshop",
+      "interactableId": "int.facility.13.engineering-workbench"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t3",
+      "title": "区间收缩与复杂度",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.nexus.c",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-c",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+      "regionId": "island.workshop",
+      "interactableId": "int.facility.13.engineering-workbench"
+    }
+  ]
+}

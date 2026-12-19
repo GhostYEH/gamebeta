@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "shell-course-binding/1.0",
+  "contract": "shell-course-binding/1.0",
+  "shellId": "shell.hewang.archipelago",
+  "worldId": "world.shell.hewang",
+  "courseId": "course.world-modern-history",
+  "lessonId": "lesson.shell.world-modern-history",
+  "lessonFile": "res://data/lessons/lesson.shell.world-modern-history.json",
+  "npcBindings": [
+    {
+      "anchorId": "npc.anchor.history.curator",
+      "lessonId": "lesson.shell.world-modern-history",
+      "role": "lead-teacher"
+    }
+  ],
+  "stationBindings": [
+    {
+      "facilityId": "facility.24.museum",
+      "interactableId": "int.facility.24.museum",
+      "lessonActivityId": "act.world-modern-history.apply",
+      "stationName": "文化展馆（历史事件展示）"
+    }
+  ],
+  "unlocks": [],
+  "rule": "课程层只绑定已有 anchorId / facilityId / interactableId，不写坐标、不改几何。",
+  "generatedAt": "2026-12-08T10:22:30.000Z"
+}

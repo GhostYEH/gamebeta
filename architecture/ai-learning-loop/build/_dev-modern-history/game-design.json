@@ -1,0 +1,1110 @@
+{
+  "gameDesignVersion": "1.0",
+  "contract": "game-design",
+  "gameDesignId": "gd-533c08c803d8",
+  "learningDesignRef": {
+    "designId": "ld-3965525053b5",
+    "designVersion": "1.0",
+    "contract": "learning-design",
+    "planVersion": 2,
+    "planProvided": false
+  },
+  "basicInformation": {
+    "subject": "历史",
+    "subjectArea": "history",
+    "topic": "条约体系与近代化探索",
+    "targetAudience": "高中学习者",
+    "audienceCode": "general",
+    "difficulty": 3,
+    "estimatedDuration": 45,
+    "language": "zh-CN"
+  },
+  "gameSetting": {
+    "gameTitle": "条约体系与近代化探索：证据任务",
+    "narrative": "你进入一个围绕“条约体系与近代化探索”搭建的任务空间。这里不要求背下所有结论，而是要求你观察、操作并提交可核对的学习证据；每完成一个任务，场景会记录你真正做成的事情。",
+    "theme": "概念与证据",
+    "worldContext": "一座由知识点表征、证据卡和可操作对象组成的语义工作空间；场景只负责摆放对象，不替学生给出答案。"
+  },
+  "missions": [
+    {
+      "missionId": "mission.1",
+      "title": "条约体系与近代化探索：证据任务",
+      "description": "按学习目标完成一组可观察任务，并提交能支持判断的证据。",
+      "relatedObjectives": [
+        "goal.his.1",
+        "goal.his.2",
+        "goal.his.3"
+      ],
+      "completionCondition": "完成本任务链的全部任务并提交证据。",
+      "completionRule": {
+        "type": "all-tasks",
+        "taskIds": [
+          "task.1",
+          "task.2",
+          "task.3"
+        ],
+        "minTasks": 3
+      },
+      "levelIds": [
+        "level.1",
+        "level.2",
+        "level.3"
+      ],
+      "taskIds": [
+        "task.1",
+        "task.2",
+        "task.3"
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "levelId": "level.1",
+      "missionId": "mission.1",
+      "sequence": 1,
+      "title": "能按时间线列出近代主要条约及其影响",
+      "relatedKnowledgePoints": [
+        "kp.his.treaty"
+      ],
+      "objectiveIds": [
+        "goal.his.1"
+      ],
+      "difficulty": 3,
+      "unlockCondition": "进入任务空间即可开始",
+      "unlockRule": {
+        "type": "start",
+        "refs": []
+      },
+      "taskIds": [
+        "task.1"
+      ]
+    },
+    {
+      "levelId": "level.2",
+      "missionId": "mission.1",
+      "sequence": 2,
+      "title": "能比较洋务运动与辛亥革命的主张与局限",
+      "relatedKnowledgePoints": [
+        "kp.his.self-strengthen",
+        "kp.his.revolution"
+      ],
+      "objectiveIds": [
+        "goal.his.2"
+      ],
+      "difficulty": 3,
+      "unlockCondition": "完成 level.1 后解锁",
+      "unlockRule": {
+        "type": "level-complete",
+        "refs": [
+          "level.1"
+        ]
+      },
+      "taskIds": [
+        "task.2"
+      ]
+    },
+    {
+      "levelId": "level.3",
+      "missionId": "mission.1",
+      "sequence": 3,
+      "title": "能就新文化运动的历史意义给出有依据的评述",
+      "relatedKnowledgePoints": [
+        "kp.his.new-culture"
+      ],
+      "objectiveIds": [
+        "goal.his.3"
+      ],
+      "difficulty": 3,
+      "unlockCondition": "完成 level.2 后解锁",
+      "unlockRule": {
+        "type": "level-complete",
+        "refs": [
+          "level.2"
+        ]
+      },
+      "taskIds": [
+        "task.3"
+      ]
+    }
+  ],
+  "gameTasks": [
+    {
+      "taskId": "task.1",
+      "levelId": "level.1",
+      "missionId": "mission.1",
+      "sequence": 1,
+      "taskType": "inspection",
+      "mode": "exploration",
+      "description": "围绕“能按时间线列出近代主要条约及其影响”，先观察辨认，记录你的判断依据并提交可核对证据。",
+      "relatedKnowledgePoints": [
+        "kp.his.treaty"
+      ],
+      "objectiveId": "goal.his.1",
+      "misconceptionIds": [],
+      "assessmentId": "ab.goal.his.1",
+      "requiredActions": [
+        "inspect",
+        "select",
+        "compare"
+      ],
+      "expectedResult": "提交与「能按时间线列出近代主要条约及其影响」对应的可观察证据并通过探针判定。",
+      "validationRule": {
+        "validatorId": "submit.payload",
+        "rule": "inspectedObjectIds 包含关键对象；findings 必须指出决定判断的特征，不能只复述对象名称。",
+        "evidenceFields": [
+          "inspectedObjectIds",
+          "findings"
+        ]
+      },
+      "successFeedback": "证据已记录，任务完成。",
+      "failureFeedback": "先对照关键概念，定位失败发生在哪一步，再重试。",
+      "interaction": {
+        "interactionType": "inspection",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "inspectedObjectIds",
+            "findings"
+          ],
+          "properties": {
+            "inspectedObjectIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "minItems": 1,
+              "maxItems": 6
+            },
+            "findings": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 500
+            }
+          }
+        },
+        "action": "inspect",
+        "actions": [
+          "inspect",
+          "select",
+          "compare"
+        ],
+        "submitAction": "submit",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.1",
+        "evidenceFields": [
+          "inspectedObjectIds",
+          "findings"
+        ]
+      },
+      "execution": {
+        "status": "planned",
+        "validator": {
+          "id": "submit.payload",
+          "status": "planned",
+          "owner": "集成阶段（提交校验运行时）",
+          "entry": "game-vite/src/activities/submit-validate.ts"
+        },
+        "note": "合同已定义，运行时尚无执行器；不得标记为可玩。"
+      }
+    },
+    {
+      "taskId": "task.2",
+      "levelId": "level.2",
+      "missionId": "mission.1",
+      "sequence": 2,
+      "taskType": "matching",
+      "mode": "exploration",
+      "description": "围绕“能比较洋务运动与辛亥革命的主张与局限”，先配对连接，记录你的判断依据并提交可核对证据。",
+      "relatedKnowledgePoints": [
+        "kp.his.self-strengthen",
+        "kp.his.revolution"
+      ],
+      "objectiveId": "goal.his.2",
+      "misconceptionIds": [],
+      "assessmentId": "ab.goal.his.2",
+      "requiredActions": [
+        "compare",
+        "select"
+      ],
+      "expectedResult": "提交与「能比较洋务运动与辛亥革命的主张与局限」对应的可观察证据并通过探针判定。",
+      "validationRule": {
+        "validatorId": "submit.payload",
+        "rule": "pairs 中每个 leftId/rightId 的对应关系成立；rationale 说明共同判定条件，不能只靠名称相似。",
+        "evidenceFields": [
+          "pairs",
+          "rationale"
+        ]
+      },
+      "successFeedback": "证据已记录，任务完成。",
+      "failureFeedback": "先对照关键概念，定位失败发生在哪一步，再重试。",
+      "interaction": {
+        "interactionType": "matching",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pairs",
+            "rationale"
+          ],
+          "properties": {
+            "pairs": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "leftId",
+                  "rightId"
+                ],
+                "properties": {
+                  "leftId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "rightId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  }
+                }
+              }
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 400
+            }
+          }
+        },
+        "action": "compare",
+        "actions": [
+          "compare",
+          "select"
+        ],
+        "submitAction": "submit",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.2",
+        "evidenceFields": [
+          "pairs",
+          "rationale"
+        ]
+      },
+      "execution": {
+        "status": "planned",
+        "validator": {
+          "id": "submit.payload",
+          "status": "planned",
+          "owner": "集成阶段（提交校验运行时）",
+          "entry": "game-vite/src/activities/submit-validate.ts"
+        },
+        "note": "合同已定义，运行时尚无执行器；不得标记为可玩。"
+      }
+    },
+    {
+      "taskId": "task.3",
+      "levelId": "level.3",
+      "missionId": "mission.1",
+      "sequence": 3,
+      "taskType": "decision-making",
+      "mode": "challenge",
+      "description": "围绕“能就新文化运动的历史意义给出有依据的评述”，先情境决策，记录你的判断依据并提交可核对证据。",
+      "relatedKnowledgePoints": [
+        "kp.his.new-culture"
+      ],
+      "objectiveId": "goal.his.3",
+      "misconceptionIds": [],
+      "assessmentId": "ab.goal.his.3",
+      "requiredActions": [
+        "select",
+        "explain",
+        "submit"
+      ],
+      "expectedResult": "提交与「能就新文化运动的历史意义给出有依据的评述」对应的可观察证据并通过探针判定。",
+      "validationRule": {
+        "validatorId": "submit.payload",
+        "rule": "choiceId 与证据一致；rationale 说明取舍和被放弃方案的代价；不能只写“我觉得”。",
+        "evidenceFields": [
+          "choiceId",
+          "evidenceIds",
+          "rationale"
+        ]
+      },
+      "successFeedback": "证据已记录，任务完成。",
+      "failureFeedback": "先对照关键概念，定位失败发生在哪一步，再重试。",
+      "interaction": {
+        "interactionType": "decision-making",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "choiceId",
+            "evidenceIds",
+            "rationale"
+          ],
+          "properties": {
+            "choiceId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            "evidenceIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "minItems": 1,
+              "maxItems": 6
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 500
+            }
+          }
+        },
+        "action": "select",
+        "actions": [
+          "select",
+          "explain",
+          "submit"
+        ],
+        "submitAction": "submit",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.3",
+        "evidenceFields": [
+          "choiceId",
+          "evidenceIds",
+          "rationale"
+        ]
+      },
+      "execution": {
+        "status": "planned",
+        "validator": {
+          "id": "submit.payload",
+          "status": "planned",
+          "owner": "集成阶段（提交校验运行时）",
+          "entry": "game-vite/src/activities/submit-validate.ts"
+        },
+        "note": "合同已定义，运行时尚无执行器；不得标记为可玩。"
+      }
+    }
+  ],
+  "gameObjects": [
+    {
+      "objectId": "obj.kp.his-treaty",
+      "label": "鸦片战争与条约体系",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.his.treaty",
+      "objectiveId": "goal.his.1",
+      "interactionId": "task.1",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "document",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.kp.his-self-strengthen",
+      "label": "洋务运动",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.his.self-strengthen",
+      "objectiveId": "goal.his.2",
+      "interactionId": "task.2",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "device",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.kp.his-revolution",
+      "label": "辛亥革命",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.his.revolution",
+      "objectiveId": "goal.his.2",
+      "interactionId": "task.2",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "document",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.kp.his-new-culture",
+      "label": "新文化运动",
+      "semanticRole": "representation",
+      "relatedConceptId": "kp.his.new-culture",
+      "objectiveId": "goal.his.3",
+      "interactionId": "task.3",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect"
+      ],
+      "assetCategory": "document",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.2 后解锁"
+    },
+    {
+      "objectId": "obj.task-1.target.1",
+      "label": "目标对象：鸦片战争与条约体系",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.his.treaty",
+      "objectiveId": "goal.his.1",
+      "interactionId": "task.1",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.task-1.evidence.2",
+      "label": "证据材料：鸦片战争与条约体系",
+      "semanticRole": "evidence",
+      "relatedConceptId": "kp.his.treaty",
+      "objectiveId": "goal.his.1",
+      "interactionId": "task.1",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "document",
+      "requiredState": "visible",
+      "unlockCondition": "进入任务空间即可开始"
+    },
+    {
+      "objectId": "obj.task-2.target.1",
+      "label": "目标对象：洋务运动",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.his.self-strengthen",
+      "objectiveId": "goal.his.2",
+      "interactionId": "task.2",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.task-2.target.2",
+      "label": "目标对象：辛亥革命",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.his.revolution",
+      "objectiveId": "goal.his.2",
+      "interactionId": "task.2",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.task-2.evidence.3",
+      "label": "证据材料：洋务运动",
+      "semanticRole": "evidence",
+      "relatedConceptId": "kp.his.self-strengthen",
+      "objectiveId": "goal.his.2",
+      "interactionId": "task.2",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "document",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.1 后解锁"
+    },
+    {
+      "objectId": "obj.task-3.character.1",
+      "label": "角色：新文化运动",
+      "semanticRole": "character",
+      "relatedConceptId": "kp.his.new-culture",
+      "objectiveId": "goal.his.3",
+      "interactionId": "task.3",
+      "initialState": "visible",
+      "availableActions": [
+        "select",
+        "explain"
+      ],
+      "assetCategory": "character",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.2 后解锁"
+    },
+    {
+      "objectId": "obj.task-3.evidence.2",
+      "label": "证据材料：新文化运动",
+      "semanticRole": "evidence",
+      "relatedConceptId": "kp.his.new-culture",
+      "objectiveId": "goal.his.3",
+      "interactionId": "task.3",
+      "initialState": "visible",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "document",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.2 后解锁"
+    },
+    {
+      "objectId": "obj.task-3.target.3",
+      "label": "目标对象：新文化运动",
+      "semanticRole": "target",
+      "relatedConceptId": "kp.his.new-culture",
+      "objectiveId": "goal.his.3",
+      "interactionId": "task.3",
+      "initialState": "ready",
+      "availableActions": [
+        "inspect",
+        "select"
+      ],
+      "assetCategory": "specimen",
+      "requiredState": "visible",
+      "unlockCondition": "完成 level.2 后解锁"
+    }
+  ],
+  "rewards": [
+    {
+      "rewardId": "reward.1",
+      "rewardType": "insight",
+      "rewardCondition": {
+        "type": "task-complete",
+        "taskId": "task.1",
+        "evidenceFields": [
+          "inspectedObjectIds",
+          "findings"
+        ]
+      },
+      "rewardValue": "解锁提示：鸦片战争与条约体系",
+      "relatedTaskId": "task.1",
+      "objectiveId": "goal.his.1"
+    },
+    {
+      "rewardId": "reward.2",
+      "rewardType": "evidence",
+      "rewardCondition": {
+        "type": "task-complete",
+        "taskId": "task.2",
+        "evidenceFields": [
+          "pairs",
+          "rationale"
+        ]
+      },
+      "rewardValue": "获得评估证据：提交与「能比较洋务运动与辛亥革命的主张与局限」对应的可观察证据并通过探针判定。",
+      "relatedTaskId": "task.2",
+      "objectiveId": "goal.his.2"
+    },
+    {
+      "rewardId": "reward.3",
+      "rewardType": "access",
+      "rewardCondition": {
+        "type": "task-complete",
+        "taskId": "task.3",
+        "evidenceFields": [
+          "choiceId",
+          "evidenceIds",
+          "rationale"
+        ]
+      },
+      "rewardValue": "开放后续工具、证据卡或场景对象",
+      "relatedTaskId": "task.3",
+      "objectiveId": "goal.his.3"
+    }
+  ],
+  "mechanicPlan": [
+    {
+      "objectiveId": "goal.his.1",
+      "modes": [
+        "exploration"
+      ],
+      "mechanicIds": [
+        "inspection"
+      ],
+      "rationale": "依据目标“能按时间线列出近代主要条约及其影响”的认知层级和可提交证据，选择inspection任务。"
+    },
+    {
+      "objectiveId": "goal.his.2",
+      "modes": [
+        "exploration"
+      ],
+      "mechanicIds": [
+        "matching"
+      ],
+      "rationale": "依据目标“能比较洋务运动与辛亥革命的主张与局限”的认知层级和可提交证据，选择matching任务。"
+    },
+    {
+      "objectiveId": "goal.his.3",
+      "modes": [
+        "challenge"
+      ],
+      "mechanicIds": [
+        "decision-making"
+      ],
+      "rationale": "依据目标“能就新文化运动的历史意义给出有依据的评述”的认知层级和可提交证据，选择decision-making任务。"
+    }
+  ],
+  "sceneInterface": {
+    "objects": [
+      {
+        "objectId": "obj.kp.his-treaty",
+        "conceptId": "kp.his.treaty",
+        "objectiveId": "goal.his.1",
+        "interactionId": "task.1",
+        "semanticRole": "representation",
+        "assetCategory": "document",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.kp.his-self-strengthen",
+        "conceptId": "kp.his.self-strengthen",
+        "objectiveId": "goal.his.2",
+        "interactionId": "task.2",
+        "semanticRole": "representation",
+        "assetCategory": "device",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.kp.his-revolution",
+        "conceptId": "kp.his.revolution",
+        "objectiveId": "goal.his.2",
+        "interactionId": "task.2",
+        "semanticRole": "representation",
+        "assetCategory": "document",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.kp.his-new-culture",
+        "conceptId": "kp.his.new-culture",
+        "objectiveId": "goal.his.3",
+        "interactionId": "task.3",
+        "semanticRole": "representation",
+        "assetCategory": "document",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.2 后解锁"
+      },
+      {
+        "objectId": "obj.task-1.target.1",
+        "conceptId": "kp.his.treaty",
+        "objectiveId": "goal.his.1",
+        "interactionId": "task.1",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.task-1.evidence.2",
+        "conceptId": "kp.his.treaty",
+        "objectiveId": "goal.his.1",
+        "interactionId": "task.1",
+        "semanticRole": "evidence",
+        "assetCategory": "document",
+        "requiredState": "visible",
+        "unlockCondition": "进入任务空间即可开始"
+      },
+      {
+        "objectId": "obj.task-2.target.1",
+        "conceptId": "kp.his.self-strengthen",
+        "objectiveId": "goal.his.2",
+        "interactionId": "task.2",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.task-2.target.2",
+        "conceptId": "kp.his.revolution",
+        "objectiveId": "goal.his.2",
+        "interactionId": "task.2",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.task-2.evidence.3",
+        "conceptId": "kp.his.self-strengthen",
+        "objectiveId": "goal.his.2",
+        "interactionId": "task.2",
+        "semanticRole": "evidence",
+        "assetCategory": "document",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.1 后解锁"
+      },
+      {
+        "objectId": "obj.task-3.character.1",
+        "conceptId": "kp.his.new-culture",
+        "objectiveId": "goal.his.3",
+        "interactionId": "task.3",
+        "semanticRole": "character",
+        "assetCategory": "character",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.2 后解锁"
+      },
+      {
+        "objectId": "obj.task-3.evidence.2",
+        "conceptId": "kp.his.new-culture",
+        "objectiveId": "goal.his.3",
+        "interactionId": "task.3",
+        "semanticRole": "evidence",
+        "assetCategory": "document",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.2 后解锁"
+      },
+      {
+        "objectId": "obj.task-3.target.3",
+        "conceptId": "kp.his.new-culture",
+        "objectiveId": "goal.his.3",
+        "interactionId": "task.3",
+        "semanticRole": "target",
+        "assetCategory": "specimen",
+        "requiredState": "visible",
+        "unlockCondition": "完成 level.2 后解锁"
+      }
+    ]
+  },
+  "interactionInterface": {
+    "tasks": [
+      {
+        "taskId": "task.1",
+        "interactionType": "inspection",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "inspectedObjectIds",
+            "findings"
+          ],
+          "properties": {
+            "inspectedObjectIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "minItems": 1,
+              "maxItems": 6
+            },
+            "findings": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 500
+            }
+          }
+        },
+        "action": "inspect",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.1"
+      },
+      {
+        "taskId": "task.2",
+        "interactionType": "matching",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pairs",
+            "rationale"
+          ],
+          "properties": {
+            "pairs": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "leftId",
+                  "rightId"
+                ],
+                "properties": {
+                  "leftId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "rightId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  }
+                }
+              }
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 400
+            }
+          }
+        },
+        "action": "compare",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.2"
+      },
+      {
+        "taskId": "task.3",
+        "interactionType": "decision-making",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "choiceId",
+            "evidenceIds",
+            "rationale"
+          ],
+          "properties": {
+            "choiceId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            "evidenceIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "minItems": 1,
+              "maxItems": 6
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 500
+            }
+          }
+        },
+        "action": "select",
+        "validationRef": "submit.payload",
+        "stateTransition": {
+          "initial": "ready",
+          "onSuccess": "completed",
+          "onFailure": "retry"
+        },
+        "feedbackRef": "feedback.task.3"
+      }
+    ]
+  },
+  "quality": {
+    "ok": true,
+    "status": "review",
+    "errors": [],
+    "warnings": [
+      {
+        "code": "all-planned",
+        "message": "当前所有任务都没有可用执行器，全部标记为 planned/unsupported",
+        "ref": ""
+      }
+    ],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "gd-533c08c803d8"
+      },
+      {
+        "id": "learningDesign.ref",
+        "status": "pass",
+        "detail": "引用了 ld-3965525053b5"
+      },
+      {
+        "id": "objectives.coverage",
+        "status": "pass",
+        "detail": "3 个目标均被覆盖"
+      },
+      {
+        "id": "knowledge.coverage",
+        "status": "pass",
+        "detail": "4/4 个知识点进入游戏层"
+      },
+      {
+        "id": "missions.integrity",
+        "status": "pass",
+        "detail": "1 条任务链引用完整"
+      },
+      {
+        "id": "levels.integrity",
+        "status": "pass",
+        "detail": "3 个关卡顺序与解锁链完整"
+      },
+      {
+        "id": "tasks.refs",
+        "status": "pass",
+        "detail": "3 个任务引用完整"
+      },
+      {
+        "id": "tasks.execution",
+        "status": "pass",
+        "detail": "3 个任务有机器可读 interaction"
+      },
+      {
+        "id": "mechanics.fit",
+        "status": "pass",
+        "detail": "3 个任务的机制、模式、动作匹配"
+      },
+      {
+        "id": "mechanics.cognitive-fit",
+        "status": "pass",
+        "detail": "任务机制与目标认知层级匹配"
+      },
+      {
+        "id": "mechanics.procedural-fit",
+        "status": "pass",
+        "detail": "程序性/过程性目标包含真实操作任务"
+      },
+      {
+        "id": "mechanics.diversity",
+        "status": "pass",
+        "detail": "机制：inspection、matching、decision-making"
+      },
+      {
+        "id": "objects.scene",
+        "status": "pass",
+        "detail": "12 个语义对象引用完整"
+      },
+      {
+        "id": "rewards.tied",
+        "status": "pass",
+        "detail": "3 个奖励均绑定学习行为"
+      },
+      {
+        "id": "feedback.refs",
+        "status": "pass",
+        "detail": "反馈引用完整"
+      },
+      {
+        "id": "interaction.schema",
+        "status": "pass",
+        "detail": "交互合同字段齐全"
+      },
+      {
+        "id": "scene.interface",
+        "status": "pass",
+        "detail": "12 个场景语义引用一致"
+      },
+      {
+        "id": "interaction.interface",
+        "status": "pass",
+        "detail": "3 个交互任务投影一致"
+      },
+      {
+        "id": "tasks.nontrivial",
+        "status": "pass",
+        "detail": "任务描述、结果和反馈均非空"
+      },
+      {
+        "id": "modes.valid",
+        "status": "pass",
+        "detail": "模式：exploration、challenge"
+      },
+      {
+        "id": "misconceptions.coverage",
+        "status": "pass",
+        "detail": "0/0 条误解被任务使用"
+      },
+      {
+        "id": "execution.honesty",
+        "status": "warn",
+        "detail": "可玩 0 个，合同态 3 个"
+      }
+    ],
+    "stats": {
+      "objectives": 3,
+      "levels": 3,
+      "tasks": 3,
+      "objects": 12,
+      "rewards": 3,
+      "modes": [
+        "exploration",
+        "challenge"
+      ],
+      "taskTypes": [
+        "inspection",
+        "matching",
+        "decision-making"
+      ],
+      "playableTasks": 0,
+      "plannedTasks": 3,
+      "unsupportedTasks": 0,
+      "misconceptionCoverage": 1
+    }
+  },
+  "provenance": {
+    "generatedAt": "2026-12-06T06:24:29.521Z",
+    "model": "unknown",
+    "sourceDesignId": "ld-3965525053b5",
+    "planVersion": 2,
+    "generationMode": "deterministic",
+    "attempts": 1,
+    "usage": {}
+  },
+  "compatibility": {
+    "learningDesignVersion": "1.0",
+    "learningDesignContract": "learning-design",
+    "planVersion": 2,
+    "idSchemes": {
+      "mission": "mission.N",
+      "level": "level.N",
+      "task": "task.N",
+      "object": "obj.*",
+      "reward": "reward.N"
+    }
+  }
+}

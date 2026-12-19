@@ -1,0 +1,61 @@
+{
+  "source": "world-shell",
+  "fixed": true,
+  "shellId": "shell.hewang",
+  "shellHash": "b11dae6c9441880df2412fb1898a15f1fda008f37c37c2e4876f726ebc27e45b",
+  "roadKit": "islands",
+  "paths": 37,
+  "roadTiles": 0,
+  "route": "先在雪山观测岛 · 气象观测站与「气象员·云」按 E 对话。去气象观测站看看。把每条线索分到你认为合适的一栏，想想为什么。回来跟我说说你的发现吧。",
+  "sites": [
+    {
+      "role": "entry",
+      "name": "引导员·阿禾"
+    },
+    {
+      "role": "practice",
+      "name": "雪山观测岛 · 气象观测站"
+    },
+    {
+      "role": "review",
+      "name": "自然森林岛 · 水文实验台"
+    }
+  ],
+  "itinerary": [
+    {
+      "lessonId": "lesson.generated",
+      "questId": "quest.academy.arrival",
+      "title": "云为什么会下雨：从上升、降温到雨滴落下",
+      "teacher": "气象员·云",
+      "npcId": "npc.anchor.snow.meteorologist",
+      "facilityId": "facility.21.weather-station",
+      "mission": "分清条件和结果",
+      "question": "同一团空气往上走时，为什么会越来越凉？",
+      "start": "雪山观测岛 · 气象观测站",
+      "location": "雪山观测岛 · 气象观测站",
+      "activityId": "act.academy.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "knowledgePointIds": [
+        "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+        "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2"
+      ]
+    },
+    {
+      "lessonId": "lesson.study.001",
+      "questId": "quest.discovery.1",
+      "title": "另一条线索 · 云滴长大后才能落为雨",
+      "teacher": "水文研究员·溪",
+      "npcId": "npc.anchor.hydrology.researcher",
+      "facilityId": "facility.16.hydrology-bench",
+      "mission": "分清条件和结果",
+      "question": "水汽到了什么状态才会聚成云滴？",
+      "start": "自然森林岛 · 水文实验台",
+      "location": "自然森林岛 · 水文实验台",
+      "activityId": "act.discovery.1",
+      "evidenceId": "ev.discovery.1",
+      "knowledgePointIds": [
+        "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3"
+      ]
+    }
+  ]
+}

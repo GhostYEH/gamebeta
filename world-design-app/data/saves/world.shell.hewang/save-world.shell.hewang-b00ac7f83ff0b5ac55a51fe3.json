@@ -1,0 +1,152 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.shell.hewang-b00ac7f83ff0b5ac55a51fe3",
+    "worldId": "world.shell.hewang",
+    "createdAt": "2026-12-17T11:24:47Z",
+    "updatedAt": "2026-12-17T11:25:06.060Z",
+    "runtime": "node/v24.21.0",
+    "storeVersion": "1.0",
+    "checksum": "sha256:320ebf5e76efca40231e80d6cac58c2a196929d50f8fa97f1930e78437ba5b40"
+  },
+  "state": {
+    "activities": {},
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-17T11:24:47Z",
+    "evidence": {},
+    "flags": {
+      "world.shell.stamp.central": true
+    },
+    "learning": {
+      "knowledgePoints": {},
+      "objectives": [],
+      "summary": {
+        "lessons": {}
+      }
+    },
+    "player": {
+      "facing": [
+        -0.398126602172852,
+        0,
+        0.917330503463745
+      ],
+      "inventory": [],
+      "position": [
+        11.7400074005127,
+        0.0000737087102606893,
+        87.6871643066406
+      ],
+      "scene": "island.central"
+    },
+    "quests": {
+      "quest.shell.chemistry-bonds": {
+        "objectiveStates": {},
+        "status": "available"
+      },
+      "quest.shell.orientation": {
+        "objectiveStates": {},
+        "status": "active"
+      },
+      "quest.world-modern-history": {
+        "objectiveStates": {},
+        "status": "available"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.shell.hewang-b00ac7f83ff0b5ac55a51fe3",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-17T11:25:06.060Z",
+    "worldId": "world.shell.hewang",
+    "worldRevision": 0,
+    "worldVersion": "2.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.shell.hewang",
+      "saveId": "save-world.shell.hewang-b00ac7f83ff0b5ac55a51fe3",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.shell.hewang",
+      "worldVersion": "2.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-17T11:24:47Z",
+    "updatedAt": "2026-12-17T11:25:06.060Z",
+    "player": {
+      "sceneId": "island.central",
+      "spawnPointId": null,
+      "position": [
+        11.7400074005127,
+        0.0000737087102606893,
+        87.6871643066406
+      ],
+      "facing": [
+        -0.398126602172852,
+        0,
+        0.917330503463745
+      ],
+      "inventory": [],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.shell.chemistry-bonds",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.shell.orientation",
+        "status": "active",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      },
+      {
+        "questId": "quest.world-modern-history",
+        "status": "available",
+        "objectives": {},
+        "progress": 0,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {},
+    "assessments": {},
+    "evidenceRefs": [],
+    "flags": {
+      "world.shell.stamp.central": true
+    },
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-17T11:25:06.060Z"
+    }
+  }
+}

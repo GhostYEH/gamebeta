@@ -1,0 +1,427 @@
+{
+  "designVersion": "1.0",
+  "contract": "learning-design",
+  "designId": "ld-32c7d9c4e4fa",
+  "basicInformation": {
+    "subject": "物理学",
+    "subjectArea": "natural-science",
+    "topic": "单摆周期实验：如何改变摆长并控制其他变量？",
+    "targetAudience": "终身学习者",
+    "audienceCode": "lifelong",
+    "difficulty": 3,
+    "estimatedDuration": 20,
+    "learningScope": {
+      "includes": [
+        "第1章 认识单摆与设计对照实验",
+        "周期与测量",
+        "摆长与周期",
+        "控制变量"
+      ],
+      "excludes": []
+    },
+    "language": "zh-CN"
+  },
+  "prerequisiteGaps": [],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.1",
+      "description": "对照教材原文，识别「周期与测量」、「摆长与周期」、「控制变量」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "analyze",
+      "expectedEvidence": "提交能说明「周期与测量」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [],
+      "knowledgePointIds": [
+        "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t1",
+        "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t2",
+        "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t3"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ]
+    }
+  ],
+  "knowledgeStructure": [
+    {
+      "knowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t1",
+      "title": "周期与测量",
+      "explanation": "周期是摆球完成一次往返的时间。测量十次往返的总时间，再除以十，可以减小单次计时误差。",
+      "keyConcepts": [
+        "周期与测量",
+        "第1章 认识单摆与设计对照实验"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t2",
+          "type": "part-of",
+          "description": "摆长与周期 与 周期与测量 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "procedure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「周期与测量」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "周期是摆球完成一次往返的时间。测量十次往返的总时间，再除以十，可以减小单次计时误差。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t2",
+      "title": "摆长与周期",
+      "explanation": "摆长是悬点到球心的距离。小摆角下，摆长越长，周期越长。摆长变为原来的四倍时，周期约为原来的两倍。",
+      "keyConcepts": [
+        "摆长与周期",
+        "第1章 认识单摆与设计对照实验"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t1"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t3",
+          "type": "part-of",
+          "description": "控制变量 与 摆长与周期 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "procedure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「摆长与周期」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "摆长是悬点到球心的距离。小摆角下，摆长越长，周期越长。摆长变为原来的四倍时，周期约为原来的两倍。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t3",
+      "title": "控制变量",
+      "explanation": "资料列出「控制变量」，解释需结合章节「第1章 认识单摆与设计对照实验」补充。",
+      "keyConcepts": [
+        "控制变量",
+        "第1章 认识单摆与设计对照实验"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t2"
+      ],
+      "relationships": [],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "procedure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「控制变量」并给出与原文一致的判断依据。",
+      "sourceRefs": []
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconceptionId": "goal.1.m1",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t1",
+      "description": "把「周期与测量」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「周期与测量」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.1.m2",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t1",
+      "description": "混淆「周期与测量」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「周期与测量」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    }
+  ],
+  "teachingContent": {
+    "conceptExplanations": [
+      {
+        "knowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t1",
+        "text": "周期是摆球完成一次往返的时间。测量十次往返的总时间，再除以十，可以减小单次计时误差。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t2",
+        "text": "摆长是悬点到球心的距离。小摆角下，摆长越长，周期越长。摆长变为原来的四倍时，周期约为原来的两倍。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t3",
+        "text": "资料列出「控制变量」，解释需结合章节「第1章 认识单摆与设计对照实验」补充。"
+      }
+    ],
+    "formulasAndRules": [],
+    "workedExamples": [
+      {
+        "knowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t1",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t2",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t3",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      }
+    ],
+    "connections": [
+      {
+        "fromKnowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t1",
+        "toKnowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t2",
+        "type": "part-of",
+        "description": "摆长与周期 与 周期与测量 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t1",
+        "toKnowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t2",
+        "type": "prerequisite",
+        "description": "先修知识：周期与测量"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t2",
+        "toKnowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t3",
+        "type": "part-of",
+        "description": "控制变量 与 摆长与周期 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t2",
+        "toKnowledgePointId": "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t3",
+        "type": "prerequisite",
+        "description": "先修知识：摆长与周期"
+      }
+    ],
+    "keyTips": [
+      {
+        "objectiveId": "goal.1",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.1",
+        "text": "对照定义句中的关键词逐项核对。"
+      }
+    ]
+  },
+  "assessmentDesign": [
+    {
+      "assessmentId": "ab.goal.1",
+      "objectiveId": "goal.1",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「周期与测量」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 周期与测量 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t1",
+        "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t2",
+        "kp.course-topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1.t3"
+      ],
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    }
+  ],
+  "quality": {
+    "status": "review",
+    "errors": [],
+    "warnings": [
+      {
+        "code": "source-coverage-partial",
+        "message": "67% 的知识点能追溯到材料原文，其余为补充解释",
+        "ref": ""
+      }
+    ],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "designId=ld-32c7d9c4e4fa"
+      },
+      {
+        "id": "ids.unique",
+        "status": "pass",
+        "detail": "3 个知识点、1 个目标"
+      },
+      {
+        "id": "refs.integrity",
+        "status": "pass",
+        "detail": "引用完整"
+      },
+      {
+        "id": "prerequisites.dag",
+        "status": "pass",
+        "detail": "先修关系无环且顺序合理"
+      },
+      {
+        "id": "objectives.prerequisites",
+        "status": "pass",
+        "detail": "目标先修顺序合理"
+      },
+      {
+        "id": "objectives.verifiable",
+        "status": "pass",
+        "detail": "1 个目标均含可观察动作与证据要求"
+      },
+      {
+        "id": "knowledge.fields",
+        "status": "pass",
+        "detail": "关键概念与掌握证据已检查"
+      },
+      {
+        "id": "knowledge.connected",
+        "status": "pass",
+        "detail": "3 个节点、6 条边、1 个连通分量"
+      },
+      {
+        "id": "knowledge.duplicates",
+        "status": "pass",
+        "detail": "重复对：0"
+      },
+      {
+        "id": "knowledge.count",
+        "status": "pass",
+        "detail": "3 个知识点，平均 6.7 分钟/个"
+      },
+      {
+        "id": "knowledge.depth-fit",
+        "status": "pass",
+        "detail": "平均 3 / 最高 3，上限 5"
+      },
+      {
+        "id": "misconceptions.quality",
+        "status": "pass",
+        "detail": "2 条误解"
+      },
+      {
+        "id": "assessment.aligned",
+        "status": "pass",
+        "detail": "1 个考核与 1 个目标一一对应"
+      },
+      {
+        "id": "teaching.complete",
+        "status": "pass",
+        "detail": "3 条概念解释、3 组示例、4 条联系"
+      },
+      {
+        "id": "subject.consistency",
+        "status": "pass",
+        "detail": "本学科方法命中 0 个知识点；最强外部学科 null 主题词命中 0 个"
+      },
+      {
+        "id": "formulas.fit",
+        "status": "pass",
+        "detail": "0 条公式通过结构检查"
+      },
+      {
+        "id": "source.grounding",
+        "status": "warn",
+        "detail": "2/3 个知识点可追溯到原文"
+      },
+      {
+        "id": "scope.present",
+        "status": "pass",
+        "detail": "包含 4 项，排除 0 项"
+      },
+      {
+        "id": "prerequisite.gaps",
+        "status": "pass",
+        "detail": "未发现外部先修缺口"
+      },
+      {
+        "id": "audience.fit",
+        "status": "pass",
+        "detail": "终身学习者 / 20 分钟"
+      },
+      {
+        "id": "compatibility.plan-v2",
+        "status": "pass",
+        "detail": "3 个知识点、1 个目标与 V2 完全一致"
+      }
+    ],
+    "stats": {
+      "subjectFamily": "physics",
+      "knowledgePoints": 3,
+      "objectives": 1,
+      "misconceptions": 2,
+      "assessments": 1,
+      "formulas": 0,
+      "rules": 0,
+      "relationships": 2,
+      "prerequisiteEdges": 2,
+      "connections": 4,
+      "sourceRefs": 2,
+      "sourceCoverage": 0.667,
+      "graphComponents": 1,
+      "duplicatePairs": 0,
+      "difficultyMean": 3,
+      "difficultyMax": 3
+    }
+  },
+  "provenance": {
+    "sourceMode": "material",
+    "sourceChars": 251,
+    "generatedAt": "2026-12-06T09:49:02.408Z",
+    "model": "plan-projection",
+    "planVersion": 2,
+    "projection": "native",
+    "derivedFields": []
+  },
+  "compatibility": {
+    "planVersion": 2,
+    "planSchema": "learning-plan-v2",
+    "idSchemes": {
+      "knowledgePoint": "kp.*",
+      "objective": "goal.N",
+      "assessment": "ab.goal.N",
+      "misconception": "goal.N.mK"
+    }
+  }
+}

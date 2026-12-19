@@ -1,0 +1,355 @@
+{
+  "envelope": {
+    "contract": "save-envelope",
+    "saveId": "save-world.topic-83a869ee-2f65-4589-aa11-3961a7e73eda",
+    "worldId": "world.topic-83a869ee-2f65-4589-aa11-3961a7e73eda",
+    "createdAt": "2026-12-06T17:24:42+08:00",
+    "updatedAt": "2026-12-06T09:24:42.915Z",
+    "runtime": "node/v24.21.0",
+    "storeVersion": "1.0",
+    "checksum": "sha256:cb5753ea8a2a0fa6c14a8df041945806974f47d1d0ca7f8c79038fa0a205596b"
+  },
+  "state": {
+    "activities": {
+      "act.generated.check": {
+        "attempts": 1,
+        "evidenceIds": [
+          "ev.generated.check"
+        ],
+        "status": "completed"
+      },
+      "act.lab.slot-a": {
+        "attempts": 2,
+        "evidenceIds": [
+          "ev.generated.practice"
+        ],
+        "status": "completed"
+      }
+    },
+    "appliedPatches": [],
+    "assessments": {},
+    "createdAt": "2026-12-06T17:24:42+08:00",
+    "evidence": {
+      "ev.generated.check": {
+        "collected": true,
+        "payload": {
+          "activityId": "act.generated.check",
+          "attempts": 1,
+          "code": "correct",
+          "detail": {
+            "attempts": 1,
+            "choiceId": "2",
+            "correctId": "2",
+            "firstTry": true,
+            "repeated": false
+          },
+          "durationSec": 0,
+          "evidenceId": "ev.generated.check",
+          "hintsUsed": 0,
+          "kind": "activity.evidence",
+          "knowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1",
+          "lessonId": "lesson.generated",
+          "level": "exceeds",
+          "ok": true,
+          "provider": "",
+          "rubric": {
+            "criteria": [
+              {
+                "id": "accuracy",
+                "label": "结果正确",
+                "max": 50,
+                "met": true,
+                "score": 50,
+                "weight": 50
+              },
+              {
+                "id": "independence",
+                "label": "独立完成",
+                "max": 30,
+                "met": true,
+                "score": 30,
+                "weight": 30
+              },
+              {
+                "id": "hintEconomy",
+                "label": "提示经济",
+                "max": 20,
+                "met": true,
+                "score": 20,
+                "weight": 20
+              }
+            ],
+            "level": "exceeds",
+            "max": 100,
+            "ratio": 1,
+            "score": 100
+          },
+          "timestamp": "2026-12-06T17:22:21+08:00",
+          "validator": "choice"
+        }
+      },
+      "ev.generated.practice": {
+        "collected": true,
+        "payload": {
+          "activityId": "act.lab.slot-a",
+          "attempts": 2,
+          "code": "ok",
+          "detail": {
+            "conclusion": "decreases",
+            "model": "sliding-friction",
+            "prediction": "increases",
+            "readingSummary": "停止距离：0.15  → 3.06 m，0.3  → 1.53 m，0.6  → 0.77 m",
+            "samples": [
+              {
+                "input": 0.15,
+                "result": 3.058
+              },
+              {
+                "input": 0.3,
+                "result": 1.529
+              },
+              {
+                "input": 0.6,
+                "result": 0.765
+              }
+            ]
+          },
+          "durationSec": 129,
+          "evidenceId": "ev.generated.practice",
+          "hintsUsed": 0,
+          "kind": "activity.evidence",
+          "knowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1",
+          "lessonId": "lesson.generated",
+          "level": "exceeds",
+          "ok": true,
+          "provider": "LLM 生成课程",
+          "rubric": {
+            "criteria": [
+              {
+                "id": "accuracy",
+                "label": "结果正确",
+                "max": 50,
+                "met": true,
+                "score": 50,
+                "weight": 50
+              },
+              {
+                "id": "independence",
+                "label": "独立完成",
+                "max": 30,
+                "met": false,
+                "score": 15,
+                "weight": 30
+              },
+              {
+                "id": "hintEconomy",
+                "label": "提示经济",
+                "max": 20,
+                "met": true,
+                "score": 20,
+                "weight": 20
+              }
+            ],
+            "level": "exceeds",
+            "max": 100,
+            "ratio": 0.85,
+            "score": 85
+          },
+          "timestamp": "2026-12-06T17:24:36+08:00",
+          "validator": "experiment.comparison"
+        }
+      },
+      "ev.lesson.lesson.generated": {
+        "collected": true,
+        "payload": {
+          "applicationDone": true,
+          "checkAttempts": 1,
+          "checkPassed": true,
+          "completed": true,
+          "durationSec": 293,
+          "hintsUsed": 0,
+          "kind": "lesson.summary",
+          "knowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1",
+          "lessonId": "lesson.generated",
+          "timestamp": "2026-12-06T17:24:42+08:00"
+        }
+      }
+    },
+    "flags": {
+      "flag.talked": true,
+      "teach.active": "lesson.generated"
+    },
+    "learning": {
+      "knowledgePoints": {
+        "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1": {
+          "id": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1",
+          "lastEvidenceId": "ev.generated.practice",
+          "lessons": [
+            "lesson.generated"
+          ],
+          "level": "exceeds",
+          "mastery": 0.85,
+          "status": "mastered",
+          "title": "摩擦阻力与表面粗糙度",
+          "updatedAt": "2026-12-06T17:24:36+08:00"
+        }
+      },
+      "objectives": [],
+      "summary": {
+        "lessons": {
+          "lesson.generated": {
+            "applicationDone": true,
+            "checkAttempts": 1,
+            "checkPassed": true,
+            "completed": true,
+            "evidenceIds": [
+              "ev.generated.check",
+              "ev.generated.practice",
+              "ev.lesson.lesson.generated"
+            ],
+            "hintLevel": 0,
+            "hintsUsed": 0,
+            "lessonId": "lesson.generated",
+            "pageIndex": 0,
+            "stage": "summary",
+            "stepIndex": 5,
+            "updatedAt": 1796549082
+          }
+        }
+      }
+    },
+    "player": {
+      "facing": [],
+      "inventory": [
+        "item.template-badge"
+      ],
+      "position": [
+        0.852023541927338,
+        -0.0791599974036217,
+        47.3733673095703
+      ],
+      "scene": "region.lab.meter-gate"
+    },
+    "quests": {
+      "quest.lab.arrival": {
+        "objectiveStates": {
+          "activity:act.lab.slot-a": {
+            "status": "completed"
+          }
+        },
+        "status": "completed"
+      }
+    },
+    "regions": {},
+    "saveId": "save-world.topic-83a869ee-2f65-4589-aa11-3961a7e73eda",
+    "schemaVersion": "world-state/1.0",
+    "stateVersion": "1.0.0",
+    "updatedAt": "2026-12-06T09:24:42.915Z",
+    "worldId": "world.topic-83a869ee-2f65-4589-aa11-3961a7e73eda",
+    "worldRevision": 0,
+    "worldVersion": "1.0.0"
+  },
+  "projection": {
+    "contract": "world-state-projection",
+    "stateVersion": "1.0.0",
+    "identity": {
+      "userId": "local-user",
+      "worldId": "world.topic-83a869ee-2f65-4589-aa11-3961a7e73eda",
+      "saveId": "save-world.topic-83a869ee-2f65-4589-aa11-3961a7e73eda",
+      "courseId": null,
+      "chapterId": null
+    },
+    "world": {
+      "worldId": "world.topic-83a869ee-2f65-4589-aa11-3961a7e73eda",
+      "worldVersion": "1.0.0",
+      "worldRevision": 0,
+      "schemaVersion": "world-state/1.0"
+    },
+    "revision": 0,
+    "createdAt": "2026-12-06T17:24:42+08:00",
+    "updatedAt": "2026-12-06T09:24:42.915Z",
+    "player": {
+      "sceneId": "region.lab.meter-gate",
+      "spawnPointId": null,
+      "position": [
+        0.852023541927338,
+        -0.0791599974036217,
+        47.3733673095703
+      ],
+      "facing": [],
+      "inventory": [
+        "item.template-badge"
+      ],
+      "badges": [],
+      "playtimeSeconds": 0,
+      "checkpointId": null
+    },
+    "quests": [
+      {
+        "questId": "quest.lab.arrival",
+        "status": "completed",
+        "objectives": {
+          "activity:act.lab.slot-a": true
+        },
+        "progress": 1,
+        "startedAt": null,
+        "completedAt": null,
+        "attempts": 0
+      }
+    ],
+    "regions": {},
+    "activities": {
+      "act.generated.check": {
+        "attempts": 1,
+        "evidenceIds": [
+          "ev.generated.check"
+        ],
+        "status": "completed"
+      },
+      "act.lab.slot-a": {
+        "attempts": 2,
+        "evidenceIds": [
+          "ev.generated.practice"
+        ],
+        "status": "completed"
+      }
+    },
+    "assessments": {},
+    "evidenceRefs": [
+      {
+        "evidenceId": "ev.generated.check",
+        "collectedAt": null,
+        "valid": null
+      },
+      {
+        "evidenceId": "ev.generated.practice",
+        "collectedAt": null,
+        "valid": null
+      },
+      {
+        "evidenceId": "ev.lesson.lesson.generated",
+        "collectedAt": null,
+        "valid": null
+      }
+    ],
+    "flags": {
+      "flag.talked": true,
+      "teach.active": "lesson.generated"
+    },
+    "learningLinks": {
+      "courseId": null,
+      "chapterId": null,
+      "objectiveIds": [],
+      "knowledgePointIds": [
+        "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1"
+      ],
+      "lastUpdatedAt": null
+    },
+    "appliedPatches": [],
+    "stats": {
+      "playTimeSeconds": 0,
+      "saveCount": 1,
+      "lastPlayedAt": "2026-12-06T09:24:42.915Z"
+    }
+  }
+}

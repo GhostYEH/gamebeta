@@ -1,0 +1,80 @@
+{
+  "total": 5,
+  "bound": 5,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t1",
+      "title": "史料类型与来源辨析",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t2",
+      "title": "写作动机与立场考察",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t3",
+      "title": "时间距离与记忆衰减",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.climax",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-climax",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t4",
+      "title": "内部一致性与细节可核性",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.b",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.2",
+      "assessmentId": "assess.goal-2.slot-b",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.t5",
+      "title": "外部印证与多源互证",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.b",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.2",
+      "assessmentId": "assess.goal-2.slot-b",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-7c0948a7-33d4-4cd9-9e6c-e6adcc3628a8.1",
+      "regionId": "island.history",
+      "interactableId": "int.facility.24.museum"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "summary": {
+    "designId": "gd-399ad189ba0f",
+    "gameTitle": "牛顿力学校准站：受力与系统诊断",
+    "subject": "物理学",
+    "topic": "牛顿运动定律",
+    "quality": "review",
+    "generationMode": "llm",
+    "tasks": 3,
+    "levels": 2,
+    "objects": 16,
+    "rewards": 3,
+    "modes": [
+      "simulation",
+      "exploration"
+    ],
+    "taskTypes": [
+      "construction",
+      "classification",
+      "matching"
+    ],
+    "playableTasks": 0,
+    "plannedTasks": 3,
+    "unsupportedTasks": 0
+  },
+  "model": "deepseek-v4.1-flash",
+  "usage": {
+    "cache_read_tokens": 4864,
+    "completion_tokens": 6734,
+    "prompt_cache_hit_tokens": 4864,
+    "prompt_tokens": 6638,
+    "prompt_tokens_details": {
+      "cached_tokens": 4864
+    },
+    "source": "upstream",
+    "total_tokens": 13372
+  },
+  "elapsedMs": 84393
+}

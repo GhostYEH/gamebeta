@@ -1,0 +1,28 @@
+# ---- 依赖与工具链 ----
+node_modules/
+.toolchains/
+target/
+
+# ---- Godot 缓存与导出的 web 构建产物 ----
+.godot/
+godot-client/build/
+*.pck
+*.wasm
+*.br
+
+# ---- 集成测试与 QA 证据（截图、日志、临时验证） ----
+integration/
+
+# ---- 原始素材包（未入库原料 / 压缩包） ----
+assets/incoming/
+资源包/
+
+# ---- 本地环境与密钥 ----
+.env
+.env.*
+!.env.example
+
+# ---- 系统与临时文件 ----
+.DS_Store
+Thumbs.db
+*.log

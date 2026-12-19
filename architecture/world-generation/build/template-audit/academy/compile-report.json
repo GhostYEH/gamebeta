@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "worldId": "world.template.academy",
+  "courseId": "course.academy",
+  "chapterId": "chap.academy.base",
+  "revision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "mode": "generic",
+  "specHash": "581fc316d4888c71db20e4cecffa23d780ddb91adfa3b680ea7dda2c52c4330e",
+  "addedFields": [
+    "revision",
+    "courseId",
+    "chapterId",
+    "chapters",
+    "expansion",
+    "compatibility",
+    "dialogues"
+  ],
+  "counts": {
+    "regions": 7,
+    "buildings": 4,
+    "interiors": 2,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "interactables": 7,
+    "portals": 4,
+    "assetReferences": 44,
+    "manifestAssets": 44
+  },
+  "unreferencedAssets": 94,
+  "warnings": [],
+  "errors": []
+}

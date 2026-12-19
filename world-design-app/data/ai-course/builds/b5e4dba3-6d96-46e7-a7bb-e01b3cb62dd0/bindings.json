@@ -1,0 +1,139 @@
+{
+  "templateId": "tpl.academy",
+  "worldId": "world.linear-algebra",
+  "chapterId": "chap.course-linear-algebra.1",
+  "courseId": "course.linear-algebra",
+  "capacity": {
+    "knowledgeSlots": 4,
+    "slotCapacity": 2,
+    "totalCapacity": 7,
+    "requiredSlots": 3,
+    "requiredPoints": 6,
+    "boundPoints": 6,
+    "overflowPoints": 0
+  },
+  "overflow": false,
+  "overflowedKps": [],
+  "expansionSuggestions": [],
+  "expansionPlan": {
+    "enabled": true,
+    "addedSlots": [],
+    "addedActivities": [],
+    "addedInteractables": [],
+    "addedRegion": false,
+    "regionId": "region.academy.east-extension",
+    "placed": 0
+  },
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.academy.a",
+      "regionId": "region.academy.library-court",
+      "interactableId": "int.academy.slot.slot-a",
+      "activityId": "act.academy.slot-a",
+      "objectiveId": "goal.3",
+      "objectiveIds": [
+        "goal.3",
+        "goal.2"
+      ],
+      "assessmentId": "assess.goal-3.slot-a",
+      "evidenceId": "ev.goal-3.slot-a",
+      "knowledgePointIds": [
+        "kp.course-linear-algebra.t6",
+        "kp.course-linear-algebra.t4"
+      ],
+      "sourceKpIds": [
+        "kp.course-linear-algebra.t6",
+        "kp.course-linear-algebra.t4"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "memory",
+        "argument",
+        "structure"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.academy.b",
+      "regionId": "region.academy.research-court",
+      "interactableId": "int.academy.slot.slot-b",
+      "activityId": "act.academy.slot-b",
+      "objectiveId": "goal.1",
+      "objectiveIds": [
+        "goal.1"
+      ],
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.goal-1.slot-b",
+      "knowledgePointIds": [
+        "kp.course-linear-algebra.t1",
+        "kp.course-linear-algebra.t2"
+      ],
+      "sourceKpIds": [
+        "kp.course-linear-algebra.t1",
+        "kp.course-linear-algebra.t2"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "relation",
+        "parameter",
+        "process",
+        "procedure"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.academy.c",
+      "regionId": "region.academy.open-lecture",
+      "interactableId": "int.academy.slot.slot-c",
+      "activityId": "act.academy.slot-c",
+      "objectiveId": "goal.3",
+      "objectiveIds": [
+        "goal.3"
+      ],
+      "assessmentId": "assess.goal-3.slot-c",
+      "evidenceId": "ev.goal-3.slot-c",
+      "knowledgePointIds": [
+        "kp.course-linear-algebra.t5"
+      ],
+      "sourceKpIds": [
+        "kp.course-linear-algebra.t5"
+      ],
+      "capacity": 2,
+      "accepts": [
+        "argument",
+        "affect",
+        "metacognition"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.academy.climax",
+      "regionId": "region.academy.bachelor-tower",
+      "interactableId": "int.academy.slot.slot-climax",
+      "activityId": "act.academy.slot-climax",
+      "objectiveId": "goal.2",
+      "objectiveIds": [
+        "goal.2"
+      ],
+      "assessmentId": "assess.goal-2.slot-climax",
+      "evidenceId": "ev.goal-2.slot-climax",
+      "knowledgePointIds": [
+        "kp.course-linear-algebra.t3"
+      ],
+      "sourceKpIds": [
+        "kp.course-linear-algebra.t3"
+      ],
+      "capacity": 1,
+      "accepts": [
+        "any"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 5,
+    "assessments": 5,
+    "coverage": 6
+  }
+}

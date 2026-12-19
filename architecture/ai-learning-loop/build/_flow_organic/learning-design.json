@@ -1,0 +1,816 @@
+{
+  "designVersion": "1.0",
+  "contract": "learning-design",
+  "designId": "ld-71ca88a8e83a",
+  "basicInformation": {
+    "subject": "化学",
+    "subjectArea": "natural-science",
+    "topic": "有机化学导论",
+    "targetAudience": "终身学习者",
+    "audienceCode": "lifelong",
+    "difficulty": 3,
+    "estimatedDuration": 60,
+    "learningScope": {
+      "includes": [
+        "第一章 有机化合物与化学键",
+        "第二章 烃",
+        "第三章 立体化学与反应机理",
+        "杂化轨道",
+        "σ 键与 π 键",
+        "键极性与官能团",
+        "烷烃与同分异构"
+      ],
+      "excludes": []
+    },
+    "language": "zh-CN"
+  },
+  "prerequisiteGaps": [],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.1",
+      "description": "对照教材原文，识别「杂化轨道」、「σ 键与 π 键」、「键极性与官能团」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "understand",
+      "expectedEvidence": "提交能说明「杂化轨道」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [],
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t1",
+        "kp.course-organic-chemistry.t2",
+        "kp.course-organic-chemistry.t3"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ]
+    },
+    {
+      "objectiveId": "goal.2",
+      "description": "对照教材原文，识别「烷烃与同分异构」、「烯烃与加成反应」、「炔烃与芳香烃」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "analyze",
+      "expectedEvidence": "提交能说明「烷烃与同分异构」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.1"
+      ],
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t4",
+        "kp.course-organic-chemistry.t5",
+        "kp.course-organic-chemistry.t6"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.2.m1",
+        "goal.2.m2"
+      ]
+    },
+    {
+      "objectiveId": "goal.3",
+      "description": "对照教材原文，识别「官能团的识别」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "analyze",
+      "expectedEvidence": "提交能说明「官能团的识别」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [
+        "goal.2"
+      ],
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t7"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.3.m1",
+        "goal.3.m2"
+      ]
+    }
+  ],
+  "knowledgeStructure": [
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t1",
+      "title": "杂化轨道",
+      "explanation": "杂化轨道是指原子中若干能量相近的轨道重新组合形成的等价新轨道。",
+      "keyConcepts": [
+        "杂化轨道",
+        "第一章 有机化合物与化学键"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-organic-chemistry.t2",
+          "type": "part-of",
+          "description": "σ 键与 π 键 与 杂化轨道 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "relation",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「杂化轨道」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "杂化轨道是指原子中若干能量相近的轨道重新组合形成的等价新轨道。",
+        "sp3 杂化形成四个等价轨道，空间构型为四面体；sp2 杂化形成三个轨道，剩余一个未杂化 p 轨道。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t2",
+      "title": "σ 键与 π 键",
+      "explanation": "σ 键是指沿键轴方向头碰头重叠形成的共价键，轨道重叠程度较大。",
+      "keyConcepts": [
+        "σ 键与 π 键",
+        "第一章 有机化合物与化学键"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-organic-chemistry.t1"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-organic-chemistry.t3",
+          "type": "part-of",
+          "description": "键极性与官能团 与 σ 键与 π 键 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "relation",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「σ 键与 π 键」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "σ 键是指沿键轴方向头碰头重叠形成的共价键，轨道重叠程度较大。",
+        "π 键是指两个 p 轨道肩并肩侧面重叠形成的共价键，不能绕键轴自由旋转。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t3",
+      "title": "键极性与官能团",
+      "explanation": "键极性：成键原子电负性差异导致电子云分布不均匀，键带有极性。",
+      "keyConcepts": [
+        "键极性与官能团",
+        "第一章 有机化合物与化学键"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-organic-chemistry.t2"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-organic-chemistry.t4",
+          "type": "part-of",
+          "description": "烷烃与同分异构 与 键极性与官能团 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "relation",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「键极性与官能团」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "键极性：成键原子电负性差异导致电子云分布不均匀，键带有极性。",
+        "官能团是指决定有机化合物化学性质的原子或原子团，如羟基、羰基、羧基。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t4",
+      "title": "烷烃与同分异构",
+      "explanation": "烷烃是指全部以单键相连的饱和烃，通式为 CnH2n+2。",
+      "keyConcepts": [
+        "烷烃与同分异构",
+        "第二章 烃"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-organic-chemistry.t3"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-organic-chemistry.t5",
+          "type": "part-of",
+          "description": "烯烃与加成反应 与 烷烃与同分异构 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「烷烃与同分异构」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "烷烃是指全部以单键相连的饱和烃，通式为 CnH2n+2。",
+        "同分异构体：具有相同分子式但结构不同的化合物，互称同分异构体。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t5",
+      "title": "烯烃与加成反应",
+      "explanation": "烯烃是指含有碳碳双键的不饱和烃，双键中包含一个 σ 键和一个 π 键。",
+      "keyConcepts": [
+        "烯烃与加成反应",
+        "第二章 烃"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-organic-chemistry.t4"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-organic-chemistry.t6",
+          "type": "part-of",
+          "description": "炔烃与芳香烃 与 烯烃与加成反应 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "process",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「烯烃与加成反应」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "烯烃是指含有碳碳双键的不饱和烃，双键中包含一个 σ 键和一个 π 键。",
+        "加成反应：双键或三键中的 π 键断裂，两个原子或基团分别加到不饱和碳上。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t6",
+      "title": "炔烃与芳香烃",
+      "explanation": "炔烃是指含有碳碳三键的不饱和烃，三键由一个 σ 键和两个 π 键组成。",
+      "keyConcepts": [
+        "炔烃与芳香烃",
+        "第二章 烃"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-organic-chemistry.t5"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-organic-chemistry.t7",
+          "type": "part-of",
+          "description": "官能团的识别 与 炔烃与芳香烃 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "relation",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「炔烃与芳香烃」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "炔烃是指含有碳碳三键的不饱和烃，三键由一个 σ 键和两个 π 键组成。",
+        "芳香烃：分子中含有苯环结构的烃，苯环具有特殊的稳定共轭结构。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-organic-chemistry.t7",
+      "title": "官能团的识别",
+      "explanation": "官能团决定有机化合物的主要化学性质，常见官能团包括羟基、羰基、羧基与卤素原子。",
+      "keyConcepts": [
+        "官能团的识别",
+        "第二章 烃"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-organic-chemistry.t6"
+      ],
+      "relationships": [],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「官能团的识别」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "官能团决定有机化合物的主要化学性质，常见官能团包括羟基、羰基、羧基与卤素原子。"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconceptionId": "goal.1.m1",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-organic-chemistry.t1",
+      "description": "把「杂化轨道」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「杂化轨道」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.1.m2",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-organic-chemistry.t1",
+      "description": "混淆「杂化轨道」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「杂化轨道」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    },
+    {
+      "misconceptionId": "goal.2.m1",
+      "objectiveId": "goal.2",
+      "relatedKnowledgePoint": "kp.course-organic-chemistry.t4",
+      "description": "把「烷烃与同分异构」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「烷烃与同分异构」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.2.m2",
+      "objectiveId": "goal.2",
+      "relatedKnowledgePoint": "kp.course-organic-chemistry.t4",
+      "description": "混淆「烷烃与同分异构」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「烷烃与同分异构」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    },
+    {
+      "misconceptionId": "goal.3.m1",
+      "objectiveId": "goal.3",
+      "relatedKnowledgePoint": "kp.course-organic-chemistry.t7",
+      "description": "把「官能团的识别」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「官能团的识别」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.3.m2",
+      "objectiveId": "goal.3",
+      "relatedKnowledgePoint": "kp.course-organic-chemistry.t7",
+      "description": "混淆「官能团的识别」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「官能团的识别」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    }
+  ],
+  "teachingContent": {
+    "conceptExplanations": [
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t1",
+        "text": "杂化轨道是指原子中若干能量相近的轨道重新组合形成的等价新轨道。"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t2",
+        "text": "σ 键是指沿键轴方向头碰头重叠形成的共价键，轨道重叠程度较大。"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t3",
+        "text": "键极性：成键原子电负性差异导致电子云分布不均匀，键带有极性。"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t4",
+        "text": "烷烃是指全部以单键相连的饱和烃，通式为 CnH2n+2。"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t5",
+        "text": "烯烃是指含有碳碳双键的不饱和烃，双键中包含一个 σ 键和一个 π 键。"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t6",
+        "text": "炔烃是指含有碳碳三键的不饱和烃，三键由一个 σ 键和两个 π 键组成。"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t7",
+        "text": "官能团决定有机化合物的主要化学性质，常见官能团包括羟基、羰基、羧基与卤素原子。"
+      }
+    ],
+    "formulasAndRules": [],
+    "workedExamples": [
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t1",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t2",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t3",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t4",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t5",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t6",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-organic-chemistry.t7",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      }
+    ],
+    "connections": [
+      {
+        "fromKnowledgePointId": "kp.course-organic-chemistry.t1",
+        "toKnowledgePointId": "kp.course-organic-chemistry.t2",
+        "type": "part-of",
+        "description": "σ 键与 π 键 与 杂化轨道 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-organic-chemistry.t1",
+        "toKnowledgePointId": "kp.course-organic-chemistry.t2",
+        "type": "prerequisite",
+        "description": "先修知识：杂化轨道"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-organic-chemistry.t2",
+        "toKnowledgePointId": "kp.course-organic-chemistry.t3",
+        "type": "part-of",
+        "description": "键极性与官能团 与 σ 键与 π 键 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-organic-chemistry.t2",
+        "toKnowledgePointId": "kp.course-organic-chemistry.t3",
+        "type": "prerequisite",
+        "description": "先修知识：σ 键与 π 键"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-organic-chemistry.t3",
+        "toKnowledgePointId": "kp.course-organic-chemistry.t4",
+        "type": "part-of",
+        "description": "烷烃与同分异构 与 键极性与官能团 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-organic-chemistry.t3",
+        "toKnowledgePointId": "kp.course-organic-chemistry.t4",
+        "type": "prerequisite",
+        "description": "先修知识：键极性与官能团"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-organic-chemistry.t4",
+        "toKnowledgePointId": "kp.course-organic-chemistry.t5",
+        "type": "part-of",
+        "description": "烯烃与加成反应 与 烷烃与同分异构 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-organic-chemistry.t4",
+        "toKnowledgePointId": "kp.course-organic-chemistry.t5",
+        "type": "prerequisite",
+        "description": "先修知识：烷烃与同分异构"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-organic-chemistry.t5",
+        "toKnowledgePointId": "kp.course-organic-chemistry.t6",
+        "type": "part-of",
+        "description": "炔烃与芳香烃 与 烯烃与加成反应 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-organic-chemistry.t5",
+        "toKnowledgePointId": "kp.course-organic-chemistry.t6",
+        "type": "prerequisite",
+        "description": "先修知识：烯烃与加成反应"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-organic-chemistry.t6",
+        "toKnowledgePointId": "kp.course-organic-chemistry.t7",
+        "type": "part-of",
+        "description": "官能团的识别 与 炔烃与芳香烃 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-organic-chemistry.t6",
+        "toKnowledgePointId": "kp.course-organic-chemistry.t7",
+        "type": "prerequisite",
+        "description": "先修知识：炔烃与芳香烃"
+      }
+    ],
+    "keyTips": [
+      {
+        "objectiveId": "goal.1",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.1",
+        "text": "对照定义句中的关键词逐项核对。"
+      },
+      {
+        "objectiveId": "goal.2",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.2",
+        "text": "对照定义句中的关键词逐项核对。"
+      },
+      {
+        "objectiveId": "goal.3",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.3",
+        "text": "对照定义句中的关键词逐项核对。"
+      }
+    ]
+  },
+  "assessmentDesign": [
+    {
+      "assessmentId": "ab.goal.1",
+      "objectiveId": "goal.1",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「杂化轨道」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 杂化轨道 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t1",
+        "kp.course-organic-chemistry.t2",
+        "kp.course-organic-chemistry.t3"
+      ],
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    },
+    {
+      "assessmentId": "ab.goal.2",
+      "objectiveId": "goal.2",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「烷烃与同分异构」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 烷烃与同分异构 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t4",
+        "kp.course-organic-chemistry.t5",
+        "kp.course-organic-chemistry.t6"
+      ],
+      "misconceptionIds": [
+        "goal.2.m1",
+        "goal.2.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    },
+    {
+      "assessmentId": "ab.goal.3",
+      "objectiveId": "goal.3",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「官能团的识别」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 官能团的识别 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-organic-chemistry.t7"
+      ],
+      "misconceptionIds": [
+        "goal.3.m1",
+        "goal.3.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    }
+  ],
+  "quality": {
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "designId=ld-71ca88a8e83a"
+      },
+      {
+        "id": "ids.unique",
+        "status": "pass",
+        "detail": "7 个知识点、3 个目标"
+      },
+      {
+        "id": "refs.integrity",
+        "status": "pass",
+        "detail": "引用完整"
+      },
+      {
+        "id": "prerequisites.dag",
+        "status": "pass",
+        "detail": "先修关系无环且顺序合理"
+      },
+      {
+        "id": "objectives.prerequisites",
+        "status": "pass",
+        "detail": "目标先修顺序合理"
+      },
+      {
+        "id": "objectives.verifiable",
+        "status": "pass",
+        "detail": "3 个目标均含可观察动作与证据要求"
+      },
+      {
+        "id": "knowledge.fields",
+        "status": "pass",
+        "detail": "关键概念与掌握证据已检查"
+      },
+      {
+        "id": "knowledge.connected",
+        "status": "pass",
+        "detail": "7 个节点、18 条边、1 个连通分量"
+      },
+      {
+        "id": "knowledge.duplicates",
+        "status": "pass",
+        "detail": "重复对：0"
+      },
+      {
+        "id": "knowledge.count",
+        "status": "pass",
+        "detail": "7 个知识点，平均 8.6 分钟/个"
+      },
+      {
+        "id": "knowledge.depth-fit",
+        "status": "pass",
+        "detail": "平均 3 / 最高 3，上限 5"
+      },
+      {
+        "id": "misconceptions.quality",
+        "status": "pass",
+        "detail": "6 条误解"
+      },
+      {
+        "id": "assessment.aligned",
+        "status": "pass",
+        "detail": "3 个考核与 3 个目标一一对应"
+      },
+      {
+        "id": "teaching.complete",
+        "status": "pass",
+        "detail": "7 条概念解释、7 组示例、12 条联系"
+      },
+      {
+        "id": "subject.consistency",
+        "status": "pass",
+        "detail": "本学科方法命中 3 个知识点；最强外部学科 null 主题词命中 0 个"
+      },
+      {
+        "id": "formulas.fit",
+        "status": "pass",
+        "detail": "0 条公式通过结构检查"
+      },
+      {
+        "id": "source.grounding",
+        "status": "pass",
+        "detail": "7/7 个知识点可追溯到原文"
+      },
+      {
+        "id": "scope.present",
+        "status": "pass",
+        "detail": "包含 7 项，排除 0 项"
+      },
+      {
+        "id": "prerequisite.gaps",
+        "status": "pass",
+        "detail": "未发现外部先修缺口"
+      },
+      {
+        "id": "audience.fit",
+        "status": "pass",
+        "detail": "终身学习者 / 60 分钟"
+      },
+      {
+        "id": "compatibility.plan-v2",
+        "status": "pass",
+        "detail": "7 个知识点、3 个目标与 V2 完全一致"
+      }
+    ],
+    "stats": {
+      "subjectFamily": "chemistry",
+      "knowledgePoints": 7,
+      "objectives": 3,
+      "misconceptions": 6,
+      "assessments": 3,
+      "formulas": 0,
+      "rules": 0,
+      "relationships": 6,
+      "prerequisiteEdges": 6,
+      "connections": 12,
+      "sourceRefs": 13,
+      "sourceCoverage": 1,
+      "graphComponents": 1,
+      "duplicatePairs": 0,
+      "difficultyMean": 3,
+      "difficultyMax": 3
+    }
+  },
+  "provenance": {
+    "sourceMode": "material",
+    "sourceChars": 1237,
+    "generatedAt": "2026-12-08T10:20:05.506Z",
+    "model": "plan-projection",
+    "planVersion": 2,
+    "projection": "native",
+    "derivedFields": []
+  },
+  "compatibility": {
+    "planVersion": 2,
+    "planSchema": "learning-plan-v2",
+    "idSchemes": {
+      "knowledgePoint": "kp.*",
+      "objective": "goal.N",
+      "assessment": "ab.goal.N",
+      "misconception": "goal.N.mK"
+    }
+  }
+}

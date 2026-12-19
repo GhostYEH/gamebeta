@@ -1,0 +1,52 @@
+{
+  "generatedAt": "2026-12-06T09:27:21.290Z",
+  "worldId": "world.topic-8b896c90-5e22-4120-97d1-9c4e9c5d321f",
+  "mode": "ai",
+  "dualGate": {
+    "programmatic": {
+      "ok": true,
+      "gateFail": 0,
+      "advisoryFail": 0,
+      "pass": 10,
+      "warn": 3,
+      "fail": 0
+    },
+    "visual": {
+      "ok": null,
+      "status": "available",
+      "level": null,
+      "source": {
+        "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+        "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+        "bytes": 50311,
+        "mtime": "2026-12-06T05:09:48.000Z",
+        "machineReadableLevel": false
+      },
+      "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+    },
+    "overall": "programmatic-pass/visual-pending",
+    "statement": "程序化检查与视觉审查是两道独立门禁；programmatic 通过不等于美术通过"
+  },
+  "visualAudit": {
+    "status": "available",
+    "level": null,
+    "summary": null,
+    "source": {
+      "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+      "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+      "bytes": 50311,
+      "mtime": "2026-12-06T05:09:48.000Z",
+      "machineReadableLevel": false
+    },
+    "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+  },
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true
+  },
+  "statement": "程序化门禁与视觉审查分别判定；本文件不把 pending 视觉审查写成通过"
+}

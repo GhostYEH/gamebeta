@@ -1,0 +1,170 @@
+{
+  "generatedAt": "2026-12-06T03:32:23.334Z",
+  "total": 6,
+  "passCount": 6,
+  "allPass": true,
+  "results": [
+    {
+      "templateId": "tpl.academy",
+      "worldId": "world.template.academy",
+      "title": "河湾学院",
+      "pass": true,
+      "objectivesGenerated": 6,
+      "mappings": 4,
+      "assetFailures": 0,
+      "assets": 44,
+      "errors": 0,
+      "warnings": 0,
+      "entryScene": {
+        "sceneKey": "region.academy.south-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          44
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "bundlePath": "architecture/world-generation/build/templates/academy/bundle.json"
+    },
+    {
+      "templateId": "tpl.laboratory",
+      "worldId": "world.template.laboratory",
+      "title": "力场实验场",
+      "pass": true,
+      "objectivesGenerated": 6,
+      "mappings": 4,
+      "assetFailures": 0,
+      "assets": 31,
+      "errors": 0,
+      "warnings": 0,
+      "entryScene": {
+        "sceneKey": "region.lab.meter-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "bundlePath": "architecture/world-generation/build/templates/lab/bundle.json"
+    },
+    {
+      "templateId": "tpl.workshop",
+      "worldId": "world.template.workshop",
+      "title": "工序工坊镇",
+      "pass": true,
+      "objectivesGenerated": 6,
+      "mappings": 4,
+      "assetFailures": 0,
+      "assets": 35,
+      "errors": 0,
+      "warnings": 0,
+      "entryScene": {
+        "sceneKey": "region.workshop.clock-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "bundlePath": "architecture/world-generation/build/templates/workshop/bundle.json"
+    },
+    {
+      "templateId": "tpl.historic",
+      "worldId": "world.template.historic",
+      "title": "旧城档案区",
+      "pass": true,
+      "objectivesGenerated": 6,
+      "mappings": 4,
+      "assetFailures": 0,
+      "assets": 39,
+      "errors": 0,
+      "warnings": 0,
+      "entryScene": {
+        "sceneKey": "region.historic.south-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "bundlePath": "architecture/world-generation/build/templates/historic/bundle.json"
+    },
+    {
+      "templateId": "tpl.nature",
+      "worldId": "world.template.nature",
+      "title": "河谷观测站",
+      "pass": true,
+      "objectivesGenerated": 6,
+      "mappings": 4,
+      "assetFailures": 0,
+      "assets": 43,
+      "errors": 0,
+      "warnings": 0,
+      "entryScene": {
+        "sceneKey": "region.nature.river-camp",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "bundlePath": "architecture/world-generation/build/templates/nature/bundle.json"
+    },
+    {
+      "templateId": "tpl.nexus",
+      "worldId": "world.template.nexus",
+      "title": "数字抽象枢纽",
+      "pass": true,
+      "objectivesGenerated": 6,
+      "mappings": 4,
+      "assetFailures": 0,
+      "assets": 30,
+      "errors": 0,
+      "warnings": 0,
+      "entryScene": {
+        "sceneKey": "region.nexus.interface-gate",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          46
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "bundlePath": "architecture/world-generation/build/templates/nexus/bundle.json"
+    }
+  ]
+}

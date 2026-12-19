@@ -1,0 +1,423 @@
+{
+  "designVersion": "1.0",
+  "contract": "learning-design",
+  "designId": "ld-d3fdce53a2d9",
+  "basicInformation": {
+    "subject": "物理学",
+    "subjectArea": "natural-science",
+    "topic": "为什么粗糙表面会让小车滑得更短？滑动摩擦对照实验",
+    "targetAudience": "终身学习者",
+    "audienceCode": "lifelong",
+    "difficulty": 3,
+    "estimatedDuration": 20,
+    "learningScope": {
+      "includes": [
+        "第1章 主题讲解与应用",
+        "摩擦阻力与表面粗糙度",
+        "对照实验的控制变量",
+        "能量与运动学解释"
+      ],
+      "excludes": []
+    },
+    "language": "zh-CN"
+  },
+  "prerequisiteGaps": [],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.1",
+      "description": "对照教材原文，识别「摩擦阻力与表面粗糙度」、「对照实验的控制变量」、「能量与运动学解释」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "cognitiveLevel": "understand",
+      "expectedEvidence": "提交能说明「摩擦阻力与表面粗糙度」的课堂答题记录。",
+      "difficulty": 3,
+      "prerequisites": [],
+      "knowledgePointIds": [
+        "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1",
+        "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t2",
+        "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t3"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ]
+    }
+  ],
+  "knowledgeStructure": [
+    {
+      "knowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1",
+      "title": "摩擦阻力与表面粗糙度",
+      "explanation": "小车滑动时，接触面的微观凹凸会阻碍相对运动，粗糙表面通常提供更大的滑动摩擦力，使小车受到更强的减速作用，因此滑行距离更短。但摩擦力还受材料、压力、清洁度等影响，不能简单认为“越粗糙一定越大”。",
+      "keyConcepts": [
+        "摩擦阻力与表面粗糙度",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t2",
+          "type": "part-of",
+          "description": "对照实验的控制变量 与 摩擦阻力与表面粗糙度 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「摩擦阻力与表面粗糙度」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "小车滑动时，接触面的微观凹凸会阻碍相对运动，粗糙表面通常提供更大的滑动摩擦力，使小车受到更强的减速作用，因此滑行距离更短。但摩擦力还受材料、压力、清洁度等影响，不能简单认为“越粗糙一定越大”。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t2",
+      "title": "对照实验的控制变量",
+      "explanation": "实验应保证同一小车、同一总质量、同一释放高度/初速度，只改变表面材料（如桌面、毛巾、砂纸）。用刻度尺测从小车进入水平面到停止的距离，重复多次取平均，才能比较不同粗糙程度对滑行距离的影响。",
+      "keyConcepts": [
+        "对照实验的控制变量",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1"
+      ],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t3",
+          "type": "part-of",
+          "description": "能量与运动学解释 与 对照实验的控制变量 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "procedure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「对照实验的控制变量」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "实验应保证同一小车、同一总质量、同一释放高度/初速度，只改变表面材料（如桌面、毛巾、砂纸）。用刻度尺测从小车进入水平面到停止的距离，重复多次取平均，才能比较不同粗糙程度对滑行距离的影响。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t3",
+      "title": "能量与运动学解释",
+      "explanation": "小车在水平面上滑动时，动能主要被摩擦力做功消耗。摩擦力越大，减速度越大，速度降为零所需距离越短；在水平面仅受摩擦时可近似用 \\(s=v_0^2/(2\\mu g)\\) 理解，摩擦系数越大，滑行距离越短。",
+      "keyConcepts": [
+        "能量与运动学解释",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [
+        "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t2"
+      ],
+      "relationships": [],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "资料未提供完整例题，需人工补充课堂示例。"
+        },
+        {
+          "kind": "boundary",
+          "text": "资料未提供边界案例，需人工复核例外情形。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "学生能在课堂任务中复述「能量与运动学解释」并给出与原文一致的判断依据。",
+      "sourceRefs": [
+        "小车在水平面上滑动时，动能主要被摩擦力做功消耗。摩擦力越大，减速度越大，速度降为零所需距离越短；在水平面仅受摩擦时可近似用 \\(s=v_0^2/(2\\mu g)\\) 理解，摩擦系数越大，滑行距离越短。"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconceptionId": "goal.1.m1",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1",
+      "description": "把「摩擦阻力与表面粗糙度」的字面意思直接当成完整定义，忽略其适用条件。",
+      "cause": "常见成因是只记忆「摩擦阻力与表面粗糙度」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+      "correction": "回到原文定义句，逐项标出适用条件与例外。",
+      "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+      "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？"
+    },
+    {
+      "misconceptionId": "goal.1.m2",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1",
+      "description": "混淆「摩擦阻力与表面粗糙度」与相近术语，未区分二者的判定标准。",
+      "cause": "成因是缺乏对「摩擦阻力与表面粗糙度」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+      "correction": "并排对照定义与典型例子，列出区分要点。",
+      "symptom": "把相近概念的特征互相套用，归类错误。",
+      "probe": "两个概念的判定标准分别是什么？边界在哪里？"
+    }
+  ],
+  "teachingContent": {
+    "conceptExplanations": [
+      {
+        "knowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1",
+        "text": "小车滑动时，接触面的微观凹凸会阻碍相对运动，粗糙表面通常提供更大的滑动摩擦力，使小车受到更强的减速作用，因此滑行距离更短。但摩擦力还受材料、压力、清洁度等影响，不能简单认为“越粗糙一定越大”。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t2",
+        "text": "实验应保证同一小车、同一总质量、同一释放高度/初速度，只改变表面材料（如桌面、毛巾、砂纸）。用刻度尺测从小车进入水平面到停止的距离，重复多次取平均，才能比较不同粗糙程度对滑行距离的影响。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t3",
+        "text": "小车在水平面上滑动时，动能主要被摩擦力做功消耗。摩擦力越大，减速度越大，速度降为零所需距离越短；在水平面仅受摩擦时可近似用 \\(s=v_0^2/(2\\mu g)\\) 理解，摩擦系数越大，滑行距离越短。"
+      }
+    ],
+    "formulasAndRules": [],
+    "workedExamples": [
+      {
+        "knowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t2",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t3",
+        "example": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。"
+      }
+    ],
+    "connections": [
+      {
+        "fromKnowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1",
+        "toKnowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t2",
+        "type": "part-of",
+        "description": "对照实验的控制变量 与 摩擦阻力与表面粗糙度 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1",
+        "toKnowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t2",
+        "type": "prerequisite",
+        "description": "先修知识：摩擦阻力与表面粗糙度"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t2",
+        "toKnowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t3",
+        "type": "part-of",
+        "description": "能量与运动学解释 与 对照实验的控制变量 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t2",
+        "toKnowledgePointId": "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t3",
+        "type": "prerequisite",
+        "description": "先修知识：对照实验的控制变量"
+      }
+    ],
+    "keyTips": [
+      {
+        "objectiveId": "goal.1",
+        "text": "先回到原文定位该知识点所在段落。"
+      },
+      {
+        "objectiveId": "goal.1",
+        "text": "对照定义句中的关键词逐项核对。"
+      }
+    ]
+  },
+  "assessmentDesign": [
+    {
+      "assessmentId": "ab.goal.1",
+      "objectiveId": "goal.1",
+      "assessmentType": "quiz",
+      "expectedResult": "提交能说明「摩擦阻力与表面粗糙度」的课堂答题记录。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "独立完成任务，能准确说明 摩擦阻力与表面粗糙度 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t1",
+        "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t2",
+        "kp.course-topic-83a869ee-2f65-4589-aa11-3961a7e73eda.t3"
+      ],
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ],
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。"
+    }
+  ],
+  "quality": {
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "designId=ld-d3fdce53a2d9"
+      },
+      {
+        "id": "ids.unique",
+        "status": "pass",
+        "detail": "3 个知识点、1 个目标"
+      },
+      {
+        "id": "refs.integrity",
+        "status": "pass",
+        "detail": "引用完整"
+      },
+      {
+        "id": "prerequisites.dag",
+        "status": "pass",
+        "detail": "先修关系无环且顺序合理"
+      },
+      {
+        "id": "objectives.prerequisites",
+        "status": "pass",
+        "detail": "目标先修顺序合理"
+      },
+      {
+        "id": "objectives.verifiable",
+        "status": "pass",
+        "detail": "1 个目标均含可观察动作与证据要求"
+      },
+      {
+        "id": "knowledge.fields",
+        "status": "pass",
+        "detail": "关键概念与掌握证据已检查"
+      },
+      {
+        "id": "knowledge.connected",
+        "status": "pass",
+        "detail": "3 个节点、6 条边、1 个连通分量"
+      },
+      {
+        "id": "knowledge.duplicates",
+        "status": "pass",
+        "detail": "重复对：0"
+      },
+      {
+        "id": "knowledge.count",
+        "status": "pass",
+        "detail": "3 个知识点，平均 6.7 分钟/个"
+      },
+      {
+        "id": "knowledge.depth-fit",
+        "status": "pass",
+        "detail": "平均 3 / 最高 3，上限 5"
+      },
+      {
+        "id": "misconceptions.quality",
+        "status": "pass",
+        "detail": "2 条误解"
+      },
+      {
+        "id": "assessment.aligned",
+        "status": "pass",
+        "detail": "1 个考核与 1 个目标一一对应"
+      },
+      {
+        "id": "teaching.complete",
+        "status": "pass",
+        "detail": "3 条概念解释、3 组示例、4 条联系"
+      },
+      {
+        "id": "subject.consistency",
+        "status": "pass",
+        "detail": "本学科方法命中 0 个知识点；最强外部学科 engineering 主题词命中 2 个"
+      },
+      {
+        "id": "formulas.fit",
+        "status": "pass",
+        "detail": "0 条公式通过结构检查"
+      },
+      {
+        "id": "source.grounding",
+        "status": "pass",
+        "detail": "3/3 个知识点可追溯到原文"
+      },
+      {
+        "id": "scope.present",
+        "status": "pass",
+        "detail": "包含 4 项，排除 0 项"
+      },
+      {
+        "id": "prerequisite.gaps",
+        "status": "pass",
+        "detail": "未发现外部先修缺口"
+      },
+      {
+        "id": "audience.fit",
+        "status": "pass",
+        "detail": "终身学习者 / 20 分钟"
+      },
+      {
+        "id": "compatibility.plan-v2",
+        "status": "pass",
+        "detail": "3 个知识点、1 个目标与 V2 完全一致"
+      }
+    ],
+    "stats": {
+      "subjectFamily": "physics",
+      "knowledgePoints": 3,
+      "objectives": 1,
+      "misconceptions": 2,
+      "assessments": 1,
+      "formulas": 0,
+      "rules": 0,
+      "relationships": 2,
+      "prerequisiteEdges": 2,
+      "connections": 4,
+      "sourceRefs": 3,
+      "sourceCoverage": 1,
+      "graphComponents": 1,
+      "duplicatePairs": 0,
+      "difficultyMean": 3,
+      "difficultyMax": 3
+    }
+  },
+  "provenance": {
+    "sourceMode": "material",
+    "sourceChars": 416,
+    "generatedAt": "2026-12-06T09:19:32.351Z",
+    "model": "plan-projection",
+    "planVersion": 2,
+    "projection": "native",
+    "derivedFields": []
+  },
+  "compatibility": {
+    "planVersion": 2,
+    "planSchema": "learning-plan-v2",
+    "idSchemes": {
+      "knowledgePoint": "kp.*",
+      "objective": "goal.N",
+      "assessment": "ab.goal.N",
+      "misconception": "goal.N.mK"
+    }
+  }
+}

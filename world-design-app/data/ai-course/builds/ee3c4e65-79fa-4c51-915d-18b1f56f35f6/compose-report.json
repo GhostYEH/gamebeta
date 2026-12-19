@@ -1,0 +1,207 @@
+{
+  "ok": true,
+  "worldId": "world.topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6",
+  "courseId": "course.topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6",
+  "chapterId": "chap.course-topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.1",
+  "templateId": "tpl.laboratory",
+  "mode": "new",
+  "geometry": {
+    "geometryInvariant": true,
+    "comparedFieldCount": 2957,
+    "differences": []
+  },
+  "teaching": {
+    "lessonCount": 5,
+    "source": "model",
+    "mainLesson": {
+      "title": "摆长如何影响单摆周期",
+      "practice": "comparison",
+      "model": "pendulum-period"
+    },
+    "experiments": [
+      "单摆对照台"
+    ]
+  },
+  "mapDesign": {
+    "source": "map-agent",
+    "version": "course-map/1.0",
+    "roadKit": "campus",
+    "rationale": "入口亭位于西侧并朝东迎接来访，实验室居中且西门承接导览人流，研讨室位于东侧并以西门衔接实验",
+    "fallbackReason": null,
+    "sites": [
+      {
+        "role": "entry",
+        "kit": "pavilion",
+        "entrance": "east",
+        "grid": [
+          -2,
+          -1
+        ],
+        "name": "单摆实验导览亭"
+      },
+      {
+        "role": "practice",
+        "kit": "lab",
+        "entrance": "west",
+        "grid": [
+          0,
+          0
+        ],
+        "name": "摆长对照实验室"
+      },
+      {
+        "role": "review",
+        "kit": "studio",
+        "entrance": "west",
+        "grid": [
+          2,
+          1
+        ],
+        "name": "周期关系研讨室"
+      }
+    ],
+    "links": [
+      [
+        "entry",
+        "practice"
+      ],
+      [
+        "practice",
+        "review"
+      ]
+    ],
+    "buildings": 3,
+    "paths": 2,
+    "roadTiles": 32
+  },
+  "templateSourceSha256": {
+    "before": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "after": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "unchanged": true
+  },
+  "manifestStep": "exporter",
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.t1",
+        "title": "周期公式",
+        "kind": "parameter",
+        "status": "bound",
+        "slotId": "slot.lab.a",
+        "activityId": "act.lab.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.t2",
+        "title": "平方根关系",
+        "kind": "relation",
+        "status": "bound",
+        "slotId": "slot.lab.a",
+        "activityId": "act.lab.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.goal-1.slot-a",
+        "chapterId": "chap.course-topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.1"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.t3",
+        "title": "实验测量要点",
+        "kind": "procedure",
+        "status": "bound",
+        "slotId": "slot.lab.b",
+        "activityId": "act.lab.slot-b",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-b",
+        "evidenceId": "ev.goal-1.slot-b",
+        "chapterId": "chap.course-topic-ee3c4e65-79fa-4c51-915d-18b1f56f35f6.1"
+      }
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0
+  },
+  "stages": [
+    {
+      "name": "template-select",
+      "status": "done",
+      "ms": 5,
+      "cached": false
+    },
+    {
+      "name": "game-design",
+      "status": "done",
+      "ms": 4,
+      "cached": false
+    },
+    {
+      "name": "specialize",
+      "status": "done",
+      "ms": 3,
+      "cached": false
+    },
+    {
+      "name": "bind-knowledge",
+      "status": "done",
+      "ms": 1,
+      "cached": false
+    },
+    {
+      "name": "map-design",
+      "status": "done",
+      "ms": 13049,
+      "cached": false
+    },
+    {
+      "name": "asset-manifest",
+      "status": "done",
+      "ms": 243,
+      "cached": false
+    },
+    {
+      "name": "compile-bundle",
+      "status": "done",
+      "ms": 95,
+      "cached": false
+    },
+    {
+      "name": "validate",
+      "status": "done",
+      "ms": 96,
+      "cached": false
+    }
+  ],
+  "llmUsed": true,
+  "tokenEntries": [
+    {
+      "generationStage": "map-design",
+      "status": "done",
+      "inputTokens": 483,
+      "outputTokens": 1791
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "planVersion": 2,
+  "title": "欧姆定律：固定电压下电阻如何影响电流",
+  "subject": "物理学",
+  "subjectArea": "natural-science",
+  "bigIdea": "第1章 主题讲解与应用",
+  "essentialQuestions": [
+    "能识别「欧姆定律的定量关系」、「控制变量与固定电压条件」的定义与关键特征；结合原文定位说明判定依据",
+    "能识别「电阻对电流的阻碍作用」的定义与关键特征；结合原文定位说明判定依据",
+    "「第1章 主题讲解与应用」的核心概念如何理解与应用？"
+  ],
+  "primaryMethodId": "method.workshop-style",
+  "methodRationale": "以讲解与工作坊结合的方式，从原文定义出发组织概念识别与课堂练习。",
+  "difficulty": 3,
+  "learningScope": {
+    "includes": [
+      "第1章 主题讲解与应用",
+      "欧姆定律的定量关系",
+      "控制变量与固定电压条件",
+      "电阻对电流的阻碍作用"
+    ],
+    "excludes": []
+  },
+  "prerequisiteGaps": [],
+  "knowledgePoints": [
+    {
+      "id": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t1",
+      "title": "欧姆定律的定量关系",
+      "type": "relation",
+      "difficulty": 3,
+      "why": "欧姆定律指出，导体中的电流与两端电压成正比，与电阻成反比，即 I=U/R。在电压固定时，电阻越大电流越小，电阻越小电流越大。",
+      "prerequisites": [],
+      "evidence": "学生能在课堂任务中复述「欧姆定律的定量关系」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "欧姆定律的定量关系",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t2",
+          "type": "part-of",
+          "description": "控制变量与固定电压条件 与 欧姆定律的定量关系 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "欧姆定律指出，导体中的电流与两端电压成正比，与电阻成反比，即 I=U/R。在电压固定时，电阻越大电流越小，电阻越小电流越大。"
+      ],
+      "content": {
+        "coreClaim": "欧姆定律指出，导体中的电流与两端电压成正比，与电阻成反比，即 I=U/R。在电压固定时，电阻越大电流越小，电阻越小电流越大。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "欧姆定律指出，导体中的电流与两端电压成正比，与电阻成反比，即 I=U/R。在电压固定时，电阻越大电流越小，电阻越小电流越大。"
+      }
+    },
+    {
+      "id": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t2",
+      "title": "控制变量与固定电压条件",
+      "type": "structure",
+      "difficulty": 3,
+      "why": "研究电阻对电流的影响时须保持电压不变，只改变电阻，这属于控制变量法。可用稳压电源或可调电阻分压来保证电压恒定，从而单独观察电阻变化引起的电流变化。",
+      "prerequisites": [
+        "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t1"
+      ],
+      "evidence": "学生能在课堂任务中复述「控制变量与固定电压条件」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "控制变量与固定电压条件",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t3",
+          "type": "part-of",
+          "description": "电阻对电流的阻碍作用 与 控制变量与固定电压条件 同属本课程学习链"
+        }
+      ],
+      "sourceRefs": [
+        "研究电阻对电流的影响时须保持电压不变，只改变电阻，这属于控制变量法。可用稳压电源或可调电阻分压来保证电压恒定，从而单独观察电阻变化引起的电流变化。"
+      ],
+      "content": {
+        "coreClaim": "研究电阻对电流的影响时须保持电压不变，只改变电阻，这属于控制变量法。可用稳压电源或可调电阻分压来保证电压恒定，从而单独观察电阻变化引起的电流变化。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "研究电阻对电流的影响时须保持电压不变，只改变电阻，这属于控制变量法。可用稳压电源或可调电阻分压来保证电压恒定，从而单独观察电阻变化引起的电流变化。"
+      }
+    },
+    {
+      "id": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t3",
+      "title": "电阻对电流的阻碍作用",
+      "type": "relation",
+      "difficulty": 3,
+      "why": "电阻是导体对电流的阻碍性质，由材料、长度、横截面积和温度决定。电压相同时，电阻越大对电荷运动的阻碍越强，单位时间内通过截面的电荷越少，电流越小。",
+      "prerequisites": [
+        "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t2"
+      ],
+      "evidence": "学生能在课堂任务中复述「电阻对电流的阻碍作用」并给出与原文一致的判断依据。",
+      "keyConcepts": [
+        "电阻对电流的阻碍作用",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "relationships": [],
+      "sourceRefs": [
+        "电阻是导体对电流的阻碍性质，由材料、长度、横截面积和温度决定。电压相同时，电阻越大对电荷运动的阻碍越强，单位时间内通过截面的电荷越少，电流越小。"
+      ],
+      "content": {
+        "coreClaim": "电阻是导体对电流的阻碍性质，由材料、长度、横截面积和温度决定。电压相同时，电阻越大对电荷运动的阻碍越强，单位时间内通过截面的电荷越少，电流越小。",
+        "workedExample": "资料未提供完整例题，需人工补充课堂示例。",
+        "boundaryCase": "资料未提供边界案例，需人工复核例外情形。",
+        "explanation": "电阻是导体对电流的阻碍性质，由材料、长度、横截面积和温度决定。电压相同时，电阻越大对电荷运动的阻碍越强，单位时间内通过截面的电荷越少，电流越小。"
+      }
+    }
+  ],
+  "goals": [
+    {
+      "id": "goal.1",
+      "objective": "对照教材原文，识别「欧姆定律的定量关系」、「控制变量与固定电压条件」、「电阻对电流的阻碍作用」的定义与关键特征，说明其判定依据并完成课堂练习。",
+      "methodId": "method.workshop-style",
+      "knowledgePointIds": [
+        "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t1",
+        "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t2",
+        "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t3"
+      ],
+      "learnerAction": "先阅读原文相关段落，识别 「欧姆定律的定量关系」、「控制变量与固定电压条件」、「电阻对电流的阻碍作用」 的定义与关系，再在课堂任务中按步骤操作并记录依据。",
+      "evidence": "提交能说明「欧姆定律的定量关系」的课堂答题记录。",
+      "transfer": "在新的同类情境中运用上述知识点，判断其适用条件与边界。",
+      "format": "sort",
+      "cognitiveLevel": "understand",
+      "difficulty": 3,
+      "prerequisites": [],
+      "assessmentType": "quiz",
+      "misconceptions": [
+        {
+          "id": "goal.1.m1",
+          "statement": "把「欧姆定律的定量关系」的字面意思直接当成完整定义，忽略其适用条件。",
+          "symptom": "作答时只复述术语，未说明定义中的限定条件。",
+          "probe": "定义句中的限定条件有哪些？去掉后结论是否仍成立？",
+          "remediation": "回到原文定义句，逐项标出适用条件与例外。",
+          "cause": "常见成因是只记忆「欧姆定律的定量关系」的术语名称，没有阅读定义句中的限定条件与适用范围。",
+          "knowledgePointId": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t1"
+        },
+        {
+          "id": "goal.1.m2",
+          "statement": "混淆「欧姆定律的定量关系」与相近术语，未区分二者的判定标准。",
+          "symptom": "把相近概念的特征互相套用，归类错误。",
+          "probe": "两个概念的判定标准分别是什么？边界在哪里？",
+          "remediation": "并排对照定义与典型例子，列出区分要点。",
+          "cause": "成因是缺乏对「欧姆定律的定量关系」与相近术语的对照辨析，只凭印象记忆而没有核对判定标准。",
+          "knowledgePointId": "kp.course-topic-d5e87105-9876-4842-be39-a942656afb08.t1"
+        }
+      ],
+      "worldAffordance": {
+        "manipulable": "对照原文材料选择与 欧姆定律的定量关系 相关的条目。",
+        "observable": "选中条目与原文定义高亮对应。",
+        "invariant": "定义与术语的对应关系不随操作改变。",
+        "primitive": "match",
+        "grammar": "workshop"
+      },
+      "evidenceRubric": [
+        {
+          "level": "meets",
+          "descriptor": "独立完成任务，能准确说明 欧姆定律的定量关系 的判定依据，与原文一致。"
+        },
+        {
+          "level": "approaching",
+          "descriptor": "基本正确，但遗漏一个限定条件或依据不够完整。"
+        },
+        {
+          "level": "needs-support",
+          "descriptor": "需要提示回到原文定位相关段落才能开始。"
+        }
+      ],
+      "hintLadder": [
+        "先回到原文定位该知识点所在段落。",
+        "对照定义句中的关键词逐项核对。"
+      ],
+      "failureModes": [
+        {
+          "symptom": "混淆相近术语。",
+          "misconceptionId": "goal.1.m2",
+          "nextMove": "回到定义句核对判定标准。"
+        }
+      ]
+    }
+  ],
+  "lessonFlow": [
+    {
+      "id": "beat.1",
+      "phase": "launch",
+      "minutes": 4,
+      "title": "主题引入",
+      "teacherMove": "呈现课程主题与本章问题，激活已有认识。",
+      "studentMove": "阅读原文段落，写下对核心概念的初步理解。",
+      "artifact": "概念猜测卡",
+      "checkpoint": "能说出本章要解决的核心问题。",
+      "goalIds": [
+        "goal.1"
+      ]
+    },
+    {
+      "id": "beat.2",
+      "phase": "practice",
+      "minutes": 7,
+      "title": "概念识别与练习",
+      "teacherMove": "对照原文定义示范识别要点，组织课堂练习。",
+      "studentMove": "按定义逐项核对知识点并完成练习记录。",
+      "artifact": "课堂练习记录单",
+      "checkpoint": "知识点判定与原文依据一致。",
+      "goalIds": [
+        "goal.1"
+      ]
+    },
+    {
+      "id": "beat.3",
+      "phase": "feedback",
+      "minutes": 4,
+      "title": "反馈核对",
+      "teacherMove": "抽取典型作答，对照原文定义讲评。",
+      "studentMove": "根据反馈修正判断，标注遗漏的限定条件。",
+      "artifact": "订正记录",
+      "checkpoint": "误解点被识别并纠正。",
+      "goalIds": [
+        "goal.1"
+      ]
+    },
+    {
+      "id": "beat.4",
+      "phase": "transfer",
+      "minutes": 5,
+      "title": "迁移应用",
+      "teacherMove": "给出新的同类情境任务。",
+      "studentMove": "独立迁移知识点，说明适用条件与边界。",
+      "artifact": "迁移任务单",
+      "checkpoint": "能在新情境中正确应用知识点。",
+      "goalIds": [
+        "goal.1"
+      ]
+    }
+  ],
+  "timeBudget": {
+    "intro": 4,
+    "practice": 7,
+    "feedback": 4,
+    "transfer": 5
+  },
+  "warnings": [
+    "误解、世界化三件套、证据量规等脚手架字段由确定性适配层补全，需人工复核；事实性内容仅来自输入资料。"
+  ]
+}

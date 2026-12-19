@@ -1,0 +1,142 @@
+{
+  "ok": true,
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    {
+      "id": "identity",
+      "status": "pass",
+      "detail": "gd-73e695283c1f"
+    },
+    {
+      "id": "learningDesign.ref",
+      "status": "pass",
+      "detail": "引用了 ld-a9a6332975cb"
+    },
+    {
+      "id": "objectives.coverage",
+      "status": "pass",
+      "detail": "3 个目标均被覆盖"
+    },
+    {
+      "id": "knowledge.coverage",
+      "status": "pass",
+      "detail": "7/7 个知识点进入游戏层"
+    },
+    {
+      "id": "missions.integrity",
+      "status": "pass",
+      "detail": "2 条任务链引用完整"
+    },
+    {
+      "id": "levels.integrity",
+      "status": "pass",
+      "detail": "3 个关卡顺序与解锁链完整"
+    },
+    {
+      "id": "tasks.refs",
+      "status": "pass",
+      "detail": "6 个任务引用完整"
+    },
+    {
+      "id": "tasks.execution",
+      "status": "pass",
+      "detail": "6 个任务有机器可读 interaction"
+    },
+    {
+      "id": "mechanics.fit",
+      "status": "pass",
+      "detail": "6 个任务的机制、模式、动作匹配"
+    },
+    {
+      "id": "mechanics.cognitive-fit",
+      "status": "pass",
+      "detail": "任务机制与目标认知层级匹配"
+    },
+    {
+      "id": "mechanics.procedural-fit",
+      "status": "pass",
+      "detail": "程序性/过程性目标包含真实操作任务"
+    },
+    {
+      "id": "mechanics.diversity",
+      "status": "pass",
+      "detail": "机制：inspection、simulation、sequencing、diagnosis、decision-making、challenge"
+    },
+    {
+      "id": "objects.scene",
+      "status": "pass",
+      "detail": "26 个语义对象引用完整"
+    },
+    {
+      "id": "rewards.tied",
+      "status": "pass",
+      "detail": "6 个奖励均绑定学习行为"
+    },
+    {
+      "id": "feedback.refs",
+      "status": "pass",
+      "detail": "反馈引用完整"
+    },
+    {
+      "id": "interaction.schema",
+      "status": "pass",
+      "detail": "交互合同字段齐全"
+    },
+    {
+      "id": "scene.interface",
+      "status": "pass",
+      "detail": "26 个场景语义引用一致"
+    },
+    {
+      "id": "interaction.interface",
+      "status": "pass",
+      "detail": "6 个交互任务投影一致"
+    },
+    {
+      "id": "tasks.nontrivial",
+      "status": "pass",
+      "detail": "任务描述、结果和反馈均非空"
+    },
+    {
+      "id": "modes.valid",
+      "status": "pass",
+      "detail": "模式：exploration、simulation、challenge"
+    },
+    {
+      "id": "misconceptions.coverage",
+      "status": "pass",
+      "detail": "9/9 条误解被任务使用"
+    },
+    {
+      "id": "execution.honesty",
+      "status": "pass",
+      "detail": "可玩 1 个，合同态 5 个"
+    }
+  ],
+  "stats": {
+    "objectives": 3,
+    "levels": 3,
+    "tasks": 6,
+    "objects": 26,
+    "rewards": 6,
+    "modes": [
+      "exploration",
+      "simulation",
+      "challenge"
+    ],
+    "taskTypes": [
+      "inspection",
+      "simulation",
+      "sequencing",
+      "diagnosis",
+      "decision-making",
+      "challenge"
+    ],
+    "playableTasks": 1,
+    "plannedTasks": 5,
+    "unsupportedTasks": 0,
+    "misconceptionCoverage": 1
+  }
+}

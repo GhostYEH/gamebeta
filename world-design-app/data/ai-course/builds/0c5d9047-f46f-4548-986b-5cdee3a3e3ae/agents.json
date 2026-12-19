@@ -1,0 +1,103 @@
+[
+  {
+    "id": "director",
+    "label": "课程导演",
+    "status": "done",
+    "attempts": 1,
+    "ms": 2342
+  },
+  {
+    "id": "teacher",
+    "label": "主讲教师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 5567
+  },
+  {
+    "id": "check",
+    "label": "随堂测验员",
+    "status": "done",
+    "attempts": 1,
+    "ms": 2469
+  },
+  {
+    "id": "visual",
+    "label": "演示设计师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 5126
+  },
+  {
+    "id": "game",
+    "label": "游戏设计师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 3199
+  },
+  {
+    "id": "stations",
+    "label": "地图任务设计师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 3646,
+    "expected": 3,
+    "accepted": 3
+  },
+  {
+    "id": "narrator",
+    "label": "对话导师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 3274,
+    "expected": 3,
+    "accepted": 3
+  },
+  {
+    "id": "lab",
+    "label": "探究设计师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 9970
+  },
+  {
+    "id": "work",
+    "label": "成果任务设计师",
+    "status": "done",
+    "attempts": 1,
+    "ms": 1975
+  },
+  {
+    "id": "coach",
+    "label": "迁移教练",
+    "status": "done",
+    "attempts": 1,
+    "ms": 3314
+  },
+  {
+    "id": "expedition",
+    "label": "群岛向导",
+    "status": "done",
+    "attempts": 1,
+    "ms": 1891
+  },
+  {
+    "id": "review",
+    "label": "课堂审校员",
+    "status": "done",
+    "attempts": 1,
+    "ms": 1349
+  },
+  {
+    "id": "work-audit",
+    "label": "独立解题员",
+    "status": "done",
+    "attempts": 1,
+    "ms": 5446
+  },
+  {
+    "id": "activity",
+    "label": "课堂玩法编排 · 推理接龙",
+    "status": "local",
+    "attempts": 0
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "worldId": "world.physics.mechanics",
+  "courseId": "course.university-physics",
+  "chapterId": "chap.newton-laws",
+  "revision": 0,
+  "schemaVersion": "world-spec/2.0",
+  "mode": "generic",
+  "specHash": "7190d88b84e5819b166ec72223bfef30747c748830efa7bbd57b90f9ff9e583a",
+  "addedFields": [],
+  "counts": {
+    "regions": 2,
+    "buildings": 1,
+    "interiors": 1,
+    "npcs": 1,
+    "quests": 1,
+    "activities": 2,
+    "interactables": 2,
+    "portals": 2,
+    "assetReferences": 20,
+    "manifestAssets": 20
+  },
+  "unreferencedAssets": 0,
+  "warnings": [],
+  "errors": []
+}

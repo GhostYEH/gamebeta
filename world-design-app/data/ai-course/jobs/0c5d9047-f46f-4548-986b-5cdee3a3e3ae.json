@@ -1,0 +1,917 @@
+{
+  "agents": [
+    {
+      "id": "director",
+      "label": "课程导演",
+      "status": "done",
+      "attempts": 1,
+      "ms": 2342
+    },
+    {
+      "id": "teacher",
+      "label": "主讲教师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 5567
+    },
+    {
+      "id": "check",
+      "label": "随堂测验员",
+      "status": "done",
+      "attempts": 1,
+      "ms": 2469
+    },
+    {
+      "id": "visual",
+      "label": "演示设计师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 5126
+    },
+    {
+      "id": "game",
+      "label": "游戏设计师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 3199
+    },
+    {
+      "id": "stations",
+      "label": "地图任务设计师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 3646,
+      "expected": 3,
+      "accepted": 3
+    },
+    {
+      "id": "narrator",
+      "label": "对话导师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 3274,
+      "expected": 3,
+      "accepted": 3
+    },
+    {
+      "id": "lab",
+      "label": "探究设计师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 9970
+    },
+    {
+      "id": "work",
+      "label": "成果任务设计师",
+      "status": "done",
+      "attempts": 1,
+      "ms": 1975
+    },
+    {
+      "id": "coach",
+      "label": "迁移教练",
+      "status": "done",
+      "attempts": 1,
+      "ms": 3314
+    },
+    {
+      "id": "expedition",
+      "label": "群岛向导",
+      "status": "done",
+      "attempts": 1,
+      "ms": 1891
+    },
+    {
+      "id": "review",
+      "label": "课堂审校员",
+      "status": "done",
+      "attempts": 1,
+      "ms": 1349
+    },
+    {
+      "id": "work-audit",
+      "label": "独立解题员",
+      "status": "done",
+      "attempts": 1,
+      "ms": 5446
+    },
+    {
+      "id": "activity",
+      "label": "课堂玩法编排 · 推理接龙",
+      "status": "local",
+      "attempts": 0
+    }
+  ],
+  "id": "0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+  "status": "done",
+  "stage": null,
+  "progress": {
+    "done": 7,
+    "total": 7
+  },
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 38670
+    },
+    {
+      "name": "world-compose",
+      "status": "done",
+      "ms": 665
+    },
+    {
+      "name": "schema-validation",
+      "status": "done",
+      "ms": 75
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "done",
+      "ms": 76
+    },
+    {
+      "name": "quality-control",
+      "status": "done",
+      "ms": 178
+    },
+    {
+      "name": "publish",
+      "status": "done",
+      "ms": 122
+    },
+    {
+      "name": "token-summary",
+      "status": "done",
+      "ms": 61
+    }
+  ],
+  "result": {
+    "ok": true,
+    "runId": "6b166503-dc6a-4321-a202-49708704a933",
+    "pipelineVersion": "ai-learning-loop/2.4.1",
+    "generatedAt": "2026-12-17T06:01:10.355Z",
+    "startedAt": "2026-12-17T06:00:30.314Z",
+    "elapsedMs": 39847,
+    "cached": false,
+    "cacheKey": "9bb153f3430f62c75afc69931b16af3a8523a8b7494f9617696cbb4af6ec3d99",
+    "courseId": "course.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+    "courseName": "怎样判断两份史料能不能互相证明？",
+    "subject": "历史",
+    "subjectArea": "history",
+    "educationLevel": "general",
+    "worldId": "world.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+    "chapterId": "chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+    "worldRevision": 0,
+    "geometryHash": "b11dae6c9441880df2412fb1898a15f1fda008f37c37c2e4876f726ebc27e45b",
+    "generationMode": "hybrid",
+    "aiUsed": true,
+    "llm": {
+      "status": "done",
+      "used": true,
+      "model": "deepseek-v4.1-flash",
+      "provider": "gateway",
+      "latencyMs": null,
+      "httpStatus": null,
+      "usage": {
+        "inputTokens": 492,
+        "outputTokens": 261
+      },
+      "errorCode": null
+    },
+    "coverage": {
+      "total": 3,
+      "bound": 3,
+      "pendingExpansion": 0,
+      "optionalSkipped": 0,
+      "excluded": 0,
+      "complete": true
+    },
+    "teaching": {
+      "agents": [
+        {
+          "id": "director",
+          "label": "课程导演",
+          "status": "done",
+          "attempts": 1,
+          "ms": 2342
+        },
+        {
+          "id": "teacher",
+          "label": "主讲教师",
+          "status": "done",
+          "attempts": 1,
+          "ms": 5567
+        },
+        {
+          "id": "check",
+          "label": "随堂测验员",
+          "status": "done",
+          "attempts": 1,
+          "ms": 2469
+        },
+        {
+          "id": "visual",
+          "label": "演示设计师",
+          "status": "done",
+          "attempts": 1,
+          "ms": 5126
+        },
+        {
+          "id": "game",
+          "label": "游戏设计师",
+          "status": "done",
+          "attempts": 1,
+          "ms": 3199
+        },
+        {
+          "id": "stations",
+          "label": "地图任务设计师",
+          "status": "done",
+          "attempts": 1,
+          "ms": 3646,
+          "expected": 3,
+          "accepted": 3
+        },
+        {
+          "id": "narrator",
+          "label": "对话导师",
+          "status": "done",
+          "attempts": 1,
+          "ms": 3274,
+          "expected": 3,
+          "accepted": 3
+        },
+        {
+          "id": "lab",
+          "label": "探究设计师",
+          "status": "done",
+          "attempts": 1,
+          "ms": 9970
+        },
+        {
+          "id": "work",
+          "label": "成果任务设计师",
+          "status": "done",
+          "attempts": 1,
+          "ms": 1975
+        },
+        {
+          "id": "coach",
+          "label": "迁移教练",
+          "status": "done",
+          "attempts": 1,
+          "ms": 3314
+        },
+        {
+          "id": "expedition",
+          "label": "群岛向导",
+          "status": "done",
+          "attempts": 1,
+          "ms": 1891
+        },
+        {
+          "id": "review",
+          "label": "课堂审校员",
+          "status": "done",
+          "attempts": 1,
+          "ms": 1349
+        },
+        {
+          "id": "work-audit",
+          "label": "独立解题员",
+          "status": "done",
+          "attempts": 1,
+          "ms": 5446
+        },
+        {
+          "id": "activity",
+          "label": "课堂玩法编排 · 推理接龙",
+          "status": "local",
+          "attempts": 0
+        }
+      ],
+      "studio": {
+        "frames": 5,
+        "quizzes": 2,
+        "lab": "两份史料能否互相证明的三种对照",
+        "cards": 4
+      },
+      "lessonCount": 2,
+      "source": "model",
+      "mainLesson": {
+        "title": "两份史料能否互相证明",
+        "practice": "classification",
+        "model": null
+      },
+      "experiments": [],
+      "plan": {
+        "version": 1,
+        "kind": "reasoning",
+        "topic": "怎样判断两份史料能不能互相证明？",
+        "path": {
+          "id": "reasoning-proof",
+          "kind": "reasoning",
+          "name": "证明与反例",
+          "action": "从前提逐步推出结论，再试着拿掉一个条件。",
+          "check": "每一步都有依据，能说明删掉条件后是否仍成立。"
+        },
+        "methodId": "method.understanding-by-design",
+        "label": "表示与推理",
+        "level": "general",
+        "selection": {
+          "kind": "reasoning",
+          "basis": "topic",
+          "path": {
+            "id": "reasoning-proof",
+            "kind": "reasoning",
+            "name": "证明与反例",
+            "action": "从前提逐步推出结论，再试着拿掉一个条件。",
+            "check": "每一步都有依据，能说明删掉条件后是否仍成立。"
+          },
+          "supportingModel": false,
+          "reason": "根据课题要求，最后提交推理过程。"
+        },
+        "activity": {
+          "type": "justify",
+          "title": "推理接龙",
+          "teacher": "给出本课的条件。",
+          "action": "写出一个推断，再用反例或验算复查。",
+          "checkpoint": "保留推理和复查过程。"
+        },
+        "focusId": "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3",
+        "misstep": "学生认为两份材料来源独立且内容一致，就能直接判定事情为真。",
+        "rescue": "不发答案，让学生删去“来源独立”或“内容一致”中的一个条件，换成反例材料复推结论，再比较结论是否仍成立。",
+        "work": {
+          "source": "model",
+          "prompt": "馆长请你在档案馆判断两则材料能否互相证明。材料甲：某年某河堤决口淹村。材料乙：同年同河堤决口淹村，乙注明“转抄甲”。请写推理过程，用箭头或算式表示关系，每步写理由，换一种方式验算；3分钟内用短句完成。",
+          "criteria": [
+            "明确写出已知条件和要判断的目标。",
+            "每一步推理后都写出所依据的条件或理由。",
+            "能用箭头、算式或删条件后的反例进行验算。"
+          ],
+          "hint": "先把两则材料的关系画出来，再逐步推出结论。"
+        },
+        "coverage": {
+          "total": 3,
+          "narrated": 3,
+          "stations": 3
+        },
+        "stages": [
+          {
+            "tab": "intro",
+            "phase": "launch",
+            "title": "问题导入",
+            "teacher": "提出本节问题，讲解关键概念。",
+            "action": "从例子里找出需要解释的现象。",
+            "checkpoint": "能说清本节要解决的问题",
+            "pointIds": [
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+            ],
+            "optional": false,
+            "minutes": 4
+          },
+          {
+            "tab": "demo",
+            "phase": "model",
+            "title": "示范推演",
+            "teacher": "从具体数量或图形开始，每帧变换一种表示，最后验证结果。",
+            "action": "对照变化前后，解释变化的原因。",
+            "checkpoint": "能说出改变的条件和结果",
+            "pointIds": [
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+            ],
+            "optional": false,
+            "minutes": 3
+          },
+          {
+            "tab": "quiz",
+            "phase": "feedback",
+            "title": "诊断误区",
+            "teacher": "围绕容易出错的地方提问。",
+            "action": "独立判断，答错时按提示订正。",
+            "checkpoint": "能纠正这一误解：学生认为两份材料来源独立且内容一致，就能直接判定事情为真。",
+            "pointIds": [
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+            ],
+            "optional": false,
+            "minutes": 2
+          },
+          {
+            "tab": "lab",
+            "phase": "practice",
+            "title": "解法对照",
+            "teacher": "展示可对照的条件，要求先预测后核对。",
+            "action": "比较具体材料，选择有依据的解释。",
+            "checkpoint": "完成各组记录并能解释差别",
+            "pointIds": [
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+            ],
+            "optional": true,
+            "minutes": 0
+          },
+          {
+            "tab": "game",
+            "phase": "practice",
+            "title": "推理接龙",
+            "teacher": "给出本课的条件。",
+            "action": "写出一个推断，再用反例或验算复查。",
+            "checkpoint": "保留推理和复查过程。",
+            "pointIds": [
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+            ],
+            "optional": false,
+            "minutes": 3
+          },
+          {
+            "tab": "review",
+            "phase": "transfer",
+            "title": "迁移判断",
+            "teacher": "改变情境，检验能否独立判断。",
+            "action": "在新情境中选择做法并核对理由。",
+            "checkpoint": "能说明原有方法何时适用",
+            "pointIds": [
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+            ],
+            "optional": false,
+            "minutes": 2
+          },
+          {
+            "tab": "work",
+            "phase": "transfer",
+            "title": "推理过程",
+            "teacher": "展示任务与自查要求。",
+            "action": "馆长请你在档案馆判断两则材料能否互相证明。材料甲：某年某河堤决口淹村。材料乙：同年同河堤决口淹村，乙注明“转抄甲”。请写推理过程，用箭头或算式表示关系，每步写理由，换一种方式验算；3分钟内用短句完成。",
+            "checkpoint": "明确写出已知条件和要判断的目标。、每一步推理后都写出所依据的条件或理由。、能用箭头、算式或删条件后的反例进行验算。",
+            "pointIds": [
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+            ],
+            "optional": false,
+            "minutes": 4
+          },
+          {
+            "tab": "recap",
+            "phase": "consolidate",
+            "title": "课堂回顾",
+            "teacher": "归纳要点，指出下一步练习。",
+            "action": "对照目标复盘错误和适用条件。",
+            "checkpoint": "学生能写出判断两份史料能否互相证明的推理过程：先明确已知条件与目标，逐步推出结论并写出每一步依据，再用删去一个条件的方法或举反例验算。",
+            "pointIds": [
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2",
+              "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+            ],
+            "optional": false,
+            "minutes": 2
+          }
+        ],
+        "extensionCount": 0,
+        "focus": "独立印证不等于定论：一致之外还要排除共同错误"
+      }
+    },
+    "mapDesign": {
+      "source": "world-shell",
+      "fixed": true,
+      "shellId": "shell.hewang",
+      "shellHash": "b11dae6c9441880df2412fb1898a15f1fda008f37c37c2e4876f726ebc27e45b",
+      "roadKit": "islands",
+      "paths": 37,
+      "roadTiles": 0,
+      "route": "先在历史人文岛 · 文化展馆与「馆长·简」按 E 对话。去研究档案馆看看。把每条线索分到你认为合适的一栏，想想为什么。回来跟我说说你的发现吧。",
+      "sites": [
+        {
+          "role": "entry",
+          "name": "引导员·阿禾"
+        },
+        {
+          "role": "practice",
+          "name": "历史人文岛 · 研究档案馆"
+        },
+        {
+          "role": "review",
+          "name": "历史人文岛 · 历史遗迹"
+        }
+      ],
+      "itinerary": [
+        {
+          "lessonId": "lesson.generated",
+          "questId": "quest.historic.arrival",
+          "title": "两份史料能否互相证明",
+          "teacher": "馆长·简",
+          "npcId": "npc.anchor.history.curator",
+          "facilityId": "facility.25.archive",
+          "mission": "核对推理依据",
+          "question": "两份都写着同一天的事，你说它们是各自记的，还是后一份照着前一份写的？",
+          "start": "历史人文岛 · 文化展馆",
+          "location": "历史人文岛 · 研究档案馆",
+          "activityId": "act.historic.slot-a",
+          "evidenceId": "ev.generated.practice",
+          "knowledgePointIds": [
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t1",
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t3"
+          ]
+        },
+        {
+          "lessonId": "lesson.study.001",
+          "questId": "quest.discovery.1",
+          "title": "另一条线索 · 相关性：两份史料是否指向同一事件或同一事实要素",
+          "teacher": "考古学家·砾",
+          "npcId": "npc.anchor.history.archaeologist",
+          "facilityId": "facility.23.ruins",
+          "mission": "核对推理依据",
+          "question": "两份材料谈的是同一件事吗？时间、地点、主体都核对过没有？",
+          "start": "历史人文岛 · 历史遗迹",
+          "location": "历史人文岛 · 历史遗迹",
+          "activityId": "act.discovery.1",
+          "evidenceId": "ev.discovery.1",
+          "knowledgePointIds": [
+            "kp.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.t2"
+          ]
+        }
+      ]
+    },
+    "worldShell": "shell.hewang",
+    "fixedMap": true,
+    "template": "tpl.historic",
+    "templateConfidence": 0.7247,
+    "capacity": {
+      "knowledgeSlots": 4,
+      "slotCapacity": 2,
+      "totalCapacity": 7,
+      "requiredSlots": 2,
+      "requiredPoints": 3,
+      "overflowPoints": 0
+    },
+    "overflow": false,
+    "expansionSuggestions": [],
+    "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+    "bundlePath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\bundle.json",
+    "artifactPaths": {
+      "courseSpec": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\course-spec.json",
+      "learningDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\learning-design.json",
+      "templateSelection": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\template-selection.json",
+      "gameDesign": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\game-design.json",
+      "mapPlan": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\map-plan.json",
+      "bindings": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\bindings.json",
+      "bundle": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\bundle.json",
+      "assetReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\asset-report.json",
+      "qualityReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\quality-report.json",
+      "gateReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\gate-report.json",
+      "coverage": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\coverage.json",
+      "tokenReport": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\token-report.json",
+      "tokenLedger": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\token-ledger.jsonl"
+    },
+    "counts": {
+      "chapters": 1,
+      "knowledgePoints": 3,
+      "learningObjectives": 2,
+      "regions": 12,
+      "npcs": 32,
+      "quests": 3,
+      "activities": 8,
+      "assets": 24
+    },
+    "validation": {
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "errorsList": []
+    },
+    "assets": {
+      "ok": true,
+      "resolvedRate": 1,
+      "missing": 0,
+      "totalRefs": 108
+    },
+    "quality": {
+      "ok": true,
+      "gateFail": 0,
+      "advisoryFail": 1,
+      "pass": 11,
+      "warn": 1,
+      "fail": 1,
+      "unavailable": null,
+      "score": 0.8846,
+      "visualAuditRequired": true,
+      "programmaticOnly": true,
+      "coverage": {
+        "total": 3,
+        "bound": 3,
+        "pendingExpansion": 0,
+        "optionalSkipped": 0,
+        "excluded": 0,
+        "complete": true
+      },
+      "dualGate": {
+        "programmatic": {
+          "ok": true,
+          "gateFail": 0,
+          "advisoryFail": 1,
+          "pass": 11,
+          "warn": 1,
+          "fail": 1
+        },
+        "visual": {
+          "ok": null,
+          "status": "available",
+          "level": null,
+          "source": {
+            "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+            "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+            "bytes": 50311,
+            "mtime": "2026-12-06T05:09:48.000Z",
+            "machineReadableLevel": false
+          },
+          "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+        },
+        "overall": "programmatic-pass/visual-pending",
+        "statement": "程序化检查与视觉审查是两道独立门禁；programmatic 通过不等于美术通过"
+      },
+      "programmatic": {
+        "ok": true,
+        "gateFail": 0,
+        "advisoryFail": 1,
+        "pass": 11,
+        "warn": 1,
+        "fail": 1
+      },
+      "visualAudit": {
+        "ok": null,
+        "status": "available",
+        "level": null,
+        "source": {
+          "path": "G:\\组件测试\\integration\\visual-experience-audit\\visual-art-audit.md",
+          "sha256": "389f8f3f7dfdebef131af7ba86a610162c1fcfd803a053858e492c8a0bfebc26",
+          "bytes": 50311,
+          "mtime": "2026-12-06T05:09:48.000Z",
+          "machineReadableLevel": false
+        },
+        "note": "视觉审查产物存在但未提供机器可读等级；等级须人工确认，程序化结果不得冒充实拍结论"
+      }
+    },
+    "tokenSummary": {
+      "calls": 21,
+      "inputTokens": 15200,
+      "outputTokens": 3946,
+      "cachedTokens": 0,
+      "retryTokens": 0,
+      "estimatedCost": null,
+      "totalLatencyMs": null,
+      "status": "ok",
+      "currency": "CNY",
+      "pricing": "unavailable",
+      "stages": 7,
+      "byStage": {
+        "first-world-generation": {
+          "calls": 21,
+          "inputTokens": 15200,
+          "outputTokens": 3946,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-chapter": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-region": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "existing-region-edit": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "re-entry": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "course-switch": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "unmapped": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        }
+      },
+      "byCategory": {
+        "first-world-generation": {
+          "calls": 21,
+          "inputTokens": 15200,
+          "outputTokens": 3946,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-chapter": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "new-region": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "existing-region-edit": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "re-entry": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "course-switch": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        },
+        "unmapped": {
+          "calls": 0,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cachedTokens": 0,
+          "retryTokens": 0,
+          "estimatedCost": 0
+        }
+      },
+      "byStatus": {
+        "ok": 14,
+        "blocked": 0,
+        "unavailable": 0,
+        "deterministic": 7
+      },
+      "byMode": {
+        "deterministic": 0,
+        "ai": 0,
+        "hybrid": 21
+      },
+      "costEstimate": {
+        "available": false,
+        "currency": "CNY",
+        "amount": null,
+        "reason": "no-pricing-table"
+      },
+      "blockedCount": 0,
+      "unavailableCount": 0,
+      "deterministicCount": 7
+    },
+    "progressPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\progress.json",
+    "published": true,
+    "publishRecord": {
+      "worldId": "world.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+      "title": "怎样判断两份史料能不能互相证明？ · 河湾学苑",
+      "courseId": "course.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+      "chapterId": "chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+      "worldRevision": 0,
+      "mode": "shell",
+      "entryScene": {
+        "sceneKey": "island.central",
+        "spawnId": "spawn.player.start",
+        "position": [
+          0,
+          0,
+          102.6
+        ],
+        "facing": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "manifestCount": 24,
+      "studio": true,
+      "bundlePath": "data/bundle.world.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.json",
+      "publishedAt": "2026-12-17T06:01:10.242Z"
+    },
+    "warnings": [
+      "CourseSpec 标记缺失信息 3 条（未编造补齐）"
+    ],
+    "stages": [
+      {
+        "name": "course-parse",
+        "status": "done",
+        "ms": 38670,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/course/course-parser.mjs --input G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\topic.txt --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae --json --use-llm --course-name 怎样判断两份史料能不能互相证明？ --course-id course.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae --duration 20 --expedition --topic-only --make-playable",
+        "cached": false
+      },
+      {
+        "name": "world-compose",
+        "status": "done",
+        "ms": 665,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/world/world-composer.mjs --course-spec G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\course-spec.json --learning-design G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\learning-design.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae --json --world-id world.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae --world-shell shell.hewang --playable-lesson G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\playable-lesson.json --map-agent --chapter-id chap.course-topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae.1",
+        "cached": false
+      },
+      {
+        "name": "schema-validation",
+        "status": "done",
+        "ms": 75,
+        "exitCode": 0,
+        "command": "node architecture/schema/validate-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\bundle.json --json",
+        "cached": false,
+        "detail": {
+          "ok": true,
+          "errors": 0,
+          "warnings": 0
+        }
+      },
+      {
+        "name": "asset-retrieval",
+        "status": "done",
+        "ms": 76,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/asset/asset-retriever.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\asset-report.json --json",
+        "cached": false
+      },
+      {
+        "name": "quality-control",
+        "status": "done",
+        "ms": 178,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/quality/quality-control.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\bundle.json --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\quality-report.json --json",
+        "cached": false
+      },
+      {
+        "name": "publish",
+        "status": "done",
+        "ms": 122,
+        "exitCode": 0,
+        "command": "node godot-client/tools/publish-world.mjs --bundle G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\bundle.json",
+        "cached": false
+      },
+      {
+        "name": "token-summary",
+        "status": "done",
+        "ms": 61,
+        "exitCode": 0,
+        "command": "node architecture/ai-learning-loop/token/token-cost.mjs --ledger G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\token-ledger.jsonl --out G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\token-report.json --json",
+        "cached": false
+      }
+    ]
+  },
+  "error": null,
+  "failedStage": null,
+  "createdAt": "2026-12-17T06:00:30.101Z",
+  "updatedAt": "2026-12-17T06:01:10.397Z",
+  "mode": "hybrid",
+  "kind": "generate",
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+  "uploadPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\0c5d9047-f46f-4548-986b-5cdee3a3e3ae\\topic.txt",
+  "worldId": "world.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae",
+  "courseName": "怎样判断两份史料能不能互相证明？",
+  "godotUrl": "/play/index.html?world=world.topic-0c5d9047-f46f-4548-986b-5cdee3a3e3ae"
+}

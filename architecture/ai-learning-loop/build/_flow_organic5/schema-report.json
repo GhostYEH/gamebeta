@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "worldId": "world.organic-chemistry",
+  "schemaVersion": "world-spec/1.0",
+  "bundlePath": "G:\\组件测试\\architecture\\ai-learning-loop\\build\\_flow_organic5\\bundle.json",
+  "schemaDir": "G:\\组件测试\\architecture\\schema",
+  "counts": {
+    "regions": 7,
+    "interiors": 2,
+    "buildings": 4,
+    "paths": 6,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 14,
+    "interactables": 10,
+    "portals": 4,
+    "landmarks": 2,
+    "assetReferences": 31,
+    "missingAssets": 0,
+    "learningMappings": 8,
+    "assessmentPlan": 8
+  },
+  "errors": [],
+  "warnings": []
+}

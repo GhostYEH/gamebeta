@@ -1,0 +1,359 @@
+{
+  "manifestVersion": "runtime-asset-manifest/1.0",
+  "generatedAt": "2026-12-06T02:57:11.215736+00:00",
+  "sourceIndex": "architecture/asset-database/asset-index.json",
+  "counts": {
+    "worldId": "world.photosynthesis-001",
+    "referenced": 5,
+    "exported": 5,
+    "missing": 0,
+    "copied": 0,
+    "skippedIdentical": 5,
+    "overwritten": 0,
+    "bytesCopied": 0
+  },
+  "assets": [
+    {
+      "id": "deco.plant-01",
+      "slug": "deco-plant-01",
+      "name": "盆栽",
+      "category": "decoration",
+      "group": "D",
+      "slot": "Plants",
+      "purpose": "直立式盆栽，为室内增加绿意与尺度参照。",
+      "tags": [
+        "盆栽",
+        "植物",
+        "绿植",
+        "potted plant",
+        "plant",
+        "greenery"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/decoration/deco-plant-01.glb",
+        "preview": "assets/previews/decoration/deco.plant-01.png",
+        "thumbnail": "assets/thumbnails/decoration/deco.plant-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.382,
+          1.177,
+          0.435
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "盆栽",
+        "植物",
+        "绿植",
+        "potted plant",
+        "plant",
+        "greenery"
+      ],
+      "compositionSlots": [
+        "decor.plant"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 60,
+        "drawCallEstimate": 3,
+        "materialCount": 3,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "env.floor-tile-01",
+      "slug": "env-floor-tile-01",
+      "name": "标准地砖 2×2 m",
+      "category": "structure",
+      "group": "A",
+      "slot": "Floor Tiles",
+      "purpose": "2×2 米模块化地砖，作为室内地面基础网格。",
+      "tags": [
+        "地砖",
+        "地板",
+        "2x2",
+        "floor tile",
+        "floor",
+        "modular",
+        "grid",
+        "标准地砖 2x2 m",
+        "标准地砖",
+        "m"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/environment/env-floor-tile-01.glb",
+        "preview": "assets/previews/environment/env.floor-tile-01.png",
+        "thumbnail": "assets/thumbnails/environment/env.floor-tile-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          2.0,
+          0.1,
+          2.0
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "地砖",
+        "地板",
+        "2x2",
+        "floor tile",
+        "floor",
+        "modular",
+        "grid",
+        "标准地砖 2x2 m",
+        "标准地砖",
+        "m"
+      ],
+      "compositionSlots": [
+        "shell.floor"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 12,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "env.wall-01",
+      "slug": "env-wall-01",
+      "name": "标准墙体 2×2.4 m",
+      "category": "structure",
+      "group": "A",
+      "slot": "Walls",
+      "purpose": "2 米宽、2.4 米高的模块化墙体，室内隔断基础件。",
+      "tags": [
+        "墙",
+        "墙体",
+        "2x2.4",
+        "wall",
+        "modular",
+        "partition",
+        "标准墙体 2x2.4 m",
+        "标准墙体",
+        "m"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/environment/env-wall-01.glb",
+        "preview": "assets/previews/environment/env.wall-01.png",
+        "thumbnail": "assets/thumbnails/environment/env.wall-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          2.0,
+          2.4,
+          0.1
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": -90.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "墙",
+        "墙体",
+        "2x2.4",
+        "wall",
+        "modular",
+        "partition",
+        "标准墙体 2x2.4 m",
+        "标准墙体",
+        "m"
+      ],
+      "compositionSlots": [
+        "shell.wall"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 10,
+        "drawCallEstimate": 1,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "furn.workbench-01",
+      "slug": "furn-workbench-01",
+      "name": "工坊工作台",
+      "category": "furniture",
+      "group": "B",
+      "slot": "Workbench",
+      "purpose": "带背板和工具细节的木质工作台，工坊核心操作位。",
+      "tags": [
+        "工作台",
+        "实验台",
+        "操作台",
+        "workbench",
+        "lab bench",
+        "standing desk",
+        "1.07m",
+        "工坊工作台"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/furniture/furn-workbench-01.glb",
+        "preview": "assets/previews/furniture/furn.workbench-01.png",
+        "thumbnail": "assets/thumbnails/furniture/furn.workbench-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          1.213,
+          1.072,
+          1.129
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "工作台",
+        "实验台",
+        "操作台",
+        "workbench",
+        "lab bench",
+        "standing desk",
+        "1.07m",
+        "工坊工作台"
+      ],
+      "compositionSlots": [
+        "lab.workbench"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 226,
+        "drawCallEstimate": 5,
+        "materialCount": 4,
+        "textureMemoryKB": 0.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    },
+    {
+      "id": "int.holographic-projector-01",
+      "slug": "int-holographic-projector-01",
+      "name": "全息投影台",
+      "category": "interactive",
+      "group": "E",
+      "slot": "Holographic Projector",
+      "purpose": "投射行星全息影像的投影台，用于讲解与提示。",
+      "tags": [
+        "全息投影",
+        "投影台",
+        "全息",
+        "holographic projector",
+        "hologram",
+        "display",
+        "全息投影台",
+        "projector"
+      ],
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "file": "licenses/kenney/kenney-LICENSE.txt"
+      },
+      "files": {
+        "glb": "assets/approved/interactive/int-holographic-projector-01.glb",
+        "preview": "assets/previews/interactive/int.holographic-projector-01.png",
+        "thumbnail": "assets/thumbnails/interactive/int.holographic-projector-01.jpg"
+      },
+      "dimensions": {
+        "unit": "m",
+        "size": [
+          0.8,
+          0.64,
+          0.8
+        ]
+      },
+      "runtime": {
+        "scale": 1.0,
+        "yawDeg": 0.0,
+        "collision": "proxy-valid",
+        "upAxis": "Y",
+        "forwardAxis": "+Z"
+      },
+      "semanticTags": [
+        "全息投影",
+        "投影台",
+        "全息",
+        "holographic projector",
+        "hologram",
+        "display",
+        "全息投影台",
+        "projector"
+      ],
+      "compositionSlots": [
+        "interaction.hologram"
+      ],
+      "performance": {
+        "triangleTier": "low",
+        "triangleCount": 140,
+        "drawCallEstimate": 3,
+        "materialCount": 1,
+        "textureMemoryKB": 1024.0,
+        "webCostClass": "light",
+        "recommendedLod": "not-needed"
+      }
+    }
+  ]
+}

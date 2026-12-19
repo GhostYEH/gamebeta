@@ -1,0 +1,2513 @@
+[
+ {
+  "file": "deco-books-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 7536,
+  "actualLength": 7536,
+  "sha256": "769b207fcb0a5215f5b7613f249c7516cb535ffc90852d6872556cbe9fb7f11c",
+  "bytes": 7536,
+  "triangles": 62,
+  "meshes": 4,
+  "primitives": 4,
+  "vertices": 424,
+  "nodes": 5,
+  "materialsCount": 4,
+  "materials": [
+   {
+    "name": "carpetDarker",
+    "baseColorFactor": [
+     0.1568627450980392,
+     0.5098039215686274,
+     0.47058823529411764,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "carpetWhite",
+    "baseColorFactor": [
+     0.1568627450980392,
+     0.5098039215686274,
+     0.47058823529411764,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "plant",
+    "baseColorFactor": [
+     0.3764705882352941,
+     0.6588235294117647,
+     0.615686274509804,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "metal",
+    "baseColorFactor": [
+     0.9176470588235294,
+     0.8627450980392157,
+     0.7686274509803922,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.35,
+    "roughnessFactor": 0.48,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "deco-ceiling-lamp-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 6016,
+  "actualLength": 6016,
+  "sha256": "5384ca936a30a771d731ae608fbe42c815ee1b8ec9726f273c170ac129572c99",
+  "bytes": 6016,
+  "triangles": 60,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 192,
+  "nodes": 3,
+  "materialsCount": 2,
+  "materials": [
+   {
+    "name": "lamp",
+    "baseColorFactor": [
+     0.9254901960784314,
+     0.7764705882352941,
+     0.5333333333333333,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "metal",
+    "baseColorFactor": [
+     0.9176470588235294,
+     0.8627450980392157,
+     0.7686274509803922,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.35,
+    "roughnessFactor": 0.48,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "deco-container-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 13028,
+  "actualLength": 13028,
+  "sha256": "eee3e7ac8f004db8d1e3da3606961273f6694c9288b471778f201a4e8411e0e2",
+  "bytes": 13028,
+  "triangles": 116,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 208,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 3444,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "deco-container-02.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 6896,
+  "actualLength": 6896,
+  "sha256": "e3f9962f44fbedbf9eee42fee4a36e9fa524bfe27598bfd11fd6884455b93bec",
+  "bytes": 6896,
+  "triangles": 68,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 232,
+  "nodes": 3,
+  "materialsCount": 2,
+  "materials": [
+   {
+    "name": "metal",
+    "baseColorFactor": [
+     0.9176470588235294,
+     0.8627450980392157,
+     0.7686274509803922,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.35,
+    "roughnessFactor": 0.48,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "metalDark",
+    "baseColorFactor": [
+     0.8392156862745098,
+     0.7686274509803922,
+     0.6588235294117647,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.35,
+    "roughnessFactor": 0.48,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "deco-desk-lamp-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 7044,
+  "actualLength": 7044,
+  "sha256": "bc3d8dbac9f139d2277730cd2e12470def8e2716823502dd61029a61b8577d64",
+  "bytes": 7044,
+  "triangles": 76,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 240,
+  "nodes": 3,
+  "materialsCount": 2,
+  "materials": [
+   {
+    "name": "metal",
+    "baseColorFactor": [
+     0.9176470588235294,
+     0.8627450980392157,
+     0.7686274509803922,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.35,
+    "roughnessFactor": 0.48,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "lamp",
+    "baseColorFactor": [
+     0.9254901960784314,
+     0.7764705882352941,
+     0.5333333333333333,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "deco-plant-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 8172,
+  "actualLength": 8172,
+  "sha256": "e4bff78687d5057904e8df786cfb5fa23749af2c569db3506c864be5620c5a61",
+  "bytes": 8172,
+  "triangles": 60,
+  "meshes": 3,
+  "primitives": 3,
+  "vertices": 192,
+  "nodes": 4,
+  "materialsCount": 3,
+  "materials": [
+   {
+    "name": "wood",
+    "baseColorFactor": [
+     0.7764705882352941,
+     0.4980392156862745,
+     0.17647058823529413,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "woodDark",
+    "baseColorFactor": [
+     0.5490196078431373,
+     0.3137254901960784,
+     0.10980392156862745,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "plant",
+    "baseColorFactor": [
+     0.3764705882352941,
+     0.6588235294117647,
+     0.615686274509804,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "deco-prop-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 4700,
+  "actualLength": 4700,
+  "sha256": "dc0ad3e2ece312b0d367932318b8c22d7b9f63d71fd2b42a0d9f0c8644eb006d",
+  "bytes": 4700,
+  "triangles": 38,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 128,
+  "nodes": 3,
+  "materialsCount": 2,
+  "materials": [
+   {
+    "name": "stoneDark",
+    "baseColorFactor": [
+     0.8392156862745098,
+     0.7686274509803922,
+     0.6588235294117647,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "stone",
+    "baseColorFactor": [
+     0.9176470588235294,
+     0.8627450980392157,
+     0.7686274509803922,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "deco-prop-02.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 13916,
+  "actualLength": 13916,
+  "sha256": "e7487e8e55079e2586188fd0af47ba9c4959a4eb3d3b12e72abb2f9f466789f6",
+  "bytes": 13916,
+  "triangles": 160,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 240,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 2812,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "deco-wall-lamp-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 5192,
+  "actualLength": 5192,
+  "sha256": "4fc6aae90ef61ba7b8c20746a6622103fb8bfeca12f4839ea4fe7516b91be94a",
+  "bytes": 5192,
+  "triangles": 42,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 156,
+  "nodes": 3,
+  "materialsCount": 2,
+  "materials": [
+   {
+    "name": "metal",
+    "baseColorFactor": [
+     0.9176470588235294,
+     0.8627450980392157,
+     0.7686274509803922,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.35,
+    "roughnessFactor": 0.48,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "lamp",
+    "baseColorFactor": [
+     0.9254901960784314,
+     0.7764705882352941,
+     0.5333333333333333,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-arch-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 13432,
+  "actualLength": 13432,
+  "sha256": "c0767f3115faa93657863fc82ecd269856d80e7f36e7397a130c7a9cf4f05ac2",
+  "bytes": 13432,
+  "triangles": 164,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 184,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 4012,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-door-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 17828,
+  "actualLength": 17828,
+  "sha256": "69a532c39c541383c9fe2c70b955ead7c16dabf41a0058dc1aeb838cd6f139a4",
+  "bytes": 17828,
+  "triangles": 172,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 282,
+  "nodes": 3,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 4012,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-door-02.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 19232,
+  "actualLength": 19232,
+  "sha256": "967fda64eafc059be4774707f49ce7c47932ebd47ac21181fb14065ed6e8b315",
+  "bytes": 19232,
+  "triangles": 188,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 320,
+  "nodes": 3,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 4012,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-floor-tile-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 6308,
+  "actualLength": 6308,
+  "sha256": "1e1dfd2a63c93a533f73bd0a4ec917dfc22f527e93b824c842b23b886e8be53e",
+  "bytes": 6308,
+  "triangles": 12,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 24,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": true,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 4012,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-floor-tile-02.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 6316,
+  "actualLength": 6316,
+  "sha256": "16c0785f632b257b456bd2ccb67eef1ae60e026430a67ebbe8b818bb01c25b81",
+  "bytes": 6316,
+  "triangles": 12,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 24,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": true,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 4012,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-floor-tile-03.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 6396,
+  "actualLength": 6396,
+  "sha256": "64296a97770bcfffcb31a7c67f5b5b80311dc9c5a7f3eb40b3454c134556b07f",
+  "bytes": 6396,
+  "triangles": 12,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 24,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": true,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 4012,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-pillar-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 7524,
+  "actualLength": 7524,
+  "sha256": "38bdaa7d9b38211183ca8e4e704fad3cc47c383bb66ffb48ab6cc6ce4ba8f805",
+  "bytes": 7524,
+  "triangles": 38,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 52,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 4012,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-pillar-02.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 7592,
+  "actualLength": 7592,
+  "sha256": "37f790af2e15e968ee916f19eb4c33838e26400cd1da9eabfa5272d500febb73",
+  "bytes": 7592,
+  "triangles": 38,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 52,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 4012,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-platform-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 10540,
+  "actualLength": 10540,
+  "sha256": "66703696bbcf5f85d038b45d756a7492a1a08b2dc8df016914a3d5824845b29b",
+  "bytes": 10540,
+  "triangles": 92,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 144,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 3344,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-platform-02.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 5716,
+  "actualLength": 5716,
+  "sha256": "52b4c58cb8f2c91e518949114dcf580f8b2bd1d015b1903c3a223835fa708c23",
+  "bytes": 5716,
+  "triangles": 12,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 24,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": true,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 3344,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-railing-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 19832,
+  "actualLength": 19832,
+  "sha256": "4394398ff5b3ee122f674966f603a928f37f0e3e71dafec436975688a591e702",
+  "bytes": 19832,
+  "triangles": 214,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 388,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 3344,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-stairs-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 15812,
+  "actualLength": 15812,
+  "sha256": "f74a1dc09d35df6aab816f5b768ec0843786ed70890309cb14533ad7b78dbc07",
+  "bytes": 15812,
+  "triangles": 148,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 268,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 4012,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-wall-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 6296,
+  "actualLength": 6296,
+  "sha256": "76fd2aed189088ef9b38c8ec6e98a6eca534a33a8c6bc2f7fe0034c7080188be",
+  "bytes": 6296,
+  "triangles": 10,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 20,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 4012,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-wall-corner-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 6668,
+  "actualLength": 6668,
+  "sha256": "c6875d9e07013160d77e58e4eb4d6c40bb30fd62250cd79fa04f60f7a9f256dc",
+  "bytes": 6668,
+  "triangles": 16,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 30,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 4012,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-wall-low-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 6304,
+  "actualLength": 6304,
+  "sha256": "65732983db49a5da13bf596ebdc960d7945a8d5dd62b00a73b3211ae0fcd9ae7",
+  "bytes": 6304,
+  "triangles": 10,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 20,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 4012,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-window-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 11816,
+  "actualLength": 11816,
+  "sha256": "0061ba5b2d619f18979dc150c9b8ca8aee15b8645ac38b4afb98be429e91bdb8",
+  "bytes": 11816,
+  "triangles": 98,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 116,
+  "nodes": 2,
+  "materialsCount": 2,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "glass",
+    "baseColorFactor": [
+     0.3764705882352941,
+     0.6588235294117647,
+     0.615686274509804,
+     0.6588235294117647
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.12,
+    "alphaMode": "BLEND",
+    "doubleSided": true,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 4012,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "env-window-02.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 16888,
+  "actualLength": 16888,
+  "sha256": "b55e7273e55f2e24a28dbcb5264b41d60077f179ba7b72556c72cfc74f786768",
+  "bytes": 16888,
+  "triangles": 216,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 230,
+  "nodes": 2,
+  "materialsCount": 2,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "glass",
+    "baseColorFactor": [
+     0.3764705882352941,
+     0.6588235294117647,
+     0.615686274509804,
+     0.6588235294117647
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.12,
+    "alphaMode": "BLEND",
+    "doubleSided": true,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 4012,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "eq-computer-terminal-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 14508,
+  "actualLength": 14508,
+  "sha256": "818927d9755d6cd5c45e70e89cb6a8c00bd47a8a8efc8912fd1c942d43bde9f0",
+  "bytes": 14508,
+  "triangles": 140,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 242,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 3444,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "eq-control-console-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 17016,
+  "actualLength": 17016,
+  "sha256": "45288b575f5851a706202cee2c69e6e80cd1482f2bec449402c25ecac8ad1db8",
+  "bytes": 17016,
+  "triangles": 176,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 306,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 3444,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "eq-display-screen-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 15204,
+  "actualLength": 15204,
+  "sha256": "b4ce074ff9d4a3325a26f9d3493e64ae85a12f6226aef234611297813ee2dbde",
+  "bytes": 15204,
+  "triangles": 162,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 276,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 2812,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "eq-industrial-machine-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 32876,
+  "actualLength": 32876,
+  "sha256": "3f5a194e7795c5b32ae44aa1a0a38fc343db306e2784bde7fcde471b86f7aa16",
+  "bytes": 32876,
+  "triangles": 428,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 1420,
+  "nodes": 3,
+  "materialsCount": 2,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "material-glass",
+    "baseColorFactor": [
+     0.3764705882352941,
+     0.6588235294117647,
+     0.615686274509804,
+     0.6588235294117647
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.12,
+    "alphaMode": "BLEND",
+    "doubleSided": true,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 2812,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "eq-industrial-machine-02.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 24192,
+  "actualLength": 24192,
+  "sha256": "40bbad44da57c7f9b5c2f1176261fe2deb5a2d204860f6741350aa174e3259b2",
+  "bytes": 24192,
+  "triangles": 294,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 508,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 2812,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "eq-industrial-machine-03.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 11004,
+  "actualLength": 11004,
+  "sha256": "937f10fe94927546e45eb1ae5a47b95aa289b358fdecbcf49ef0d3a34704ea94",
+  "bytes": 11004,
+  "triangles": 104,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 168,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 2812,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "eq-lab-equipment-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 19624,
+  "actualLength": 19624,
+  "sha256": "a4b344c6e7ead8ab4121233039d839a998786d008b849f27d0859b4b6f7a0d5d",
+  "bytes": 19624,
+  "triangles": 240,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 384,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 2812,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "eq-lab-equipment-02.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 13204,
+  "actualLength": 13204,
+  "sha256": "8007c418a96289ba5db0d45c90f133229938d1cd3635b0d86639e6154e0dc932",
+  "bytes": 13204,
+  "triangles": 122,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 208,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 3444,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "eq-storage-equipment-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 13840,
+  "actualLength": 13840,
+  "sha256": "4a8e9541908590e90aa2fdfcb4dd4919e63aefd1666a2b8610abba56fab07a6a",
+  "bytes": 13840,
+  "triangles": 116,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 204,
+  "nodes": 2,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 3444,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "eq-storage-equipment-02.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 8888,
+  "actualLength": 8888,
+  "sha256": "eabedfb2b84dc0069833f977dea75c07441c5da54d8ef471e7875bdbd45285e5",
+  "bytes": 8888,
+  "triangles": 70,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 116,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 2812,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "furn-bookshelf-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 18160,
+  "actualLength": 18160,
+  "sha256": "e816d7710ae30f34438c5139046ace151b48eda5c61a600258c8ed6fe2e08fa9",
+  "bytes": 18160,
+  "triangles": 320,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 400,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "wood",
+    "baseColorFactor": [
+     0.7764705882352941,
+     0.4980392156862745,
+     0.17647058823529413,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "furn-bookshelf-02.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 23264,
+  "actualLength": 23264,
+  "sha256": "7244c3d51d8c6b9c3b6129d3f7189501f14282dfe2b1404e50005b634fd2920a",
+  "bytes": 23264,
+  "triangles": 372,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 540,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "wood",
+    "baseColorFactor": [
+     0.7764705882352941,
+     0.4980392156862745,
+     0.17647058823529413,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "furn-cabinet-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 11200,
+  "actualLength": 11200,
+  "sha256": "50d7a3a23cf7ea80d6be212eb079927fa50f3e05a79e7f6f597d5ae4cd14d2bf",
+  "bytes": 11200,
+  "triangles": 114,
+  "meshes": 5,
+  "primitives": 5,
+  "vertices": 406,
+  "nodes": 7,
+  "materialsCount": 3,
+  "materials": [
+   {
+    "name": "metal",
+    "baseColorFactor": [
+     0.9176470588235294,
+     0.8627450980392157,
+     0.7686274509803922,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.35,
+    "roughnessFactor": 0.48,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "wood",
+    "baseColorFactor": [
+     0.7764705882352941,
+     0.4980392156862745,
+     0.17647058823529413,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "woodDark",
+    "baseColorFactor": [
+     0.5490196078431373,
+     0.3137254901960784,
+     0.10980392156862745,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "furn-cabinet-02.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 17056,
+  "actualLength": 17056,
+  "sha256": "ac34f013803c8468232a5f0d501fc04e02448fe97dcd6d7def75b0cf6fe3e5ba",
+  "bytes": 17056,
+  "triangles": 182,
+  "meshes": 6,
+  "primitives": 6,
+  "vertices": 588,
+  "nodes": 9,
+  "materialsCount": 3,
+  "materials": [
+   {
+    "name": "wood",
+    "baseColorFactor": [
+     0.7764705882352941,
+     0.4980392156862745,
+     0.17647058823529413,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "_defaultMat",
+    "baseColorFactor": [
+     0.9176470588235294,
+     0.8627450980392157,
+     0.7686274509803922,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "metal",
+    "baseColorFactor": [
+     0.9176470588235294,
+     0.8627450980392157,
+     0.7686274509803922,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.35,
+    "roughnessFactor": 0.48,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "furn-chair-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 39504,
+  "actualLength": 39504,
+  "sha256": "3290e3d52011d5503e77a39a10e64d926d5c110b7c824395f2a8f5a10d53288f",
+  "bytes": 39504,
+  "triangles": 588,
+  "meshes": 3,
+  "primitives": 3,
+  "vertices": 1698,
+  "nodes": 4,
+  "materialsCount": 2,
+  "materials": [
+   {
+    "name": "metalMedium",
+    "baseColorFactor": [
+     0.8392156862745098,
+     0.7686274509803922,
+     0.6588235294117647,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.35,
+    "roughnessFactor": 0.48,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "carpet",
+    "baseColorFactor": [
+     0.1568627450980392,
+     0.5098039215686274,
+     0.47058823529411764,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "furn-chair-02.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 10928,
+  "actualLength": 10928,
+  "sha256": "c4353134f41933d94b06a3318c4e4389c50c310c94837201960a3130331c088b",
+  "bytes": 10928,
+  "triangles": 170,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 230,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "wood",
+    "baseColorFactor": [
+     0.7764705882352941,
+     0.4980392156862745,
+     0.17647058823529413,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "furn-desk-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 15540,
+  "actualLength": 15540,
+  "sha256": "1191527f1d8116c52d993b81497fc1275f8ca7e4b4e4185ea745128420a42cb1",
+  "bytes": 15540,
+  "triangles": 198,
+  "meshes": 3,
+  "primitives": 3,
+  "vertices": 380,
+  "nodes": 4,
+  "materialsCount": 2,
+  "materials": [
+   {
+    "name": "wood",
+    "baseColorFactor": [
+     0.7764705882352941,
+     0.4980392156862745,
+     0.17647058823529413,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "metal",
+    "baseColorFactor": [
+     0.9176470588235294,
+     0.8627450980392157,
+     0.7686274509803922,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.35,
+    "roughnessFactor": 0.48,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "furn-display-case-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 22380,
+  "actualLength": 22380,
+  "sha256": "43f193dcf777e1989a00fcefbb1ea1fb5ed103bd518c83b3c563178048d3e717",
+  "bytes": 22380,
+  "triangles": 240,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 418,
+  "nodes": 2,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 3444,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "furn-stool-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 10164,
+  "actualLength": 10164,
+  "sha256": "a19f2074964df4f2d011568591aec66be4a73a23af14d6f9bbbcfda893773255",
+  "bytes": 10164,
+  "triangles": 142,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 388,
+  "nodes": 3,
+  "materialsCount": 2,
+  "materials": [
+   {
+    "name": "wood",
+    "baseColorFactor": [
+     0.7764705882352941,
+     0.4980392156862745,
+     0.17647058823529413,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "carpet",
+    "baseColorFactor": [
+     0.1568627450980392,
+     0.5098039215686274,
+     0.47058823529411764,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "furn-storage-cart-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 28956,
+  "actualLength": 28956,
+  "sha256": "0eb64998c9b174d013ebe72828f0d87febbcfed3429f92f07bb2f3298b1f3a9a",
+  "bytes": 28956,
+  "triangles": 334,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 582,
+  "nodes": 2,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 3672,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "furn-workbench-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 21508,
+  "actualLength": 21508,
+  "sha256": "e18b847781c0c894c1e5a9cb5c67aa42110d4e68f6395493b6990441b3d3be51",
+  "bytes": 21508,
+  "triangles": 226,
+  "meshes": 5,
+  "primitives": 5,
+  "vertices": 376,
+  "nodes": 7,
+  "materialsCount": 4,
+  "materials": [
+   {
+    "name": "woodDark",
+    "baseColorFactor": [
+     0.5490196078431373,
+     0.3137254901960784,
+     0.10980392156862745,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "wood",
+    "baseColorFactor": [
+     0.7764705882352941,
+     0.4980392156862745,
+     0.17647058823529413,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.72,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "metal",
+    "baseColorFactor": [
+     0.9176470588235294,
+     0.8627450980392157,
+     0.7686274509803922,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.35,
+    "roughnessFactor": 0.48,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   },
+   {
+    "name": "rock",
+    "baseColorFactor": [
+     0.8392156862745098,
+     0.7686274509803922,
+     0.6588235294117647,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "int-button-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 11064,
+  "actualLength": 11064,
+  "sha256": "b6911564d2a6d88002fedb5c2592ad9f3439e883e02e1e378d1ca8e0338a2ced",
+  "bytes": 11064,
+  "triangles": 92,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 144,
+  "nodes": 2,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 2812,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "int-button-02.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 12032,
+  "actualLength": 12032,
+  "sha256": "0c932afa4ca81c47064d7ad33167b6c051236c6d9a9c78342e984b70023747dd",
+  "bytes": 12032,
+  "triangles": 102,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 168,
+  "nodes": 2,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 2812,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "int-holographic-projector-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 16848,
+  "actualLength": 16848,
+  "sha256": "7e81790af9f18ab982274fb9d492d7c6321d17ed142f7b8ad6d978ec0a637ea1",
+  "bytes": 16848,
+  "triangles": 140,
+  "meshes": 3,
+  "primitives": 3,
+  "vertices": 248,
+  "nodes": 3,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 3444,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "int-interactive-pedestal-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 65292,
+  "actualLength": 65292,
+  "sha256": "8ad11cc12852ead7bfa9c17239ef599cf79d6d599012ccf604ce0f9840c82e10",
+  "bytes": 65292,
+  "triangles": 1182,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 2066,
+  "nodes": 2,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "Marble",
+    "baseColorFactor": [
+     0.43137254901960786,
+     0.396078431372549,
+     0.3607843137254902,
+     1.0
+    ],
+    "baseColorTexture": null,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 0,
+  "images": [],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "int-lever-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 12464,
+  "actualLength": 12464,
+  "sha256": "ea272dd33eb0de53343343e0b7df8e37675c17ede1115c576c1b166920046374",
+  "bytes": 12464,
+  "triangles": 102,
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 182,
+  "nodes": 2,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 2812,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "int-switch-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 6124,
+  "actualLength": 6124,
+  "sha256": "adafd788960ee7f8307b87aa24b481099a1b25efb633cd5abf4ea73737170e7c",
+  "bytes": 6124,
+  "triangles": 18,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 28,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 3444,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ },
+ {
+  "file": "int-task-marker-01.glb",
+  "magic": "glTF",
+  "version": 2,
+  "declaredLength": 4988,
+  "actualLength": 4988,
+  "sha256": "9df6bcfcc53bfef94cf801ba3da5451d4de35635d65794ea6038d34e46e72f3f",
+  "bytes": 4988,
+  "triangles": 15,
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 17,
+  "nodes": 1,
+  "materialsCount": 1,
+  "materials": [
+   {
+    "name": "colormap",
+    "baseColorFactor": null,
+    "baseColorTexture": 0,
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.78,
+    "alphaMode": "OPAQUE",
+    "doubleSided": true,
+    "alphaCutoff": null
+   }
+  ],
+  "texturesCount": 1,
+  "images": [
+   {
+    "mimeType": "image/png",
+    "name": null,
+    "bytes": 2812,
+    "size": [
+     512,
+     512
+    ],
+    "embedded": true
+   }
+  ],
+  "externalImageURIs": 0,
+  "extensionsUsed": []
+ }
+]

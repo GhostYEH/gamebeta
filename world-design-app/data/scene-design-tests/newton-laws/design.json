@@ -1,0 +1,2676 @@
+{
+  "sceneDesignVersion": "1.0",
+  "contract": "scene-design",
+  "sceneDesignId": "sd-f047eb378c8d",
+  "learningDesignRef": {
+    "designId": "ld-a559f468c950",
+    "designVersion": "1.0",
+    "contract": "learning-design"
+  },
+  "gameDesignRef": {
+    "gameDesignId": "gd-399ad189ba0f",
+    "gameDesignVersion": "1.0",
+    "contract": "game-design"
+  },
+  "basicInformation": {
+    "subject": "物理学",
+    "subjectArea": "natural-science",
+    "topic": "牛顿运动定律",
+    "targetAudience": "高中学习者",
+    "language": "zh-CN",
+    "grammar": "laboratory",
+    "biome": "industrial"
+  },
+  "grammar": "laboratory",
+  "biome": "industrial",
+  "kit": {
+    "kitId": "kit.laboratory",
+    "grammar": "laboratory",
+    "biome": "industrial",
+    "palette": [
+      "#07131b",
+      "#223b4b",
+      "#45d6c8",
+      "#f4b860",
+      "#dffbff"
+    ],
+    "materials": [
+      "brushed metal",
+      "matte board",
+      "emissive trim",
+      "frosted glass"
+    ],
+    "assetIds": [
+      "image.lab-hub-backdrop",
+      "model.lab-console",
+      "model.lab-container",
+      "model.lab-display",
+      "model.lab-monitor",
+      "model.lab-pipe"
+    ]
+  },
+  "focal": {
+    "focalId": "focal.1",
+    "kind": "apparatus",
+    "title": "受力图与合外力装配校准台",
+    "subtitle": "以2 kg水平受拉小车为对象，集成力矢量接口、正方向与方程槽、斜向拉力转接臂和运行反馈；只呈现对象与受力配置，由学生装配并提交预测。",
+    "placement": "back",
+    "data": {
+      "label": "受力图与合外力装配台",
+      "state": "待装配校准；默认水平轨面、向右为正；合力与加速度读数锁定，提交后由运行反馈解锁。",
+      "parts": [
+        {
+          "label": "研究对象夹具",
+          "state": "2 kg小车；圈定研究对象后可接入力矢量，提交时校验力的作用对象。"
+        },
+        {
+          "label": "力库与装配端口",
+          "state": "水平模式提供向右10 N拉力、向左2 N摩擦力、向下19.6 N重力和向上19.6 N支持力；可切换斜向拉力模式。"
+        },
+        {
+          "label": "正方向与方程槽",
+          "state": "可设正方向并输入F_net=ΣF与a=F_net/m；单位须用N、kg、m/s²；提交前不显示代数和与加速度答案。"
+        },
+        {
+          "label": "斜向拉力转接臂",
+          "state": "用于斜向上拉小车；未离地时竖直方向满足N+F_y-mg=0，不可默认支持力等于重力，水平方向再求合外力。"
+        },
+        {
+          "label": "运行反馈轨道",
+          "state": "显示速度箭头和轨迹，用于核对加速度方向、数值及速度变化预测；反馈运行结果，不预填结论。"
+        }
+      ]
+    },
+    "renderer": "procedural-apparatus",
+    "conceptId": "kp.force-motion-relation",
+    "objectiveId": "goal.1",
+    "gameObjectId": "obj.kp.force-motion-relation",
+    "interactionId": "task.1",
+    "semanticRole": "focal",
+    "assetCategory": "board",
+    "visualPriority": 1,
+    "requiredState": "visible",
+    "unlockCondition": "进入任务空间即可开始",
+    "sceneEntityId": "scene.obj.kp.force-motion-relation",
+    "position": [
+      0,
+      0.16,
+      -5.35
+    ],
+    "rotationY": 0,
+    "width": 3,
+    "height": 2.8,
+    "depth": 3,
+    "rationale": "绑定 obj.kp.net-force-fbd、goal.1、task.1，并以 obj.task-1.target.2 的小车为研究对象。装置把“圈定对象—装配力矢量—设定正方向—求F_net—用a=F_net/m预测”变成可操作流程；2 kg、10 N、2 N、19.6 N均取自知识点样例，可核对得水平合力8 N向右、a=4 m/s²向右，斜向模式对应支持力不等于重力的样例。"
+  },
+  "entities": [
+    {
+      "entityId": "scene.obj.kp.force-motion-relation",
+      "label": "力与运动状态变化的关系",
+      "category": "educational",
+      "sceneRole": "focal",
+      "conceptId": "kp.force-motion-relation",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.kp.force-motion-relation",
+      "interactionId": "task.1",
+      "assetId": "",
+      "assetSource": "procedural",
+      "assetType": "board",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        0,
+        0.22,
+        -5.35
+      ],
+      "scale": 1,
+      "visualPriority": 1,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": true
+    },
+    {
+      "entityId": "scene.obj.kp.net-force-fbd",
+      "label": "受力图与合外力的求法",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.net-force-fbd",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.kp.net-force-fbd",
+      "interactionId": "task.1",
+      "assetId": "model.alu-module",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        -6.15,
+        0.22,
+        -4.15
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.kp.newton-second-law",
+      "label": "牛顿第二定律：合外力与加速度",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.newton-second-law",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.kp.newton-second-law",
+      "interactionId": "task.1",
+      "assetId": "model.register-bank",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        -4.25,
+        0.22,
+        -4.15
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.kp.interaction-pairs",
+      "label": "相互作用力对与平衡力的区别",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.interaction-pairs",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.kp.interaction-pairs",
+      "interactionId": "task.3",
+      "assetId": "model.lab-monitor",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        -2.25,
+        0.22,
+        -4.15
+      ],
+      "scale": 1.35,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.kp.third-law",
+      "label": "牛顿第三定律：等大反向、异体同时",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.third-law",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.kp.third-law",
+      "interactionId": "task.3",
+      "assetId": "model.lab-pipe",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        2.25,
+        0.22,
+        -4.15
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.kp.system-modeling",
+      "label": "选择系统与内外力分析",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.system-modeling",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.kp.system-modeling",
+      "interactionId": "task.3",
+      "assetId": "model.alu-module",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "representation",
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "position": [
+        4.25,
+        0.22,
+        -4.15
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-1.tool.1",
+      "label": "操作工具：力与运动状态变化的关系",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.force-motion-relation",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-1.tool.1",
+      "interactionId": "task.1",
+      "assetId": "model.lab-console",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "tool",
+      "supportedInteractions": [
+        "construct",
+        "submit"
+      ],
+      "position": [
+        1.9,
+        0.22,
+        -2.77
+      ],
+      "scale": 1,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-1.target.2",
+      "label": "目标对象：受力图与合外力的求法",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.net-force-fbd",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-1.target.2",
+      "interactionId": "task.1",
+      "assetId": "model.lab-container",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        3.8,
+        0.22,
+        0
+      ],
+      "scale": 1,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-1.obstacle.3",
+      "label": "干扰/障碍：牛顿第二定律：合外力与加速度",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.newton-second-law",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-1.obstacle.3",
+      "interactionId": "task.1",
+      "assetId": "model.lab-terminal",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "obstacle",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        1.9,
+        0.22,
+        2.77
+      ],
+      "scale": 1,
+      "visualPriority": 2,
+      "initialState": "active",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-1.evidence.4",
+      "label": "证据材料：力与运动状态变化的关系",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.force-motion-relation",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-1.evidence.4",
+      "interactionId": "task.1",
+      "assetId": "model.register-bank",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        6.15,
+        0.22,
+        -4.15
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-2.target.1",
+      "label": "目标对象：力与运动状态变化的关系",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.force-motion-relation",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-2.target.1",
+      "interactionId": "task.2",
+      "assetId": "image.checkmark",
+      "assetSource": "kit",
+      "assetType": "image",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -1.9,
+        0.22,
+        2.77
+      ],
+      "scale": 1,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-2.target.2",
+      "label": "目标对象：受力图与合外力的求法",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.net-force-fbd",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-2.target.2",
+      "interactionId": "task.2",
+      "assetId": "image.index-pages",
+      "assetSource": "kit",
+      "assetType": "image",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -3.8,
+        0.22,
+        0
+      ],
+      "scale": 1.8,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-2.evidence.3",
+      "label": "证据材料：牛顿第二定律：合外力与加速度",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.newton-second-law",
+      "objectiveId": "goal.1",
+      "gameObjectId": "obj.task-2.evidence.3",
+      "interactionId": "task.2",
+      "assetId": "image.retry",
+      "assetSource": "kit",
+      "assetType": "image",
+      "semanticRole": "evidence",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -6.35,
+        0.22,
+        -2.8
+      ],
+      "scale": 1,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "进入任务空间即可开始",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-3.target.1",
+      "label": "目标对象：相互作用力对与平衡力的区别",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.interaction-pairs",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.task-3.target.1",
+      "interactionId": "task.3",
+      "assetId": "image.spinning-jenny",
+      "assetSource": "kit",
+      "assetType": "image",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -1.9,
+        0.22,
+        -2.77
+      ],
+      "scale": 1,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-3.target.2",
+      "label": "目标对象：牛顿第三定律：等大反向、异体同时",
+      "category": "interactive",
+      "sceneRole": "primary",
+      "conceptId": "kp.third-law",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.task-3.target.2",
+      "interactionId": "task.3",
+      "assetId": "model.lab-console",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "target",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -5.55,
+        0.22,
+        -1.55
+      ],
+      "scale": 1,
+      "visualPriority": 2,
+      "initialState": "ready",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    },
+    {
+      "entityId": "scene.obj.task-3.evidence.3",
+      "label": "证据材料：选择系统与内外力分析",
+      "category": "educational",
+      "sceneRole": "support",
+      "conceptId": "kp.system-modeling",
+      "objectiveId": "goal.2",
+      "gameObjectId": "obj.task-3.evidence.3",
+      "interactionId": "task.3",
+      "assetId": "model.lab-monitor",
+      "assetSource": "kit",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "supportedInteractions": [
+        "inspect",
+        "select"
+      ],
+      "position": [
+        -6.35,
+        0.22,
+        1
+      ],
+      "scale": 1.35,
+      "visualPriority": 3,
+      "initialState": "visible",
+      "feedbackBinding": {
+        "taskId": "",
+        "feedbackRef": ""
+      },
+      "unlockCondition": "完成 level.1 后解锁",
+      "isFocal": false
+    }
+  ],
+  "ambientEntities": [
+    {
+      "id": "ambient.1",
+      "label": "实验中枢概念图",
+      "role": "landmark",
+      "assetId": "image.lab-hub-backdrop",
+      "category": "environment",
+      "position": [
+        -7.2,
+        0.12,
+        -5.08
+      ],
+      "semanticRole": "environment",
+      "visualPriority": 4,
+      "assetType": "image",
+      "scale": 1.8
+    },
+    {
+      "id": "ambient.2",
+      "label": "展示墙",
+      "role": "terrain",
+      "assetId": "model.lab-display",
+      "category": "environment",
+      "position": [
+        7,
+        0.12,
+        -4.9
+      ],
+      "semanticRole": "environment",
+      "visualPriority": 4,
+      "assetType": "model",
+      "scale": 1.35
+    }
+  ],
+  "props": [
+    {
+      "propId": "prop.rules",
+      "kind": "board",
+      "title": "规则与边界",
+      "body": "判断运动是否改变看速度的大小或方向是否变化，而不是看物体是否在运动。",
+      "placement": "left",
+      "semanticRole": "rule",
+      "position": [
+        -6.2,
+        1.7,
+        -3.2
+      ],
+      "visualPriority": 3,
+      "boundTaskIds": [],
+      "boundMisconceptionIds": []
+    },
+    {
+      "propId": "prop.task",
+      "kind": "board",
+      "title": "当前任务",
+      "body": "玩家在运动情境舱辨别运动状态变化，并在装配台为受水平或斜向拉力的小车完成受力图、合外力与加速度预测，修复错误的运动标签。",
+      "placement": "right",
+      "semanticRole": "current-task",
+      "position": [
+        6.2,
+        1.7,
+        -3.2
+      ],
+      "visualPriority": 3,
+      "boundTaskIds": [
+        "task.1"
+      ],
+      "boundMisconceptionIds": []
+    },
+    {
+      "propId": "prop.error",
+      "kind": "label",
+      "title": "常见错误",
+      "body": "物体运动方向一定与合外力方向相同。",
+      "placement": "front",
+      "semanticRole": "error",
+      "position": [
+        0,
+        1.1,
+        4.2
+      ],
+      "visualPriority": 3,
+      "boundTaskIds": [
+        "task.1"
+      ],
+      "boundMisconceptionIds": [
+        "goal.1.m1"
+      ]
+    }
+  ],
+  "composition": {
+    "focal": {
+      "kind": "apparatus",
+      "title": "受力图与合外力装配校准台",
+      "subtitle": "以2 kg水平受拉小车为对象，集成力矢量接口、正方向与方程槽、斜向拉力转接臂和运行反馈；只呈现对象与受力配置，由学生装配并提交预测。",
+      "placement": "back",
+      "data": {
+        "label": "受力图与合外力装配台",
+        "state": "待装配校准；默认水平轨面、向右为正；合力与加速度读数锁定，提交后由运行反馈解锁。",
+        "parts": [
+          {
+            "label": "研究对象夹具",
+            "state": "2 kg小车；圈定研究对象后可接入力矢量，提交时校验力的作用对象。"
+          },
+          {
+            "label": "力库与装配端口",
+            "state": "水平模式提供向右10 N拉力、向左2 N摩擦力、向下19.6 N重力和向上19.6 N支持力；可切换斜向拉力模式。"
+          },
+          {
+            "label": "正方向与方程槽",
+            "state": "可设正方向并输入F_net=ΣF与a=F_net/m；单位须用N、kg、m/s²；提交前不显示代数和与加速度答案。"
+          },
+          {
+            "label": "斜向拉力转接臂",
+            "state": "用于斜向上拉小车；未离地时竖直方向满足N+F_y-mg=0，不可默认支持力等于重力，水平方向再求合外力。"
+          },
+          {
+            "label": "运行反馈轨道",
+            "state": "显示速度箭头和轨迹，用于核对加速度方向、数值及速度变化预测；反馈运行结果，不预填结论。"
+          }
+        ]
+      },
+      "width": 3,
+      "height": 2.8,
+      "depth": 3
+    },
+    "props": [
+      {
+        "kind": "board",
+        "title": "规则与边界",
+        "body": "判断运动是否改变看速度的大小或方向是否变化，而不是看物体是否在运动。",
+        "placement": "left"
+      },
+      {
+        "kind": "board",
+        "title": "当前任务",
+        "body": "玩家在运动情境舱辨别运动状态变化，并在装配台为受水平或斜向拉力的小车完成受力图、合外力与加速度预测，修复错误的运动标签。",
+        "placement": "right"
+      },
+      {
+        "kind": "label",
+        "title": "常见错误",
+        "body": "物体运动方向一定与合外力方向相同。",
+        "placement": "front"
+      }
+    ],
+    "entities": [
+      {
+        "entityId": "scene.obj.kp.force-motion-relation",
+        "label": "力与运动状态变化的关系",
+        "category": "educational",
+        "sceneRole": "focal",
+        "conceptId": "kp.force-motion-relation",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.kp.force-motion-relation",
+        "interactionId": "task.1",
+        "assetId": "",
+        "assetSource": "procedural",
+        "assetType": "board",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          0,
+          0.22,
+          -5.35
+        ],
+        "scale": 1,
+        "visualPriority": 1,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": true
+      },
+      {
+        "entityId": "scene.obj.kp.net-force-fbd",
+        "label": "受力图与合外力的求法",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.net-force-fbd",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.kp.net-force-fbd",
+        "interactionId": "task.1",
+        "assetId": "model.alu-module",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          -6.15,
+          0.22,
+          -4.15
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.kp.newton-second-law",
+        "label": "牛顿第二定律：合外力与加速度",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.newton-second-law",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.kp.newton-second-law",
+        "interactionId": "task.1",
+        "assetId": "model.register-bank",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          -4.25,
+          0.22,
+          -4.15
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.kp.interaction-pairs",
+        "label": "相互作用力对与平衡力的区别",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.interaction-pairs",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.kp.interaction-pairs",
+        "interactionId": "task.3",
+        "assetId": "model.lab-monitor",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          -2.25,
+          0.22,
+          -4.15
+        ],
+        "scale": 1.35,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.kp.third-law",
+        "label": "牛顿第三定律：等大反向、异体同时",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.third-law",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.kp.third-law",
+        "interactionId": "task.3",
+        "assetId": "model.lab-pipe",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          2.25,
+          0.22,
+          -4.15
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.kp.system-modeling",
+        "label": "选择系统与内外力分析",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.system-modeling",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.kp.system-modeling",
+        "interactionId": "task.3",
+        "assetId": "model.alu-module",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "representation",
+        "supportedInteractions": [
+          "inspect"
+        ],
+        "position": [
+          4.25,
+          0.22,
+          -4.15
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-1.tool.1",
+        "label": "操作工具：力与运动状态变化的关系",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.force-motion-relation",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-1.tool.1",
+        "interactionId": "task.1",
+        "assetId": "model.lab-console",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "tool",
+        "supportedInteractions": [
+          "construct",
+          "submit"
+        ],
+        "position": [
+          1.9,
+          0.22,
+          -2.77
+        ],
+        "scale": 1,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-1.target.2",
+        "label": "目标对象：受力图与合外力的求法",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.net-force-fbd",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-1.target.2",
+        "interactionId": "task.1",
+        "assetId": "model.lab-container",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          3.8,
+          0.22,
+          0
+        ],
+        "scale": 1,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-1.obstacle.3",
+        "label": "干扰/障碍：牛顿第二定律：合外力与加速度",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.newton-second-law",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-1.obstacle.3",
+        "interactionId": "task.1",
+        "assetId": "model.lab-terminal",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "obstacle",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          1.9,
+          0.22,
+          2.77
+        ],
+        "scale": 1,
+        "visualPriority": 2,
+        "initialState": "active",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-1.evidence.4",
+        "label": "证据材料：力与运动状态变化的关系",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.force-motion-relation",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-1.evidence.4",
+        "interactionId": "task.1",
+        "assetId": "model.register-bank",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "evidence",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          6.15,
+          0.22,
+          -4.15
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-2.target.1",
+        "label": "目标对象：力与运动状态变化的关系",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.force-motion-relation",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-2.target.1",
+        "interactionId": "task.2",
+        "assetId": "image.checkmark",
+        "assetSource": "kit",
+        "assetType": "image",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -1.9,
+          0.22,
+          2.77
+        ],
+        "scale": 1,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-2.target.2",
+        "label": "目标对象：受力图与合外力的求法",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.net-force-fbd",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-2.target.2",
+        "interactionId": "task.2",
+        "assetId": "image.index-pages",
+        "assetSource": "kit",
+        "assetType": "image",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -3.8,
+          0.22,
+          0
+        ],
+        "scale": 1.8,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-2.evidence.3",
+        "label": "证据材料：牛顿第二定律：合外力与加速度",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.newton-second-law",
+        "objectiveId": "goal.1",
+        "gameObjectId": "obj.task-2.evidence.3",
+        "interactionId": "task.2",
+        "assetId": "image.retry",
+        "assetSource": "kit",
+        "assetType": "image",
+        "semanticRole": "evidence",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -6.35,
+          0.22,
+          -2.8
+        ],
+        "scale": 1,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "进入任务空间即可开始",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-3.target.1",
+        "label": "目标对象：相互作用力对与平衡力的区别",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.interaction-pairs",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.task-3.target.1",
+        "interactionId": "task.3",
+        "assetId": "image.spinning-jenny",
+        "assetSource": "kit",
+        "assetType": "image",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -1.9,
+          0.22,
+          -2.77
+        ],
+        "scale": 1,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-3.target.2",
+        "label": "目标对象：牛顿第三定律：等大反向、异体同时",
+        "category": "interactive",
+        "sceneRole": "primary",
+        "conceptId": "kp.third-law",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.task-3.target.2",
+        "interactionId": "task.3",
+        "assetId": "model.lab-console",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "target",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -5.55,
+          0.22,
+          -1.55
+        ],
+        "scale": 1,
+        "visualPriority": 2,
+        "initialState": "ready",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      },
+      {
+        "entityId": "scene.obj.task-3.evidence.3",
+        "label": "证据材料：选择系统与内外力分析",
+        "category": "educational",
+        "sceneRole": "support",
+        "conceptId": "kp.system-modeling",
+        "objectiveId": "goal.2",
+        "gameObjectId": "obj.task-3.evidence.3",
+        "interactionId": "task.3",
+        "assetId": "model.lab-monitor",
+        "assetSource": "kit",
+        "assetType": "model",
+        "semanticRole": "evidence",
+        "supportedInteractions": [
+          "inspect",
+          "select"
+        ],
+        "position": [
+          -6.35,
+          0.22,
+          1
+        ],
+        "scale": 1.35,
+        "visualPriority": 3,
+        "initialState": "visible",
+        "feedbackBinding": {
+          "taskId": "",
+          "feedbackRef": ""
+        },
+        "unlockCondition": "完成 level.1 后解锁",
+        "isFocal": false
+      }
+    ],
+    "ambientEntities": [
+      {
+        "id": "ambient.1",
+        "label": "实验中枢概念图",
+        "role": "landmark",
+        "assetId": "image.lab-hub-backdrop",
+        "category": "environment",
+        "position": [
+          -7.2,
+          0.12,
+          -5.08
+        ],
+        "semanticRole": "environment",
+        "visualPriority": 4,
+        "assetType": "image",
+        "scale": 1.8
+      },
+      {
+        "id": "ambient.2",
+        "label": "展示墙",
+        "role": "terrain",
+        "assetId": "model.lab-display",
+        "category": "environment",
+        "position": [
+          7,
+          0.12,
+          -4.9
+        ],
+        "semanticRole": "environment",
+        "visualPriority": 4,
+        "assetType": "model",
+        "scale": 1.35
+      }
+    ],
+    "layout": {
+      "grammar": "laboratory",
+      "coordinateSystem": "threejs-y-up",
+      "bounds": {
+        "x": [
+          -7.6,
+          7.6
+        ],
+        "z": [
+          -6.4,
+          6.4
+        ]
+      },
+      "focal": {
+        "position": [
+          0,
+          0.16,
+          -5.35
+        ],
+        "rotationY": 0,
+        "size": [
+          3,
+          2.8,
+          3
+        ]
+      },
+      "nodes": [
+        {
+          "entityId": "scene.obj.task-1.tool.1",
+          "position": [
+            1.9,
+            0.22,
+            -2.77
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-1.target.2",
+          "position": [
+            3.8,
+            0.22,
+            0
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-1.obstacle.3",
+          "position": [
+            1.9,
+            0.22,
+            2.77
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-2.target.1",
+          "position": [
+            -1.9,
+            0.22,
+            2.77
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-2.target.2",
+          "position": [
+            -3.8,
+            0.22,
+            0
+          ],
+          "category": "interactive"
+        },
+        {
+          "entityId": "scene.obj.task-3.target.1",
+          "position": [
+            -1.9,
+            0.22,
+            -2.77
+          ],
+          "category": "interactive"
+        }
+      ],
+      "route": {
+        "nodeIds": [
+          "scene.obj.task-1.tool.1",
+          "scene.obj.task-1.target.2",
+          "scene.obj.task-1.obstacle.3",
+          "scene.obj.task-2.target.1",
+          "scene.obj.task-2.target.2",
+          "scene.obj.task-3.target.1"
+        ],
+        "playerStart": [
+          0,
+          0,
+          5.4
+        ],
+        "width": 0.9,
+        "minNodeDistance": 3.36
+      },
+      "cameraFrame": {
+        "mode": "isometric-orthographic-2.5d",
+        "minX": -7.6,
+        "maxX": 7.6,
+        "minZ": -6.4,
+        "maxZ": 6.4,
+        "lookAt": [
+          0,
+          0.35,
+          -1.9
+        ],
+        "aspect": "16:9",
+        "portraitAspect": "9:16",
+        "note": "保留现有 CameraRig；此处只声明可见框与投影安全区。"
+      },
+      "uiSafeArea": {
+        "top": 0.16,
+        "bottom": 0.13,
+        "left": 0.07,
+        "right": 0.07
+      },
+      "projection": {
+        "focalCenterRatio": 0,
+        "focalClearance": 2.02,
+        "note": "投影可读性以 16:9 桌面与 9:16 竖屏的同一相机框检查；不修改 CameraRig。"
+      },
+      "checks": [
+        {
+          "code": "focal-inside-camera-frame",
+          "status": "pass",
+          "detail": "focal 0,0.16,-5.35 必须落在 2.5D 可见区域"
+        },
+        {
+          "code": "focal-visual-center",
+          "status": "pass",
+          "detail": "focal 横向偏移比例 0.00，需 <= 0.34"
+        },
+        {
+          "code": "focal-clearance",
+          "status": "pass",
+          "detail": "教学/交互对象与 focal 的最小间距 2.02，需 >= 0.55"
+        },
+        {
+          "code": "focal-occlusion",
+          "status": "pass",
+          "detail": "focal 前方中央通道无遮挡"
+        },
+        {
+          "code": "entity-bounds",
+          "status": "pass",
+          "detail": "全部实体在可见边界内"
+        },
+        {
+          "code": "entity-overlap",
+          "status": "pass",
+          "detail": "重要实体无投影重叠"
+        },
+        {
+          "code": "route-spacing",
+          "status": "pass",
+          "detail": "路线节点最小间距 3.36，需 >= 1.15"
+        },
+        {
+          "code": "route-clearance",
+          "status": "pass",
+          "detail": "路线节点必须留在中央可走区域，避开侧牌与 UI 安全区"
+        },
+        {
+          "code": "ui-safe-area",
+          "status": "pass",
+          "detail": "HUD 顶部 16%、底部 13%、左右 7% 不放置 focal 与主交互对象"
+        }
+      ]
+    }
+  },
+  "layout": {
+    "grammar": "laboratory",
+    "coordinateSystem": "threejs-y-up",
+    "bounds": {
+      "x": [
+        -7.6,
+        7.6
+      ],
+      "z": [
+        -6.4,
+        6.4
+      ]
+    },
+    "focal": {
+      "position": [
+        0,
+        0.16,
+        -5.35
+      ],
+      "rotationY": 0,
+      "size": [
+        3,
+        2.8,
+        3
+      ]
+    },
+    "nodes": [
+      {
+        "entityId": "scene.obj.task-1.tool.1",
+        "position": [
+          1.9,
+          0.22,
+          -2.77
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-1.target.2",
+        "position": [
+          3.8,
+          0.22,
+          0
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-1.obstacle.3",
+        "position": [
+          1.9,
+          0.22,
+          2.77
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-2.target.1",
+        "position": [
+          -1.9,
+          0.22,
+          2.77
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-2.target.2",
+        "position": [
+          -3.8,
+          0.22,
+          0
+        ],
+        "category": "interactive"
+      },
+      {
+        "entityId": "scene.obj.task-3.target.1",
+        "position": [
+          -1.9,
+          0.22,
+          -2.77
+        ],
+        "category": "interactive"
+      }
+    ],
+    "route": {
+      "nodeIds": [
+        "scene.obj.task-1.tool.1",
+        "scene.obj.task-1.target.2",
+        "scene.obj.task-1.obstacle.3",
+        "scene.obj.task-2.target.1",
+        "scene.obj.task-2.target.2",
+        "scene.obj.task-3.target.1"
+      ],
+      "playerStart": [
+        0,
+        0,
+        5.4
+      ],
+      "width": 0.9,
+      "minNodeDistance": 3.36
+    },
+    "cameraFrame": {
+      "mode": "isometric-orthographic-2.5d",
+      "minX": -7.6,
+      "maxX": 7.6,
+      "minZ": -6.4,
+      "maxZ": 6.4,
+      "lookAt": [
+        0,
+        0.35,
+        -1.9
+      ],
+      "aspect": "16:9",
+      "portraitAspect": "9:16",
+      "note": "保留现有 CameraRig；此处只声明可见框与投影安全区。"
+    },
+    "uiSafeArea": {
+      "top": 0.16,
+      "bottom": 0.13,
+      "left": 0.07,
+      "right": 0.07
+    },
+    "projection": {
+      "focalCenterRatio": 0,
+      "focalClearance": 2.02,
+      "note": "投影可读性以 16:9 桌面与 9:16 竖屏的同一相机框检查；不修改 CameraRig。"
+    },
+    "checks": [
+      {
+        "code": "focal-inside-camera-frame",
+        "status": "pass",
+        "detail": "focal 0,0.16,-5.35 必须落在 2.5D 可见区域"
+      },
+      {
+        "code": "focal-visual-center",
+        "status": "pass",
+        "detail": "focal 横向偏移比例 0.00，需 <= 0.34"
+      },
+      {
+        "code": "focal-clearance",
+        "status": "pass",
+        "detail": "教学/交互对象与 focal 的最小间距 2.02，需 >= 0.55"
+      },
+      {
+        "code": "focal-occlusion",
+        "status": "pass",
+        "detail": "focal 前方中央通道无遮挡"
+      },
+      {
+        "code": "entity-bounds",
+        "status": "pass",
+        "detail": "全部实体在可见边界内"
+      },
+      {
+        "code": "entity-overlap",
+        "status": "pass",
+        "detail": "重要实体无投影重叠"
+      },
+      {
+        "code": "route-spacing",
+        "status": "pass",
+        "detail": "路线节点最小间距 3.36，需 >= 1.15"
+      },
+      {
+        "code": "route-clearance",
+        "status": "pass",
+        "detail": "路线节点必须留在中央可走区域，避开侧牌与 UI 安全区"
+      },
+      {
+        "code": "ui-safe-area",
+        "status": "pass",
+        "detail": "HUD 顶部 16%、底部 13%、左右 7% 不放置 focal 与主交互对象"
+      }
+    ]
+  },
+  "blockout": {
+    "stage": "validated",
+    "unit": "meter",
+    "coordinateSystem": "threejs-y-up",
+    "focalBox": {
+      "width": 3,
+      "height": 2.8,
+      "depth": 3,
+      "position": [
+        0,
+        0.16,
+        -5.35
+      ],
+      "rotationY": 0
+    },
+    "entities": [
+      {
+        "entityId": "scene.obj.kp.net-force-fbd",
+        "category": "educational",
+        "center": [
+          -6.15,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.kp.newton-second-law",
+        "category": "educational",
+        "center": [
+          -4.25,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.kp.interaction-pairs",
+        "category": "educational",
+        "center": [
+          -2.25,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.kp.third-law",
+        "category": "educational",
+        "center": [
+          2.25,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.kp.system-modeling",
+        "category": "educational",
+        "center": [
+          4.25,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.task-1.tool.1",
+        "category": "interactive",
+        "center": [
+          1.9,
+          0.57,
+          -2.77
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-1.target.2",
+        "category": "interactive",
+        "center": [
+          3.8,
+          0.57,
+          0
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-1.obstacle.3",
+        "category": "interactive",
+        "center": [
+          1.9,
+          0.57,
+          2.77
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-1.evidence.4",
+        "category": "educational",
+        "center": [
+          6.15,
+          0.57,
+          -4.15
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.task-2.target.1",
+        "category": "interactive",
+        "center": [
+          -1.9,
+          0.57,
+          2.77
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-2.target.2",
+        "category": "interactive",
+        "center": [
+          -3.8,
+          0.57,
+          0
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-2.evidence.3",
+        "category": "educational",
+        "center": [
+          -6.35,
+          0.57,
+          -2.8
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      },
+      {
+        "entityId": "scene.obj.task-3.target.1",
+        "category": "interactive",
+        "center": [
+          -1.9,
+          0.57,
+          -2.77
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-3.target.2",
+        "category": "interactive",
+        "center": [
+          -5.55,
+          0.57,
+          -1.55
+        ],
+        "footprint": [
+          1.2,
+          1
+        ],
+        "height": 0.9,
+        "interactionRadius": 0.75,
+        "visualPriority": 2
+      },
+      {
+        "entityId": "scene.obj.task-3.evidence.3",
+        "category": "educational",
+        "center": [
+          -6.35,
+          0.57,
+          1
+        ],
+        "footprint": [
+          1.05,
+          0.8
+        ],
+        "height": 0.8,
+        "interactionRadius": 0,
+        "visualPriority": 3
+      }
+    ],
+    "route": {
+      "nodeIds": [
+        "scene.obj.task-1.tool.1",
+        "scene.obj.task-1.target.2",
+        "scene.obj.task-1.obstacle.3",
+        "scene.obj.task-2.target.1",
+        "scene.obj.task-2.target.2",
+        "scene.obj.task-3.target.1"
+      ],
+      "width": 0.9,
+      "clearance": 0.55,
+      "playerStart": [
+        0,
+        0,
+        5.4
+      ],
+      "minNodeDistance": 3.36
+    },
+    "camera": {
+      "mode": "isometric-orthographic-2.5d",
+      "minX": -7.6,
+      "maxX": 7.6,
+      "minZ": -6.4,
+      "maxZ": 6.4,
+      "lookAt": [
+        0,
+        0.35,
+        -1.9
+      ],
+      "aspect": "16:9",
+      "portraitAspect": "9:16",
+      "note": "保留现有 CameraRig；此处只声明可见框与投影安全区。"
+    },
+    "uiSafeArea": {
+      "top": 0.16,
+      "bottom": 0.13,
+      "left": 0.07,
+      "right": 0.07
+    },
+    "metrics": {
+      "focalCenterRatio": 0,
+      "focalClearance": 2.02,
+      "entityCount": 15
+    },
+    "checks": [
+      {
+        "code": "focal-inside-camera-frame",
+        "status": "pass",
+        "detail": "focal 0,0.16,-5.35 必须落在 2.5D 可见区域"
+      },
+      {
+        "code": "focal-visual-center",
+        "status": "pass",
+        "detail": "focal 横向偏移比例 0.00，需 <= 0.34"
+      },
+      {
+        "code": "focal-clearance",
+        "status": "pass",
+        "detail": "教学/交互对象与 focal 的最小间距 2.02"
+      },
+      {
+        "code": "focal-occlusion",
+        "status": "pass",
+        "detail": "focal 前方中央通道无遮挡"
+      },
+      {
+        "code": "entity-bounds",
+        "status": "pass",
+        "detail": "全部实体在可见边界内"
+      },
+      {
+        "code": "entity-overlap",
+        "status": "pass",
+        "detail": "重要实体无投影重叠"
+      },
+      {
+        "code": "route-spacing",
+        "status": "pass",
+        "detail": "路线节点最小间距 3.36，需 >= 1.15"
+      },
+      {
+        "code": "route-clearance",
+        "status": "pass",
+        "detail": "路线节点必须留在中央可走区域，避开侧牌与 UI 安全区"
+      },
+      {
+        "code": "ui-safe-area",
+        "status": "pass",
+        "detail": "HUD 顶部 16%、底部 13%、左右 7% 不放置 focal 与主交互对象"
+      }
+    ],
+    "assetAssembly": "allowed-after-blockout"
+  },
+  "taskBindings": [
+    {
+      "taskId": "task.1",
+      "levelId": "level.1",
+      "interactionType": "construction",
+      "mode": "simulation",
+      "focalObjectId": "obj.kp.force-motion-relation",
+      "primaryObjectIds": [
+        "obj.kp.force-motion-relation",
+        "obj.kp.net-force-fbd",
+        "obj.kp.newton-second-law",
+        "obj.task-1.tool.1",
+        "obj.task-1.target.2",
+        "obj.task-1.obstacle.3",
+        "obj.task-1.evidence.4"
+      ],
+      "feedbackObjectIds": [],
+      "sceneObjectIds": [
+        "scene.obj.kp.force-motion-relation",
+        "scene.obj.kp.net-force-fbd",
+        "scene.obj.kp.newton-second-law",
+        "scene.obj.task-1.tool.1",
+        "scene.obj.task-1.target.2",
+        "scene.obj.task-1.obstacle.3",
+        "scene.obj.task-1.evidence.4"
+      ],
+      "propIds": [
+        "prop.task",
+        "prop.error"
+      ],
+      "executionStatus": "planned",
+      "bindingStatus": "bound",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "parts",
+          "connections",
+          "tests"
+        ],
+        "properties": {
+          "parts": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            "minItems": 2,
+            "maxItems": 10
+          },
+          "connections": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "minItems": 1,
+            "maxItems": 12
+          },
+          "tests": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 8,
+              "maxLength": 300
+            },
+            "minItems": 2,
+            "maxItems": 5
+          }
+        }
+      },
+      "action": "construct",
+      "actions": [
+        "construct",
+        "submit"
+      ],
+      "submitAction": "submit",
+      "validationRef": "submit.payload",
+      "stateTransition": {
+        "initial": "ready",
+        "onSuccess": "completed",
+        "onFailure": "retry"
+      },
+      "feedbackRef": "feedback.task.1",
+      "evidenceFields": [
+        "parts",
+        "connections",
+        "tests"
+      ]
+    },
+    {
+      "taskId": "task.2",
+      "levelId": "level.1",
+      "interactionType": "classification",
+      "mode": "exploration",
+      "focalObjectId": "obj.kp.force-motion-relation",
+      "primaryObjectIds": [
+        "obj.task-2.target.1",
+        "obj.task-2.target.2",
+        "obj.task-2.evidence.3"
+      ],
+      "feedbackObjectIds": [],
+      "sceneObjectIds": [
+        "scene.obj.task-2.target.1",
+        "scene.obj.task-2.target.2",
+        "scene.obj.task-2.evidence.3"
+      ],
+      "propIds": [],
+      "executionStatus": "planned",
+      "bindingStatus": "bound",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "labels",
+          "summary"
+        ],
+        "properties": {
+          "labels": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 8,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "itemId",
+                "label",
+                "reason"
+              ],
+              "properties": {
+                "itemId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 8,
+                  "maxLength": 300
+                }
+              }
+            }
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 400
+          }
+        }
+      },
+      "action": "classify",
+      "actions": [
+        "classify",
+        "multi-select"
+      ],
+      "submitAction": "submit",
+      "validationRef": "classify.labels",
+      "stateTransition": {
+        "initial": "ready",
+        "onSuccess": "completed",
+        "onFailure": "retry"
+      },
+      "feedbackRef": "feedback.task.2",
+      "evidenceFields": [
+        "labels",
+        "summary"
+      ]
+    },
+    {
+      "taskId": "task.3",
+      "levelId": "level.2",
+      "interactionType": "matching",
+      "mode": "exploration",
+      "focalObjectId": "obj.kp.force-motion-relation",
+      "primaryObjectIds": [
+        "obj.kp.interaction-pairs",
+        "obj.kp.third-law",
+        "obj.kp.system-modeling",
+        "obj.task-3.target.1",
+        "obj.task-3.target.2",
+        "obj.task-3.evidence.3"
+      ],
+      "feedbackObjectIds": [],
+      "sceneObjectIds": [
+        "scene.obj.kp.interaction-pairs",
+        "scene.obj.kp.third-law",
+        "scene.obj.kp.system-modeling",
+        "scene.obj.task-3.target.1",
+        "scene.obj.task-3.target.2",
+        "scene.obj.task-3.evidence.3"
+      ],
+      "propIds": [],
+      "executionStatus": "planned",
+      "bindingStatus": "bound",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "pairs",
+          "rationale"
+        ],
+        "properties": {
+          "pairs": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 8,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "leftId",
+                "rightId"
+              ],
+              "properties": {
+                "leftId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                },
+                "rightId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                }
+              }
+            }
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 400
+          }
+        }
+      },
+      "action": "compare",
+      "actions": [
+        "compare",
+        "select"
+      ],
+      "submitAction": "submit",
+      "validationRef": "submit.payload",
+      "stateTransition": {
+        "initial": "ready",
+        "onSuccess": "completed",
+        "onFailure": "retry"
+      },
+      "feedbackRef": "feedback.task.3",
+      "evidenceFields": [
+        "pairs",
+        "rationale"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "model.alu-module",
+      "assetType": "model",
+      "semanticRole": "prop",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "",
+      "label": "算术逻辑单元模组",
+      "purpose": "CPU 运算工位。学生核对 ADD 或 SUB 操作，从寄存器组接收操作数并验证运算输出。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.register-bank",
+      "assetType": "model",
+      "semanticRole": "prop",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "",
+      "label": "四槽寄存器组",
+      "purpose": "CPU 译码读数工位。学生根据指令识别两个源寄存器，依次读数，将读取记录送往运算单元。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.lab-monitor",
+      "assetType": "model",
+      "semanticRole": "evidence",
+      "compatibleGrammar": [
+        "laboratory"
+      ],
+      "compatibleBiome": [
+        "industrial",
+        "abstract",
+        "interior"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "observe",
+        "compare"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1.35,
+      "kit": "kit.laboratory",
+      "label": "监测屏",
+      "purpose": "横向监测屏，用于展示矩阵、秩与状态读数。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.lab-pipe",
+      "assetType": "model",
+      "semanticRole": "prop",
+      "compatibleGrammar": [
+        "laboratory"
+      ],
+      "compatibleBiome": [
+        "industrial",
+        "abstract",
+        "interior"
+      ],
+      "supportedInteractions": [
+        "inspect"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "kit.laboratory",
+      "label": "实验管线",
+      "purpose": "暴露在空间中的管线结构，用于营造实验室与工坊感。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.lab-console",
+      "assetType": "model",
+      "semanticRole": "tool",
+      "compatibleGrammar": [
+        "laboratory"
+      ],
+      "compatibleBiome": [
+        "industrial",
+        "abstract",
+        "interior"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "set-parameter",
+        "run",
+        "adjust"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "kit.laboratory",
+      "label": "实验控制台",
+      "purpose": "带屏幕与操作面的实验控制台，可承载参数输入与结果回执。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.lab-container",
+      "assetType": "model",
+      "semanticRole": "target",
+      "compatibleGrammar": [
+        "laboratory"
+      ],
+      "compatibleBiome": [
+        "industrial",
+        "abstract",
+        "interior"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "measure",
+        "experiment",
+        "compare"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "kit.laboratory",
+      "label": "实验容器",
+      "purpose": "规整的实验容器与储物箱，用于样本收纳。",
+      "kind": "model"
+    },
+    {
+      "assetId": "model.lab-terminal",
+      "assetType": "model",
+      "semanticRole": "tool",
+      "compatibleGrammar": [
+        "laboratory"
+      ],
+      "compatibleBiome": [
+        "industrial",
+        "abstract",
+        "interior"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "set-parameter",
+        "run",
+        "adjust"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1,
+      "kit": "kit.laboratory",
+      "label": "实验终端",
+      "purpose": "独立的实验终端机，适合作为单点取证或验证设备。",
+      "kind": "model"
+    },
+    {
+      "assetId": "image.checkmark",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "observe",
+        "inspect"
+      ],
+      "visualStyle": "concept backdrop",
+      "scale": 1,
+      "kit": "",
+      "label": "完成勾选图标",
+      "purpose": "标记学习证据已收集或任务已完成。适合与简短的证据说明并排。",
+      "kind": "image"
+    },
+    {
+      "assetId": "image.index-pages",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "observe",
+        "inspect"
+      ],
+      "visualStyle": "concept backdrop",
+      "scale": 1.8,
+      "kit": "",
+      "label": "索引页工作台插画",
+      "purpose": "表现分层索引页的空间关系，用作数据库关卡的封面或背景。真实键值和路径由关卡实时绘制。",
+      "kind": "image"
+    },
+    {
+      "assetId": "image.retry",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "observe",
+        "inspect"
+      ],
+      "visualStyle": "concept backdrop",
+      "scale": 1,
+      "kit": "",
+      "label": "待修正叉号图标",
+      "purpose": "标记当前选择需要检查。与下一步修正提示并排。",
+      "kind": "image"
+    },
+    {
+      "assetId": "image.spinning-jenny",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "*"
+      ],
+      "compatibleBiome": [],
+      "supportedInteractions": [
+        "observe",
+        "inspect"
+      ],
+      "visualStyle": "concept backdrop",
+      "scale": 1,
+      "kit": "",
+      "label": "1836 年珍妮纺纱机版画",
+      "purpose": "工业革命观察卡，可请学生从图中找出多锭纺纱的线索。版画表现珍妮纺纱机的改进机型。",
+      "kind": "image"
+    },
+    {
+      "assetId": "image.lab-hub-backdrop",
+      "assetType": "image",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "laboratory"
+      ],
+      "compatibleBiome": [
+        "industrial",
+        "abstract",
+        "interior"
+      ],
+      "supportedInteractions": [
+        "observe",
+        "inspect",
+        "compare"
+      ],
+      "visualStyle": "concept",
+      "scale": 1.8,
+      "kit": "kit.laboratory",
+      "label": "实验中枢概念图",
+      "purpose": "实验室场景的整体基调参考：控制台、监测屏、青色灯光。",
+      "kind": "image"
+    },
+    {
+      "assetId": "model.lab-display",
+      "assetType": "model",
+      "semanticRole": "environment",
+      "compatibleGrammar": [
+        "laboratory"
+      ],
+      "compatibleBiome": [
+        "industrial",
+        "abstract",
+        "interior"
+      ],
+      "supportedInteractions": [
+        "inspect",
+        "observe",
+        "compare"
+      ],
+      "visualStyle": "stylized low-poly",
+      "scale": 1.35,
+      "kit": "kit.laboratory",
+      "label": "展示墙",
+      "purpose": "成排的展示墙，用于并排对照样本或证据。",
+      "kind": "model"
+    }
+  ],
+  "quality": {
+    "ok": true,
+    "status": "review",
+    "errors": [],
+    "warnings": [
+      {
+        "code": "all-nonplayable",
+        "message": "当前所有任务仍为 planned/unsupported；场景可展示但不可冒充可玩",
+        "detail": ""
+      }
+    ],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "learning-design-ref",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "game-design-ref",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "grammar",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "focal-renderer",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "focal-data",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "focal-binding",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "entity-coverage",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "entity-refs",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "task-bindings",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "composition",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "props",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "assets",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "kit",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "layout",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "blockout",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "no-renderer-leak",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "no-game-internals",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "execution-honesty",
+        "status": "pass",
+        "detail": ""
+      }
+    ],
+    "stats": {
+      "entities": 16,
+      "educational": 9,
+      "interactive": 7,
+      "feedback": 0,
+      "environment": 0,
+      "decoration": 0,
+      "props": 3,
+      "assets": 13
+    }
+  },
+  "provenance": {
+    "generator": "scene-design-compiler",
+    "generationMode": "llm",
+    "model": "deepseek-v4.1-flash",
+    "generatedAt": "2026-12-05T18:43:28.737Z",
+    "blockoutBeforeAssets": true,
+    "note": "先校验 blockout，再按 Grammar 兼容性装配 Kit；缺资产时保留程序化几何体。"
+  },
+  "compatibility": {
+    "renderer": "game-vite/KnowledgeGame",
+    "gameSpecCompiler": "lib/game-spec.js",
+    "cameraRig": "unchanged",
+    "interactionEngine": "unchanged"
+  }
+}

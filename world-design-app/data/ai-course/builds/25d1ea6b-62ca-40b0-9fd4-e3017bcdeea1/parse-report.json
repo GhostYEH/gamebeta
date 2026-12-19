@@ -1,0 +1,52 @@
+{
+  "courseId": "course.topic-25d1ea6b-62ca-40b0-9fd4-e3017bcdeea1",
+  "courseName": "单摆周期实验：如何改变摆长并控制其他变量？",
+  "chapters": 1,
+  "topics": 3,
+  "objectives": 2,
+  "structureReady": true,
+  "usableForWorldGeneration": true,
+  "missingInformation": [
+    {
+      "field": "prerequisites",
+      "reason": "资料中未出现先修/预备知识条目，无法确定课程内先修关系。"
+    },
+    {
+      "field": "difficulty",
+      "reason": "资料未显式标注难度等级，难度为缺失项。"
+    },
+    {
+      "field": "assessmentRequirements",
+      "reason": "资料中未出现练习/考核/评价要求条目。"
+    }
+  ],
+  "warnings": [
+    "模型不可用，使用本地单摆课程。"
+  ],
+  "deterministic": true,
+  "llmUsed": false,
+  "llmStatus": "unavailable",
+  "llm": {
+    "provider": "gateway",
+    "httpStatus": null,
+    "errorCode": "invalid_topic_content"
+  },
+  "teaching": {
+    "source": "material",
+    "usage": null
+  },
+  "validation": {
+    "courseSpecOk": true,
+    "courseSpecErrors": [],
+    "planSchemaOk": true,
+    "planSchemaErrors": [],
+    "designPlanOk": true,
+    "designPlanErrors": []
+  },
+  "audit": {
+    "status": "review",
+    "errors": 0,
+    "warnings": 1,
+    "checks": 21
+  }
+}

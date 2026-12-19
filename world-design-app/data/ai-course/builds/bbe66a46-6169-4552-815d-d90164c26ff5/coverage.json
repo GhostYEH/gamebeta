@@ -1,0 +1,52 @@
+{
+  "total": 3,
+  "bound": 3,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t1",
+      "title": "单摆周期公式中摆长的位置",
+      "kind": "parameter",
+      "status": "bound",
+      "slotId": "slot.lab.a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.1",
+      "regionId": "island.science",
+      "interactableId": "int.facility.10.physics-bench"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t2",
+      "title": "摆长影响周期的实验探究方法",
+      "kind": "procedure",
+      "status": "bound",
+      "slotId": "slot.lab.b",
+      "activityId": "act.discovery.1",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-b",
+      "evidenceId": "ev.discovery.1",
+      "chapterId": "chap.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.1",
+      "regionId": "island.knowledge",
+      "interactableId": "int.facility.35.knowledge-tree"
+    },
+    {
+      "knowledgePointId": "kp.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.t3",
+      "title": "摆长与周期关系的适用条件",
+      "kind": "relation",
+      "status": "bound",
+      "slotId": "slot.lab.a",
+      "activityId": "act.lab.slot-a",
+      "objectiveId": "goal.1",
+      "assessmentId": "assess.goal-1.slot-a",
+      "evidenceId": "ev.generated.practice",
+      "chapterId": "chap.course-topic-bbe66a46-6169-4552-815d-d90164c26ff5.1",
+      "regionId": "island.science",
+      "interactableId": "int.facility.10.physics-bench"
+    }
+  ]
+}

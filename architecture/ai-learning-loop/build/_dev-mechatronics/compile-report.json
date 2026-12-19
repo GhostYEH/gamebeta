@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "worldId": "world.engineering.mechatronics",
+  "courseId": "course.engineering.mechatronics",
+  "chapterId": "chap.eng.mech.assembly",
+  "revision": 0,
+  "schemaVersion": "world-spec/1.0",
+  "mode": "generic",
+  "specHash": "17d967751de3bf69c6539c4492eb3875fafb25619012c4861a4d5344a046804e",
+  "addedFields": [
+    "revision",
+    "chapters",
+    "expansion",
+    "compatibility",
+    "dialogues"
+  ],
+  "counts": {
+    "regions": 7,
+    "buildings": 4,
+    "interiors": 2,
+    "npcs": 5,
+    "quests": 2,
+    "activities": 11,
+    "interactables": 7,
+    "portals": 4,
+    "assetReferences": 35,
+    "manifestAssets": 35
+  },
+  "unreferencedAssets": 0,
+  "warnings": [],
+  "errors": []
+}

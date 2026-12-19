@@ -1,0 +1,84 @@
+{
+  "templateId": "tpl.nexus",
+  "worldId": "world.template.nexus",
+  "chapterId": "chap.nexus.base",
+  "courseId": "course.nexus",
+  "knowledgeSource": "world-design-app/data/learning-design-tests/newton-laws/design.json",
+  "slots": [
+    {
+      "slotKey": "slot-a",
+      "slotId": "slot.nexus.a",
+      "regionId": "region.nexus.terminal-hall",
+      "interactableId": "int.nexus.slot.slot-a",
+      "activityId": "act.nexus.slot-a",
+      "objectiveId": "obj.act.nexus.slot-a",
+      "assessmentId": "assess.obj-act-nexus-slot-a",
+      "evidenceId": "ev.obj-act-nexus-slot-a",
+      "knowledgePointIds": [
+        "kp.force-motion-relation"
+      ],
+      "sourceKpIds": [
+        "kp.force-motion-relation"
+      ]
+    },
+    {
+      "slotKey": "slot-b",
+      "slotId": "slot.nexus.b",
+      "regionId": "region.nexus.server-bay",
+      "interactableId": "int.nexus.slot.slot-b",
+      "activityId": "act.nexus.slot-b",
+      "objectiveId": "obj.act.nexus.slot-b",
+      "assessmentId": "assess.obj-act-nexus-slot-b",
+      "evidenceId": "ev.obj-act-nexus-slot-b",
+      "knowledgePointIds": [
+        "kp.net-force-fbd"
+      ],
+      "sourceKpIds": [
+        "kp.net-force-fbd"
+      ]
+    },
+    {
+      "slotKey": "slot-c",
+      "slotId": "slot.nexus.c",
+      "regionId": "region.nexus.data-fall",
+      "interactableId": "int.nexus.slot.slot-c",
+      "activityId": "act.nexus.slot-c",
+      "objectiveId": "obj.act.nexus.slot-c",
+      "assessmentId": "assess.obj-act-nexus-slot-c",
+      "evidenceId": "ev.obj-act-nexus-slot-c",
+      "knowledgePointIds": [
+        "kp.newton-second-law"
+      ],
+      "sourceKpIds": [
+        "kp.newton-second-law"
+      ]
+    },
+    {
+      "slotKey": "slot-climax",
+      "slotId": "slot.nexus.climax",
+      "regionId": "region.nexus.root-core",
+      "interactableId": "int.nexus.slot.slot-climax",
+      "activityId": "act.nexus.slot-climax",
+      "objectiveId": "obj.act.nexus.slot-climax",
+      "assessmentId": "assess.obj-act-nexus-slot-climax",
+      "evidenceId": "ev.obj-act-nexus-slot-climax",
+      "knowledgePointIds": [
+        "kp.interaction-pairs",
+        "kp.third-law",
+        "kp.system-modeling"
+      ],
+      "sourceKpIds": [
+        "kp.interaction-pairs",
+        "kp.third-law",
+        "kp.system-modeling"
+      ]
+    }
+  ],
+  "counts": {
+    "bindings": 4,
+    "mappings": 4,
+    "assessments": 4,
+    "coverage": 6,
+    "objectivesGenerated": 6
+  }
+}

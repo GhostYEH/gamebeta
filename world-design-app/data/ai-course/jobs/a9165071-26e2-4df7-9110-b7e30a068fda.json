@@ -1,0 +1,61 @@
+{
+  "id": "a9165071-26e2-4df7-9110-b7e30a068fda",
+  "status": "failed",
+  "stage": "course-parse",
+  "progress": {
+    "done": 0,
+    "total": 7
+  },
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "running",
+      "ms": 0
+    },
+    {
+      "name": "world-compose",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "schema-validation",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "quality-control",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "publish",
+      "status": "pending",
+      "ms": 0
+    },
+    {
+      "name": "token-summary",
+      "status": "pending",
+      "ms": 0
+    }
+  ],
+  "result": null,
+  "error": {
+    "code": "server_restarted",
+    "message": "服务重启时任务尚未完成，子进程已丢失；可保留 outDir 排查，或重新发起生成。"
+  },
+  "failedStage": null,
+  "createdAt": "2026-12-06T09:48:56.560Z",
+  "updatedAt": "2026-12-06T09:48:56.619Z",
+  "mode": "ai",
+  "kind": "generate",
+  "outDir": "G:\\组件测试\\world-design-app\\data\\ai-course\\builds\\a9165071-26e2-4df7-9110-b7e30a068fda",
+  "uploadPath": "G:\\组件测试\\world-design-app\\data\\ai-course\\uploads\\a9165071-26e2-4df7-9110-b7e30a068fda\\topic.txt",
+  "worldId": null,
+  "courseName": "历史史料辨析：怎样把亲历日记、回忆录和官方档案交叉核对？",
+  "godotUrl": null
+}

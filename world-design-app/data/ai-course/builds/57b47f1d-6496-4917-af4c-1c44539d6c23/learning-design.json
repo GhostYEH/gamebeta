@@ -1,0 +1,406 @@
+{
+  "designVersion": "1.0",
+  "contract": "learning-design",
+  "designId": "ld-3bf103b631de",
+  "basicInformation": {
+    "subject": "综合",
+    "subjectArea": "other",
+    "topic": "云为什么会变成雨？",
+    "targetAudience": "终身学习者",
+    "audienceCode": "lifelong",
+    "difficulty": 3,
+    "estimatedDuration": 20,
+    "learningScope": {
+      "includes": [
+        "空气上升减少自身承压",
+        "降温使水汽达到饱和并凝结",
+        "云滴长大后才能落为雨"
+      ],
+      "excludes": []
+    },
+    "language": "zh-CN"
+  },
+  "prerequisiteGaps": [],
+  "learningObjectives": [
+    {
+      "objectiveId": "goal.1",
+      "description": "结合「空气上升减少自身承压」、「降温使水汽达到饱和并凝结」、「云滴长大后才能落为雨」，说明判断依据。学生能用2—3句话串起“空气上升→降温饱和凝结成云滴→云滴变大到上升气流托不住并落到地面”这条因果链，举一个下雨的例子，并说明“有云但未下雨”为何不适用，从而完成“我的讲解”。",
+      "cognitiveLevel": "understand",
+      "expectedEvidence": "提交我的讲解，写出与「云滴长大后才能落为雨」有关的依据。两至三句话能串起起始、中间和最后结果。、所举下雨例子能对应材料中的条件变化。、所举有云不下雨情形说明缺少哪一环。",
+      "difficulty": 3,
+      "prerequisites": [],
+      "knowledgePointIds": [
+        "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+        "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+        "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3"
+      ],
+      "transfer": "你是雪山观测站的来访探索者。气象员问你：一团湿空气被地面热力抬升，空气升高时体积膨胀变冷；水汽达到饱和后凝结成云滴；云滴会彼此碰并变大。请用2—3句话讲清云为何能变成雨，并举一个下雨的例子，再说一种有云却不下雨的情形。",
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ]
+    }
+  ],
+  "knowledgeStructure": [
+    {
+      "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+      "title": "空气上升减少自身承压",
+      "explanation": "同一团空气上升时，上方空气变少，压强减小，体积膨胀。它对外做功，温度降低，这是云和雨形成的第一步。可以理解为：气团把空间撑大时消耗了自身热量。",
+      "keyConcepts": [
+        "空气上升减少自身承压",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+          "type": "part-of",
+          "description": "降温使水汽达到饱和并凝结 与 空气上升减少自身承压 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "你看这团湿空气往山上走，上方的空气越少，它受到的压强就越小，于是自己撑大。撑大要对外做功，消耗自身热量，所以温度降低。反过来想，要是气团原地不动，压强和体积不变，温度会怎样变？"
+        },
+        {
+          "kind": "boundary",
+          "text": "只重复术语，不能判断新例子是否符合条件。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "在我的讲解中说明「空气上升减少自身承压」与结论的关系。用自己的话解释核心关系，举一个例子和一个不适用的情形。",
+      "sourceRefs": [
+        "同一团空气上升时，上方空气变少，压强减小，体积膨胀。它对外做功，温度降低，这是云和雨形成的第一步。可以理解为：气团把空间撑大时消耗了自身热量。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+      "title": "降温使水汽达到饱和并凝结",
+      "explanation": "空气降温后能容纳的水汽减少。当相对湿度达到100%，多余水汽在凝结核上凝结成微小水滴或冰晶，聚集起来就是云。关键不是空气里水汽总量多，而是降温到饱和。",
+      "keyConcepts": [
+        "降温使水汽达到饱和并凝结",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [
+        {
+          "targetId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3",
+          "type": "part-of",
+          "description": "云滴长大后才能落为雨 与 降温使水汽达到饱和并凝结 同属本课程学习链"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "降温后空气装水汽的能力下降，当相对湿度达到百分之百时，多余水汽就在凝结核上凝成小水滴，聚成云。关键不在水汽总量多，而在降到饱和。按你猜，只让水汽更多却不降温，云一定能形成吗？"
+        },
+        {
+          "kind": "boundary",
+          "text": "只重复术语，不能判断新例子是否符合条件。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "在我的讲解中说明「降温使水汽达到饱和并凝结」与结论的关系。用自己的话解释核心关系，举一个例子和一个不适用的情形。",
+      "sourceRefs": [
+        "空气降温后能容纳的水汽减少。当相对湿度达到100%，多余水汽在凝结核上凝结成微小水滴或冰晶，聚集起来就是云。关键不是空气里水汽总量多，而是降温到饱和。"
+      ]
+    },
+    {
+      "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3",
+      "title": "云滴长大后才能落为雨",
+      "explanation": "云滴由不断碰撞合并或冰晶增长变大，增至约微米级百倍以上，上升气流托不住时下降，穿过云底未蒸发完才成雨。雾或高云常见的是降落但未达地面的情形，故有云不等于有雨。",
+      "keyConcepts": [
+        "云滴长大后才能落为雨",
+        "第1章 主题讲解与应用"
+      ],
+      "formulas": [],
+      "rules": [],
+      "prerequisites": [],
+      "relationships": [],
+      "examples": [
+        {
+          "kind": "worked",
+          "text": "云滴要不断碰撞合并或冰晶增长，大到上升气流托不住，降下穿过云底时还没蒸发完，才落到地面。雾和很高的云常见的是下落途中就没了。所以有云不等于有雨。那同一团云，上升气流一直很强会怎样？"
+        },
+        {
+          "kind": "boundary",
+          "text": "学生常以为“云里水多就会下雨”，忽略云滴必须先长大，并且上升气流托不住、云滴穿过云底时未蒸发完，才会落到地面。"
+        }
+      ],
+      "type": "structure",
+      "difficulty": 3,
+      "masteryEvidence": "在我的讲解中说明「云滴长大后才能落为雨」与结论的关系。用自己的话解释核心关系，举一个例子和一个不适用的情形。",
+      "sourceRefs": [
+        "云滴由不断碰撞合并或冰晶增长变大，增至约微米级百倍以上，上升气流托不住时下降，穿过云底未蒸发完才成雨。雾或高云常见的是降落但未达地面的情形，故有云不等于有雨。"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconceptionId": "goal.1.m1",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3",
+      "description": "在判断「云滴长大后才能落为雨」时，学生常以为“云里水多就会下雨”，忽略云滴必须先长大，并且上升气流托不住、云滴穿过云底时未蒸发完，才会落到地面。",
+      "cause": "处理「云滴长大后才能落为雨」时没有核对关键条件与例子间的关系。",
+      "correction": "回看「云滴长大后才能落为雨」。不直接给答案，用对比情境追问：同一团云，如果上升气流一直很强会怎样？如果云滴始终很小会怎样？再让学生把“是否有云滴长大”和“上升气流是否托得住”分别删去一项，推演结果如何变化，从而自己补出缺失的条件。",
+      "symptom": "学生常以为“云里水多就会下雨”，忽略云滴必须先长大，并且上升气流托不住、云滴穿过云底时未蒸发完，才会落到地面。",
+      "probe": "一团云里水汽很多，但云滴始终很小；云下的空气又很干燥，云滴还没落到地面就蒸发了。会出现什么结果？"
+    },
+    {
+      "misconceptionId": "goal.1.m2",
+      "objectiveId": "goal.1",
+      "relatedKnowledgePoint": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3",
+      "description": "遇到新情境直接照搬「云滴长大后才能落为雨」的示例，遗漏我的讲解中的依据。",
+      "cause": "记住了「云滴长大后才能落为雨」的示例结论，未能分辨结论依赖的条件。",
+      "correction": "重新比较题目与示例。先定一团空气的起点，再按顺序说清它身上每一步发生的变化。",
+      "symptom": "只能复述「云滴长大后才能落为雨」的示例，无法独立说明理由。",
+      "probe": "新情境与「云滴长大后才能落为雨」的例子有什么差别？"
+    }
+  ],
+  "teachingContent": {
+    "conceptExplanations": [
+      {
+        "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+        "text": "同一团空气上升时，上方空气变少，压强减小，体积膨胀。它对外做功，温度降低，这是云和雨形成的第一步。可以理解为：气团把空间撑大时消耗了自身热量。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+        "text": "空气降温后能容纳的水汽减少。当相对湿度达到100%，多余水汽在凝结核上凝结成微小水滴或冰晶，聚集起来就是云。关键不是空气里水汽总量多，而是降温到饱和。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3",
+        "text": "云滴由不断碰撞合并或冰晶增长变大，增至约微米级百倍以上，上升气流托不住时下降，穿过云底未蒸发完才成雨。雾或高云常见的是降落但未达地面的情形，故有云不等于有雨。"
+      }
+    ],
+    "formulasAndRules": [],
+    "workedExamples": [
+      {
+        "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+        "example": "你看这团湿空气往山上走，上方的空气越少，它受到的压强就越小，于是自己撑大。撑大要对外做功，消耗自身热量，所以温度降低。反过来想，要是气团原地不动，压强和体积不变，温度会怎样变？",
+        "boundaryCase": "只重复术语，不能判断新例子是否符合条件。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+        "example": "降温后空气装水汽的能力下降，当相对湿度达到百分之百时，多余水汽就在凝结核上凝成小水滴，聚成云。关键不在水汽总量多，而在降到饱和。按你猜，只让水汽更多却不降温，云一定能形成吗？",
+        "boundaryCase": "只重复术语，不能判断新例子是否符合条件。"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3",
+        "example": "云滴要不断碰撞合并或冰晶增长，大到上升气流托不住，降下穿过云底时还没蒸发完，才落到地面。雾和很高的云常见的是下落途中就没了。所以有云不等于有雨。那同一团云，上升气流一直很强会怎样？",
+        "boundaryCase": "学生常以为“云里水多就会下雨”，忽略云滴必须先长大，并且上升气流托不住、云滴穿过云底时未蒸发完，才会落到地面。"
+      }
+    ],
+    "connections": [
+      {
+        "fromKnowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+        "toKnowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+        "type": "part-of",
+        "description": "降温使水汽达到饱和并凝结 与 空气上升减少自身承压 同属本课程学习链"
+      },
+      {
+        "fromKnowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+        "toKnowledgePointId": "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3",
+        "type": "part-of",
+        "description": "云滴长大后才能落为雨 与 降温使水汽达到饱和并凝结 同属本课程学习链"
+      }
+    ],
+    "keyTips": [
+      {
+        "objectiveId": "goal.1",
+        "text": "先定一团空气的起点，再按顺序说清它身上每一步发生的变化。"
+      },
+      {
+        "objectiveId": "goal.1",
+        "text": "不直接给答案，用对比情境追问：同一团云，如果上升气流一直很强会怎样？如果云滴始终很小会怎样？再让学生把“是否有云滴长大”和“上升气流是否托得住”分别删去一项，推演结果如何变化，从而自己补出缺失的条件。"
+      }
+    ]
+  },
+  "assessmentDesign": [
+    {
+      "assessmentId": "ab.goal.1",
+      "objectiveId": "goal.1",
+      "assessmentType": "teach-back",
+      "expectedResult": "提交我的讲解，写出与「云滴长大后才能落为雨」有关的依据。两至三句话能串起起始、中间和最后结果。、所举下雨例子能对应材料中的条件变化。、所举有云不下雨情形说明缺少哪一环。",
+      "evaluationCriteria": [
+        {
+          "level": "meets",
+          "criterion": "能够独立提交我的讲解，并做到两至三句话能串起起始、中间和最后结果。、所举下雨例子能对应材料中的条件变化。、所举有云不下雨情形说明缺少哪一环。"
+        },
+        {
+          "level": "approaching",
+          "criterion": "已完成初稿，仍需核对以下要求：所举有云不下雨情形说明缺少哪一环。"
+        },
+        {
+          "level": "needs-support",
+          "criterion": "尚未说明「云滴长大后才能落为雨」的依据，需要借助例题再尝试。"
+        }
+      ],
+      "knowledgePointIds": [
+        "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t1",
+        "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t2",
+        "kp.course-topic-57b47f1d-6496-4917-af4c-1c44539d6c23.t3"
+      ],
+      "misconceptionIds": [
+        "goal.1.m1",
+        "goal.1.m2"
+      ],
+      "transfer": "你是雪山观测站的来访探索者。气象员问你：一团湿空气被地面热力抬升，空气升高时体积膨胀变冷；水汽达到饱和后凝结成云滴；云滴会彼此碰并变大。请用2—3句话讲清云为何能变成雨，并举一个下雨的例子，再说一种有云却不下雨的情形。"
+    }
+  ],
+  "quality": {
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "id": "identity",
+        "status": "pass",
+        "detail": "designId=ld-3bf103b631de"
+      },
+      {
+        "id": "ids.unique",
+        "status": "pass",
+        "detail": "3 个知识点、1 个目标"
+      },
+      {
+        "id": "refs.integrity",
+        "status": "pass",
+        "detail": "引用完整"
+      },
+      {
+        "id": "prerequisites.dag",
+        "status": "pass",
+        "detail": "先修关系无环且顺序合理"
+      },
+      {
+        "id": "objectives.prerequisites",
+        "status": "pass",
+        "detail": "目标先修顺序合理"
+      },
+      {
+        "id": "objectives.verifiable",
+        "status": "pass",
+        "detail": "1 个目标均含可观察动作与证据要求"
+      },
+      {
+        "id": "knowledge.fields",
+        "status": "pass",
+        "detail": "关键概念与掌握证据已检查"
+      },
+      {
+        "id": "knowledge.connected",
+        "status": "pass",
+        "detail": "3 个节点、2 条边、1 个连通分量"
+      },
+      {
+        "id": "knowledge.duplicates",
+        "status": "pass",
+        "detail": "重复对：0"
+      },
+      {
+        "id": "knowledge.count",
+        "status": "pass",
+        "detail": "3 个知识点，平均 6.7 分钟/个"
+      },
+      {
+        "id": "knowledge.depth-fit",
+        "status": "pass",
+        "detail": "平均 3 / 最高 3，上限 5"
+      },
+      {
+        "id": "misconceptions.quality",
+        "status": "pass",
+        "detail": "2 条误解"
+      },
+      {
+        "id": "assessment.aligned",
+        "status": "pass",
+        "detail": "1 个考核与 1 个目标一一对应"
+      },
+      {
+        "id": "teaching.complete",
+        "status": "pass",
+        "detail": "3 条概念解释、3 组示例、2 条联系"
+      },
+      {
+        "id": "subject.consistency",
+        "status": "pass",
+        "detail": "本学科方法命中 0 个知识点；最强外部学科 null 主题词命中 0 个"
+      },
+      {
+        "id": "formulas.fit",
+        "status": "pass",
+        "detail": "0 条公式通过结构检查"
+      },
+      {
+        "id": "source.grounding",
+        "status": "pass",
+        "detail": "3/3 个知识点可追溯到原文"
+      },
+      {
+        "id": "scope.present",
+        "status": "pass",
+        "detail": "包含 3 项，排除 0 项"
+      },
+      {
+        "id": "prerequisite.gaps",
+        "status": "pass",
+        "detail": "未发现外部先修缺口"
+      },
+      {
+        "id": "audience.fit",
+        "status": "pass",
+        "detail": "终身学习者 / 20 分钟"
+      },
+      {
+        "id": "compatibility.plan-v2",
+        "status": "pass",
+        "detail": "3 个知识点、1 个目标与 V2 完全一致"
+      }
+    ],
+    "stats": {
+      "subjectFamily": "other",
+      "knowledgePoints": 3,
+      "objectives": 1,
+      "misconceptions": 2,
+      "assessments": 1,
+      "formulas": 0,
+      "rules": 0,
+      "relationships": 2,
+      "prerequisiteEdges": 0,
+      "connections": 2,
+      "sourceRefs": 3,
+      "sourceCoverage": 1,
+      "graphComponents": 1,
+      "duplicatePairs": 0,
+      "difficultyMean": 3,
+      "difficultyMax": 3
+    }
+  },
+  "provenance": {
+    "sourceMode": "material",
+    "sourceChars": 344,
+    "generatedAt": "2026-12-17T05:34:09.401Z",
+    "model": "plan-projection",
+    "planVersion": 2,
+    "projection": "native",
+    "derivedFields": []
+  },
+  "compatibility": {
+    "planVersion": 2,
+    "planSchema": "learning-plan-v2",
+    "idSchemes": {
+      "knowledgePoint": "kp.*",
+      "objective": "goal.N",
+      "assessment": "ab.goal.N",
+      "misconception": "goal.N.mK"
+    }
+  }
+}

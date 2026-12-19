@@ -1,0 +1,58 @@
+{
+  "total": 4,
+  "bound": 4,
+  "pendingExpansion": 0,
+  "optionalSkipped": 0,
+  "excluded": 0,
+  "complete": true,
+  "entries": [
+    {
+      "knowledgePointId": "kp.his.treaty",
+      "title": "鸦片战争与条约体系",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.his.1",
+      "assessmentId": "assess.goal-his-1.slot-a",
+      "evidenceId": "ev.goal-his-1.slot-a",
+      "chapterId": "chap.history.modern.opening"
+    },
+    {
+      "knowledgePointId": "kp.his.self-strengthen",
+      "title": "洋务运动",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.c",
+      "activityId": "act.historic.slot-c",
+      "objectiveId": "goal.his.2",
+      "assessmentId": "assess.goal-his-2.slot-c",
+      "evidenceId": "ev.goal-his-2.slot-c",
+      "chapterId": "chap.history.modern.opening"
+    },
+    {
+      "knowledgePointId": "kp.his.revolution",
+      "title": "辛亥革命",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.a",
+      "activityId": "act.historic.slot-a",
+      "objectiveId": "goal.his.1",
+      "assessmentId": "assess.goal-his-1.slot-a",
+      "evidenceId": "ev.goal-his-1.slot-a",
+      "chapterId": "chap.history.modern.opening"
+    },
+    {
+      "knowledgePointId": "kp.his.new-culture",
+      "title": "新文化运动",
+      "kind": "concept",
+      "status": "bound",
+      "slotId": "slot.historic.b",
+      "activityId": "act.historic.slot-b",
+      "objectiveId": "goal.his.3",
+      "assessmentId": "assess.goal-his-3.slot-b",
+      "evidenceId": "ev.goal-his-3.slot-b",
+      "chapterId": "chap.history.modern.opening"
+    }
+  ]
+}

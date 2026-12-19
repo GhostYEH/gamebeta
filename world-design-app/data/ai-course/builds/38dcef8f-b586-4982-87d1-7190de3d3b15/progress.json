@@ -1,0 +1,48 @@
+{
+  "startedAt": "2026-12-14T05:58:38.135Z",
+  "updatedAt": "2026-12-14T05:59:04.409Z",
+  "done": true,
+  "currentStage": null,
+  "stages": [
+    {
+      "name": "course-parse",
+      "status": "done",
+      "ms": 24212
+    },
+    {
+      "name": "world-compose",
+      "status": "done",
+      "ms": 1294
+    },
+    {
+      "name": "schema-validation",
+      "status": "done",
+      "ms": 74,
+      "detail": {
+        "ok": true,
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "name": "asset-retrieval",
+      "status": "done",
+      "ms": 78
+    },
+    {
+      "name": "quality-control",
+      "status": "done",
+      "ms": 226
+    },
+    {
+      "name": "publish",
+      "status": "done",
+      "ms": 116
+    },
+    {
+      "name": "token-summary",
+      "status": "done",
+      "ms": 67
+    }
+  ]
+}

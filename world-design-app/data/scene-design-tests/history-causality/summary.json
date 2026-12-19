@@ -1,0 +1,29 @@
+{
+  "sceneDesignId": "sd-311c5d46446a",
+  "grammar": "archive",
+  "biome": "historical",
+  "focal": {
+    "focalId": "focal.1",
+    "kind": "diagram-board",
+    "title": "多因素机制链板：工业革命先发解释",
+    "gameObjectId": "obj.kp.actors-institutions",
+    "renderer": "canvas-board"
+  },
+  "counts": {
+    "entities": 16,
+    "interactive": 6,
+    "props": 3,
+    "ambientEntities": 1,
+    "assets": 13
+  },
+  "route": [
+    "scene.obj.task-1.target.1",
+    "scene.obj.task-2.target.1",
+    "scene.obj.task-2.target.2",
+    "scene.obj.task-3.target.1",
+    "scene.obj.task-3.tool.2",
+    "scene.obj.task-4.target.1"
+  ],
+  "blockout": "allowed-after-blockout",
+  "status": "review"
+}

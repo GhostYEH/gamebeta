@@ -1,0 +1,234 @@
+{
+  "ok": true,
+  "worldId": "world.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+  "courseId": "course.topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16",
+  "chapterId": "chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+  "templateId": "tpl.nexus",
+  "mode": "new",
+  "geometry": {
+    "geometryInvariant": true,
+    "comparedFieldCount": 2948,
+    "differences": []
+  },
+  "teaching": {
+    "agents": [
+      {
+        "id": "director",
+        "label": "课程导演",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2037
+      },
+      {
+        "id": "teacher",
+        "label": "主讲教师",
+        "status": "done",
+        "attempts": 2,
+        "ms": 8904
+      },
+      {
+        "id": "visual",
+        "label": "演示设计师",
+        "status": "fallback",
+        "attempts": 2,
+        "reason": "invalid_fields",
+        "ms": 6041
+      },
+      {
+        "id": "check",
+        "label": "随堂测验员",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2607
+      },
+      {
+        "id": "game",
+        "label": "游戏设计师",
+        "status": "done",
+        "attempts": 1,
+        "ms": 2816
+      },
+      {
+        "id": "coach",
+        "label": "迁移教练",
+        "status": "done",
+        "attempts": 1,
+        "ms": 3931
+      }
+    ],
+    "studio": {
+      "frames": 3,
+      "quizzes": 2,
+      "lab": "折半查找实验",
+      "cards": 4
+    },
+    "lessonCount": 5,
+    "source": "model",
+    "mainLesson": {
+      "title": "折半查找·20分钟",
+      "practice": "classification",
+      "model": null
+    },
+    "experiments": []
+  },
+  "mapDesign": {
+    "source": "world-shell",
+    "fixed": true,
+    "shellId": "shell.hewang",
+    "shellHash": "cf0f8ac494122a6280ae48743a622db4a93bb712fdeb3b98a9c81169fa0d607b",
+    "roadKit": "islands",
+    "paths": 37,
+    "roadTiles": 0,
+    "route": "先在世界之门旁与「引导员·阿禾」按 E 对话。通过检查后，按 M 查找「工坊制造岛 · 工程工作台」，到设施前按 E 实践，再回到引导员处总结。",
+    "sites": [
+      {
+        "role": "entry",
+        "name": "引导员·阿禾"
+      },
+      {
+        "role": "practice",
+        "name": "工坊制造岛 · 工程工作台"
+      },
+      {
+        "role": "review",
+        "name": "工程导师·械"
+      }
+    ]
+  },
+  "templateSourceSha256": {
+    "before": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "after": {
+      "tpl.academy": "bcf0963b2c9214fd6ef842b627845d75d9bf0def2dc5da1650238e7978e7e308",
+      "tpl.historic": "8fcc0571a0cd04f84703845d24f4b5ed0f3751ba32b25fc5468fa4521b4deb6f",
+      "tpl.laboratory": "dd9c90b5b6064f0c55ea8c851694893a2d145862374ca8a43b084963d1ac499a",
+      "tpl.nature": "36e75d8bba1b5ec24ee558f82a7ba94e05c3e3f629c06795fc94954cf1e15816",
+      "tpl.nexus": "ab1b5b9a46fe71441d4bff1c63a3f5644cf40bac76f6be0d9c6d1cf3e1cb5eb1",
+      "tpl.workshop": "007fbf5bf46561ad5f61ae2fab052dfc23a0d478c4dfc69eca4986f9dae8a739"
+    },
+    "unchanged": true
+  },
+  "manifestStep": "exporter",
+  "coverage": {
+    "total": 3,
+    "bound": 3,
+    "pendingExpansion": 0,
+    "optionalSkipped": 0,
+    "excluded": 0,
+    "complete": true,
+    "entries": [
+      {
+        "knowledgePointId": "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t1",
+        "title": "有序前提与区间定义",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nexus.a",
+        "activityId": "act.nexus.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+        "regionId": "island.workshop",
+        "interactableId": "int.facility.13.engineering-workbench"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t2",
+        "title": "中点比较与折半排除",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nexus.a",
+        "activityId": "act.nexus.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-a",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+        "regionId": "island.workshop",
+        "interactableId": "int.facility.13.engineering-workbench"
+      },
+      {
+        "knowledgePointId": "kp.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.t3",
+        "title": "区间收缩与复杂度",
+        "kind": "concept",
+        "status": "bound",
+        "slotId": "slot.nexus.c",
+        "activityId": "act.nexus.slot-a",
+        "objectiveId": "goal.1",
+        "assessmentId": "assess.goal-1.slot-c",
+        "evidenceId": "ev.generated.practice",
+        "chapterId": "chap.course-topic-aadf4c88-e7f5-4de6-87ff-02a93bc6df16.1",
+        "regionId": "island.workshop",
+        "interactableId": "int.facility.13.engineering-workbench"
+      }
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 16
+  },
+  "stages": [
+    {
+      "name": "template-select",
+      "status": "done",
+      "ms": 5,
+      "cached": false
+    },
+    {
+      "name": "game-design",
+      "status": "done",
+      "ms": 5,
+      "cached": false
+    },
+    {
+      "name": "specialize",
+      "status": "done",
+      "ms": 3,
+      "cached": false
+    },
+    {
+      "name": "bind-knowledge",
+      "status": "done",
+      "ms": 1,
+      "cached": false
+    },
+    {
+      "name": "map-design",
+      "status": "done",
+      "ms": 12,
+      "cached": false
+    },
+    {
+      "name": "asset-manifest",
+      "status": "done",
+      "ms": 260,
+      "cached": false
+    },
+    {
+      "name": "compile-bundle",
+      "status": "done",
+      "ms": 125,
+      "cached": false
+    },
+    {
+      "name": "validate",
+      "status": "done",
+      "ms": 74,
+      "cached": false
+    }
+  ],
+  "llmUsed": false,
+  "tokenEntries": [
+    {
+      "generationStage": "map-design",
+      "status": "deterministic",
+      "inputTokens": "unavailable",
+      "outputTokens": "unavailable"
+    }
+  ]
+}

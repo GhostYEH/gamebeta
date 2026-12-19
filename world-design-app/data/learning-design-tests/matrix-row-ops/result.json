@@ -1,0 +1,248 @@
+{
+  "id": "matrix-row-ops",
+  "label": "矩阵初等行变换",
+  "topic": "矩阵的初等行变换",
+  "audience": "undergraduate",
+  "duration": 60,
+  "dir": "data/learning-design-tests/matrix-row-ops",
+  "subject": "数学",
+  "subjectArea": "mathematics",
+  "subjectFamily": "mathematics",
+  "qualityStatus": "pass",
+  "stats": {
+    "subjectFamily": "mathematics",
+    "knowledgePoints": 7,
+    "objectives": 3,
+    "misconceptions": 9,
+    "assessments": 3,
+    "formulas": 9,
+    "rules": 28,
+    "relationships": 14,
+    "prerequisiteEdges": 10,
+    "connections": 23,
+    "sourceRefs": 0,
+    "sourceCoverage": 0,
+    "graphComponents": 1,
+    "duplicatePairs": 0,
+    "difficultyMean": 3.3,
+    "difficultyMax": 4
+  },
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    {
+      "id": "identity",
+      "status": "pass",
+      "detail": "designId=ld-a9a6332975cb"
+    },
+    {
+      "id": "ids.unique",
+      "status": "pass",
+      "detail": "7 个知识点、3 个目标"
+    },
+    {
+      "id": "refs.integrity",
+      "status": "pass",
+      "detail": "引用完整"
+    },
+    {
+      "id": "prerequisites.dag",
+      "status": "pass",
+      "detail": "先修关系无环且顺序合理"
+    },
+    {
+      "id": "objectives.prerequisites",
+      "status": "pass",
+      "detail": "目标先修顺序合理"
+    },
+    {
+      "id": "objectives.verifiable",
+      "status": "pass",
+      "detail": "3 个目标均含可观察动作与证据要求"
+    },
+    {
+      "id": "knowledge.fields",
+      "status": "pass",
+      "detail": "关键概念与掌握证据已检查"
+    },
+    {
+      "id": "knowledge.connected",
+      "status": "pass",
+      "detail": "7 个节点、33 条边、1 个连通分量"
+    },
+    {
+      "id": "knowledge.duplicates",
+      "status": "pass",
+      "detail": "重复对：0"
+    },
+    {
+      "id": "knowledge.count",
+      "status": "pass",
+      "detail": "7 个知识点，平均 8.6 分钟/个"
+    },
+    {
+      "id": "knowledge.depth-fit",
+      "status": "pass",
+      "detail": "平均 3.3 / 最高 4，上限 5"
+    },
+    {
+      "id": "misconceptions.quality",
+      "status": "pass",
+      "detail": "9 条误解"
+    },
+    {
+      "id": "assessment.aligned",
+      "status": "pass",
+      "detail": "3 个考核与 3 个目标一一对应"
+    },
+    {
+      "id": "teaching.complete",
+      "status": "pass",
+      "detail": "7 条概念解释、7 组示例、23 条联系"
+    },
+    {
+      "id": "subject.consistency",
+      "status": "pass",
+      "detail": "本学科方法命中 0 个知识点；最强外部学科 chemistry 主题词命中 1 个"
+    },
+    {
+      "id": "formulas.fit",
+      "status": "pass",
+      "detail": "9 条公式通过结构检查"
+    },
+    {
+      "id": "source.grounding",
+      "status": "pass",
+      "detail": "主题生成模式，未引用外部材料"
+    },
+    {
+      "id": "scope.present",
+      "status": "pass",
+      "detail": "包含 6 项，排除 3 项"
+    },
+    {
+      "id": "prerequisite.gaps",
+      "status": "pass",
+      "detail": "2 项先修缺口"
+    },
+    {
+      "id": "audience.fit",
+      "status": "pass",
+      "detail": "本科学习者 / 60 分钟"
+    },
+    {
+      "id": "compatibility.plan-v2",
+      "status": "pass",
+      "detail": "7 个知识点、3 个目标与 V2 完全一致"
+    }
+  ],
+  "assertions": [
+    {
+      "name": "contract",
+      "pass": true,
+      "detail": "learning-design"
+    },
+    {
+      "name": "no quality errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "subject area",
+      "pass": true,
+      "detail": "mathematics vs mathematics"
+    },
+    {
+      "name": "subject family",
+      "pass": true,
+      "detail": "mathematics vs mathematics"
+    },
+    {
+      "name": "knowledge point count",
+      "pass": true,
+      "detail": "7"
+    },
+    {
+      "name": "objective count",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "name": "no duplicate knowledge points",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "connected knowledge graph",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "objectives verifiable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cognitive levels present",
+      "pass": true,
+      "detail": "apply,analyze,evaluate"
+    },
+    {
+      "name": "assessments one-to-one",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "key concepts present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "examples present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "misconceptions specific",
+      "pass": true,
+      "detail": "9 条误解"
+    },
+    {
+      "name": "no subject contamination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no formula subject mismatch",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "formulas >= 1",
+      "pass": true,
+      "detail": "9"
+    },
+    {
+      "name": "cause-effect connections >= 0",
+      "pass": true,
+      "detail": "2"
+    }
+  ],
+  "pass": true,
+  "elapsedMs": 89758,
+  "model": "deepseek-v4.1-flash",
+  "usage": {
+    "cache_read_tokens": 6144,
+    "completion_tokens": 22203,
+    "prompt_cache_hit_tokens": 6144,
+    "prompt_tokens": 6307,
+    "prompt_tokens_details": {
+      "cached_tokens": 6144
+    },
+    "source": "upstream",
+    "total_tokens": 28510
+  },
+  "attempts": 1,
+  "gaps": 2,
+  "designId": "ld-a9a6332975cb"
+}

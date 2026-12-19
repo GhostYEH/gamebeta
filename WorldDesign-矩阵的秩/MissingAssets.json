@@ -1,0 +1,344 @@
+[
+  {
+    "requestId": "char.npc-guide-01",
+    "type": "character",
+    "priority": "P0",
+    "reason": "Asset Manifest 中没有角色/人形模型；阿岚无法用现有资产表达。",
+    "fallback": "procedural.npc-capsule + Label3D 名牌",
+    "spec": {
+      "height": "1.72 m",
+      "style": "rounded low-poly, ivory/teal/gold",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "walk",
+        "talk",
+        "point"
+      ]
+    }
+  },
+  {
+    "requestId": "char.npc-curator-01",
+    "type": "character",
+    "priority": "P0",
+    "reason": "主元展厅馆长澄需要可识别的教师形象。",
+    "fallback": "procedural.npc-capsule",
+    "spec": {
+      "height": "1.78 m",
+      "style": "curator coat, teal/gold",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "talk",
+        "point",
+        "write"
+      ]
+    }
+  },
+  {
+    "requestId": "char.npc-archivist-01",
+    "type": "character",
+    "priority": "P0",
+    "reason": "信息花园档案员尺需要研究员形象。",
+    "fallback": "procedural.npc-capsule",
+    "spec": {
+      "height": "1.68 m",
+      "style": "field archivist, olive/gold",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "talk",
+        "inspect"
+      ]
+    }
+  },
+  {
+    "requestId": "char.npc-doctor-01",
+    "type": "character",
+    "priority": "P0",
+    "reason": "增广诊断院主治衡需要诊断师形象。",
+    "fallback": "procedural.npc-capsule",
+    "spec": {
+      "height": "1.76 m",
+      "style": "diagnostic coat, teal/terracotta",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "talk",
+        "point"
+      ]
+    }
+  },
+  {
+    "requestId": "char.npc-engineer-01",
+    "type": "character",
+    "priority": "P0",
+    "reason": "可逆性观测台总工程师弦需要工程师形象。",
+    "fallback": "procedural.npc-capsule",
+    "spec": {
+      "height": "1.74 m",
+      "style": "engineer harness, teal/brass",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "talk",
+        "operate"
+      ]
+    }
+  },
+  {
+    "requestId": "char.drone-companion-01",
+    "type": "character",
+    "priority": "P1",
+    "reason": "伴飞无人机“零点”需要可悬浮、可发光的模型。",
+    "fallback": "procedural sphere + torus rings",
+    "spec": {
+      "diameter": "0.45 m",
+      "style": "teal glass sphere, gold rings, soft glow",
+      "animations": [
+        "hover",
+        "pulse",
+        "point"
+      ]
+    }
+  },
+  {
+    "requestId": "edu.matrix-console-01",
+    "type": "educational-prop",
+    "priority": "P0",
+    "reason": "3×4 矩阵整备台需要专用全息矩阵面板；现有投影台只有通用底座。",
+    "fallback": "int.holographic-projector-01 + SubViewport 矩阵 UI",
+    "spec": {
+      "size": "2.4 × 1.2 × 0.8 m",
+      "display": "3×4 grid, pivot highlight, row-op buttons",
+      "style": "teal glass + brass frame"
+    }
+  },
+  {
+    "requestId": "edu.augmented-console-01",
+    "type": "educational-prop",
+    "priority": "P0",
+    "reason": "增广矩阵 [A|b] 诊断台需要分栏显示系数列与右端列。",
+    "fallback": "int.holographic-projector-01 + SubViewport",
+    "spec": {
+      "size": "2.4 × 1.2 × 0.8 m",
+      "display": "A | b divider, parameter a dial, solution type lamp",
+      "style": "teal glass + terracotta accent"
+    }
+  },
+  {
+    "requestId": "edu.invertibility-prism-01",
+    "type": "educational-prop",
+    "priority": "P1",
+    "reason": "秩棱镜需要把 3×3 矩阵的 3 个主元映射到 3 层光路。",
+    "fallback": "int.holographic-projector-01 + procedural prism",
+    "spec": {
+      "size": "3 × 3 × 3 m",
+      "display": "3 layered light paths, kernel well",
+      "style": "teal crystal + gold seams"
+    }
+  },
+  {
+    "requestId": "edu.pivot-wall-01",
+    "type": "educational-prop",
+    "priority": "P1",
+    "reason": "主元墙需要同时展示行阶梯形、主元列号与原矩阵列。",
+    "fallback": "furn.display-case-01 + eq.display-screen-01",
+    "spec": {
+      "size": "4 × 2.4 m",
+      "display": "three synchronized panels",
+      "style": "ivory frame + teal glass"
+    }
+  },
+  {
+    "requestId": "env.roof-flat-01",
+    "type": "environment",
+    "priority": "P1",
+    "reason": "Kenney Building Kit 没有屋顶；三座建筑目前会露天。",
+    "fallback": "env.platform-02 平铺 + 护栏",
+    "spec": {
+      "size": "modular 2×2 m",
+      "style": "ivory tile roof, teal trim",
+      "variants": [
+        "flat",
+        "parapet"
+      ]
+    }
+  },
+  {
+    "requestId": "env.roof-glass-01",
+    "type": "environment",
+    "priority": "P1",
+    "reason": "主元展厅/观测台需要青绿玻璃采光顶。",
+    "fallback": "半透明 procedural plane",
+    "spec": {
+      "size": "modular 2×2 m",
+      "style": "teal glass, brass mullions",
+      "alpha": 0.55
+    }
+  },
+  {
+    "requestId": "env.terrain-grass-01",
+    "type": "environment",
+    "priority": "P0",
+    "reason": "信息花园与盆地块面需要自然草地材质；现有只有地砖。",
+    "fallback": "procedural plane + vertex color",
+    "spec": {
+      "tile": "2×2 m",
+      "style": "soft ivory-green, low contrast",
+      "variants": [
+        "plain",
+        "clover",
+        "path-edge"
+      ]
+    }
+  },
+  {
+    "requestId": "env.terrain-path-01",
+    "type": "environment",
+    "priority": "P1",
+    "reason": "花园碎石小径需要可拼接路径模块。",
+    "fallback": "procedural ribbon mesh + gravel texture",
+    "spec": {
+      "width": "3.5 m",
+      "style": "warm gray gravel, ivory stones"
+    }
+  },
+  {
+    "requestId": "env.water-01",
+    "type": "environment",
+    "priority": "P1",
+    "reason": "零化池/信息池塘需要浅水材质与岸边过渡。",
+    "fallback": "procedural plane + transparent shader",
+    "spec": {
+      "style": "teal shallow water, soft foam edge, no reflection"
+    }
+  },
+  {
+    "requestId": "env.tree-01",
+    "type": "environment",
+    "priority": "P1",
+    "reason": "信息树与花园需要 2–3 种风格化树；现有只有盆栽。",
+    "fallback": "deco.plant-01 放大 + procedural trunk",
+    "spec": {
+      "heights": [
+        "4 m",
+        "6 m",
+        "7 m"
+      ],
+      "style": "rounded low-poly, ivory trunk, teal-green canopy"
+    }
+  },
+  {
+    "requestId": "env.rock-01",
+    "type": "environment",
+    "priority": "P2",
+    "reason": "花园与盆地块面需要岩石边界。",
+    "fallback": "procedural low-poly rock",
+    "spec": {
+      "sizes": [
+        "0.6 m",
+        "1.2 m",
+        "2 m"
+      ],
+      "style": "warm gray, rounded"
+    }
+  },
+  {
+    "requestId": "env.cliff-01",
+    "type": "environment",
+    "priority": "P2",
+    "reason": "秩核心高台两侧需要挡土墙/断崖。",
+    "fallback": "env.wall-01 + 斜坡",
+    "spec": {
+      "height": "1.6 m",
+      "style": "ivory stone block, teal moss edge"
+    }
+  },
+  {
+    "requestId": "env.signage-01",
+    "type": "environment",
+    "priority": "P1",
+    "reason": "三向路标/建筑名牌需要专用 3D 字牌；Label3D 在小尺寸下不够精致。",
+    "fallback": "eq.display-screen-01 + Label3D",
+    "spec": {
+      "style": "brass frame, ivory plate, teal text",
+      "sizes": [
+        "0.8 m",
+        "1.6 m"
+      ]
+    }
+  },
+  {
+    "requestId": "env.skybox-gradient-01",
+    "type": "environment",
+    "priority": "P1",
+    "reason": "开放地图需要天空/远景；当前 style-profile 只有背景色。",
+    "fallback": "procedural gradient sky + fog",
+    "spec": {
+      "style": "ivory horizon, pale teal zenith, warm gold rim"
+    }
+  },
+  {
+    "requestId": "audio.ambience-basin-01",
+    "type": "audio",
+    "priority": "P1",
+    "reason": "开放世界需要环境底噪；Asset Manifest 无音频。",
+    "fallback": "silent or single loop",
+    "spec": {
+      "loop": "60–90 s",
+      "style": "soft water, brass hum, distant birds"
+    }
+  },
+  {
+    "requestId": "audio.ui-confirm-01",
+    "type": "audio",
+    "priority": "P2",
+    "reason": "矩阵操作/证据提交需要确认音。",
+    "fallback": "procedural beep",
+    "spec": {
+      "style": "warm brass click, short"
+    }
+  },
+  {
+    "requestId": "audio.footstep-stone-01",
+    "type": "audio",
+    "priority": "P2",
+    "reason": "石铺地面需要脚步反馈。",
+    "fallback": "silent",
+    "spec": {
+      "variants": 4,
+      "style": "soft stone step"
+    }
+  },
+  {
+    "requestId": "vfx.hologram-matrix-01",
+    "type": "vfx",
+    "priority": "P1",
+    "reason": "矩阵全息需要扫描线/主元高亮/行变换轨迹。",
+    "fallback": "shader + simple particles",
+    "spec": {
+      "style": "teal scanline, gold pivot pulse, no bloom overload"
+    }
+  },
+  {
+    "requestId": "vfx.rank-core-01",
+    "type": "vfx",
+    "priority": "P1",
+    "reason": "终审点亮主元链需要可分级的光路/粒子。",
+    "fallback": "procedural emissive lines",
+    "spec": {
+      "style": "nine pivot lamps, gold chain, teal core"
+    }
+  },
+  {
+    "requestId": "ui.matrix-board-theme-01",
+    "type": "ui",
+    "priority": "P1",
+    "reason": "矩阵操作 UI 需要与 2.5D 风格一致的控件主题。",
+    "fallback": "Godot default theme + palette",
+    "spec": {
+      "style": "ivory panel, teal grid, gold pivot, 44 px touch targets"
+    }
+  }
+]
